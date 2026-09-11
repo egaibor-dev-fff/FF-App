@@ -4240,6 +4240,6542 @@ const chapter7Flashcards = [
   ["Power-tool fuel storage", "Drain fuel if the tool will not be used for more than 15 days."]
 ].map((card) => [...card, "ch7"]);
 
+const middleChapterSections = [
+  {
+    "id": "ch8-understanding-ropes-and-webbing",
+    "chapter": "ch8",
+    "focus": "Ch 8 Understanding Ropes and Webbing",
+    "title": "Understanding Ropes and Webbing",
+    "listen": "Chapter Ropes and Knots section: Understanding Ropes and Webbing. Key points: Rope Types and Webbing There are four types of rope primarily used: Life safety rope Escape rope Throwline for water rescues Utility rope Webbing is used with rope in certain conditions",
+    "mustKnow": [
+      "Rope Types and Webbing",
+      "There are four types of rope primarily used:",
+      "Life safety rope",
+      "Escape rope",
+      "Throwline for water rescues"
+    ],
+    "examTip": "For Chapter 8, connect understanding ropes and webbing back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch8-rope-materials",
+    "chapter": "ch8",
+    "focus": "Ch 8 Rope Materials",
+    "title": "Rope Materials",
+    "listen": "Chapter Ropes and Knots section: Rope Materials. Key points: Rope Materials Ropes are made from many different materials Natural fiber ropes have drawbacks and are no longer acceptable as life safety ropes Rarely used as utility ropes Synthetic fibers: Polyester Polypropylene",
+    "mustKnow": [
+      "Rope Materials",
+      "Ropes are made from many different materials",
+      "Natural fiber ropes have drawbacks and are no longer acceptable as life safety ropes",
+      "Rarely used as utility ropes",
+      "Synthetic fibers:"
+    ],
+    "examTip": "For Chapter 8, connect rope materials back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch8-rope-construction",
+    "chapter": "ch8",
+    "focus": "Ch 8 Rope Construction",
+    "title": "Rope Construction",
+    "listen": "Chapter Ropes and Knots section: Rope Construction. Key points: Rope Construction Twisted rope Braided rope Kernmantle rope Twisted Rope AKA laid rope Made of individual fibers twisted into strands",
+    "mustKnow": [
+      "Rope Construction",
+      "Twisted rope",
+      "Braided rope",
+      "Kernmantle rope",
+      "Twisted Rope"
+    ],
+    "examTip": "For Chapter 8, connect rope construction back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch8-rope-maintenance",
+    "chapter": "ch8",
+    "focus": "Ch 8 Rope Maintenance",
+    "title": "Rope Maintenance",
+    "listen": "Chapter Ropes and Knots section: Rope Maintenance. Key points: All ropes\u2014especially life safety ropes\u2014need proper care. Proper care ensures a long life for your rope and reduces the chance of equipment failure and accident. If a rope is not properly maintained, it will degrade much more quickly and have a shorter lifespan than it should. Four parts to maintenance formula: Protect the rope from: Sharp and abrasive surfaces Rubbing against another rope or webbing Heat, chemicals, and flames Prolonged exposure to sunlight",
+    "mustKnow": [
+      "All ropes\u2014especially life safety ropes\u2014need proper care. Proper care ensures a long life for your rope and reduces the chance of equipment failure and accident. If a rope is not properly maintained, it will degrade much more quickly and have a shorter lifespan than it should.",
+      "Four parts to maintenance formula:",
+      "Inspect",
+      "Protect the rope from:",
+      "Sharp and abrasive surfaces"
+    ],
+    "examTip": "For Chapter 8, connect rope maintenance back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch8-knots",
+    "chapter": "ch8",
+    "focus": "Ch 8 Knots",
+    "title": "Knots",
+    "listen": "Chapter Ropes and Knots section: Knots. Key points: Prescribed ways of fastening lengths of rope or webbing to objects or to each other Decrease load-carrying capacity of rope by a percentage (dependent on type of knot, type of rope, method it\u2019s being loaded, and the test) Three parts of the rope: Working end Running end Standing part Beds in rope",
+    "mustKnow": [
+      "Prescribed ways of fastening lengths of rope or webbing to objects or to each other",
+      "Decrease load-carrying capacity of rope by a percentage (dependent on type of knot, type of rope, method it\u2019s being loaded, and the test)",
+      "Three parts of the rope:",
+      "Working end",
+      "Running end"
+    ],
+    "examTip": "For Chapter 8, connect knots back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch8-hoisting",
+    "chapter": "ch8",
+    "focus": "Ch 8 Hoisting",
+    "title": "Hoisting",
+    "listen": "Chapter Ropes and Knots section: Hoisting. Key points: Tying knots to hoist equipment is an important skill Know how to raise and lower: A pike pole A charged hose line An uncharged hose line An exhaust fan Power tools",
+    "mustKnow": [
+      "Tying knots to hoist equipment is an important skill",
+      "Know how to raise and lower:",
+      "A pike pole",
+      "A ladder",
+      "A charged hose line"
+    ],
+    "examTip": "For Chapter 8, connect hoisting back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch9-purpose-of-a-fire-extinguisher",
+    "chapter": "ch9",
+    "focus": "Ch 9 Purpose of a Fire Extinguisher",
+    "title": "Purpose of a Fire Extinguisher",
+    "listen": "Chapter Portable Fire Extinguishers section: Purpose of a Fire Extinguisher. Key points: Extinguishing agents are materials used to stop the combustion process and include water, water with additives, dry chemicals, wet chemicals, dry powders, and gaseous agents. Each agent is suitable for a specific type of fire Water with additives Dry chemicals Wet chemicals Dry powders Gaseous agents",
+    "mustKnow": [
+      "Extinguishing agents are materials used to stop the combustion process and include water, water with additives, dry chemicals, wet chemicals, dry powders, and gaseous agents.",
+      "Each agent is suitable for a specific type of fire",
+      "Water with additives",
+      "Dry chemicals",
+      "Wet chemicals"
+    ],
+    "examTip": "For Chapter 9, connect purpose of a fire extinguisher back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch9-methods-of-fire-extinguishment",
+    "chapter": "ch9",
+    "focus": "Ch 9 Methods of Fire Extinguishment",
+    "title": "Methods of Fire Extinguishment",
+    "listen": "Chapter Portable Fire Extinguishers section: Methods of Fire Extinguishment. Key points: Nature of Fire Fire requires four elements: Sustained chemical reaction Removing any of these things: no ignition or will extinguish Extinguishing Agents Extinguishing agents in portable fire extinguishers disrupt the fire tetrahedron by: Stopping the combustion process (cooling fuel to below ignition temp)",
+    "mustKnow": [
+      "Nature of Fire",
+      "Fire requires four elements:",
+      "Sustained chemical reaction",
+      "Removing any of these things: no ignition or will extinguish",
+      "Extinguishing Agents"
+    ],
+    "examTip": "For Chapter 9, connect methods of fire extinguishment back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch9-classification-and-rating-of-fire-extinguishers",
+    "chapter": "ch9",
+    "focus": "Ch 9 Classification and Rating of Fire Extinguishers",
+    "title": "Classification and Rating of Fire Extinguishers",
+    "listen": "Chapter Portable Fire Extinguishers section: Classification and Rating of Fire Extinguishers. Key points: Portable fire extinguishers are classified and rated based on their extinguishing properties and capabilities Use these ratings and classifications to decide: Which fire extinguisher to use Which fire extinguisher to put in different locations Fire Extinguisher Ratings Rated with letters indicating the class of fire Multiple types of fire: multiple letters",
+    "mustKnow": [
+      "Portable fire extinguishers are classified and rated based on their extinguishing properties and capabilities",
+      "Use these ratings and classifications to decide:",
+      "Which fire extinguisher to use",
+      "Which fire extinguisher to put in different locations",
+      "Fire Extinguisher Ratings"
+    ],
+    "examTip": "For Chapter 9, connect classification and rating of fire extinguishers back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch9-fire-extinguisher-placement",
+    "chapter": "ch9",
+    "focus": "Ch 9 Fire Extinguisher Placement",
+    "title": "Fire Extinguisher Placement",
+    "listen": "Chapter Portable Fire Extinguishers section: Fire Extinguisher Placement. Key points: Fire and building codes and regulations require the installation of fire extinguishers in multi-family, public, and commercial buildings so that they will be available to fight incipient stage fires Two factors are considered: Class of fire likely to occur Potential size of an incipient stage fire Mounted so they are visible and accessible Heavy fire extinguishers shouldn\u2019t be too high Classifying Area Hazards",
+    "mustKnow": [
+      "Fire and building codes and regulations require the installation of fire extinguishers in multi-family, public, and commercial buildings so that they will be available to fight incipient stage fires",
+      "Two factors are considered:",
+      "Class of fire likely to occur",
+      "Potential size of an incipient stage fire",
+      "Mounted so they are visible and accessible"
+    ],
+    "examTip": "For Chapter 9, connect fire extinguisher placement back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch9-fire-extinguisher-design",
+    "chapter": "ch9",
+    "focus": "Ch 9 Fire Extinguisher Design",
+    "title": "Fire Extinguisher Design",
+    "listen": "Chapter Portable Fire Extinguishers section: Fire Extinguisher Design. Key points: Fire Extinguisher Design Portable fire extinguishers contain a variety of extinguishing agents Extinguishing agents are expelled from the fire extinguisher using pressure Pressurized gas (nitrogen) Stored-pressure fire extinguishers Cartridge/cylinder-operated fire extinguishers Self-expelling agents",
+    "mustKnow": [
+      "Fire Extinguisher Design",
+      "Portable fire extinguishers contain a variety of extinguishing agents",
+      "Extinguishing agents are expelled from the fire extinguisher using pressure",
+      "Pressurized gas (nitrogen)",
+      "Stored-pressure fire extinguishers"
+    ],
+    "examTip": "For Chapter 9, connect fire extinguisher design back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch9-types-of-fire-extinguishers",
+    "chapter": "ch9",
+    "focus": "Ch 9 Types of Fire Extinguishers",
+    "title": "Types of Fire Extinguishers",
+    "listen": "Chapter Portable Fire Extinguishers section: Types of Fire Extinguishers. Key points: Types of Fire Extinguishers Water-type fire extinguishers Dry-chemical fire extinguishers CO2 fire extinguishers Class B foam fire extinguishers Wet-chemical fire extinguishers Halogenated-agent fire extinguishers",
+    "mustKnow": [
+      "Types of Fire Extinguishers",
+      "Water-type fire extinguishers",
+      "Dry-chemical fire extinguishers",
+      "CO2 fire extinguishers",
+      "Class B foam fire extinguishers"
+    ],
+    "examTip": "For Chapter 9, connect types of fire extinguishers back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch10-municipal-water-systems",
+    "chapter": "ch10",
+    "focus": "Ch 10 Municipal Water Systems",
+    "title": "Municipal Water Systems",
+    "listen": "Chapter Water Supply Systems section: Municipal Water Systems. Key points: Owned and operated by a local government agency Three components: Water source Water treatment facility Distribution system Water Source Wells, rivers, streams, lakes, human-made water storage facilities",
+    "mustKnow": [
+      "Owned and operated by a local government agency",
+      "Three components:",
+      "Water source",
+      "Water treatment facility",
+      "Distribution system"
+    ],
+    "examTip": "For Chapter 10, connect municipal water systems back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch10-fire-hydrants",
+    "chapter": "ch10",
+    "focus": "Ch 10 Fire Hydrants",
+    "title": "Fire Hydrants",
+    "listen": "Chapter Water Supply Systems section: Fire Hydrants. Key points: Fire Hydrants Provide water for firefighting purposes Part of the municipal water distribution system Connect directly to public mains Can also be installed on private water systems Fire Hydrant Components Steamer port",
+    "mustKnow": [
+      "Fire Hydrants",
+      "Provide water for firefighting purposes",
+      "Part of the municipal water distribution system",
+      "Connect directly to public mains",
+      "Can also be installed on private water systems"
+    ],
+    "examTip": "For Chapter 10, connect fire hydrants back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch10-fire-hydrant-locations",
+    "chapter": "ch10",
+    "focus": "Ch 10 Fire Hydrant Locations",
+    "title": "Fire Hydrant Locations",
+    "listen": "Chapter Water Supply Systems section: Fire Hydrant Locations. Key points: Located according to local standards and nationally recognized practices Placed a certain distance apart Example: every street intersection Some mid-block hydrants Sometimes location is based on occupancy, construction type, and size of building Identify location and flow-rates during preincident plans",
+    "mustKnow": [
+      "Located according to local standards and nationally recognized practices",
+      "Placed a certain distance apart",
+      "Example: every street intersection",
+      "Some mid-block hydrants",
+      "Sometimes location is based on occupancy, construction type, and size of building"
+    ],
+    "examTip": "For Chapter 10, connect fire hydrant locations back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch10-fire-hydrant-operation",
+    "chapter": "ch10",
+    "focus": "Ch 10 Fire Hydrant Operation",
+    "title": "Fire Hydrant Operation",
+    "listen": "Chapter Water Supply Systems section: Fire Hydrant Operation. Key points: Firefighters must be proficient in operating fire hydrants. Ensure the hydrant is operational before use Check the operation of the hydrant and flush out debris before connecting a hose Materials can obstruct the water flow Ensure inspections and tests to keep hydrants operating smoothly Operating a Dry Barrel Fire Hydrant Remove cap from the outlet",
+    "mustKnow": [
+      "Firefighters must be proficient in operating fire hydrants.",
+      "Ensure the hydrant is operational before use",
+      "Check the operation of the hydrant and flush out debris before connecting a hose",
+      "Materials can obstruct the water flow",
+      "Ensure inspections and tests to keep hydrants operating smoothly"
+    ],
+    "examTip": "For Chapter 10, connect fire hydrant operation back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch10-fire-hydraulics",
+    "chapter": "ch10",
+    "focus": "Ch 10 Fire Hydraulics",
+    "title": "Fire Hydraulics",
+    "listen": "Chapter Water Supply Systems section: Fire Hydraulics. Key points: The procedures for testing hydrants are relatively simple, but a basic understanding of the concepts of hydraulics and careful attention to detail are required. Fire suppression companies test the flow from hydrants in their districts Fire hydraulics Properties of energy, pressure, and water flow as related to fire suppression Fire hydraulics are important for hose line operations Friction loss (different sizes of hose lines) Elevation-related changes in pressure",
+    "mustKnow": [
+      "The procedures for testing hydrants are relatively simple, but a basic understanding of the concepts of hydraulics and careful attention to detail are required.",
+      "Fire suppression companies test the flow from hydrants in their districts",
+      "Fire hydraulics",
+      "Properties of energy, pressure, and water flow as related to fire suppression",
+      "Fire hydraulics are important for hose line operations"
+    ],
+    "examTip": "For Chapter 10, connect fire hydraulics back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch10-inspecting-maintaining-and-testing-fire-hydrants",
+    "chapter": "ch10",
+    "focus": "Ch 10 Inspecting, Maintaining, and Testing Fire Hydrants",
+    "title": "Inspecting, Maintaining, and Testing Fire Hydrants",
+    "listen": "Chapter Water Supply Systems section: Inspecting, Maintaining, and Testing Fire Hydrants. Key points: When inspecting a fire hydrant, the first thing to check is its visibility and accessibility Should be checked on a regular schedule Fire hydrants are classified by flow rate Color coding system Installed appropriate height above the ground Check the exterior of the hydrant for signs of damage Open the steamer port of dry-barrel hydrants to be sure it is dry and free of debris",
+    "mustKnow": [
+      "When inspecting a fire hydrant, the first thing to check is its visibility and accessibility",
+      "Should be checked on a regular schedule",
+      "Fire hydrants are classified by flow rate",
+      "Color coding system",
+      "Installed appropriate height above the ground"
+    ],
+    "examTip": "For Chapter 10, connect inspecting, maintaining, and testing fire hydrants back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch11-fire-hose",
+    "chapter": "ch11",
+    "focus": "Ch 11 Fire Hose",
+    "title": "Fire Hose",
+    "listen": "Chapter Fire Hose, Fire Appliances and Tools, and Nozzles section: Fire Hose. Key points: Fire Hose A flexible tube used to convey water or other extinguishing agents Supply hose (supply line) Delivers water to an attack engine from a pressurized source like a fire hydrant or supply engine Attack hose (attack line) Used for fire suppression",
+    "mustKnow": [
+      "Fire Hose",
+      "A flexible tube used to convey water or other extinguishing agents",
+      "Supply hose (supply line)",
+      "Delivers water to an attack engine from a pressurized source like a fire hydrant or supply engine",
+      "Attack hose (attack line)"
+    ],
+    "examTip": "For Chapter 11, connect fire hose back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch11-hose-sizes",
+    "chapter": "ch11",
+    "focus": "Ch 11 Hose Sizes",
+    "title": "Hose Sizes",
+    "listen": "Chapter Fire Hose, Fire Appliances and Tools, and Nozzles section: Hose Sizes. Key points: Hose Sizes The inside diameter of the hose When it is filled with water and under pressure Range in size from \u00be to 6 inches Small-diameter hose Medium-diameter hose Large-diameter hose",
+    "mustKnow": [
+      "Hose Sizes",
+      "The inside diameter of the hose",
+      "When it is filled with water and under pressure",
+      "Range in size from \u00be to 6 inches",
+      "Small-diameter hose"
+    ],
+    "examTip": "For Chapter 11, connect hose sizes back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch11-hose-construction",
+    "chapter": "ch11",
+    "focus": "Ch 11 Hose Construction",
+    "title": "Hose Construction",
+    "listen": "Chapter Fire Hose, Fire Appliances and Tools, and Nozzles section: Hose Construction. Key points: Hose Construction Constructed with an inner waterproof liner surrounded by one or more outer layers or reinforcements Outer layer is also known as the jacket Jacket serves as a protective covering Inner layer provides strength to prevent rupture Single-jacket hose: one layer of woven fiber Multiple-jacket hose: constructed with two or more layers of woven fibers",
+    "mustKnow": [
+      "Hose Construction",
+      "Constructed with an inner waterproof liner surrounded by one or more outer layers or reinforcements",
+      "Outer layer is also known as the jacket",
+      "Jacket serves as a protective covering",
+      "Inner layer provides strength to prevent rupture"
+    ],
+    "examTip": "For Chapter 11, connect hose construction back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch11-hose-couplings",
+    "chapter": "ch11",
+    "focus": "Ch 11 Hose Couplings",
+    "title": "Hose Couplings",
+    "listen": "Chapter Fire Hose, Fire Appliances and Tools, and Nozzles section: Hose Couplings. Key points: Hose Couplings Hose couplings connect (couple) individual lengths of fire hose Also used to connect a hose to: Fire hydrant or pump Nozzles and appliances Two common types: Threaded hose coupling",
+    "mustKnow": [
+      "Hose Couplings",
+      "Hose couplings connect (couple) individual lengths of fire hose",
+      "Also used to connect a hose to:",
+      "Fire hydrant or pump",
+      "Nozzles and appliances"
+    ],
+    "examTip": "For Chapter 11, connect hose couplings back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch11-types-of-hose",
+    "chapter": "ch11",
+    "focus": "Ch 11 Types of Hose",
+    "title": "Types of Hose",
+    "listen": "Chapter Fire Hose, Fire Appliances and Tools, and Nozzles section: Types of Hose. Key points: Supply Hose Size varies (2.5-in. to 6-in.) Supply hose is used to: Connect intake (suction) side of pump on an attack or supply engine to a hydrant Connect the discharge side of a pump on a supply engine to the intake side of the pump on an attack engine Must be tested annually Suction Hose",
+    "mustKnow": [
+      "Supply Hose",
+      "Size varies (2.5-in. to 6-in.)",
+      "Supply hose is used to:",
+      "Connect intake (suction) side of pump on an attack or supply engine to a hydrant",
+      "Connect the discharge side of a pump on a supply engine to the intake side of the pump on an attack engine"
+    ],
+    "examTip": "For Chapter 11, connect types of hose back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch11-hose-rolls",
+    "chapter": "ch11",
+    "focus": "Ch 11 Hose Rolls",
+    "title": "Hose Rolls",
+    "listen": "Chapter Fire Hose, Fire Appliances and Tools, and Nozzles section: Hose Rolls. Key points: An efficient way to transport a single section of fire hose is in the form of a roll. Straight or Storage Hose Roll For general handling and transportation of hose To prepare hose to be stored on a rack Male coupling is at the center of the roll and female coupling is on the outside of the roll Single-Doughnut Hose Roll Used when the hose will be put into use directly from its rolled state",
+    "mustKnow": [
+      "An efficient way to transport a single section of fire hose is in the form of a roll.",
+      "Straight or Storage Hose Roll",
+      "For general handling and transportation of hose",
+      "To prepare hose to be stored on a rack",
+      "Male coupling is at the center of the roll and female coupling is on the outside of the roll"
+    ],
+    "examTip": "For Chapter 11, connect hose rolls back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch12-use-of-ladders",
+    "chapter": "ch12",
+    "focus": "Ch 12 Use of Ladders",
+    "title": "Use of Ladders",
+    "listen": "Chapter Ladders section: Use of Ladders. Key points: At a fire scene, ground ladders are used to gain access to upper floors to search for possible victims, to remove victims, or to give firefighters emergency egress Access to upper floors to: Search for possible victims Remove victims Give firefighters emergency egress (from window, cockloft, or attic) Provide a safe pathway between floors Provide stable footing and distribute weight during roof operations",
+    "mustKnow": [
+      "At a fire scene, ground ladders are used to gain access to upper floors to search for possible victims, to remove victims, or to give firefighters emergency egress",
+      "Access to upper floors to:",
+      "Search for possible victims",
+      "Remove victims",
+      "Give firefighters emergency egress (from window, cockloft, or attic)"
+    ],
+    "examTip": "For Chapter 12, connect use of ladders back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch12-ladder-construction-and-components",
+    "chapter": "ch12",
+    "focus": "Ch 12 Ladder Construction and Components",
+    "title": "Ladder Construction and Components",
+    "listen": "Chapter Ladders section: Ladder Construction and Components. Key points: All ladders have two beams connected by a series of parallel rungs. Three Types of Ladders Trussed beam ladder I-beam ladder Solid beam ladder Parts of a Ladder Tip: very top of the ladder",
+    "mustKnow": [
+      "All ladders have two beams connected by a series of parallel rungs.",
+      "Three Types of Ladders",
+      "Trussed beam ladder",
+      "I-beam ladder",
+      "Solid beam ladder"
+    ],
+    "examTip": "For Chapter 12, connect ladder construction and components back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch12-types-of-ladders",
+    "chapter": "ch12",
+    "focus": "Ch 12 Types of Ladders",
+    "title": "Types of Ladders",
+    "listen": "Chapter Ladders section: Types of Ladders. Key points: Ladders used in the fire service can be classified into two broad categories: ground and aerial Ground ladders Portable ladders carried on engines and removed to be used as needed Aerial ladders Permanently mounted power-operated ladders on an apparatus Have a working length of between 50 ft and 137 ft. Ground Ladders",
+    "mustKnow": [
+      "Ladders used in the fire service can be classified into two broad categories: ground and aerial",
+      "Ground ladders",
+      "Portable ladders carried on engines and removed to be used as needed",
+      "Aerial ladders",
+      "Permanently mounted power-operated ladders on an apparatus"
+    ],
+    "examTip": "For Chapter 12, connect types of ladders back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch12-cleaning-inspection-maintenance-service-testing-",
+    "chapter": "ch12",
+    "focus": "Ch 12 Cleaning, Inspection, Maintenance, Service Testing, and Storing",
+    "title": "Cleaning, Inspection, Maintenance, Service Testing, and Storing",
+    "listen": "Chapter Ladders section: Cleaning, Inspection, Maintenance, Service Testing, and Storing. Key points: Ground ladders must be able to withstand extreme conditions Must meet requirements (NFPA 1960) Ladders must be regularly inspected, maintained, and service tested Cleaning Ladders Ladders must be cleaned regularly, after each use, and before inspection Remove road grime and dirt Ensure any hidden faults can be observed",
+    "mustKnow": [
+      "Ground ladders must be able to withstand extreme conditions",
+      "Must meet requirements (NFPA 1960)",
+      "Ladders must be regularly inspected, maintained, and service tested",
+      "Cleaning Ladders",
+      "Ladders must be cleaned regularly, after each use, and before inspection"
+    ],
+    "examTip": "For Chapter 12, connect cleaning, inspection, maintenance, service testing, and storing back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch12-using-ground-ladders",
+    "chapter": "ch12",
+    "focus": "Ch 12 Using Ground Ladders",
+    "title": "Using Ground Ladders",
+    "listen": "Chapter Ladders section: Using Ground Ladders. Key points: Ground ladders are often urgently needed during emergency incidents Ladders must be used with caution There are risks to using ladders Risks are often overlooked during emergency operations Many firefighters have been seriously injured or killed in ladder accidents It is important that all firefighters know how to work with ladders Using Ground Ladders",
+    "mustKnow": [
+      "Ground ladders are often urgently needed during emergency incidents",
+      "Ladders must be used with caution",
+      "There are risks to using ladders",
+      "Risks are often overlooked during emergency operations",
+      "Many firefighters have been seriously injured or killed in ladder accidents"
+    ],
+    "examTip": "For Chapter 12, connect using ground ladders back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch12-ladder-safety",
+    "chapter": "ch12",
+    "focus": "Ch 12 Ladder Safety",
+    "title": "Ladder Safety",
+    "listen": "Chapter Ladders section: Ladder Safety. Key points: As you work on learning the skills needed to perform ladder operations, do not lose sight of the dangers inherent in working with ladders Wear appropriate PPE This equipment should include SCBA when you are operating on the fire ground Choose the proper ladder and number of people for the job Move smoothly, safely, and efficiently, always keeping the ladder under your control Lift with your legs, keeping your back straight Use proper hand and foot placement during carries, raises, climbing, and lowering of ladders",
+    "mustKnow": [
+      "As you work on learning the skills needed to perform ladder operations, do not lose sight of the dangers inherent in working with ladders",
+      "Wear appropriate PPE",
+      "This equipment should include SCBA when you are operating on the fire ground",
+      "Choose the proper ladder and number of people for the job",
+      "Move smoothly, safely, and efficiently, always keeping the ladder under your control"
+    ],
+    "examTip": "For Chapter 12, connect ladder safety back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch13-supply-line-evolutions",
+    "chapter": "ch13",
+    "focus": "Ch 13 Supply Line Evolutions",
+    "title": "Supply Line Evolutions",
+    "listen": "Chapter Supply Line and Attack Line Evolutions section: Supply Line Evolutions. Key points: Evolutions Standard sets of steps for working on the fire ground and during training Practiced to become proficient at moving and placing fire hose All firefighters should know how to perform all standard evolutions quickly and efficiently Supply Line Evolutions AKA supply line operations The steps involved with:",
+    "mustKnow": [
+      "Evolutions",
+      "Standard sets of steps for working on the fire ground and during training",
+      "Practiced to become proficient at moving and placing fire hose",
+      "All firefighters should know how to perform all standard evolutions quickly and efficiently",
+      "Supply Line Evolutions"
+    ],
+    "examTip": "For Chapter 13, connect supply line evolutions back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch13-attack-line-evolutions",
+    "chapter": "ch13",
+    "focus": "Ch 13 Attack Line Evolutions",
+    "title": "Attack Line Evolutions",
+    "listen": "Chapter Supply Line and Attack Line Evolutions section: Attack Line Evolutions. Key points: Attack Line Evolutions (Operations) Attack hose are used to discharge water from an engine onto a fire Attack line evolutions: standard methods of working with attack lines to deliver water from an attack engine to a handline Attack engine is positioned close to the fire Attack lines are stretched from the attack engine to the fire manually Sometimes an attack engine drops an attack line at the fire and drives from the fire to a fire hydrant Similar to a reverse hose lay for supply lines",
+    "mustKnow": [
+      "Attack Line Evolutions (Operations)",
+      "Attack hose are used to discharge water from an engine onto a fire",
+      "Attack line evolutions: standard methods of working with attack lines to deliver water from an attack engine to a handline",
+      "Attack engine is positioned close to the fire",
+      "Attack lines are stretched from the attack engine to the fire manually"
+    ],
+    "examTip": "For Chapter 13, connect attack line evolutions back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch13-connecting-lines-to-standpipes",
+    "chapter": "ch13",
+    "focus": "Ch 13 Connecting Lines to Standpipes",
+    "title": "Connecting Lines to Standpipes",
+    "listen": "Chapter Supply Line and Attack Line Evolutions section: Connecting Lines to Standpipes. Key points: Standpipe: vertical pipe that connects a water supply to hose outlets in a multilevel building Standpipe system: network of horizontal and vertical piping built into a structure to carry the water to vertical standpipes Firefighters inside the building depend on those outside the building to supply the water to the FDC Fire Department Connection (FDC) Allows the fire department to pump water into standpipe and sprinkler systems Two types of standpipe systems: Wet system: built-in water supply",
+    "mustKnow": [
+      "Standpipe: vertical pipe that connects a water supply to hose outlets in a multilevel building",
+      "Standpipe system: network of horizontal and vertical piping built into a structure to carry the water to vertical standpipes",
+      "Firefighters inside the building depend on those outside the building to supply the water to the FDC",
+      "Fire Department Connection (FDC)",
+      "Allows the fire department to pump water into standpipe and sprinkler systems"
+    ],
+    "examTip": "For Chapter 13, connect connecting lines to standpipes back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch13-replacing-a-defective-section-of-hose",
+    "chapter": "ch13",
+    "focus": "Ch 13 Replacing a Defective Section of Hose",
+    "title": "Replacing a Defective Section of Hose",
+    "listen": "Chapter Supply Line and Attack Line Evolutions section: Replacing a Defective Section of Hose. Key points: Each length of hose should be tested annually A burst hose line should be shut down as soon as possible Shut off the flow with the control valve at the engine or fire hydrant Hose clamp After the water is shut off, remove the damaged section of hose and replace it with two sections of hose",
+    "mustKnow": [
+      "Each length of hose should be tested annually",
+      "A burst hose line should be shut down as soon as possible",
+      "Shut off the flow with the control valve at the engine or fire hydrant",
+      "Hose clamp",
+      "After the water is shut off, remove the damaged section of hose and replace it with two sections of hose"
+    ],
+    "examTip": "For Chapter 13, connect replacing a defective section of hose back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch13-draining-and-picking-up-hose",
+    "chapter": "ch13",
+    "focus": "Ch 13 Draining and Picking Up Hose",
+    "title": "Draining and Picking Up Hose",
+    "listen": "Chapter Supply Line and Attack Line Evolutions section: Draining and Picking Up Hose. Key points: Drain hose of water before it is put back into service Lay the hose straight on a flat service Lift one end of the hose to shoulder level Proceed down the length of hose, letting it feed over the shoulder and back to the ground",
+    "mustKnow": [
+      "Drain hose of water before it is put back into service",
+      "Lay the hose straight on a flat service",
+      "Lift one end of the hose to shoulder level",
+      "Proceed down the length of hose, letting it feed over the shoulder and back to the ground"
+    ],
+    "examTip": "For Chapter 13, connect draining and picking up hose back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch13-unloading-the-hose-bed",
+    "chapter": "ch13",
+    "focus": "Ch 13 Unloading the Hose Bed",
+    "title": "Unloading the Hose Bed",
+    "listen": "Chapter Supply Line and Attack Line Evolutions section: Unloading the Hose Bed. Key points: Hose should be unloaded from the hose bed and reloaded on a regular basis to place bends in different positions Unload and transfer to another apparatus Annual testing Clean the hose bed",
+    "mustKnow": [
+      "Hose should be unloaded from the hose bed and reloaded on a regular basis to place bends in different positions",
+      "Unload and transfer to another apparatus",
+      "Annual testing",
+      "Clean the hose bed"
+    ],
+    "examTip": "For Chapter 13, connect unloading the hose bed back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch14-fire-attack-strategies",
+    "chapter": "ch14",
+    "focus": "Ch 14 Fire Attack Strategies",
+    "title": "Fire Attack Strategies",
+    "listen": "Chapter Fire Suppression section: Fire Attack Strategies. Key points: Assessment of the Fire Attack Strategies Exterior attack: attack conducted from outside the structure Interior attack: firefighters enter a building to fight the fire Rapid intervention crew (RIC): two-in/two-out rule. Two firefighters standing ready outside of the danger area Knock down: initial goal of suppression. Attack the fire to the point where it is almost extinguished and unlikely to extend Overhaul: finding, exposing, and suppressing any smoldering or hidden pockets of fire Firefighters must know how to operate small and large handlines",
+    "mustKnow": [
+      "Assessment of the Fire Attack Strategies",
+      "Exterior attack: attack conducted from outside the structure",
+      "Interior attack: firefighters enter a building to fight the fire",
+      "Rapid intervention crew (RIC): two-in/two-out rule. Two firefighters standing ready outside of the danger area",
+      "Knock down: initial goal of suppression. Attack the fire to the point where it is almost extinguished and unlikely to extend"
+    ],
+    "examTip": "For Chapter 14, connect fire attack strategies back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch14-handlines-and-master-stream-appliances",
+    "chapter": "ch14",
+    "focus": "Ch 14 Handlines and Master Stream Appliances",
+    "title": "Handlines and Master Stream Appliances",
+    "listen": "Chapter Fire Suppression section: Handlines and Master Stream Appliances. Key points: Before operating a handline, decide which type of nozzle and stream to use Nozzle defines the shape and direction of water/extinguishing agent SOPs usually dictate the type of nozzles used with different hose lines A charged handline pushes back with significant force Hose can be hard to control and cause fatigue Correct Body Posture to Handle Handlines Low kneeling position",
+    "mustKnow": [
+      "Before operating a handline, decide which type of nozzle and stream to use",
+      "Nozzle defines the shape and direction of water/extinguishing agent",
+      "SOPs usually dictate the type of nozzles used with different hose lines",
+      "A charged handline pushes back with significant force",
+      "Hose can be hard to control and cause fatigue"
+    ],
+    "examTip": "For Chapter 14, connect handlines and master stream appliances back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch14-shutting-off-building-utilities",
+    "chapter": "ch14",
+    "focus": "Ch 14 Shutting Off Building Utilities",
+    "title": "Shutting Off Building Utilities",
+    "listen": "Chapter Fire Suppression section: Shutting Off Building Utilities. Key points: Shutting Off Gas Service Natural gas or propane Most gas supplies are delivered through a gas meter Connected to an underground utility network or a storage tank Stop the flow by closing a quarter-turn valve on the gas meter Outside of structure Attach a lockout or shut-off tag to ensure it\u2019s not turned back on",
+    "mustKnow": [
+      "Shutting Off Gas Service",
+      "Natural gas or propane",
+      "Most gas supplies are delivered through a gas meter",
+      "Connected to an underground utility network or a storage tank",
+      "Stop the flow by closing a quarter-turn valve on the gas meter"
+    ],
+    "examTip": "For Chapter 14, connect shutting off building utilities back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch14-specific-operations-on-the-fire-ground",
+    "chapter": "ch14",
+    "focus": "Ch 14 Specific Operations on the Fire Ground",
+    "title": "Specific Operations on the Fire Ground",
+    "listen": "Chapter Fire Suppression section: Specific Operations on the Fire Ground. Key points: Fire attack depends on fire location Be aware of potential hazards in a variety of locations Protecting Exposures Exposure protection is a priority especially at large fires Part of a defensive operation Protect from: Conduction",
+    "mustKnow": [
+      "Fire attack depends on fire location",
+      "Be aware of potential hazards in a variety of locations",
+      "Protecting Exposures",
+      "Exposure protection is a priority especially at large fires",
+      "Part of a defensive operation"
+    ],
+    "examTip": "For Chapter 14, connect specific operations on the fire ground back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch14-origin-and-cause-of-fires",
+    "chapter": "ch14",
+    "focus": "Ch 14 Origin and Cause of Fires",
+    "title": "Origin and Cause of Fires",
+    "listen": "Chapter Fire Suppression section: Origin and Cause of Fires. Key points: Make observations and gather information Time of day Weather conditions Route obstructions Fire and smoke conditions Bystanders Any other information you observe",
+    "mustKnow": [
+      "Make observations and gather information",
+      "Time of day",
+      "Weather conditions",
+      "Route obstructions",
+      "Building"
+    ],
+    "examTip": "For Chapter 14, connect origin and cause of fires back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch15-size-up-and-priority-of-entry",
+    "chapter": "ch15",
+    "focus": "Ch 15 Size-Up and Priority of Entry",
+    "title": "Size-Up and Priority of Entry",
+    "listen": "Chapter Forcible Entry section: Size-Up and Priority of Entry. Key points: Company officer decides when and where to force entry and the tactics used Select the right tools and tactics for the emergency Urgent medical Active fire Alarm but not smoke Odor investigations with no odor EMS calls with minor complaint",
+    "mustKnow": [
+      "Company officer decides when and where to force entry and the tactics used",
+      "Select the right tools and tactics for the emergency",
+      "Urgent medical",
+      "Active fire",
+      "Alarm but not smoke"
+    ],
+    "examTip": "For Chapter 15, connect size-up and priority of entry back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch15-building-components-relevant-to-forcible-entry",
+    "chapter": "ch15",
+    "focus": "Ch 15 Building Components Relevant to Forcible Entry",
+    "title": "Building Components Relevant to Forcible Entry",
+    "listen": "Chapter Forcible Entry section: Building Components Relevant to Forcible Entry. Key points: To negotiate the physical obstacles barring firefighters from entry, it\u2019s important to understand: Door systems Security gates and bars Door Systems Three elements Door frame Swinging Doors",
+    "mustKnow": [
+      "To negotiate the physical obstacles barring firefighters from entry, it\u2019s important to understand:",
+      "Door systems",
+      "Locksets",
+      "Windows",
+      "Security gates and bars"
+    ],
+    "examTip": "For Chapter 15, connect building components relevant to forcible entry back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch15-rules-of-forcible-entry",
+    "chapter": "ch15",
+    "focus": "Ch 15 Rules of Forcible Entry",
+    "title": "Rules of Forcible Entry",
+    "listen": "Chapter Forcible Entry section: Rules of Forcible Entry. Key points: Try before you pry Look for a lock box Consider the ventilation flow path Re-secure the building It\u2019s important to select the right forcible entry tools for a particular situation Range of tools: basic hand tools to sophisticated mechanical and hydraulic equipment You must know:",
+    "mustKnow": [
+      "Try before you pry",
+      "Look for a lock box",
+      "Consider the ventilation flow path",
+      "Re-secure the building",
+      "It\u2019s important to select the right forcible entry tools for a particular situation"
+    ],
+    "examTip": "For Chapter 15, connect rules of forcible entry back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch15-forcible-entry-categories",
+    "chapter": "ch15",
+    "focus": "Ch 15 Forcible Entry Categories",
+    "title": "Forcible Entry Categories",
+    "listen": "Chapter Forcible Entry section: Forcible Entry Categories. Key points: Forcible Entry Categories Conventional Through-the-lock Rotary saw Specialty Conventional Forcible Entry Using standard fire service hand tools to push or pull a swinging door through its normal range of motion",
+    "mustKnow": [
+      "Forcible Entry Categories",
+      "Conventional",
+      "Through-the-lock",
+      "Rotary saw",
+      "Specialty"
+    ],
+    "examTip": "For Chapter 15, connect forcible entry categories back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch16-ventilation-and-fire-behavior",
+    "chapter": "ch16",
+    "focus": "Ch 16 Ventilation and Fire Behavior",
+    "title": "Ventilation and Fire Behavior",
+    "listen": "Chapter Ventilation section: Ventilation and Fire Behavior. Key points: Fire service ventilation can be looked at as a two-step process of assessment and execution. Assessment: done during size-up, determines need for ventilation, location, and coordination Before execution, be aware and ask: Why am I ventilating? Where do I want to accomplish ventilation? Horizontal ventilation: open or remove windows or doors for horizontal air flow Vertical ventilation: open bulkhead doors and skylights and cut openings in the roof for vertical airflow",
+    "mustKnow": [
+      "Fire service ventilation can be looked at as a two-step process of assessment and execution.",
+      "Assessment: done during size-up, determines need for ventilation, location, and coordination",
+      "Before execution, be aware and ask:",
+      "Why am I ventilating?",
+      "Where do I want to accomplish ventilation?"
+    ],
+    "examTip": "For Chapter 16, connect ventilation and fire behavior back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch16-size-up-and-ventilation",
+    "chapter": "ch16",
+    "focus": "Ch 16 Size-Up and Ventilation",
+    "title": "Size-Up and Ventilation",
+    "listen": "Chapter Ventilation section: Size-Up and Ventilation. Key points: Thorough size-up is important and determines which actions need to be taken and the order Consider: Location, size, and stage of the fire Fire department arrival time Building size and shape Building construction Rescue potential",
+    "mustKnow": [
+      "Thorough size-up is important and determines which actions need to be taken and the order",
+      "Consider:",
+      "Location, size, and stage of the fire",
+      "Fire department arrival time",
+      "Building size and shape"
+    ],
+    "examTip": "For Chapter 16, connect size-up and ventilation back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch16-timing-and-coordination-of-ventilation-and-suppr",
+    "chapter": "ch16",
+    "focus": "Ch 16 Timing and Coordination of Ventilation and Suppression",
+    "title": "Timing and Coordination of Ventilation and Suppression",
+    "listen": "Chapter Ventilation section: Timing and Coordination of Ventilation and Suppression. Key points: Portable fire extinguishers are classified and rated based on their extinguishing properties and capabilities Limiting the air entering the fire compartment limits its ability to grow Opening the building does not guarantee positive results Make sure application of water doesn\u2019t change it from ventilation-limited to fuel-limited Delay opening a vent until charged hose line is in place Think about the three Ws:",
+    "mustKnow": [
+      "Portable fire extinguishers are classified and rated based on their extinguishing properties and capabilities",
+      "Limiting the air entering the fire compartment limits its ability to grow",
+      "Opening the building does not guarantee positive results",
+      "Make sure application of water doesn\u2019t change it from ventilation-limited to fuel-limited",
+      "Delay opening a vent until charged hose line is in place"
+    ],
+    "examTip": "For Chapter 16, connect timing and coordination of ventilation and suppression back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch16-minimizing-backdrafts-and-flashovers",
+    "chapter": "ch16",
+    "focus": "Ch 16 Minimizing Backdrafts and Flashovers",
+    "title": "Minimizing Backdrafts and Flashovers",
+    "listen": "Chapter Ventilation section: Minimizing Backdrafts and Flashovers. Key points: Ventilation is a major factor in backdrafts and flashovers Both can be deadly Indirect or transitional attacks reduce the chance of backdraft or flashover Apply water from a safe location, as close to the fire as possible Backdrafts and Ventilation Backdraft can occur when a building is charged with superheated gases and most of the oxygen has been consumed If oxygen is introduced, fuel can ignite and explode",
+    "mustKnow": [
+      "Ventilation is a major factor in backdrafts and flashovers",
+      "Both can be deadly",
+      "Indirect or transitional attacks reduce the chance of backdraft or flashover",
+      "Apply water from a safe location, as close to the fire as possible",
+      "Backdrafts and Ventilation"
+    ],
+    "examTip": "For Chapter 16, connect minimizing backdrafts and flashovers back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch16-principles-of-ventilation",
+    "chapter": "ch16",
+    "focus": "Ch 16 Principles of Ventilation",
+    "title": "Principles of Ventilation",
+    "listen": "Chapter Ventilation section: Principles of Ventilation. Key points: To remove the products of combustion and other airborne contaminants from a structure, firefighters use horizontal and vertical ventilation Type of ventilation used depends on ease and effectiveness of executing that type of ventilation Effectiveness of each type of ventilation depends on: The size of the opening (larger opening means larger airflow) Its location During ventilation, contaminated atmosphere is exhausted through the ventilation openings Ventilation can be intentional or unintentional",
+    "mustKnow": [
+      "To remove the products of combustion and other airborne contaminants from a structure, firefighters use horizontal and vertical ventilation",
+      "Type of ventilation used depends on ease and effectiveness of executing that type of ventilation",
+      "Effectiveness of each type of ventilation depends on:",
+      "The size of the opening (larger opening means larger airflow)",
+      "Its location"
+    ],
+    "examTip": "For Chapter 16, connect principles of ventilation back to firefighter safety, correct sequence, and department SOPs."
+  },
+  {
+    "id": "ch16-horizontal-ventilation",
+    "chapter": "ch16",
+    "focus": "Ch 16 Horizontal Ventilation",
+    "title": "Horizontal Ventilation",
+    "listen": "Chapter Ventilation section: Horizontal Ventilation. Key points: Uses doors, windows, and other openings at the same level as the fire Doors are easiest: need to be opened anyway Windows are second easiest Rapid, generally easy way to clear a contaminated atmosphere Includes both natural and mechanical methods Most effective when opening goes to the room or space where fire is Natural Ventilation",
+    "mustKnow": [
+      "Uses doors, windows, and other openings at the same level as the fire",
+      "Doors are easiest: need to be opened anyway",
+      "Windows are second easiest",
+      "Rapid, generally easy way to clear a contaminated atmosphere",
+      "Includes both natural and mechanical methods"
+    ],
+    "examTip": "For Chapter 16, connect horizontal ventilation back to firefighter safety, correct sequence, and department SOPs."
+  }
+];
+
+const middleChapterQuizQuestions = [
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8",
+    "q": "What is the main subject of Chapter 8?",
+    "choices": [
+      "Ropes and Knots",
+      "Portable Fire Extinguishers",
+      "Water Supply Systems",
+      "Fire Hose, Fire Appliances and Tools, and Nozzles"
+    ],
+    "answer": 0,
+    "why": "Chapter 8 is titled Ropes and Knots."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8",
+    "q": "In Chapter 8, which point belongs with Understanding Ropes and Webbing?",
+    "choices": [
+      "Rope Types and Webbing",
+      "Extinguishing agents are materials used to stop the combustion process and include water, water with additives, dry chemicals, wet chemicals, dry powders, and gaseous agents.",
+      "Nature of Fire",
+      "Portable fire extinguishers are classified and rated based on their extinguishing properties and capabilities"
+    ],
+    "answer": 0,
+    "why": "This point appears under Understanding Ropes and Webbing in Chapter 8."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8",
+    "q": "In Chapter 8, which point belongs with Rope Materials?",
+    "choices": [
+      "Rope Materials",
+      "Extinguishing agents are materials used to stop the combustion process and include water, water with additives, dry chemicals, wet chemicals, dry powders, and gaseous agents.",
+      "Nature of Fire",
+      "Portable fire extinguishers are classified and rated based on their extinguishing properties and capabilities"
+    ],
+    "answer": 0,
+    "why": "This point appears under Rope Materials in Chapter 8."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8",
+    "q": "In Chapter 8, which point belongs with Rope Construction?",
+    "choices": [
+      "Rope Construction",
+      "Extinguishing agents are materials used to stop the combustion process and include water, water with additives, dry chemicals, wet chemicals, dry powders, and gaseous agents.",
+      "Nature of Fire",
+      "Portable fire extinguishers are classified and rated based on their extinguishing properties and capabilities"
+    ],
+    "answer": 0,
+    "why": "This point appears under Rope Construction in Chapter 8."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8",
+    "q": "In Chapter 8, which point belongs with Rope Maintenance?",
+    "choices": [
+      "All ropes\u2014especially life safety ropes\u2014need proper care. Proper care ensures a long life for your rope and reduces the chance of equipment failure and accident. If a rope is not properly maintained, it will degrade much more quickly and have a shorter lifespan than it should.",
+      "Extinguishing agents are materials used to stop the combustion process and include water, water with additives, dry chemicals, wet chemicals, dry powders, and gaseous agents.",
+      "Nature of Fire",
+      "Portable fire extinguishers are classified and rated based on their extinguishing properties and capabilities"
+    ],
+    "answer": 0,
+    "why": "This point appears under Rope Maintenance in Chapter 8."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8",
+    "q": "In Chapter 8, which point belongs with Knots?",
+    "choices": [
+      "Prescribed ways of fastening lengths of rope or webbing to objects or to each other",
+      "Extinguishing agents are materials used to stop the combustion process and include water, water with additives, dry chemicals, wet chemicals, dry powders, and gaseous agents.",
+      "Nature of Fire",
+      "Portable fire extinguishers are classified and rated based on their extinguishing properties and capabilities"
+    ],
+    "answer": 0,
+    "why": "This point appears under Knots in Chapter 8."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8",
+    "q": "In Chapter 8, which point belongs with Hoisting?",
+    "choices": [
+      "Tying knots to hoist equipment is an important skill",
+      "Extinguishing agents are materials used to stop the combustion process and include water, water with additives, dry chemicals, wet chemicals, dry powders, and gaseous agents.",
+      "Nature of Fire",
+      "Portable fire extinguishers are classified and rated based on their extinguishing properties and capabilities"
+    ],
+    "answer": 0,
+    "why": "This point appears under Hoisting in Chapter 8."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9",
+    "q": "What is the main subject of Chapter 9?",
+    "choices": [
+      "Portable Fire Extinguishers",
+      "Ropes and Knots",
+      "Water Supply Systems",
+      "Fire Hose, Fire Appliances and Tools, and Nozzles"
+    ],
+    "answer": 0,
+    "why": "Chapter 9 is titled Portable Fire Extinguishers."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9",
+    "q": "In Chapter 9, which point belongs with Purpose of a Fire Extinguisher?",
+    "choices": [
+      "Extinguishing agents are materials used to stop the combustion process and include water, water with additives, dry chemicals, wet chemicals, dry powders, and gaseous agents.",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Purpose of a Fire Extinguisher in Chapter 9."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9",
+    "q": "In Chapter 9, which point belongs with Methods of Fire Extinguishment?",
+    "choices": [
+      "Nature of Fire",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Methods of Fire Extinguishment in Chapter 9."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9",
+    "q": "In Chapter 9, which point belongs with Classification and Rating of Fire Extinguishers?",
+    "choices": [
+      "Portable fire extinguishers are classified and rated based on their extinguishing properties and capabilities",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Classification and Rating of Fire Extinguishers in Chapter 9."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9",
+    "q": "In Chapter 9, which point belongs with Fire Extinguisher Placement?",
+    "choices": [
+      "Fire and building codes and regulations require the installation of fire extinguishers in multi-family, public, and commercial buildings so that they will be available to fight incipient stage fires",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Fire Extinguisher Placement in Chapter 9."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9",
+    "q": "In Chapter 9, which point belongs with Fire Extinguisher Design?",
+    "choices": [
+      "Fire Extinguisher Design",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Fire Extinguisher Design in Chapter 9."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9",
+    "q": "In Chapter 9, which point belongs with Types of Fire Extinguishers?",
+    "choices": [
+      "Types of Fire Extinguishers",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Types of Fire Extinguishers in Chapter 9."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10",
+    "q": "What is the main subject of Chapter 10?",
+    "choices": [
+      "Water Supply Systems",
+      "Ropes and Knots",
+      "Portable Fire Extinguishers",
+      "Fire Hose, Fire Appliances and Tools, and Nozzles"
+    ],
+    "answer": 0,
+    "why": "Chapter 10 is titled Water Supply Systems."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10",
+    "q": "In Chapter 10, which point belongs with Municipal Water Systems?",
+    "choices": [
+      "Owned and operated by a local government agency",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Municipal Water Systems in Chapter 10."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10",
+    "q": "In Chapter 10, which point belongs with Fire Hydrants?",
+    "choices": [
+      "Fire Hydrants",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Fire Hydrants in Chapter 10."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10",
+    "q": "In Chapter 10, which point belongs with Fire Hydrant Locations?",
+    "choices": [
+      "Located according to local standards and nationally recognized practices",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Fire Hydrant Locations in Chapter 10."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10",
+    "q": "In Chapter 10, which point belongs with Fire Hydrant Operation?",
+    "choices": [
+      "Firefighters must be proficient in operating fire hydrants.",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Fire Hydrant Operation in Chapter 10."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10",
+    "q": "In Chapter 10, which point belongs with Fire Hydraulics?",
+    "choices": [
+      "The procedures for testing hydrants are relatively simple, but a basic understanding of the concepts of hydraulics and careful attention to detail are required.",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Fire Hydraulics in Chapter 10."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10",
+    "q": "In Chapter 10, which point belongs with Inspecting, Maintaining, and Testing Fire Hydrants?",
+    "choices": [
+      "When inspecting a fire hydrant, the first thing to check is its visibility and accessibility",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Inspecting, Maintaining, and Testing Fire Hydrants in Chapter 10."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11",
+    "q": "What is the main subject of Chapter 11?",
+    "choices": [
+      "Fire Hose, Fire Appliances and Tools, and Nozzles",
+      "Ropes and Knots",
+      "Portable Fire Extinguishers",
+      "Water Supply Systems"
+    ],
+    "answer": 0,
+    "why": "Chapter 11 is titled Fire Hose, Fire Appliances and Tools, and Nozzles."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11",
+    "q": "In Chapter 11, which point belongs with Fire Hose?",
+    "choices": [
+      "Fire Hose",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Fire Hose in Chapter 11."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11",
+    "q": "In Chapter 11, which point belongs with Hose Sizes?",
+    "choices": [
+      "Hose Sizes",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Hose Sizes in Chapter 11."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11",
+    "q": "In Chapter 11, which point belongs with Hose Construction?",
+    "choices": [
+      "Hose Construction",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Hose Construction in Chapter 11."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11",
+    "q": "In Chapter 11, which point belongs with Hose Couplings?",
+    "choices": [
+      "Hose Couplings",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Hose Couplings in Chapter 11."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11",
+    "q": "In Chapter 11, which point belongs with Types of Hose?",
+    "choices": [
+      "Supply Hose",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Types of Hose in Chapter 11."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11",
+    "q": "In Chapter 11, which point belongs with Hose Rolls?",
+    "choices": [
+      "An efficient way to transport a single section of fire hose is in the form of a roll.",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Hose Rolls in Chapter 11."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12",
+    "q": "What is the main subject of Chapter 12?",
+    "choices": [
+      "Ladders",
+      "Ropes and Knots",
+      "Portable Fire Extinguishers",
+      "Water Supply Systems"
+    ],
+    "answer": 0,
+    "why": "Chapter 12 is titled Ladders."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12",
+    "q": "In Chapter 12, which point belongs with Use of Ladders?",
+    "choices": [
+      "At a fire scene, ground ladders are used to gain access to upper floors to search for possible victims, to remove victims, or to give firefighters emergency egress",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Use of Ladders in Chapter 12."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12",
+    "q": "In Chapter 12, which point belongs with Ladder Construction and Components?",
+    "choices": [
+      "All ladders have two beams connected by a series of parallel rungs.",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Ladder Construction and Components in Chapter 12."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12",
+    "q": "In Chapter 12, which point belongs with Types of Ladders?",
+    "choices": [
+      "Ladders used in the fire service can be classified into two broad categories: ground and aerial",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Types of Ladders in Chapter 12."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12",
+    "q": "In Chapter 12, which point belongs with Cleaning, Inspection, Maintenance, Service Testing, and Storing?",
+    "choices": [
+      "Ground ladders must be able to withstand extreme conditions",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Cleaning, Inspection, Maintenance, Service Testing, and Storing in Chapter 12."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12",
+    "q": "In Chapter 12, which point belongs with Using Ground Ladders?",
+    "choices": [
+      "Ground ladders are often urgently needed during emergency incidents",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Using Ground Ladders in Chapter 12."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12",
+    "q": "In Chapter 12, which point belongs with Ladder Safety?",
+    "choices": [
+      "As you work on learning the skills needed to perform ladder operations, do not lose sight of the dangers inherent in working with ladders",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Ladder Safety in Chapter 12."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13",
+    "q": "What is the main subject of Chapter 13?",
+    "choices": [
+      "Supply Line and Attack Line Evolutions",
+      "Ropes and Knots",
+      "Portable Fire Extinguishers",
+      "Water Supply Systems"
+    ],
+    "answer": 0,
+    "why": "Chapter 13 is titled Supply Line and Attack Line Evolutions."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13",
+    "q": "In Chapter 13, which point belongs with Supply Line Evolutions?",
+    "choices": [
+      "Evolutions",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Supply Line Evolutions in Chapter 13."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13",
+    "q": "In Chapter 13, which point belongs with Attack Line Evolutions?",
+    "choices": [
+      "Attack Line Evolutions (Operations)",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Attack Line Evolutions in Chapter 13."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13",
+    "q": "In Chapter 13, which point belongs with Connecting Lines to Standpipes?",
+    "choices": [
+      "Standpipe: vertical pipe that connects a water supply to hose outlets in a multilevel building",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Connecting Lines to Standpipes in Chapter 13."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13",
+    "q": "In Chapter 13, which point belongs with Replacing a Defective Section of Hose?",
+    "choices": [
+      "Each length of hose should be tested annually",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Replacing a Defective Section of Hose in Chapter 13."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13",
+    "q": "In Chapter 13, which point belongs with Draining and Picking Up Hose?",
+    "choices": [
+      "Drain hose of water before it is put back into service",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Draining and Picking Up Hose in Chapter 13."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13",
+    "q": "In Chapter 13, which point belongs with Unloading the Hose Bed?",
+    "choices": [
+      "Hose should be unloaded from the hose bed and reloaded on a regular basis to place bends in different positions",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Unloading the Hose Bed in Chapter 13."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14",
+    "q": "What is the main subject of Chapter 14?",
+    "choices": [
+      "Fire Suppression",
+      "Ropes and Knots",
+      "Portable Fire Extinguishers",
+      "Water Supply Systems"
+    ],
+    "answer": 0,
+    "why": "Chapter 14 is titled Fire Suppression."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14",
+    "q": "In Chapter 14, which point belongs with Fire Attack Strategies?",
+    "choices": [
+      "Assessment of the Fire Attack Strategies",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Fire Attack Strategies in Chapter 14."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14",
+    "q": "In Chapter 14, which point belongs with Handlines and Master Stream Appliances?",
+    "choices": [
+      "Before operating a handline, decide which type of nozzle and stream to use",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Handlines and Master Stream Appliances in Chapter 14."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14",
+    "q": "In Chapter 14, which point belongs with Shutting Off Building Utilities?",
+    "choices": [
+      "Shutting Off Gas Service",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Shutting Off Building Utilities in Chapter 14."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14",
+    "q": "In Chapter 14, which point belongs with Specific Operations on the Fire Ground?",
+    "choices": [
+      "Fire attack depends on fire location",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Specific Operations on the Fire Ground in Chapter 14."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14",
+    "q": "In Chapter 14, which point belongs with Origin and Cause of Fires?",
+    "choices": [
+      "Make observations and gather information",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Origin and Cause of Fires in Chapter 14."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15",
+    "q": "What is the main subject of Chapter 15?",
+    "choices": [
+      "Forcible Entry",
+      "Ropes and Knots",
+      "Portable Fire Extinguishers",
+      "Water Supply Systems"
+    ],
+    "answer": 0,
+    "why": "Chapter 15 is titled Forcible Entry."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15",
+    "q": "In Chapter 15, which point belongs with Size-Up and Priority of Entry?",
+    "choices": [
+      "Company officer decides when and where to force entry and the tactics used",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Size-Up and Priority of Entry in Chapter 15."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15",
+    "q": "In Chapter 15, which point belongs with Building Components Relevant to Forcible Entry?",
+    "choices": [
+      "To negotiate the physical obstacles barring firefighters from entry, it\u2019s important to understand:",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Building Components Relevant to Forcible Entry in Chapter 15."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15",
+    "q": "In Chapter 15, which point belongs with Rules of Forcible Entry?",
+    "choices": [
+      "Try before you pry",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Rules of Forcible Entry in Chapter 15."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15",
+    "q": "In Chapter 15, which point belongs with Forcible Entry Categories?",
+    "choices": [
+      "Forcible Entry Categories",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Forcible Entry Categories in Chapter 15."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16",
+    "q": "What is the main subject of Chapter 16?",
+    "choices": [
+      "Ventilation",
+      "Ropes and Knots",
+      "Portable Fire Extinguishers",
+      "Water Supply Systems"
+    ],
+    "answer": 0,
+    "why": "Chapter 16 is titled Ventilation."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16",
+    "q": "In Chapter 16, which point belongs with Ventilation and Fire Behavior?",
+    "choices": [
+      "Fire service ventilation can be looked at as a two-step process of assessment and execution.",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Ventilation and Fire Behavior in Chapter 16."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16",
+    "q": "In Chapter 16, which point belongs with Size-Up and Ventilation?",
+    "choices": [
+      "Thorough size-up is important and determines which actions need to be taken and the order",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Size-Up and Ventilation in Chapter 16."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16",
+    "q": "In Chapter 16, which point belongs with Timing and Coordination of Ventilation and Suppression?",
+    "choices": [
+      "Portable fire extinguishers are classified and rated based on their extinguishing properties and capabilities",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Timing and Coordination of Ventilation and Suppression in Chapter 16."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16",
+    "q": "In Chapter 16, which point belongs with Minimizing Backdrafts and Flashovers?",
+    "choices": [
+      "Ventilation is a major factor in backdrafts and flashovers",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Minimizing Backdrafts and Flashovers in Chapter 16."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16",
+    "q": "In Chapter 16, which point belongs with Principles of Ventilation?",
+    "choices": [
+      "To remove the products of combustion and other airborne contaminants from a structure, firefighters use horizontal and vertical ventilation",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Principles of Ventilation in Chapter 16."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16",
+    "q": "In Chapter 16, which point belongs with Horizontal Ventilation?",
+    "choices": [
+      "Uses doors, windows, and other openings at the same level as the fire",
+      "Rope Types and Webbing",
+      "Rope Materials",
+      "Rope Construction"
+    ],
+    "answer": 0,
+    "why": "This point appears under Horizontal Ventilation in Chapter 16."
+  }
+];
+
+const middleChapterFlashcards = [
+  [
+    "Understanding Ropes and Webbing",
+    "Chapter 8 topic in Ropes and Knots: Rope Types and Webbing",
+    "ch8"
+  ],
+  [
+    "Rope Materials",
+    "Chapter 8 topic in Ropes and Knots: Rope Materials",
+    "ch8"
+  ],
+  [
+    "Rope Construction",
+    "Chapter 8 topic in Ropes and Knots: Rope Construction",
+    "ch8"
+  ],
+  [
+    "Rope Maintenance",
+    "Chapter 8 topic in Ropes and Knots: All ropes\u2014especially life safety ropes\u2014need proper care. Proper care ensures a long life for your rope and reduces the chance of equipment failure and accident. If a rope is not properly maintained, it will degrade much more quickly and have a shorter lifespan than it should.",
+    "ch8"
+  ],
+  [
+    "Knots",
+    "Chapter 8 topic in Ropes and Knots: Prescribed ways of fastening lengths of rope or webbing to objects or to each other",
+    "ch8"
+  ],
+  [
+    "Hoisting",
+    "Chapter 8 topic in Ropes and Knots: Tying knots to hoist equipment is an important skill",
+    "ch8"
+  ],
+  [
+    "Ch 8 Understanding Ropes and Webbing",
+    "Remember: Rope Types and Webbing",
+    "ch8"
+  ],
+  [
+    "Ch 8 Rope Materials",
+    "Remember: Rope Materials",
+    "ch8"
+  ],
+  [
+    "Ch 8 Rope Construction",
+    "Remember: Rope Construction",
+    "ch8"
+  ],
+  [
+    "Ch 8 Rope Maintenance",
+    "Remember: All ropes\u2014especially life safety ropes\u2014need proper care. Proper care ensures a long life for your rope and reduces the chance of equipment failure and accident. If a rope is not properly maintained, it will degrade much more quickly and have a shorter lifespan than it should.",
+    "ch8"
+  ],
+  [
+    "Purpose of a Fire Extinguisher",
+    "Chapter 9 topic in Portable Fire Extinguishers: Extinguishing agents are materials used to stop the combustion process and include water, water with additives, dry chemicals, wet chemicals, dry powders, and gaseous agents.",
+    "ch9"
+  ],
+  [
+    "Methods of Fire Extinguishment",
+    "Chapter 9 topic in Portable Fire Extinguishers: Nature of Fire",
+    "ch9"
+  ],
+  [
+    "Classification and Rating of Fire Extinguishers",
+    "Chapter 9 topic in Portable Fire Extinguishers: Portable fire extinguishers are classified and rated based on their extinguishing properties and capabilities",
+    "ch9"
+  ],
+  [
+    "Fire Extinguisher Placement",
+    "Chapter 9 topic in Portable Fire Extinguishers: Fire and building codes and regulations require the installation of fire extinguishers in multi-family, public, and commercial buildings so that they will be available to fight incipient stage fires",
+    "ch9"
+  ],
+  [
+    "Fire Extinguisher Design",
+    "Chapter 9 topic in Portable Fire Extinguishers: Fire Extinguisher Design",
+    "ch9"
+  ],
+  [
+    "Types of Fire Extinguishers",
+    "Chapter 9 topic in Portable Fire Extinguishers: Types of Fire Extinguishers",
+    "ch9"
+  ],
+  [
+    "Ch 9 Purpose of a Fire Extinguisher",
+    "Remember: Extinguishing agents are materials used to stop the combustion process and include water, water with additives, dry chemicals, wet chemicals, dry powders, and gaseous agents.",
+    "ch9"
+  ],
+  [
+    "Ch 9 Methods of Fire Extinguishment",
+    "Remember: Nature of Fire",
+    "ch9"
+  ],
+  [
+    "Ch 9 Classification and Rating of Fire Extinguishers",
+    "Remember: Portable fire extinguishers are classified and rated based on their extinguishing properties and capabilities",
+    "ch9"
+  ],
+  [
+    "Ch 9 Fire Extinguisher Placement",
+    "Remember: Fire and building codes and regulations require the installation of fire extinguishers in multi-family, public, and commercial buildings so that they will be available to fight incipient stage fires",
+    "ch9"
+  ],
+  [
+    "Municipal Water Systems",
+    "Chapter 10 topic in Water Supply Systems: Owned and operated by a local government agency",
+    "ch10"
+  ],
+  [
+    "Fire Hydrants",
+    "Chapter 10 topic in Water Supply Systems: Fire Hydrants",
+    "ch10"
+  ],
+  [
+    "Fire Hydrant Locations",
+    "Chapter 10 topic in Water Supply Systems: Located according to local standards and nationally recognized practices",
+    "ch10"
+  ],
+  [
+    "Fire Hydrant Operation",
+    "Chapter 10 topic in Water Supply Systems: Firefighters must be proficient in operating fire hydrants.",
+    "ch10"
+  ],
+  [
+    "Fire Hydraulics",
+    "Chapter 10 topic in Water Supply Systems: The procedures for testing hydrants are relatively simple, but a basic understanding of the concepts of hydraulics and careful attention to detail are required.",
+    "ch10"
+  ],
+  [
+    "Inspecting, Maintaining, and Testing Fire Hydrants",
+    "Chapter 10 topic in Water Supply Systems: When inspecting a fire hydrant, the first thing to check is its visibility and accessibility",
+    "ch10"
+  ],
+  [
+    "Ch 10 Municipal Water Systems",
+    "Remember: Owned and operated by a local government agency",
+    "ch10"
+  ],
+  [
+    "Ch 10 Fire Hydrants",
+    "Remember: Fire Hydrants",
+    "ch10"
+  ],
+  [
+    "Ch 10 Fire Hydrant Locations",
+    "Remember: Located according to local standards and nationally recognized practices",
+    "ch10"
+  ],
+  [
+    "Ch 10 Fire Hydrant Operation",
+    "Remember: Firefighters must be proficient in operating fire hydrants.",
+    "ch10"
+  ],
+  [
+    "Fire Hose",
+    "Chapter 11 topic in Fire Hose, Fire Appliances and Tools, and Nozzles: Fire Hose",
+    "ch11"
+  ],
+  [
+    "Hose Sizes",
+    "Chapter 11 topic in Fire Hose, Fire Appliances and Tools, and Nozzles: Hose Sizes",
+    "ch11"
+  ],
+  [
+    "Hose Construction",
+    "Chapter 11 topic in Fire Hose, Fire Appliances and Tools, and Nozzles: Hose Construction",
+    "ch11"
+  ],
+  [
+    "Hose Couplings",
+    "Chapter 11 topic in Fire Hose, Fire Appliances and Tools, and Nozzles: Hose Couplings",
+    "ch11"
+  ],
+  [
+    "Types of Hose",
+    "Chapter 11 topic in Fire Hose, Fire Appliances and Tools, and Nozzles: Supply Hose",
+    "ch11"
+  ],
+  [
+    "Hose Rolls",
+    "Chapter 11 topic in Fire Hose, Fire Appliances and Tools, and Nozzles: An efficient way to transport a single section of fire hose is in the form of a roll.",
+    "ch11"
+  ],
+  [
+    "Ch 11 Fire Hose",
+    "Remember: Fire Hose",
+    "ch11"
+  ],
+  [
+    "Ch 11 Hose Sizes",
+    "Remember: Hose Sizes",
+    "ch11"
+  ],
+  [
+    "Ch 11 Hose Construction",
+    "Remember: Hose Construction",
+    "ch11"
+  ],
+  [
+    "Ch 11 Hose Couplings",
+    "Remember: Hose Couplings",
+    "ch11"
+  ],
+  [
+    "Use of Ladders",
+    "Chapter 12 topic in Ladders: At a fire scene, ground ladders are used to gain access to upper floors to search for possible victims, to remove victims, or to give firefighters emergency egress",
+    "ch12"
+  ],
+  [
+    "Ladder Construction and Components",
+    "Chapter 12 topic in Ladders: All ladders have two beams connected by a series of parallel rungs.",
+    "ch12"
+  ],
+  [
+    "Types of Ladders",
+    "Chapter 12 topic in Ladders: Ladders used in the fire service can be classified into two broad categories: ground and aerial",
+    "ch12"
+  ],
+  [
+    "Cleaning, Inspection, Maintenance, Service Testing, and Storing",
+    "Chapter 12 topic in Ladders: Ground ladders must be able to withstand extreme conditions",
+    "ch12"
+  ],
+  [
+    "Using Ground Ladders",
+    "Chapter 12 topic in Ladders: Ground ladders are often urgently needed during emergency incidents",
+    "ch12"
+  ],
+  [
+    "Ladder Safety",
+    "Chapter 12 topic in Ladders: As you work on learning the skills needed to perform ladder operations, do not lose sight of the dangers inherent in working with ladders",
+    "ch12"
+  ],
+  [
+    "Ch 12 Use of Ladders",
+    "Remember: At a fire scene, ground ladders are used to gain access to upper floors to search for possible victims, to remove victims, or to give firefighters emergency egress",
+    "ch12"
+  ],
+  [
+    "Ch 12 Ladder Construction and Components",
+    "Remember: All ladders have two beams connected by a series of parallel rungs.",
+    "ch12"
+  ],
+  [
+    "Ch 12 Types of Ladders",
+    "Remember: Ladders used in the fire service can be classified into two broad categories: ground and aerial",
+    "ch12"
+  ],
+  [
+    "Ch 12 Cleaning, Inspection, Maintenance, Service Testing, and Storing",
+    "Remember: Ground ladders must be able to withstand extreme conditions",
+    "ch12"
+  ],
+  [
+    "Supply Line Evolutions",
+    "Chapter 13 topic in Supply Line and Attack Line Evolutions: Evolutions",
+    "ch13"
+  ],
+  [
+    "Attack Line Evolutions",
+    "Chapter 13 topic in Supply Line and Attack Line Evolutions: Attack Line Evolutions (Operations)",
+    "ch13"
+  ],
+  [
+    "Connecting Lines to Standpipes",
+    "Chapter 13 topic in Supply Line and Attack Line Evolutions: Standpipe: vertical pipe that connects a water supply to hose outlets in a multilevel building",
+    "ch13"
+  ],
+  [
+    "Replacing a Defective Section of Hose",
+    "Chapter 13 topic in Supply Line and Attack Line Evolutions: Each length of hose should be tested annually",
+    "ch13"
+  ],
+  [
+    "Draining and Picking Up Hose",
+    "Chapter 13 topic in Supply Line and Attack Line Evolutions: Drain hose of water before it is put back into service",
+    "ch13"
+  ],
+  [
+    "Unloading the Hose Bed",
+    "Chapter 13 topic in Supply Line and Attack Line Evolutions: Hose should be unloaded from the hose bed and reloaded on a regular basis to place bends in different positions",
+    "ch13"
+  ],
+  [
+    "Ch 13 Supply Line Evolutions",
+    "Remember: Evolutions",
+    "ch13"
+  ],
+  [
+    "Ch 13 Attack Line Evolutions",
+    "Remember: Attack Line Evolutions (Operations)",
+    "ch13"
+  ],
+  [
+    "Ch 13 Connecting Lines to Standpipes",
+    "Remember: Standpipe: vertical pipe that connects a water supply to hose outlets in a multilevel building",
+    "ch13"
+  ],
+  [
+    "Ch 13 Replacing a Defective Section of Hose",
+    "Remember: Each length of hose should be tested annually",
+    "ch13"
+  ],
+  [
+    "Fire Attack Strategies",
+    "Chapter 14 topic in Fire Suppression: Assessment of the Fire Attack Strategies",
+    "ch14"
+  ],
+  [
+    "Handlines and Master Stream Appliances",
+    "Chapter 14 topic in Fire Suppression: Before operating a handline, decide which type of nozzle and stream to use",
+    "ch14"
+  ],
+  [
+    "Shutting Off Building Utilities",
+    "Chapter 14 topic in Fire Suppression: Shutting Off Gas Service",
+    "ch14"
+  ],
+  [
+    "Specific Operations on the Fire Ground",
+    "Chapter 14 topic in Fire Suppression: Fire attack depends on fire location",
+    "ch14"
+  ],
+  [
+    "Origin and Cause of Fires",
+    "Chapter 14 topic in Fire Suppression: Make observations and gather information",
+    "ch14"
+  ],
+  [
+    "Ch 14 Fire Attack Strategies",
+    "Remember: Assessment of the Fire Attack Strategies",
+    "ch14"
+  ],
+  [
+    "Ch 14 Handlines and Master Stream Appliances",
+    "Remember: Before operating a handline, decide which type of nozzle and stream to use",
+    "ch14"
+  ],
+  [
+    "Ch 14 Shutting Off Building Utilities",
+    "Remember: Shutting Off Gas Service",
+    "ch14"
+  ],
+  [
+    "Ch 14 Specific Operations on the Fire Ground",
+    "Remember: Fire attack depends on fire location",
+    "ch14"
+  ],
+  [
+    "Size-Up and Priority of Entry",
+    "Chapter 15 topic in Forcible Entry: Company officer decides when and where to force entry and the tactics used",
+    "ch15"
+  ],
+  [
+    "Building Components Relevant to Forcible Entry",
+    "Chapter 15 topic in Forcible Entry: To negotiate the physical obstacles barring firefighters from entry, it\u2019s important to understand:",
+    "ch15"
+  ],
+  [
+    "Rules of Forcible Entry",
+    "Chapter 15 topic in Forcible Entry: Try before you pry",
+    "ch15"
+  ],
+  [
+    "Forcible Entry Categories",
+    "Chapter 15 topic in Forcible Entry: Forcible Entry Categories",
+    "ch15"
+  ],
+  [
+    "Ch 15 Size-Up and Priority of Entry",
+    "Remember: Company officer decides when and where to force entry and the tactics used",
+    "ch15"
+  ],
+  [
+    "Ch 15 Building Components Relevant to Forcible Entry",
+    "Remember: To negotiate the physical obstacles barring firefighters from entry, it\u2019s important to understand:",
+    "ch15"
+  ],
+  [
+    "Ch 15 Rules of Forcible Entry",
+    "Remember: Try before you pry",
+    "ch15"
+  ],
+  [
+    "Ch 15 Forcible Entry Categories",
+    "Remember: Forcible Entry Categories",
+    "ch15"
+  ],
+  [
+    "Ventilation and Fire Behavior",
+    "Chapter 16 topic in Ventilation: Fire service ventilation can be looked at as a two-step process of assessment and execution.",
+    "ch16"
+  ],
+  [
+    "Size-Up and Ventilation",
+    "Chapter 16 topic in Ventilation: Thorough size-up is important and determines which actions need to be taken and the order",
+    "ch16"
+  ],
+  [
+    "Timing and Coordination of Ventilation and Suppression",
+    "Chapter 16 topic in Ventilation: Portable fire extinguishers are classified and rated based on their extinguishing properties and capabilities",
+    "ch16"
+  ],
+  [
+    "Minimizing Backdrafts and Flashovers",
+    "Chapter 16 topic in Ventilation: Ventilation is a major factor in backdrafts and flashovers",
+    "ch16"
+  ],
+  [
+    "Principles of Ventilation",
+    "Chapter 16 topic in Ventilation: To remove the products of combustion and other airborne contaminants from a structure, firefighters use horizontal and vertical ventilation",
+    "ch16"
+  ],
+  [
+    "Horizontal Ventilation",
+    "Chapter 16 topic in Ventilation: Uses doors, windows, and other openings at the same level as the fire",
+    "ch16"
+  ],
+  [
+    "Ch 16 Ventilation and Fire Behavior",
+    "Remember: Fire service ventilation can be looked at as a two-step process of assessment and execution.",
+    "ch16"
+  ],
+  [
+    "Ch 16 Size-Up and Ventilation",
+    "Remember: Thorough size-up is important and determines which actions need to be taken and the order",
+    "ch16"
+  ],
+  [
+    "Ch 16 Timing and Coordination of Ventilation and Suppression",
+    "Remember: Portable fire extinguishers are classified and rated based on their extinguishing properties and capabilities",
+    "ch16"
+  ],
+  [
+    "Ch 16 Minimizing Backdrafts and Flashovers",
+    "Remember: Ventilation is a major factor in backdrafts and flashovers",
+    "ch16"
+  ]
+];
+
+const addedChapterSections = [
+  {
+    "id": "ch17-operations",
+    "chapter": "ch17",
+    "focus": "Chapter 17 Operations",
+    "title": "Search and rescue work together",
+    "listen": "Search means locating victims. Rescue means physically removing a victim from a hazardous environment. Never assume a building is unoccupied. The incident commander decides whether conditions are safe enough to enter and search. Search and rescue must be coordinated with fire attack, ventilation, ladders, lighting, and the fire flow path. Transitional attack may cool the interior first, then crews transition inside for final suppression and search.",
+    "mustKnow": [
+      "Never assume the building is empty.",
+      "Search locates victims; rescue removes them.",
+      "Coordinate search with ventilation, attack lines, ladders, and lighting.",
+      "Victims close to the fire, above the fire, or in the flow path are higher priority."
+    ],
+    "examTip": "If the question mentions life safety and search priority, choose the answer that protects the most savable lives first."
+  },
+  {
+    "id": "ch17-sizeup",
+    "chapter": "ch17",
+    "focus": "Chapter 17 Sizeup",
+    "title": "Search size-up and victim priority",
+    "listen": "Size-up considers the number and location of occupants, their risk level, the probability of finding them, and whether they can self-evacuate. When occupant information is not available, use occupancy type, building size, construction, arrangement, time of day, and day of week. Cars in a driveway, toys outside, locked doors, and an overflowing mailbox can all suggest possible occupants.",
+    "mustKnow": [
+      "Evaluate occupants, fire location, fire spread, wind, smoke, and fire intensity.",
+      "Young children, elderly people, and people confined to beds or wheelchairs are higher risk.",
+      "Search areas near the fire, above the fire, and in the flow path early.",
+      "High-rise searches can be affected by stack effect."
+    ],
+    "examTip": "Never assume no victims just because nobody is visible."
+  },
+  {
+    "id": "ch17-safety",
+    "chapter": "ch17",
+    "focus": "Chapter 17 Safety",
+    "title": "Search safety and team contact",
+    "listen": "Search and rescue creates high firefighter risk. Teams should wear PPE and SCBA, carry a radio, light, TIC when available, forcible-entry or exit tools, hose lines or ladders when needed, webbing or rope, and marking tools. Maintain direct visual, voice, or physical contact. At least one team member needs a radio. Continually monitor air, heat, smoke, fire location, flashover signs, and escape routes.",
+    "mustKnow": [
+      "Search in teams of two or more.",
+      "Stay in contact with your partner.",
+      "Identify a secondary escape route before conditions change.",
+      "Thermal imagers display heat patterns, but they do not see structural integrity."
+    ],
+    "examTip": "Primary search questions usually reward quick, systematic, team-based searching with an escape plan."
+  },
+  {
+    "id": "ch17-methods",
+    "chapter": "ch17",
+    "focus": "Chapter 17 Methods",
+    "title": "Primary and secondary search methods",
+    "listen": "A primary search is quick and targets victims in danger. The outline says it should be completed in 15 minutes or less. Search methods include standard search, oriented search, oriented-vent-enter-isolate-search, and team or rope search. A secondary search is slower and more methodical after fire control or extinguishment. Wear PPE and SCBA during secondary search because carbon monoxide, collapse, and rekindle hazards may remain.",
+    "mustKnow": [
+      "Primary search is quick and high priority.",
+      "Standard searches often use left-hand or right-hand wall contact.",
+      "O-VEIS means oriented, vent, enter, isolate, search.",
+      "Secondary search is slow, systematic, and done after conditions improve."
+    ],
+    "examTip": "Primary equals fast life search. Secondary equals methodical confirmation."
+  },
+  {
+    "id": "ch17-rescue",
+    "chapter": "ch17",
+    "focus": "Chapter 17 Rescue",
+    "title": "Rescue techniques and victim movement",
+    "listen": "Responsive victims may need a one-person or two-person walking assist. Carries move conscious victims who cannot walk, including extremity, seat, chair, and cradle-in-arms carries. Drags move unconscious or heavy victims from danger, including clothes drag, blanket drag, standing drag, webbing sling drag, firefighter drag, and emergency vehicle drag. Ladder rescues require enough firefighters, secure ladder placement, and calm communication with the victim.",
+    "mustKnow": [
+      "Assist a walking victim so they do not fall or separate from you.",
+      "Use a chair carry for narrow corridors or stairs when appropriate.",
+      "Emergency drags should pull in line with the body axis when possible.",
+      "Shelter-in-place may be used when occupants are protected from fire."
+    ],
+    "examTip": "For rescue technique questions, match the method to victim condition: walking, unable to walk, unconscious, window, ladder, or vehicle."
+  },
+  {
+    "id": "ch18-lighting",
+    "chapter": "ch18",
+    "focus": "Chapter 18 Lighting",
+    "title": "Lighting keeps crews safe",
+    "listen": "Firefighters need to see where they are going, what they are doing, and what hazards are present. Spotlights provide a narrow concentrated beam, while floodlights illuminate wider areas. Battery-powered lights are fast and portable. Apparatus-mounted lights and light towers can create strong scene lighting. Smoke diffuses light, so lighting does not magically penetrate heavy smoke.",
+    "mustKnow": [
+      "Spotlight equals narrow beam.",
+      "Floodlight equals wide-area light.",
+      "Battery lights are portable and immediate.",
+      "Electrical lighting must be grounded and protected from shock hazards."
+    ],
+    "examTip": "Lighting questions often ask the difference between spot and flood beams."
+  },
+  {
+    "id": "ch18-salvage",
+    "chapter": "ch18",
+    "focus": "Chapter 18 Salvage",
+    "title": "Salvage limits secondary damage",
+    "listen": "Salvage protects property from smoke, water, suppression damage, and weather. It includes removing smoke and heat, controlling runoff, removing water, securing buildings, covering broken openings, and protecting evidence near the area of origin. Commercial and industrial occupancies may have special priorities identified in preincident plans.",
+    "mustKnow": [
+      "Salvage limits smoke, water, and suppression damage.",
+      "Preserve evidence near the area of origin.",
+      "Use full PPE during salvage when hazards remain.",
+      "Forcible entry decisions can affect salvage damage."
+    ],
+    "examTip": "Salvage is not just covers. It is limiting secondary loss."
+  },
+  {
+    "id": "ch18-water",
+    "chapter": "ch18",
+    "focus": "Chapter 18 Water",
+    "title": "Preventing water damage",
+    "listen": "The best way to prevent water damage is to use only the water needed to cool surfaces and knock down fire. Shut nozzles when not flowing, tighten leaking couplings, and look for leaking pipes. Sprinklers should not be shut down until the fire is completely extinguished and the IC orders it. Wedges, sprinkler stops, main control valves, drains, and zone valves may be used.",
+    "mustKnow": [
+      "Limit unnecessary water use.",
+      "Do not shut sprinklers until fire is extinguished and ordered by IC.",
+      "Common sprinkler valves include OS&Y, butterfly, and PIV.",
+      "Water chutes, catch-alls, wet vacs, and pumps control water."
+    ],
+    "examTip": "If a sprinkler is flowing, remember: control the fire first, then shut down by order."
+  },
+  {
+    "id": "ch18-smoke",
+    "chapter": "ch18",
+    "focus": "Chapter 18 Smoke",
+    "title": "Limiting smoke and heat damage",
+    "listen": "Closing doors and properly timed ventilation can keep smoke and heat out of uninvolved areas. Salvage covers protect contents. Furniture may be moved to the center of the room and covered. Floor runners protect carpets and hardwood from water, debris, boots, and equipment. Removed property should be placed in one dry, secure area and protected from further damage.",
+    "mustKnow": [
+      "Ventilation timing matters; do not use fans until fire is confirmed extinguished.",
+      "Salvage covers protect contents.",
+      "Floor runners protect floors.",
+      "Moved property may contain evidence and may need investigator supervision."
+    ],
+    "examTip": "For smoke damage questions, pick door control and properly timed ventilation."
+  },
+  {
+    "id": "ch18-overhaul",
+    "chapter": "ch18",
+    "focus": "Chapter 18 Overhaul",
+    "title": "Overhaul confirms extinguishment",
+    "listen": "Fire is not fully extinguished until overhaul is complete. Overhaul exposes hidden fire, finds smoldering material, protects evidence, and reduces rekindle risk. Hazards include collapse, toxic smoke, soot, carcinogens, sharp objects, utilities, and weakened materials. Full PPE and SCBA may still be required. Gas detection and rehab matter during this physically demanding phase.",
+    "mustKnow": [
+      "Overhaul starts after fire control.",
+      "Expose void spaces and hidden hot spots.",
+      "Wear PPE and SCBA when hazards remain.",
+      "Protect origin-and-cause evidence."
+    ],
+    "examTip": "Overhaul equals hidden fire plus firefighter health hazards."
+  },
+  {
+    "id": "ch19-risk",
+    "chapter": "ch19",
+    "focus": "Chapter 19 Risk",
+    "title": "Risk-benefit analysis",
+    "listen": "Firefighter survival depends on good decisions and practiced habits. Risk-benefit analysis compares possible positive results with the probability and severity of harm. A useful rule is risk a lot to save a lot, risk a little to save a little, and risk nothing for what is already lost. The IC and all firefighters continually assess changing conditions.",
+    "mustKnow": [
+      "Risk-benefit analysis is a decision tool.",
+      "Do not risk life for lives or property that cannot be saved.",
+      "Risk should match savable life or property.",
+      "Everyone must report unsafe practices or conditions."
+    ],
+    "examTip": "Risk questions usually test whether the life or property is actually savable."
+  },
+  {
+    "id": "ch19-hazards",
+    "chapter": "ch19",
+    "focus": "Chapter 19 Hazards",
+    "title": "Hazard indicators",
+    "listen": "Hazardous conditions may directly or indirectly harm firefighters. Direct hazards include heat, smoke, unstable structures, electricity, sharp objects, and chemicals. Indirect hazards include stress, fatigue, and exhaustion. Building construction, occupancy, warning placards, weather, wind, snow, rain, ice, and heat can all change firefighter risk.",
+    "mustKnow": [
+      "Wind can change flow path and intensify fire.",
+      "Snow adds roof weight.",
+      "Hot weather increases fatigue.",
+      "Building construction knowledge helps predict collapse and fire behavior."
+    ],
+    "examTip": "Weather is not background trivia. It can change survival decisions."
+  },
+  {
+    "id": "ch19-rules",
+    "chapter": "ch19",
+    "focus": "Chapter 19 Rules",
+    "title": "Rules of engagement and team integrity",
+    "listen": "Firefighters should size up their tactical area, determine occupant survival profile, go in together, stay together, and come out together. Monitor air supply, location, and fire conditions. Listen for critical radio traffic. Retreat before conditions trap you. Declare a mayday as soon as you think you are in danger. Crew integrity means no firefighter freelances or separates from the team.",
+    "mustKnow": [
+      "Go in together, stay together, come out together.",
+      "Maintain air, location, and condition awareness.",
+      "Abandon positions before deteriorating conditions harm you.",
+      "Declare mayday early."
+    ],
+    "examTip": "For survival questions, early communication beats waiting until it is too late."
+  },
+  {
+    "id": "ch19-survival",
+    "chapter": "ch19",
+    "focus": "Chapter 19 Survival",
+    "title": "Survival actions",
+    "listen": "Survival procedures include staying oriented, following hose lines or walls, using lights or tools to extend reach, calling mayday, activating PASS, conserving air, controlling breathing, breaching when trained and necessary, and seeking protected spaces when trapped. Firefighters must train until these actions become habits.",
+    "mustKnow": [
+      "Stay oriented to exits, hose lines, walls, and partners.",
+      "Use PASS and radio when in trouble.",
+      "Conserve air and control breathing.",
+      "Training makes survival actions automatic."
+    ],
+    "examTip": "If lost, trapped, low on air, or injured: communicate early and start survival procedures."
+  },
+  {
+    "id": "ch19-ric",
+    "chapter": "ch19",
+    "focus": "Chapter 19 Ric",
+    "title": "Rescuing a downed firefighter",
+    "listen": "Rapid intervention crews need tools and tactics to locate, access, supply air to, disentangle, package, and remove a firefighter in trouble. Downed firefighter rescue is physically demanding and communication-heavy. Crews need to know location, air status, obstacles, hazards, and removal route.",
+    "mustKnow": [
+      "RIC exists for firefighters in trouble.",
+      "Mayday information guides rescue.",
+      "Air supply is a major priority.",
+      "Removal can require disentanglement and packaging."
+    ],
+    "examTip": "RIC questions often ask what the crew must accomplish: find, access, air, free, and remove."
+  },
+  {
+    "id": "ch20-purpose",
+    "chapter": "ch20",
+    "focus": "Chapter 20 Purpose",
+    "title": "Purpose of rehab",
+    "listen": "Rehabilitation restores firefighters to a condition where they can continue safely or be removed from work if they are not fit to return. Rehab provides rest, cooling or warming, hydration, calories, electrolyte replacement, medical monitoring, and EMS treatment when needed. Firefighting stresses the body and mind, and PPE traps heat while adding weight.",
+    "mustKnow": [
+      "Rehab helps firefighters recover and continue safely.",
+      "PPE protects but traps body heat.",
+      "Rehab supports health, safety, and performance.",
+      "EMS may monitor or treat members in rehab."
+    ],
+    "examTip": "Rehab is a safety function, not a break as a reward."
+  },
+  {
+    "id": "ch20-stressors",
+    "chapter": "ch20",
+    "focus": "Chapter 20 Stressors",
+    "title": "Heat, dehydration, energy, and stress",
+    "listen": "PPE can weigh 40 pounds or more and reduces heat loss. Dehydration occurs when fluid loss is greater than intake and can reduce strength, endurance, and judgment. Firefighters need water, electrolytes, calories, and appropriate food. Stress tolerance varies by age, physical condition, mental condition, workload, and environment.",
+    "mustKnow": [
+      "Dehydration can impair judgment.",
+      "Food provides energy for muscles.",
+      "Lean proteins, complex carbohydrates, fruits, and vegetables are useful fuel.",
+      "Even fit firefighters can become exhausted."
+    ],
+    "examTip": "Any answer that ignores dehydration or heat stress is probably weak."
+  },
+  {
+    "id": "ch20-when",
+    "chapter": "ch20",
+    "focus": "Chapter 20 When",
+    "title": "When rehab is needed",
+    "listen": "Self-rehab should last at least 20 minutes after one SCBA cylinder, after 40 minutes of intense SCBA work, whenever a fully encapsulating suit is worn, and whenever department guidelines require it. Bigger or longer incidents may need a full rehab area and a time recorder. Structured rehab reduces heat stress and exhaustion injuries.",
+    "mustKnow": [
+      "Minimum self-rehab is 20 minutes.",
+      "Triggered after one SCBA cylinder.",
+      "Triggered after 40 minutes intense work in SCBA.",
+      "Triggered after wearing a full encapsulating suit."
+    ],
+    "examTip": "Memorize the test numbers: one bottle, forty minutes, twenty-minute rehab."
+  },
+  {
+    "id": "ch20-area",
+    "chapter": "ch20",
+    "focus": "Chapter 20 Area",
+    "title": "How rehab works",
+    "listen": "A rehab area should be away from smoke, traffic, apparatus exhaust, falling debris, and operational hazards. It should have entry and exit control, shade or warmth, seating, water, electrolyte replacement, food when needed, medical monitoring, and a path for transport if a member needs treatment. Members must report to rehab when directed and cannot self-release if they are not cleared.",
+    "mustKnow": [
+      "Rehab location must be safe and protected.",
+      "Track who enters and leaves rehab.",
+      "Medical monitoring helps decide return-to-duty.",
+      "Members should not skip rehab to look tough."
+    ],
+    "examTip": "If a question asks where to place rehab, choose the clean, safe, controlled area."
+  },
+  {
+    "id": "ch20-personal",
+    "chapter": "ch20",
+    "focus": "Chapter 20 Personal",
+    "title": "Personal responsibility",
+    "listen": "Firefighters should pre-hydrate, eat appropriately, rest, dress for weather, report symptoms, and watch partners. Personal readiness before the call is sometimes called pre-habilitation. Rehab is also mental; stress, traumatic events, and exhaustion can affect decision-making and health.",
+    "mustKnow": [
+      "Pre-habilitation means readiness before the call.",
+      "Hydration, nutrition, rest, and weather-appropriate clothing matter.",
+      "Report dizziness, nausea, chest pain, confusion, or unusual fatigue.",
+      "Look out for other crew members."
+    ],
+    "examTip": "Personal responsibility starts before dispatch."
+  },
+  {
+    "id": "ch21-anatomy",
+    "chapter": "ch21",
+    "focus": "Chapter 21 Anatomy",
+    "title": "Anatomy of a wildland fire",
+    "listen": "Wildland fire parts include area of origin, head, heel or rear, flanks, fingers, pockets, islands, spot fires, black area, and green area. The head is the fastest-moving edge. The heel is near the origin. Flanks run between head and heel. Pockets are unburned fuel surrounded on three sides and are dangerous. Black is burned area and is usually safer than green unburned fuel.",
+    "mustKnow": [
+      "Head is the fastest-moving area.",
+      "Heel is near the origin.",
+      "Flanks are the sides.",
+      "Spot fires start outside the main perimeter."
+    ],
+    "examTip": "Know the map terms. Wildland questions love vocabulary."
+  },
+  {
+    "id": "ch21-behavior",
+    "chapter": "ch21",
+    "focus": "Chapter 21 Behavior",
+    "title": "Fuel, weather, and topography",
+    "listen": "Wildland fire behavior is driven by fuel, weather, and topography. Rate of spread is how fast the flaming front moves. One chain equals 66 feet. Grass has fast rate of spread and variable flame length. Brush can slow spread but produce longer flame lengths. Weather is the most powerful and dangerous influence because wind, humidity, temperature, and storms can change fire behavior quickly.",
+    "mustKnow": [
+      "Wildland triangle: fuel, weather, topography.",
+      "Rate of spread is front movement speed.",
+      "One chain equals 66 feet.",
+      "Weather can change conditions rapidly."
+    ],
+    "examTip": "If choices include weather as strongest wildland influence, that is often the answer."
+  },
+  {
+    "id": "ch21-strategy",
+    "chapter": "ch21",
+    "focus": "Chapter 21 Strategy",
+    "title": "Attack strategy",
+    "listen": "Direct attack works on or near the burning edge when conditions allow. Indirect attack uses barriers or control lines away from the fire edge. Anchor points keep a fireline from being outflanked. Crews may use hand tools, engines, hose lays, water, foam, aircraft, and natural or constructed barriers. Strategy depends on fuel, topography, weather, values at risk, and crew safety.",
+    "mustKnow": [
+      "Direct attack works near the fire edge.",
+      "Indirect attack works from a distance or barrier.",
+      "Anchor points prevent being outflanked.",
+      "Strategy must fit fuels, terrain, weather, and safety."
+    ],
+    "examTip": "Anchor point is a high-yield term. It keeps the line from being flanked."
+  },
+  {
+    "id": "ch21-safety",
+    "chapter": "ch21",
+    "focus": "Chapter 21 Safety",
+    "title": "Wildland safety",
+    "listen": "Wildland firefighters need lookouts, communication, escape routes, and safety zones. Safety zones must be large enough for flame length and radiant heat; a common guide is at least four times the flame height in every direction. Watch for slope, wind shifts, pockets, spot fires, rolling material, snags, fatigue, dehydration, and changing fuel groups.",
+    "mustKnow": [
+      "LCES: lookouts, communications, escape routes, safety zones.",
+      "Safety zones must account for flame length.",
+      "Green fuel can still become involved.",
+      "Pockets and spot fires are dangerous."
+    ],
+    "examTip": "LCES is one of the best wildland memory hooks."
+  },
+  {
+    "id": "ch21-wui",
+    "chapter": "ch21",
+    "focus": "Chapter 21 Wui",
+    "title": "Wildland/urban interface",
+    "listen": "The wildland/urban interface combines vegetation fires with threatened structures. Structure triage considers defensible space, access, water supply, construction, exposures, weather, and whether the structure can be saved safely. Crews may protect structures, evacuate occupants, or withdraw when conditions exceed safe operating limits.",
+    "mustKnow": [
+      "WUI means wildland fuel meets structures.",
+      "Defensible space matters.",
+      "Access and water supply matter.",
+      "Do not commit to unsavable structures."
+    ],
+    "examTip": "In WUI questions, choose firefighter safety and defensible, savable structures."
+  },
+  {
+    "id": "ch22-ff2",
+    "chapter": "ch22",
+    "focus": "Chapter 22 Ff2",
+    "title": "Firefighter II command role",
+    "listen": "Firefighter II responsibilities can include scene analysis, determining the needed ICS level, arranging and coordinating command until transfer, communicating need for help, preparing reports, coordinating interior attack teams, and supporting specialized tasks. The key is not acting as a lone commander forever; it is setting up safe command and transferring it properly.",
+    "mustKnow": [
+      "Firefighter II may establish initial command.",
+      "Scene analysis drives ICS needs.",
+      "Request assistance early when needed.",
+      "Reports and communication matter."
+    ],
+    "examTip": "Think organize, communicate, transfer."
+  },
+  {
+    "id": "ch22-ics",
+    "chapter": "ch22",
+    "focus": "Chapter 22 Ics",
+    "title": "ICS and NIMS basics",
+    "listen": "The incident command system gives a standard approach, structure, terminology, and operating procedure for managing incidents. The incident commander is responsible for all aspects of managing the incident. Unified command creates one set of objectives when multiple agencies have jurisdiction. ICS is part of NIMS and can be used for incidents of any size or type.",
+    "mustKnow": [
+      "ICS standardizes command.",
+      "IC manages the incident.",
+      "Unified command coordinates multiple agencies.",
+      "NIMS includes ICS."
+    ],
+    "examTip": "If more than one agency has authority, think unified command."
+  },
+  {
+    "id": "ch22-organization",
+    "chapter": "ch22",
+    "focus": "Chapter 22 Organization",
+    "title": "ICS organization",
+    "listen": "ICS uses standard titles and can expand or shrink. Terms include command, command staff, section, branch, division, group, task force, strike team, crew, and unit. Span of control means one supervisor should manage a reasonable number of people or resources. Functional groups handle tasks; geographic divisions handle areas.",
+    "mustKnow": [
+      "ICS is adaptable.",
+      "Use standard position titles.",
+      "Divisions are geographic.",
+      "Groups are functional."
+    ],
+    "examTip": "Division equals place; group equals job."
+  },
+  {
+    "id": "ch22-implement",
+    "chapter": "ch22",
+    "focus": "Chapter 22 Implement",
+    "title": "Implementing and transferring command",
+    "listen": "Initial command includes assuming command, identifying the command location, giving an initial report, developing an incident action plan, assigning resources, and tracking accountability. Transfer of command should be face-to-face when possible and include incident conditions, strategy, assignments, resources, hazards, safety concerns, and communications.",
+    "mustKnow": [
+      "Command must be announced.",
+      "Command post location should be clear.",
+      "Transfer should include current situation and resources.",
+      "Accountability continues through transfer."
+    ],
+    "examTip": "Command transfer is not just saying you have it. It needs a briefing."
+  },
+  {
+    "id": "ch22-reports",
+    "chapter": "ch22",
+    "focus": "Chapter 22 Reports",
+    "title": "Reports and crew resource management",
+    "listen": "Incident reports document what happened, resources used, actions taken, injuries, losses, and other required information. Crew resource management uses the whole crew to improve decisions, communication, situational awareness, and safety. Every member can speak up about hazards or errors.",
+    "mustKnow": [
+      "Reports create the official incident record.",
+      "CRM improves communication and safety.",
+      "Members should speak up about concerns.",
+      "Good command depends on clear information flow."
+    ],
+    "examTip": "CRM questions reward communication, teamwork, and speaking up."
+  },
+  {
+    "id": "ch24-systems",
+    "chapter": "ch24",
+    "focus": "Chapter 24 Systems",
+    "title": "Types of fire protection systems",
+    "listen": "Fire protection systems help keep people safe and support emergency operations. Major categories include fire alarm systems, fire detection systems, fire suppression systems, and smoke control systems. Firefighters need to understand what each system can do, what it cannot do, and how to explain it to owners and occupants.",
+    "mustKnow": [
+      "Systems include alarm, detection, suppression, and smoke control.",
+      "Know capabilities and limitations.",
+      "Systems support life safety and property protection.",
+      "Firefighters should not silence or reset alarms before identifying the cause."
+    ],
+    "examTip": "System questions often test purpose and limitations."
+  },
+  {
+    "id": "ch24-alarm",
+    "chapter": "ch24",
+    "focus": "Chapter 24 Alarm",
+    "title": "Fire alarm systems",
+    "listen": "The fire alarm control unit, also called FACP or FACU, manages initiating devices, notification appliances, and primary and backup power. Systems can be noncoded, coded, zoned, or addressable. Remote annunciators near entrances display information for arriving firefighters. FACUs should stay locked, and alarms should not be silenced or reset until the source is identified.",
+    "mustKnow": [
+      "FACU or FACP manages the fire alarm system.",
+      "Zoned systems identify an area or zone.",
+      "Addressable systems identify individual devices.",
+      "Secondary power is required."
+    ],
+    "examTip": "Addressable means specific device; zoned means area."
+  },
+  {
+    "id": "ch24-detectors",
+    "chapter": "ch24",
+    "focus": "Chapter 24 Detectors",
+    "title": "Initiating and notification devices",
+    "listen": "Initiating devices can be manual, automatic, or activated by suppression systems. Manual pull stations stay activated until reset. Automatic devices include smoke, heat, flame, gas, air-sampling, and carbon monoxide detectors. Notification appliances alert occupants using horns, bells, strobes, speakers, or other signals.",
+    "mustKnow": [
+      "Manual pull stations are human activated.",
+      "Smoke, heat, flame, gas, air sampling, and CO detectors are automatic initiating devices.",
+      "Notification appliances warn occupants.",
+      "CO alarms are especially important in residences."
+    ],
+    "examTip": "Initiating starts the alarm; notification alerts people."
+  },
+  {
+    "id": "ch24-sprinklers",
+    "chapter": "ch24",
+    "focus": "Chapter 24 Sprinklers",
+    "title": "Suppression systems",
+    "listen": "Suppression systems include automatic sprinklers, standpipes, fire pumps, commercial kitchen systems, clean-agent systems, foam systems, and special extinguishing systems. Sprinkler systems control or suppress fire, but firefighters must know system type and status. Water-based sprinkler systems may be wet, dry, preaction, or deluge. Control valves should be open and supervised.",
+    "mustKnow": [
+      "Sprinklers control or suppress fire.",
+      "Wet, dry, preaction, and deluge are sprinkler types.",
+      "Standpipes support hose operations in larger buildings.",
+      "Control valves should be supervised and open."
+    ],
+    "examTip": "A closed sprinkler valve can defeat the system."
+  },
+  {
+    "id": "ch24-smoke",
+    "chapter": "ch24",
+    "focus": "Chapter 24 Smoke",
+    "title": "Smoke control systems",
+    "listen": "Smoke control systems manage smoke movement to protect occupants and evacuation routes. They may use fans, dampers, stair pressurization, smoke barriers, or HVAC controls. Firefighters must coordinate with command before changing system settings because ventilation and smoke movement affect fire behavior and life safety.",
+    "mustKnow": [
+      "Smoke control protects evacuation paths.",
+      "Stair pressurization can keep stairs tenable.",
+      "Fans and dampers may control smoke movement.",
+      "Coordinate system changes with command."
+    ],
+    "examTip": "Smoke control is about where smoke goes and whether people can get out."
+  },
+  {
+    "id": "ch25-education",
+    "chapter": "ch25",
+    "focus": "Chapter 25 Education",
+    "title": "Fire and life safety education",
+    "listen": "Community risk reduction uses education to prevent deaths, injuries, and property damage. EDITH means Exit Drills in the Home. Families should have and practice an escape plan, know two ways out, sleep with doors closed, keep working smoke alarms, call the fire department after getting out, and meet at a designated outside location.",
+    "mustKnow": [
+      "EDITH is Exit Drills in the Home.",
+      "Two ways out of each room matter.",
+      "Working smoke alarms matter.",
+      "Closed bedroom doors can improve survivability."
+    ],
+    "examTip": "EDITH questions usually ask home escape basics."
+  },
+  {
+    "id": "ch25-prevention",
+    "chapter": "ch25",
+    "focus": "Chapter 25 Prevention",
+    "title": "Fire safety versus prevention",
+    "listen": "Fire safety keeps people safe if a fire occurs. Fire prevention reduces the number of fires in the community. Prevention messages can be built from NFIRS reports, census data, Vision 20/20, UL FSRI, PSEAG, Fire is Everyone\u2019s Fight, Safe Kids, CDC, Red Cross, and other resources.",
+    "mustKnow": [
+      "Fire safety is surviving when fire occurs.",
+      "Fire prevention reduces fire occurrence.",
+      "NFIRS and census data help target messages.",
+      "Use current research-based messages."
+    ],
+    "examTip": "Safety helps during fire; prevention stops fires from starting."
+  },
+  {
+    "id": "ch25-crr",
+    "chapter": "ch25",
+    "focus": "Chapter 25 Crr",
+    "title": "The five Es of CRR",
+    "listen": "CRR is a comprehensive approach to reduce emergency frequency and impact. The five Es are education, enforcement, engineering, economic incentives, and emergency response. Education is often the least expensive. Enforcement gives consequences through codes and laws. Engineering changes products or environments. Economic incentives reward safer choices. Emergency response reduces impact when events occur.",
+    "mustKnow": [
+      "Five Es: education, enforcement, engineering, economic incentives, emergency response.",
+      "Enforcement is the teeth of the five Es.",
+      "Codes are legally adopted rules.",
+      "Fire codes set minimum fire safety requirements."
+    ],
+    "examTip": "The five Es keep coming back across chapters. Memorize them cold."
+  },
+  {
+    "id": "ch25-tours",
+    "chapter": "ch25",
+    "focus": "Chapter 25 Tours",
+    "title": "Station tours and home surveys",
+    "listen": "Station tours can promote safety but must be supervised and appropriate for the audience. Firefighters should keep visitors out of hazardous areas, control apparatus movement, and use age-appropriate messages. Residential fire safety surveys identify hazards and reinforce smoke alarms, escape planning, cooking safety, heating safety, electrical safety, and special needs planning.",
+    "mustKnow": [
+      "Tours must be safe and supervised.",
+      "Messages should fit the audience.",
+      "Home surveys identify hazards and educate residents.",
+      "Smoke alarms and escape plans are core survey topics."
+    ],
+    "examTip": "For tours and surveys, think safety plus education."
+  },
+  {
+    "id": "ch25-preincident",
+    "chapter": "ch25",
+    "focus": "Chapter 25 Preincident",
+    "title": "Preincident plans",
+    "listen": "Preincident plans gather information about commercial properties and public locations before an emergency. Plans may include occupancy, construction, access, water supply, fire protection systems, hazards, utilities, floor plans, contacts, and special rescue needs. Information must be kept current because buildings, hazards, and occupants change.",
+    "mustKnow": [
+      "Preincident plans support faster safer operations.",
+      "Include access, water, construction, hazards, and systems.",
+      "Occupancy considerations matter.",
+      "Plans must be updated."
+    ],
+    "examTip": "Preincident planning is prevention work that improves emergency response."
+  },
+  {
+    "id": "ch26-anatomy",
+    "chapter": "ch26",
+    "focus": "Chapter 26 Anatomy",
+    "title": "Vehicle anatomy",
+    "listen": "Use standard vehicle terminology. Driver side is left; passenger side is right. Vehicle areas include engine compartment, firewall or bulkhead, passenger compartment or occupant cage, trunk, posts or pillars, rocker panels, dash reinforcement, and frames. A-, B-, and C-posts support the roof. Modern vehicles may use advanced high-strength steel, carbon fiber, laminated glass, tempered glass, unibody, body-over-frame, or space frame construction.",
+    "mustKnow": [
+      "Driver side equals left.",
+      "Passenger side equals right.",
+      "A-post is toward the front; B-post is between doors; C-post is behind rear doors.",
+      "Know laminated versus tempered glass."
+    ],
+    "examTip": "Vehicle anatomy questions are usually vocabulary."
+  },
+  {
+    "id": "ch26-power",
+    "chapter": "ch26",
+    "focus": "Chapter 26 Power",
+    "title": "Vehicle power hazards",
+    "listen": "Conventional and electric-drive vehicles usually have a 12-volt system, while electric-drive vehicles also have high-voltage batteries for propulsion. High-voltage cabling is commonly orange. Batteries can leak corrosive acid, release explosive gases, or retain charge even after shutdown. Approach modern vehicles as if alternative fuel until identified.",
+    "mustKnow": [
+      "Orange cabling usually means high voltage.",
+      "Turn off ignition and disconnect low-voltage battery when appropriate.",
+      "Move proximity keys at least 16 feet away.",
+      "ERG can help identify hazards."
+    ],
+    "examTip": "Orange cable equals stop and think: high voltage."
+  },
+  {
+    "id": "ch26-scene",
+    "chapter": "ch26",
+    "focus": "Chapter 26 Scene",
+    "title": "Response, size-up, and surveys",
+    "listen": "Position apparatus to protect the scene. Look for traffic, fire, fluids, downed wires, unstable vehicles, airbags, SRS hazards, hazardous materials, and ejected victims. Inner and outer surveys build the rescue picture. The inner survey checks the vehicle, victims, entry points, drive system, and stability from 3 to 5 feet away when possible. The outer survey checks the larger crash area for hazards and additional victims.",
+    "mustKnow": [
+      "Approach at 45 degrees when appropriate.",
+      "Inner survey checks the vehicle and victims.",
+      "Outer survey checks the wider scene.",
+      "Withdraw from IDLH hazards until mitigated."
+    ],
+    "examTip": "Extrication starts with scene safety, not cutting metal."
+  },
+  {
+    "id": "ch26-stabilize",
+    "chapter": "ch26",
+    "focus": "Chapter 26 Stabilize",
+    "title": "Stabilization and incident action plan",
+    "listen": "The incident action plan has primary access, secondary access, and emergency escape route. Stabilize vehicles in the position found to prevent movement. Primary stabilization allows medical access. Secondary stabilization supports later cutting, spreading, lifting, or displacement. Tools include step chocks, box cribs, wedges, struts, and ratchet straps.",
+    "mustKnow": [
+      "Primary access is Plan A for medical access.",
+      "Secondary access is Plan B for victim removal.",
+      "Emergency escape route protects rescuers and victim.",
+      "Stabilization expands the base and lowers center of gravity."
+    ],
+    "examTip": "Try to make the vehicle stop moving before making it move apart."
+  },
+  {
+    "id": "ch26-access",
+    "chapter": "ch26",
+    "focus": "Chapter 26 Access",
+    "title": "Access, disentanglement, and termination",
+    "listen": "Try before you pry: attempt doors first. If glass must be removed, protect the victim and break or cut the farthest window when possible. Create purchase points and force doors when needed. Disentanglement removes vehicle parts trapping the victim, such as seats, glass, steering wheel, dashboard, or roof. Victim removal should be directed by one person with clear commands. Termination includes scene safety, equipment inventory, cleaning, service, and awareness of delayed hazards such as high-voltage battery fires.",
+    "mustKnow": [
+      "Try doors before forcing them.",
+      "Protect victims from glass and sharp edges.",
+      "Common disentanglement includes seat, glass, steering wheel, dash, and roof.",
+      "Do not abandon scene safety after victim removal."
+    ],
+    "examTip": "Plan A gets care in. Plan B gets the victim out."
+  },
+  {
+    "id": "ems-precautions",
+    "chapter": "ems",
+    "focus": "EMS Precautions",
+    "title": "Infectious disease and standard precautions",
+    "listen": "Firefighters can be exposed to infectious disease through blood and other potentially infectious materials, airborne droplets, and direct contact. Bloodborne pathogens include HIV, hepatitis B, and hepatitis C. Airborne droplet diseases include COVID-19, influenza, TB, whooping cough, and SARS. Direct contact concerns include MRSA. Standard precautions mean treating blood and body fluids as potentially infectious and using PPE every time risk exists.",
+    "mustKnow": [
+      "Wear approved non-latex gloves when handling victims.",
+      "Change gloves between victims.",
+      "Wash hands after glove removal.",
+      "Use N95, eye protection, or face shield when splatter or droplets are possible."
+    ],
+    "examTip": "Standard precautions are automatic, not optional."
+  },
+  {
+    "id": "ems-decon",
+    "chapter": "ems",
+    "focus": "EMS Decon",
+    "title": "Decontamination and waste",
+    "listen": "Blood or OPIM spills must be cleaned by trained personnel using PPE and disinfectant. Decontamination may use one part bleach to ten parts water or an EPA-registered tuberculocidal disinfectant, with proper contact time. Do not pick up contaminated sharps by hand. Dripping soft items go in red biohazard bags; sharps go in biohazard sharps containers.",
+    "mustKnow": [
+      "Use PPE during cleanup.",
+      "Bleach solution ratio is 1 to 10.",
+      "Let disinfectant stand for the required contact time.",
+      "Sharps go in sharps containers."
+    ],
+    "examTip": "Sharps questions are simple: never pick them up with bare hands."
+  },
+  {
+    "id": "ems-assessment",
+    "chapter": "ems",
+    "focus": "EMS Assessment",
+    "title": "Initial assessment",
+    "listen": "After confirming scene safety, check responsiveness and normal breathing. Identify yourself and ask if help is needed. If the scene is unsafe, request appropriate resources. If it is safe for you but not the victim, move the victim to safety. If the victim is unresponsive, place them on a firm flat surface, support head and neck if trauma is suspected, and check breathing.",
+    "mustKnow": [
+      "Scene safety comes first.",
+      "Check responsiveness and breathing.",
+      "Call for resources beyond your ability.",
+      "Move unsafe victims only when needed for safety."
+    ],
+    "examTip": "Medical care starts with scene safety and initial assessment."
+  },
+  {
+    "id": "ems-cpr",
+    "chapter": "ems",
+    "focus": "EMS Cpr",
+    "title": "CPR, AED, and recovery position",
+    "listen": "If a victim is unresponsive and not breathing normally, begin hands-only CPR and use an AED when available. Brain damage can begin within 4 to 6 minutes, and damage may become irreversible after 8 to 10 minutes. Stop CPR only if the victim begins breathing or moving, trained help takes over, a physician orders you to stop, you are too exhausted, or continuing puts people at risk. If an unresponsive victim is breathing and has no trauma, place them in the recovery position.",
+    "mustKnow": [
+      "Cardiac arrest needs CPR.",
+      "AED analyzes rhythm and advises shock when appropriate.",
+      "Stop CPR only for accepted reasons.",
+      "Recovery position helps keep the airway open."
+    ],
+    "examTip": "Do not stop CPR just because ribs may be injured."
+  },
+  {
+    "id": "ems-bleeding",
+    "chapter": "ems",
+    "focus": "EMS Bleeding",
+    "title": "Bleeding control and shock",
+    "listen": "Firefighters must rapidly identify life-threatening bleeding by looking and feeling from head to toe, including arms, legs, neck, armpits, and groin. Life-threatening bleeding may flow continuously, pump, or pool. Control external bleeding with direct pressure, wound packing when appropriate, and tourniquets for severe arm or leg bleeding not controlled by pressure. Shock is circulatory failure and may show confusion, anxiety, cold clammy skin, rapid breathing, weak pulse, delayed capillary refill, nausea, weakness, thirst, and mental-status changes.",
+    "mustKnow": [
+      "Use direct continuous pressure first.",
+      "Pack deep wounds when appropriate, but not chest or abdomen.",
+      "Tourniquets are for severe extremity bleeding not controlled by pressure.",
+      "Treat shock by positioning, maintaining temperature, and giving nothing by mouth."
+    ],
+    "examTip": "Bleeding control is direct pressure, pack, tourniquet. Keep it in that order."
+  }
+];
+
+const addedChapterQuizQuestions = [
+  {
+    "chapter": "ch17",
+    "tag": "Chapter 17",
+    "q": "What is the difference between search and rescue?",
+    "choices": [
+      "Search locates victims and rescue removes them",
+      "Search always happens after overhaul",
+      "Rescue means checking hydrants",
+      "Search only applies outdoors"
+    ],
+    "answer": 0,
+    "why": "Search is finding victims; rescue is removing them from danger."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Chapter 17",
+    "q": "What should firefighters never assume about a building?",
+    "choices": [
+      "That it is unoccupied",
+      "That it has no doors",
+      "That it has no windows",
+      "That ventilation is complete"
+    ],
+    "answer": 0,
+    "why": "The outline stresses never assuming a building is unoccupied."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Chapter 17",
+    "q": "Who decides if it is safe to enter for search?",
+    "choices": [
+      "The incident commander",
+      "The newest firefighter alone",
+      "A bystander",
+      "The victim"
+    ],
+    "answer": 0,
+    "why": "The IC manages the risk and determines if entry is appropriate."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Chapter 17",
+    "q": "Which occupants are in greater danger?",
+    "choices": [
+      "Those close to the fire, above it, or in the flow path",
+      "Those outside at the mailbox",
+      "Those already with EMS",
+      "Those in an uninvolved exposure with no smoke"
+    ],
+    "answer": 0,
+    "why": "Location near fire and flow path drives search priority."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Chapter 17",
+    "q": "How fast should a primary search generally be completed according to the outline?",
+    "choices": [
+      "15 minutes or less",
+      "One hour",
+      "After all overhaul",
+      "Only after reports are written"
+    ],
+    "answer": 0,
+    "why": "The outline says primary search is completed in 15 minutes or less."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Chapter 17",
+    "q": "What does O-VEIS stand for?",
+    "choices": [
+      "Oriented, vent, enter, isolate, search",
+      "Open, ventilate, evacuate, inspect, salvage",
+      "Overhaul, vent, enter, investigate, stabilize",
+      "Operate, verify, exit, identify, secure"
+    ],
+    "answer": 0,
+    "why": "O-VEIS is oriented-vent-enter-isolate-search."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Chapter 17",
+    "q": "Why wear SCBA during secondary search?",
+    "choices": [
+      "CO, collapse, and rekindle hazards may remain",
+      "It makes documentation easier",
+      "It replaces the radio",
+      "It silences alarms"
+    ],
+    "answer": 0,
+    "why": "Secondary search can still contain toxic gases and structural hazards."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Chapter 17",
+    "q": "What must search partners maintain?",
+    "choices": [
+      "Direct visual, voice, or physical contact",
+      "Complete separation",
+      "Radio silence",
+      "No escape route"
+    ],
+    "answer": 0,
+    "why": "Team integrity is essential during search."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Chapter 17",
+    "q": "What rescue method uses a strong chair?",
+    "choices": [
+      "Two-person chair carry",
+      "Blanket drag",
+      "O-VEIS",
+      "Standard search"
+    ],
+    "answer": 0,
+    "why": "The chair carry uses a chair to move a victim through doors, corridors, or stairs."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Chapter 17",
+    "q": "When can shelter-in-place be considered?",
+    "choices": [
+      "When occupants are conscious and protected from the fire",
+      "Whenever victims are unconscious in the fire room",
+      "Only after CPR starts",
+      "Only outside the building"
+    ],
+    "answer": 0,
+    "why": "Shelter-in-place can be appropriate in protected areas away from the fire."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Chapter 18",
+    "q": "What does salvage mainly try to prevent?",
+    "choices": [
+      "Secondary damage from smoke, water, and suppression work",
+      "Radio problems",
+      "All dispatch delays",
+      "Fuel use in apparatus"
+    ],
+    "answer": 0,
+    "why": "Salvage limits secondary loss."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Chapter 18",
+    "q": "What is the best way to prevent water damage?",
+    "choices": [
+      "Use only enough water to cool and knock down the fire",
+      "Flow every nozzle continuously",
+      "Shut sprinklers before checking the fire",
+      "Open every pipe"
+    ],
+    "answer": 0,
+    "why": "The outline says limiting unnecessary water is the best prevention."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Chapter 18",
+    "q": "Who should order sprinkler shutdown?",
+    "choices": [
+      "The incident commander",
+      "A bystander",
+      "The newest firefighter alone",
+      "The building owner only"
+    ],
+    "answer": 0,
+    "why": "The IC gives the order, and not until the fire is extinguished."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Chapter 18",
+    "q": "Which valve has an indicator that reads OPEN or SHUT?",
+    "choices": [
+      "Post indicator valve",
+      "Seat carry valve",
+      "Halligan valve",
+      "TIC valve"
+    ],
+    "answer": 0,
+    "why": "A PIV shows open or shut."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Chapter 18",
+    "q": "What is a spotlight?",
+    "choices": [
+      "A narrow concentrated beam",
+      "A wide diffuse beam",
+      "A sprinkler wedge",
+      "A salvage cover"
+    ],
+    "answer": 0,
+    "why": "Spotlights project a narrow concentrated beam."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Chapter 18",
+    "q": "What is a floodlight?",
+    "choices": [
+      "A diffuse light over a wide area",
+      "A seat carry",
+      "A water chute",
+      "A radio report"
+    ],
+    "answer": 0,
+    "why": "Floodlights spread light over a broad area."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Chapter 18",
+    "q": "What do salvage covers protect?",
+    "choices": [
+      "Furniture and contents",
+      "SCBA cylinders only",
+      "Radio channels",
+      "Hydrant threads only"
+    ],
+    "answer": 0,
+    "why": "Salvage covers protect contents from damage."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Chapter 18",
+    "q": "What do floor runners protect?",
+    "choices": [
+      "Carpets and hardwood floors",
+      "Only roof trusses",
+      "Only ladders",
+      "Only dispatch records"
+    ],
+    "answer": 0,
+    "why": "Floor runners protect floors from water, debris, boots, and equipment."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Chapter 18",
+    "q": "When is fire considered fully extinguished?",
+    "choices": [
+      "After overhaul is complete",
+      "As soon as smoke is visible",
+      "Before the first hose line operates",
+      "When the alarm is reset"
+    ],
+    "answer": 0,
+    "why": "Overhaul confirms hidden fire is extinguished."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Chapter 18",
+    "q": "Why protect the area of origin during overhaul?",
+    "choices": [
+      "It may contain fire-cause evidence",
+      "It is always safe storage",
+      "It never needs inspection",
+      "It prevents CPR"
+    ],
+    "answer": 0,
+    "why": "Evidence can be damaged if firefighters disturb the origin area unnecessarily."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Chapter 19",
+    "q": "What is risk-benefit analysis?",
+    "choices": [
+      "Comparing possible benefits with probability and severity of harm",
+      "Choosing the fastest route to the station",
+      "Calculating fuel usage",
+      "Resetting an alarm panel"
+    ],
+    "answer": 0,
+    "why": "It is a decision tool for comparing action benefits with risk."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Chapter 19",
+    "q": "Which phrase matches firefighter survival risk guidance?",
+    "choices": [
+      "Risk a lot to save a lot",
+      "Risk everything for property already lost",
+      "Never evaluate conditions",
+      "Always enter alone"
+    ],
+    "answer": 0,
+    "why": "Risk level should match savable life or property."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Chapter 19",
+    "q": "Which is a direct hazard?",
+    "choices": [
+      "Heat or smoke",
+      "A meal schedule",
+      "A clean hose bed",
+      "A training calendar"
+    ],
+    "answer": 0,
+    "why": "Heat and smoke can cause immediate harm."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Chapter 19",
+    "q": "Which is an indirect hazard?",
+    "choices": [
+      "Fatigue",
+      "A hydrant cap",
+      "A salvage cover",
+      "A badge label"
+    ],
+    "answer": 0,
+    "why": "Fatigue can indirectly harm firefighters."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Chapter 19",
+    "q": "What can wind change?",
+    "choices": [
+      "Fire flow path and intensity",
+      "The chapter number",
+      "The CPR hand position",
+      "The name of a valve"
+    ],
+    "answer": 0,
+    "why": "Wind can alter flow path and fire intensity."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Chapter 19",
+    "q": "What should a firefighter do as soon as they think they are in danger?",
+    "choices": [
+      "Declare a mayday",
+      "Wait until out of air",
+      "Turn off the radio",
+      "Remove PPE"
+    ],
+    "answer": 0,
+    "why": "The outline says declare mayday as soon as you think you are in danger."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Chapter 19",
+    "q": "What does crew integrity require?",
+    "choices": [
+      "Team members stay together and know each other\u2019s location and condition",
+      "Everyone searches alone",
+      "One member turns off the radio",
+      "Members split without telling command"
+    ],
+    "answer": 0,
+    "why": "Crew integrity keeps the team oriented to one another."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Chapter 19",
+    "q": "What should firefighters continuously monitor?",
+    "choices": [
+      "Air supply, location, and fire conditions",
+      "Only the wall color",
+      "Only the apparatus paint",
+      "Only the station clock"
+    ],
+    "answer": 0,
+    "why": "Air, location, and conditions are core survival awareness items."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Chapter 19",
+    "q": "What is one RIC priority?",
+    "choices": [
+      "Provide breathing air to a firefighter in trouble",
+      "Write public education flyers",
+      "Inspect restaurants",
+      "Choose fire code editions"
+    ],
+    "answer": 0,
+    "why": "RIC may need to supply air and remove a firefighter."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Chapter 19",
+    "q": "When should crews retreat?",
+    "choices": [
+      "Before deteriorating conditions can harm them",
+      "Only after collapse occurs",
+      "Never",
+      "Only after all reports are written"
+    ],
+    "answer": 0,
+    "why": "Retreat before conditions trap or harm you."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Chapter 20",
+    "q": "What is the goal of firefighter rehab?",
+    "choices": [
+      "Restore members so they can work safely or be removed from duty",
+      "Punish tired firefighters",
+      "Replace incident command",
+      "Avoid EMS monitoring"
+    ],
+    "answer": 0,
+    "why": "Rehab supports safe performance and health."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Chapter 20",
+    "q": "What does PPE do besides protect firefighters?",
+    "choices": [
+      "Traps body heat and adds weight",
+      "Cools the body automatically",
+      "Eliminates dehydration",
+      "Replaces rehab"
+    ],
+    "answer": 0,
+    "why": "PPE traps heat and can weigh 40 pounds or more."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Chapter 20",
+    "q": "What is dehydration?",
+    "choices": [
+      "Fluid loss greater than fluid intake",
+      "Too much radio traffic",
+      "A type of sprinkler valve",
+      "A search pattern"
+    ],
+    "answer": 0,
+    "why": "Dehydration happens when the body loses more fluid than it takes in."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Chapter 20",
+    "q": "What can dehydration reduce?",
+    "choices": [
+      "Strength, endurance, and judgment",
+      "Only helmet color",
+      "Only hose diameter",
+      "Only ladder length"
+    ],
+    "answer": 0,
+    "why": "The outline lists reduced strength, endurance, and mental judgment."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Chapter 20",
+    "q": "Minimum self-rehab should occur after how many SCBA cylinders?",
+    "choices": [
+      "One",
+      "Five",
+      "Ten",
+      "None"
+    ],
+    "answer": 0,
+    "why": "One depleted SCBA cylinder triggers rehab."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Chapter 20",
+    "q": "How long is minimum self-rehab?",
+    "choices": [
+      "20 minutes",
+      "2 minutes",
+      "90 seconds",
+      "3 hours"
+    ],
+    "answer": 0,
+    "why": "The outline says at least 20 minutes."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Chapter 20",
+    "q": "After how much intense SCBA work is rehab needed?",
+    "choices": [
+      "40 minutes",
+      "5 minutes",
+      "3 hours",
+      "Only after overhaul reports"
+    ],
+    "answer": 0,
+    "why": "Forty minutes of intense SCBA work is a trigger."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Chapter 20",
+    "q": "What should a rehab area avoid?",
+    "choices": [
+      "Smoke, traffic, exhaust, and operational hazards",
+      "Shade",
+      "Seating",
+      "Medical monitoring"
+    ],
+    "answer": 0,
+    "why": "Rehab should be in a safe clean area."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Chapter 20",
+    "q": "What is pre-habilitation?",
+    "choices": [
+      "Maintaining readiness before the call",
+      "A type of hydrant wrench",
+      "A rescue drag",
+      "A smoke detector"
+    ],
+    "answer": 0,
+    "why": "Pre-habilitation is readiness through hydration, nutrition, rest, and clothing."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Chapter 20",
+    "q": "Who should report symptoms during rehab?",
+    "choices": [
+      "The firefighter experiencing them",
+      "Nobody",
+      "Only civilians",
+      "Only dispatch"
+    ],
+    "answer": 0,
+    "why": "Members must report concerning symptoms so they can be evaluated."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Chapter 21",
+    "q": "What is the head of a wildland fire?",
+    "choices": [
+      "The fastest-moving edge",
+      "The area near the origin",
+      "A burned island",
+      "A water source"
+    ],
+    "answer": 0,
+    "why": "The head is the traveling edge or most rapidly moving area."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Chapter 21",
+    "q": "What is the heel of a wildland fire?",
+    "choices": [
+      "Area near the origin",
+      "Fastest moving edge",
+      "Unburned fuel on three sides",
+      "A spot fire"
+    ],
+    "answer": 0,
+    "why": "The heel or rear is close to the area of origin."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Chapter 21",
+    "q": "What is a spot fire?",
+    "choices": [
+      "A fire starting outside the main perimeter",
+      "A safe zone",
+      "A control valve",
+      "A roof collapse"
+    ],
+    "answer": 0,
+    "why": "Spot fires ignite outside the main fire perimeter."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Chapter 21",
+    "q": "What are the three major wildland fire behavior factors?",
+    "choices": [
+      "Fuel, weather, and topography",
+      "Water, radios, and reports",
+      "PPE, salvage, and CPR"
+    ],
+    "answer": 0,
+    "why": "The wildland fire triangle is fuel, weather, and topography."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Chapter 21",
+    "q": "What is rate of spread?",
+    "choices": [
+      "Speed of the flaming front",
+      "Weight of PPE",
+      "Amount of hose carried",
+      "Number of firefighters on duty"
+    ],
+    "answer": 0,
+    "why": "ROS is the speed at which the flaming front moves."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Chapter 21",
+    "q": "One chain equals how many feet?",
+    "choices": [
+      "66 feet",
+      "10 feet",
+      "100 feet",
+      "5280 feet"
+    ],
+    "answer": 0,
+    "why": "The outline states one chain equals 66 feet."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Chapter 21",
+    "q": "Which influence is especially powerful and dangerous in wildland fire behavior?",
+    "choices": [
+      "Weather",
+      "Paint color",
+      "Station location",
+      "Report format"
+    ],
+    "answer": 0,
+    "why": "Weather can rapidly change wildland conditions."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Chapter 21",
+    "q": "What does LCES stand for?",
+    "choices": [
+      "Lookouts, communications, escape routes, safety zones",
+      "Ladders, cans, engines, sprinklers",
+      "Lift, carry, exit, salvage"
+    ],
+    "answer": 0,
+    "why": "LCES is the wildland safety system."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Chapter 21",
+    "q": "What is an anchor point used for?",
+    "choices": [
+      "To prevent a fireline from being outflanked",
+      "To silence an alarm panel",
+      "To perform CPR"
+    ],
+    "answer": 0,
+    "why": "Anchor points help keep control lines secure."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Chapter 21",
+    "q": "What does WUI mean?",
+    "choices": [
+      "Wildland/urban interface",
+      "Water utility inspection",
+      "Wet unprotected interior"
+    ],
+    "answer": 0,
+    "why": "WUI is where wildland fuels and structures meet."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Chapter 22",
+    "q": "What does ICS provide?",
+    "choices": [
+      "Standard approach, structure, terminology, and procedures",
+      "Only a payroll system",
+      "Only radio repairs"
+    ],
+    "answer": 0,
+    "why": "ICS standardizes incident management."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Chapter 22",
+    "q": "Who manages all aspects of an incident?",
+    "choices": [
+      "Incident commander",
+      "Only the dispatcher",
+      "Only the building owner"
+    ],
+    "answer": 0,
+    "why": "The IC is responsible for incident management."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Chapter 22",
+    "q": "When is unified command used?",
+    "choices": [
+      "When multiple agencies share jurisdiction or responsibility",
+      "For every single-engine trash fire only",
+      "Only during station tours"
+    ],
+    "answer": 0,
+    "why": "Unified command creates shared objectives among agencies."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Chapter 22",
+    "q": "ICS is part of what national model?",
+    "choices": [
+      "NIMS",
+      "CPAT",
+      "EDITH"
+    ],
+    "answer": 0,
+    "why": "The chapter identifies ICS as part of NIMS."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Chapter 22",
+    "q": "What is a division in ICS usually based on?",
+    "choices": [
+      "Geographic area",
+      "Only a task function",
+      "Only EMS level"
+    ],
+    "answer": 0,
+    "why": "Divisions are geographic."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Chapter 22",
+    "q": "What is a group in ICS usually based on?",
+    "choices": [
+      "Function or task",
+      "Only a floor number",
+      "Only a street address"
+    ],
+    "answer": 0,
+    "why": "Groups perform functions."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Chapter 22",
+    "q": "What should happen during transfer of command?",
+    "choices": [
+      "A briefing on conditions, strategy, assignments, resources, and hazards",
+      "Only a handshake with no information",
+      "Immediate silence on the radio"
+    ],
+    "answer": 0,
+    "why": "Transfer requires a meaningful situation briefing."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Chapter 22",
+    "q": "What should initial command identify?",
+    "choices": [
+      "Who has command and where command is located",
+      "Only the lunch order",
+      "Only salvage cover size"
+    ],
+    "answer": 0,
+    "why": "Command must be clearly established and located."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Chapter 22",
+    "q": "What do incident reports document?",
+    "choices": [
+      "Actions, resources, injuries, losses, and required details",
+      "Only the weather forecast",
+      "Only personal opinions"
+    ],
+    "answer": 0,
+    "why": "Reports are the official incident record."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Chapter 22",
+    "q": "What does crew resource management encourage?",
+    "choices": [
+      "Communication, situational awareness, teamwork, and speaking up",
+      "Freelancing",
+      "Ignoring hazards"
+    ],
+    "answer": 0,
+    "why": "CRM improves safety through team communication."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Chapter 24",
+    "q": "Which is a fire protection system category?",
+    "choices": [
+      "Fire alarm system",
+      "Seat carry system",
+      "CPAT system"
+    ],
+    "answer": 0,
+    "why": "Fire alarm systems are one of the major categories."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Chapter 24",
+    "q": "What does FACU or FACP manage?",
+    "choices": [
+      "The fire alarm system",
+      "Only the fire hose",
+      "Only the ladder company"
+    ],
+    "answer": 0,
+    "why": "The fire alarm control unit manages alarm devices, power, and signals."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Chapter 24",
+    "q": "What does an addressable alarm system identify?",
+    "choices": [
+      "Individual initiating devices or appliances",
+      "Only the weather",
+      "Only the city"
+    ],
+    "answer": 0,
+    "why": "Addressable systems assign numbers to individual devices or appliances."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Chapter 24",
+    "q": "Where are remote annunciators commonly located?",
+    "choices": [
+      "Near building entrances",
+      "Under every tire",
+      "Inside SCBA cylinders"
+    ],
+    "answer": 0,
+    "why": "Annunciators near entrances help arriving firefighters read system information."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Chapter 24",
+    "q": "When should alarms be silenced or reset?",
+    "choices": [
+      "After the source has been identified",
+      "Immediately on arrival no matter what",
+      "Before anyone checks the panel"
+    ],
+    "answer": 0,
+    "why": "Do not silence or reset until the source is identified."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Chapter 24",
+    "q": "Which is an automatic initiating device?",
+    "choices": [
+      "Smoke detector",
+      "Salvage cover",
+      "Pike pole"
+    ],
+    "answer": 0,
+    "why": "Smoke detectors automatically initiate alarms when smoke is detected."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Chapter 24",
+    "q": "What is a manual pull station?",
+    "choices": [
+      "A manual alarm initiating device",
+      "A sprinkler valve wrench",
+      "A hose load"
+    ],
+    "answer": 0,
+    "why": "A person activates a manual pull station."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Chapter 24",
+    "q": "Which is a water-based sprinkler type?",
+    "choices": [
+      "Wet pipe",
+      "Dry radio",
+      "Search rope"
+    ],
+    "answer": 0,
+    "why": "Wet pipe is a sprinkler system type."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Chapter 24",
+    "q": "What should sprinkler control valves normally be?",
+    "choices": [
+      "Open and supervised",
+      "Hidden and closed",
+      "Removed from service"
+    ],
+    "answer": 0,
+    "why": "Valves must be open and monitored for system readiness."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Chapter 24",
+    "q": "What do smoke control systems manage?",
+    "choices": [
+      "Movement of smoke",
+      "Fuel level in chainsaws",
+      "CPAT scoring"
+    ],
+    "answer": 0,
+    "why": "Smoke control systems manage smoke movement for life safety."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Chapter 25",
+    "q": "What does EDITH stand for?",
+    "choices": [
+      "Exit Drills in the Home",
+      "Emergency Dispatch in the Hall",
+      "Engine Deployment in the Home"
+    ],
+    "answer": 0,
+    "why": "EDITH means Exit Drills in the Home."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Chapter 25",
+    "q": "How many escape routes should each room have when possible?",
+    "choices": [
+      "At least two",
+      "Exactly one",
+      "None"
+    ],
+    "answer": 0,
+    "why": "Home escape planning stresses two ways out."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Chapter 25",
+    "q": "When should the fire department be called in a home fire plan?",
+    "choices": [
+      "After exiting the residence",
+      "Before waking others only",
+      "After going back inside"
+    ],
+    "answer": 0,
+    "why": "Get out first, then ensure the fire department is called."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Chapter 25",
+    "q": "What is fire safety?",
+    "choices": [
+      "Keeping people safe if a fire occurs",
+      "Only reducing firefighter payroll",
+      "Only washing apparatus"
+    ],
+    "answer": 0,
+    "why": "Fire safety focuses on survival if fire occurs."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Chapter 25",
+    "q": "What is fire prevention?",
+    "choices": [
+      "Reducing the number of fires",
+      "Only carrying victims",
+      "Only resetting alarms"
+    ],
+    "answer": 0,
+    "why": "Prevention reduces fire occurrence."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Chapter 25",
+    "q": "What are the five Es of CRR?",
+    "choices": [
+      "Education, enforcement, engineering, economic incentives, emergency response",
+      "Engines, elevators, exits, EMS, extinguishers",
+      "Entry, escape, exposure, overhaul, oxygen"
+    ],
+    "answer": 0,
+    "why": "Those are the five CRR categories."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Chapter 25",
+    "q": "Which E is described as the teeth of the five Es?",
+    "choices": [
+      "Enforcement",
+      "Education",
+      "Economic incentives"
+    ],
+    "answer": 0,
+    "why": "Enforcement uses codes, laws, fees, or fines."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Chapter 25",
+    "q": "What is a code?",
+    "choices": [
+      "Legally adopted rules",
+      "A hose drag event",
+      "A type of rescue carry"
+    ],
+    "answer": 0,
+    "why": "Codes are legally adopted rules with minimum requirements."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Chapter 25",
+    "q": "What should station tours be?",
+    "choices": [
+      "Safe, supervised, and audience-appropriate",
+      "Unsupervised around apparatus",
+      "Focused on dangerous shortcuts"
+    ],
+    "answer": 0,
+    "why": "Tours promote safety only when controlled and appropriate."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Chapter 25",
+    "q": "Why keep preincident plans current?",
+    "choices": [
+      "Buildings, hazards, and occupants change",
+      "Because reports never matter",
+      "Because alarms reset themselves"
+    ],
+    "answer": 0,
+    "why": "Plans are useful only when current."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Chapter 26",
+    "q": "Which side is the driver side?",
+    "choices": [
+      "Left side",
+      "Right side",
+      "Rear only"
+    ],
+    "answer": 0,
+    "why": "Driver side is the left side."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Chapter 26",
+    "q": "Which post is closest to the front of the vehicle?",
+    "choices": [
+      "A-post",
+      "B-post",
+      "C-post"
+    ],
+    "answer": 0,
+    "why": "A-post is the front pillar."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Chapter 26",
+    "q": "What type of glass is usually in windshields?",
+    "choices": [
+      "Laminated safety glass",
+      "Tempered only",
+      "No glass"
+    ],
+    "answer": 0,
+    "why": "Windshields usually use laminated safety glass."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Chapter 26",
+    "q": "What color often identifies high-voltage vehicle cabling?",
+    "choices": [
+      "Orange",
+      "White",
+      "Clear"
+    ],
+    "answer": 0,
+    "why": "The outline lists orange for more than 60 volts."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Chapter 26",
+    "q": "How far should proximity keys be moved from the vehicle?",
+    "choices": [
+      "At least 16 feet",
+      "1 foot",
+      "3 inches"
+    ],
+    "answer": 0,
+    "why": "Move proximity keys at least 16 feet away."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Chapter 26",
+    "q": "What should rescuers do before touching a vehicle when possible?",
+    "choices": [
+      "Determine it is safe and stabilize or immobilize it",
+      "Immediately cut every post",
+      "Stand in front of airbags"
+    ],
+    "answer": 0,
+    "why": "Scene safety and stabilization come first."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Chapter 26",
+    "q": "What does the inner survey identify?",
+    "choices": [
+      "Vehicle drive system, victims, entrapment, access points, and stability",
+      "Only station staffing",
+      "Only weather history"
+    ],
+    "answer": 0,
+    "why": "The inner survey checks vehicle and victim details."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Chapter 26",
+    "q": "What are the three parts of the incident action plan?",
+    "choices": [
+      "Primary access, secondary access, emergency escape route",
+      "Salvage, overhaul, public education",
+      "CPR, AED, DNR"
+    ],
+    "answer": 0,
+    "why": "The IAP for extrication includes those three parts."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Chapter 26",
+    "q": "What does try before you pry mean?",
+    "choices": [
+      "Try to open doors before forcing them",
+      "Always use hydraulic tools first",
+      "Never check handles"
+    ],
+    "answer": 0,
+    "why": "Attempt normal access before destructive access."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Chapter 26",
+    "q": "What should happen during victim removal?",
+    "choices": [
+      "One person directs with clear commands",
+      "Everyone gives conflicting orders",
+      "No plan is needed"
+    ],
+    "answer": 0,
+    "why": "Victim removal should be coordinated and clearly commanded."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS",
+    "q": "Which are common firefighter infectious exposure routes?",
+    "choices": [
+      "Blood or OPIM, airborne droplets, and direct contact",
+      "Only loud noises",
+      "Only heat stress"
+    ],
+    "answer": 0,
+    "why": "The appendix lists blood/body fluids, droplets, and direct contact."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS",
+    "q": "Which is a bloodborne pathogen?",
+    "choices": [
+      "Hepatitis B",
+      "Influenza",
+      "MRSA"
+    ],
+    "answer": 0,
+    "why": "Hepatitis B is bloodborne."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS",
+    "q": "Which is spread by airborne droplets?",
+    "choices": [
+      "Influenza",
+      "HIV",
+      "Hepatitis C"
+    ],
+    "answer": 0,
+    "why": "Influenza is listed with droplet-spread diseases."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS",
+    "q": "What should you do after removing gloves?",
+    "choices": [
+      "Wash hands with soap and warm water",
+      "Recap needles",
+      "Skip cleaning"
+    ],
+    "answer": 0,
+    "why": "Handwashing after glove removal is standard precaution practice."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS",
+    "q": "What bleach ratio is listed for decontamination?",
+    "choices": [
+      "1 part bleach to 10 parts water",
+      "10 parts bleach to 1 part water",
+      "No disinfectant"
+    ],
+    "answer": 0,
+    "why": "The appendix lists 1:10 bleach solution."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS",
+    "q": "Where do contaminated sharps go?",
+    "choices": [
+      "Biohazard-marked sharps container",
+      "Regular soft trash bag",
+      "A pocket"
+    ],
+    "answer": 0,
+    "why": "Sharps require a marked sharps container."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS",
+    "q": "What comes first in initial assessment?",
+    "choices": [
+      "Determine scene safety and victim needs",
+      "Apply a tourniquet to everyone",
+      "Reset a fire alarm"
+    ],
+    "answer": 0,
+    "why": "Scene safety and determining care needs begin assessment."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS",
+    "q": "When should hands-only CPR begin?",
+    "choices": [
+      "When the victim is unresponsive and not breathing normally",
+      "When the victim is alert and walking",
+      "Only after transport"
+    ],
+    "answer": 0,
+    "why": "Unresponsive plus not breathing normally suggests cardiac arrest."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS",
+    "q": "What does an AED do?",
+    "choices": [
+      "Analyzes rhythm and advises shock if appropriate",
+      "Splints fractures",
+      "Measures fuel level"
+    ],
+    "answer": 0,
+    "why": "AEDs identify rhythms that may benefit from defibrillation."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS",
+    "q": "What is the most common cause of shock listed?",
+    "choices": [
+      "Excessive bleeding causing fluid loss",
+      "A broken radio",
+      "A station tour"
+    ],
+    "answer": 0,
+    "why": "Fluid loss from bleeding is listed as the most common cause."
+  }
+];
+
+const addedChapterFlashcards = [
+  [
+    "Search",
+    "Locating victims or people trapped, injured, or in danger.",
+    "ch17"
+  ],
+  [
+    "Rescue",
+    "Removing a victim from a hazardous environment.",
+    "ch17"
+  ],
+  [
+    "Primary search",
+    "Quick search for victims in danger, generally 15 minutes or less.",
+    "ch17"
+  ],
+  [
+    "Secondary search",
+    "Slow, systematic search after fire control or extinguishment.",
+    "ch17"
+  ],
+  [
+    "O-VEIS",
+    "Oriented, vent, enter, isolate, search.",
+    "ch17"
+  ],
+  [
+    "Stack effect",
+    "Vertical airflow caused by indoor and outdoor temperature differences.",
+    "ch17"
+  ],
+  [
+    "Thermal imager",
+    "Tool that displays heat patterns; it does not prove structural integrity.",
+    "ch17"
+  ],
+  [
+    "Two-person walking assist",
+    "Assist for a victim who cannot stand or bear weight alone.",
+    "ch17"
+  ],
+  [
+    "Blanket drag",
+    "Drag using a sheet, blanket, curtain, or rug.",
+    "ch17"
+  ],
+  [
+    "Shelter-in-place",
+    "Protecting occupants in an isolated safe area when evacuation is not best.",
+    "ch17"
+  ],
+  [
+    "Salvage",
+    "Operations to limit secondary damage from smoke, water, heat, weather, and suppression.",
+    "ch18"
+  ],
+  [
+    "Overhaul",
+    "Process of exposing and extinguishing hidden fire after knockdown.",
+    "ch18"
+  ],
+  [
+    "Spotlight",
+    "Narrow concentrated beam.",
+    "ch18"
+  ],
+  [
+    "Floodlight",
+    "Wide, diffuse illumination.",
+    "ch18"
+  ],
+  [
+    "OS&Y valve",
+    "Outside screw and yoke sprinkler control valve.",
+    "ch18"
+  ],
+  [
+    "PIV",
+    "Post indicator valve marked open or shut.",
+    "ch18"
+  ],
+  [
+    "Sprinkler wedge",
+    "Small wedge used to stop water from a sprinkler head.",
+    "ch18"
+  ],
+  [
+    "Water chute",
+    "Temporary channel that directs leaking water to a drain or outside.",
+    "ch18"
+  ],
+  [
+    "Salvage cover",
+    "Canvas or plastic cover used to protect contents.",
+    "ch18"
+  ],
+  [
+    "Floor runner",
+    "Protective runner for floors during salvage.",
+    "ch18"
+  ],
+  [
+    "Risk-benefit analysis",
+    "Weighing expected gain against probability and severity of harm.",
+    "ch19"
+  ],
+  [
+    "Rules of engagement",
+    "Survival decision rules for risk, awareness, retreat, and mayday.",
+    "ch19"
+  ],
+  [
+    "Crew integrity",
+    "Team members stay together and remain aware of each other.",
+    "ch19"
+  ],
+  [
+    "Mayday",
+    "Emergency radio message when a firefighter is in danger.",
+    "ch19"
+  ],
+  [
+    "Direct hazard",
+    "Condition that can immediately harm firefighters.",
+    "ch19"
+  ],
+  [
+    "Indirect hazard",
+    "Condition such as fatigue or stress that can lead to harm.",
+    "ch19"
+  ],
+  [
+    "Occupant survival profile",
+    "Assessment of whether victims can still be saved.",
+    "ch19"
+  ],
+  [
+    "RIC",
+    "Rapid intervention crew assigned to rescue firefighters.",
+    "ch19"
+  ],
+  [
+    "PASS",
+    "Alarm device used to help locate a firefighter in trouble.",
+    "ch19"
+  ],
+  [
+    "Freelancing",
+    "Operating alone or outside assignment, which breaks team integrity.",
+    "ch19"
+  ],
+  [
+    "Rehab",
+    "Rest, recovery, hydration, temperature control, nutrition, and medical monitoring.",
+    "ch20"
+  ],
+  [
+    "Pre-habilitation",
+    "Readiness before the incident through hydration, nutrition, rest, and proper clothing.",
+    "ch20"
+  ],
+  [
+    "Dehydration",
+    "Fluid losses greater than intake.",
+    "ch20"
+  ],
+  [
+    "Electrolytes",
+    "Minerals replaced with fluids during heavy sweating.",
+    "ch20"
+  ],
+  [
+    "Self-rehab trigger",
+    "One SCBA cylinder, 40 minutes intense SCBA work, or encapsulating suit use.",
+    "ch20"
+  ],
+  [
+    "Minimum rehab time",
+    "At least 20 minutes in the listed triggers.",
+    "ch20"
+  ],
+  [
+    "Heat stress",
+    "Body stress from heat, workload, PPE, and environment.",
+    "ch20"
+  ],
+  [
+    "Medical monitoring",
+    "Checking firefighters to decide if they can safely return.",
+    "ch20"
+  ],
+  [
+    "Return to duty",
+    "Cleared release back to work after rehab.",
+    "ch20"
+  ],
+  [
+    "Time recorder",
+    "Person tracking members during larger rehab operations.",
+    "ch20"
+  ],
+  [
+    "Head",
+    "Fastest-moving edge of a wildland fire.",
+    "ch21"
+  ],
+  [
+    "Heel",
+    "Rear area near the origin.",
+    "ch21"
+  ],
+  [
+    "Flank",
+    "Side between the head and heel.",
+    "ch21"
+  ],
+  [
+    "Finger",
+    "Long narrow extension of fire.",
+    "ch21"
+  ],
+  [
+    "Pocket",
+    "Unburned fuel surrounded on three sides by fire.",
+    "ch21"
+  ],
+  [
+    "Spot fire",
+    "Fire starting outside the main perimeter.",
+    "ch21"
+  ],
+  [
+    "Black area",
+    "Already burned area, usually safer.",
+    "ch21"
+  ],
+  [
+    "Green area",
+    "Unburned fuel that can become involved.",
+    "ch21"
+  ],
+  [
+    "ROS",
+    "Rate of spread of the flaming front.",
+    "ch21"
+  ],
+  [
+    "LCES",
+    "Lookouts, communications, escape routes, safety zones.",
+    "ch21"
+  ],
+  [
+    "Anchor point",
+    "Starting point that prevents the line from being outflanked.",
+    "ch21"
+  ],
+  [
+    "WUI",
+    "Wildland/urban interface.",
+    "ch21"
+  ],
+  [
+    "ICS",
+    "Incident Command System for managing incidents with standard roles and terms.",
+    "ch22"
+  ],
+  [
+    "NIMS",
+    "National Incident Management System.",
+    "ch22"
+  ],
+  [
+    "Incident commander",
+    "Person responsible for all incident management.",
+    "ch22"
+  ],
+  [
+    "Unified command",
+    "Multiple agencies managing with shared objectives.",
+    "ch22"
+  ],
+  [
+    "Division",
+    "Geographic ICS assignment.",
+    "ch22"
+  ],
+  [
+    "Group",
+    "Functional ICS assignment.",
+    "ch22"
+  ],
+  [
+    "Span of control",
+    "Number of people or resources one supervisor can manage effectively.",
+    "ch22"
+  ],
+  [
+    "Command post",
+    "Location where command manages the incident.",
+    "ch22"
+  ],
+  [
+    "Transfer of command",
+    "Formal handoff with situation and resource briefing.",
+    "ch22"
+  ],
+  [
+    "Incident report",
+    "Official record of incident actions and facts.",
+    "ch22"
+  ],
+  [
+    "CRM",
+    "Crew resource management: teamwork and communication for safety.",
+    "ch22"
+  ],
+  [
+    "FACU/FACP",
+    "Fire alarm control unit or panel that manages the alarm system.",
+    "ch24"
+  ],
+  [
+    "Initiating device",
+    "Device that starts an alarm signal.",
+    "ch24"
+  ],
+  [
+    "Notification appliance",
+    "Device that warns occupants, such as horn, strobe, or speaker.",
+    "ch24"
+  ],
+  [
+    "Zoned system",
+    "Alarm system that identifies a zone or area.",
+    "ch24"
+  ],
+  [
+    "Addressable system",
+    "Alarm system that identifies individual devices.",
+    "ch24"
+  ],
+  [
+    "Manual pull station",
+    "Manual fire alarm initiating device.",
+    "ch24"
+  ],
+  [
+    "Smoke detector",
+    "Automatic detector that senses smoke.",
+    "ch24"
+  ],
+  [
+    "Wet sprinkler",
+    "Sprinkler piping normally filled with water.",
+    "ch24"
+  ],
+  [
+    "Dry sprinkler",
+    "Sprinkler piping normally filled with pressurized air or nitrogen.",
+    "ch24"
+  ],
+  [
+    "Preaction system",
+    "Sprinkler system requiring detection before water enters piping.",
+    "ch24"
+  ],
+  [
+    "Deluge system",
+    "Open sprinkler heads with water released through all heads.",
+    "ch24"
+  ],
+  [
+    "Smoke control",
+    "Systems that manage smoke movement and tenability.",
+    "ch24"
+  ],
+  [
+    "EDITH",
+    "Exit Drills in the Home.",
+    "ch25"
+  ],
+  [
+    "Fire safety",
+    "Protecting people if a fire occurs.",
+    "ch25"
+  ],
+  [
+    "Fire prevention",
+    "Reducing the number of fires.",
+    "ch25"
+  ],
+  [
+    "CRR",
+    "Community risk reduction.",
+    "ch25"
+  ],
+  [
+    "Education",
+    "CRR method that teaches safer behavior.",
+    "ch25"
+  ],
+  [
+    "Enforcement",
+    "CRR method with legal consequences; the teeth of the five Es.",
+    "ch25"
+  ],
+  [
+    "Engineering",
+    "Designing safer products, buildings, or environments.",
+    "ch25"
+  ],
+  [
+    "Economic incentive",
+    "Reward or cost structure that encourages safer choices.",
+    "ch25"
+  ],
+  [
+    "Home safety survey",
+    "Residential visit to identify hazards and educate occupants.",
+    "ch25"
+  ],
+  [
+    "Preincident plan",
+    "Information gathered before an emergency to support response.",
+    "ch25"
+  ],
+  [
+    "NFIRS",
+    "Reporting data source used for community risk information.",
+    "ch25"
+  ],
+  [
+    "Close before you doze",
+    "Bedroom-door safety message.",
+    "ch25"
+  ],
+  [
+    "A-post",
+    "Front roof support pillar.",
+    "ch26"
+  ],
+  [
+    "B-post",
+    "Pillar between front and rear doors.",
+    "ch26"
+  ],
+  [
+    "C-post",
+    "Pillar behind rear doors.",
+    "ch26"
+  ],
+  [
+    "Occupant cage",
+    "Passenger compartment designed to protect occupants.",
+    "ch26"
+  ],
+  [
+    "Laminated glass",
+    "Glass that tends to stay bonded together; common in windshields.",
+    "ch26"
+  ],
+  [
+    "Tempered glass",
+    "Glass designed to break into small pieces; common in side and rear windows.",
+    "ch26"
+  ],
+  [
+    "Orange cable",
+    "High-voltage vehicle cabling warning.",
+    "ch26"
+  ],
+  [
+    "Inner survey",
+    "Close vehicle survey for victims, access, drive system, and stability.",
+    "ch26"
+  ],
+  [
+    "Outer survey",
+    "Wider scene survey for hazards and additional victims.",
+    "ch26"
+  ],
+  [
+    "Primary access",
+    "Plan A: access for medical care.",
+    "ch26"
+  ],
+  [
+    "Secondary access",
+    "Plan B: victim removal path.",
+    "ch26"
+  ],
+  [
+    "Box crib",
+    "Layered cribbing used for stabilization.",
+    "ch26"
+  ],
+  [
+    "Try before you pry",
+    "Attempt normal door access first.",
+    "ch26"
+  ],
+  [
+    "Dash roll",
+    "Moving dash/firewall up and away with hydraulic tools.",
+    "ch26"
+  ],
+  [
+    "Termination",
+    "Scene wrap-up, equipment service, and safety handoff.",
+    "ch26"
+  ],
+  [
+    "OPIM",
+    "Other potentially infectious materials.",
+    "ems"
+  ],
+  [
+    "Bloodborne pathogen",
+    "Disease-causing agent spread through blood, such as HIV or hepatitis.",
+    "ems"
+  ],
+  [
+    "MRSA",
+    "Drug-resistant staph infection spread by contact.",
+    "ems"
+  ],
+  [
+    "Standard precautions",
+    "Assume blood and body fluids may be infectious and use PPE.",
+    "ems"
+  ],
+  [
+    "1:10 bleach",
+    "One part bleach to ten parts water for listed decontamination.",
+    "ems"
+  ],
+  [
+    "Sharps container",
+    "Biohazard container for needles or sharp contaminated objects.",
+    "ems"
+  ],
+  [
+    "Initial assessment",
+    "Check scene safety, responsiveness, and breathing.",
+    "ems"
+  ],
+  [
+    "Hands-only CPR",
+    "Chest compressions for unresponsive victim not breathing normally.",
+    "ems"
+  ],
+  [
+    "AED",
+    "Device that analyzes heart rhythm and advises shock when indicated.",
+    "ems"
+  ],
+  [
+    "Recovery position",
+    "Side-lying position for unresponsive breathing non-trauma victim.",
+    "ems"
+  ],
+  [
+    "Tourniquet",
+    "Device to stop severe arm or leg bleeding.",
+    "ems"
+  ],
+  [
+    "Shock",
+    "Failure of the circulatory system to deliver enough blood.",
+    "ems"
+  ]
+];
+
+const finalChapterSections = [
+  {
+    "id": "ch23-tactical-decision-making-and-size-up",
+    "chapter": "ch23",
+    "focus": "Ch 23 Tactical Decision Making and Size-Up",
+    "title": "Tactical Decision Making and Size-Up",
+    "listen": "Chapter 23, Advanced Fire Suppression. Focus on Tactical Decision Making and Size-Up. Begin with a decision on strategy Strategy: description of the tactics to use to achieve broad goals of the incident Tactics: specific actions taken to achieve those goals Establishing an incident action plan (IAP) begins with: Preplanning",
+    "mustKnow": [
+      "Begin with a decision on strategy",
+      "Strategy: description of the tactics to use to achieve broad goals of the incident",
+      "Tactics: specific actions taken to achieve those goals",
+      "Establishing an incident action plan (IAP) begins with:",
+      "Preplanning"
+    ],
+    "examTip": "For Chapter 23, test questions usually reward safe sequence, hazard recognition, and correct terminology for tactical decision making and size-up."
+  },
+  {
+    "id": "ch23-implementation-of-tactics",
+    "chapter": "ch23",
+    "focus": "Ch 23 Implementation of Tactics",
+    "title": "Implementation of Tactics",
+    "listen": "Chapter 23, Advanced Fire Suppression. Focus on Implementation of Tactics. Hose Line and Stream Selection After size-up is complete, crew leader/IC develops the IAP with an initial determination of strategy and communicates it to all Offensive or defensive strategy chosen Hose line with appropriate gallonage, length, and nozzle must be selected and deployed Volume and location of the fire will determine the volume of water required and maneuverability needed",
+    "mustKnow": [
+      "Hose Line and Stream Selection",
+      "After size-up is complete, crew leader/IC develops the IAP with an initial determination of strategy and communicates it to all",
+      "Offensive or defensive strategy chosen",
+      "Hose line with appropriate gallonage, length, and nozzle must be selected and deployed",
+      "Volume and location of the fire will determine the volume of water required and maneuverability needed"
+    ],
+    "examTip": "For Chapter 23, test questions usually reward safe sequence, hazard recognition, and correct terminology for implementation of tactics."
+  },
+  {
+    "id": "ch23-flammable-gases",
+    "chapter": "ch23",
+    "focus": "Ch 23 Flammable Gases",
+    "title": "Flammable Gases",
+    "listen": "Chapter 23, Advanced Fire Suppression. Focus on Flammable Gases. Flammable gases burn in the presence of an oxidant when provided with a source of ignition Liquified petroleum gas (propane) Methane (natural gas) Hydrogen Ethylene",
+    "mustKnow": [
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition",
+      "Liquified petroleum gas (propane)",
+      "Methane (natural gas)",
+      "Hydrogen",
+      "Ethylene"
+    ],
+    "examTip": "For Chapter 23, test questions usually reward safe sequence, hazard recognition, and correct terminology for flammable gases."
+  },
+  {
+    "id": "ch23-liquid-fuel-fires",
+    "chapter": "ch23",
+    "focus": "Ch 23 Liquid-Fuel Fires",
+    "title": "Liquid-Fuel Fires",
+    "listen": "Chapter 23, Advanced Fire Suppression. Focus on Liquid-Fuel Fires. Class B fires involving combustible and flammable liquids are among the most dangerous and challenging to extinguish Produce huge amounts of heat energy Can be dangerous to approach Are difficult to extinguish May accelerate fire growth in Class A fuels",
+    "mustKnow": [
+      "Class B fires involving combustible and flammable liquids are among the most dangerous and challenging to extinguish",
+      "Produce huge amounts of heat energy",
+      "Can be dangerous to approach",
+      "Are difficult to extinguish",
+      "May accelerate fire growth in Class A fuels"
+    ],
+    "examTip": "For Chapter 23, test questions usually reward safe sequence, hazard recognition, and correct terminology for liquid-fuel fires."
+  },
+  {
+    "id": "ch23-firefighting-foam",
+    "chapter": "ch23",
+    "focus": "Ch 23 Firefighting Foam",
+    "title": "Firefighting Foam",
+    "listen": "Chapter 23, Advanced Fire Suppression. Focus on Firefighting Foam. Fire control and extinguishment of flammable and combustible liquids requires: Proper foam application Understanding physical characteristics of foam Foam concentrate + water = a foam solution Foam solution mixes with air to create foam",
+    "mustKnow": [
+      "Fire control and extinguishment of flammable and combustible liquids requires:",
+      "Proper foam application",
+      "Understanding physical characteristics of foam",
+      "Foam concentrate + water = a foam solution",
+      "Foam solution mixes with air to create foam"
+    ],
+    "examTip": "For Chapter 23, test questions usually reward safe sequence, hazard recognition, and correct terminology for firefighting foam."
+  },
+  {
+    "id": "ch23-hose-testing-and-records",
+    "chapter": "ch23",
+    "focus": "Ch 23 Hose Testing and Records",
+    "title": "Hose Testing and Records",
+    "listen": "Chapter 23, Advanced Fire Suppression. Focus on Hose Testing and Records. Hose Testing and Records Firefighter II hose testing procedures are complicated and require special equipment Written history of each length of fire hose Each length should be identified with a unique number on it Records should contain:",
+    "mustKnow": [
+      "Hose Testing and Records",
+      "Firefighter II hose testing procedures are complicated and require special equipment",
+      "Written history of each length of fire hose",
+      "Each length should be identified with a unique number on it",
+      "Records should contain:"
+    ],
+    "examTip": "For Chapter 23, test questions usually reward safe sequence, hazard recognition, and correct terminology for hose testing and records."
+  },
+  {
+    "id": "ch27-types-of-rescues-encountered-by-firefighters",
+    "chapter": "ch27",
+    "focus": "Ch 27 Types of Rescues Encountered by Firefighters",
+    "title": "Types of Rescues Encountered by Firefighters",
+    "listen": "Chapter 27, Assisting Special Rescue Teams. Focus on Types of Rescues Encountered by Firefighters. Technical Rescue Incident (TRI) Rescue incident that requires firefighters who have been trained and equipped with specialized tools and techniques and work together as a team within the ICS Technical Rescue Incident Categories Vehicle rescue Machinery rescue",
+    "mustKnow": [
+      "Technical Rescue Incident (TRI)",
+      "Rescue incident that requires firefighters who have been trained and equipped with specialized tools and techniques and work together as a team within the ICS",
+      "Technical Rescue Incident Categories",
+      "Vehicle rescue",
+      "Machinery rescue"
+    ],
+    "examTip": "For Chapter 27, test questions usually reward safe sequence, hazard recognition, and correct terminology for types of rescues encountered by firefighters."
+  },
+  {
+    "id": "ch27-steps-of-technical-rescue",
+    "chapter": "ch27",
+    "focus": "Ch 27 Steps of Technical Rescue",
+    "title": "Steps of Technical Rescue",
+    "listen": "Chapter 27, Assisting Special Rescue Teams. Focus on Steps of Technical Rescue. Steps of Technical Rescue Preparation Response Arrival and size-up Stabilization",
+    "mustKnow": [
+      "Steps of Technical Rescue",
+      "Preparation",
+      "Response",
+      "Arrival and size-up",
+      "Stabilization"
+    ],
+    "examTip": "For Chapter 27, test questions usually reward safe sequence, hazard recognition, and correct terminology for steps of technical rescue."
+  },
+  {
+    "id": "ch27-general-rescue-scene-procedures",
+    "chapter": "ch27",
+    "focus": "Ch 27 General Rescue Scene Procedures",
+    "title": "General Rescue Scene Procedures",
+    "listen": "Chapter 27, Assisting Special Rescue Teams. Focus on General Rescue Scene Procedures. At any incident scene, the safety of everyone is most important At a TRI, many issues need to be considered: they can be dangerous Consider your own safety! Approaching the Scene Information received on the call is often incomplete",
+    "mustKnow": [
+      "At any incident scene, the safety of everyone is most important",
+      "At a TRI, many issues need to be considered: they can be dangerous",
+      "Consider your own safety!",
+      "Approaching the Scene",
+      "Information received on the call is often incomplete"
+    ],
+    "examTip": "For Chapter 27, test questions usually reward safe sequence, hazard recognition, and correct terminology for general rescue scene procedures."
+  },
+  {
+    "id": "ch27-assisting-rescue-crews",
+    "chapter": "ch27",
+    "focus": "Ch 27 Assisting Rescue Crews",
+    "title": "Assisting Rescue Crews",
+    "listen": "Chapter 27, Assisting Special Rescue Teams. Focus on Assisting Rescue Crews. Most important thing you can do is prepare for a TRI At any TRI, follow orders of the company officer Many tasks will involve moving equipment and objects Other tasks: protecting team and victims or retrieve specialized tools and equipment (be familiar) All of these tasks are essential",
+    "mustKnow": [
+      "Most important thing you can do is prepare for a TRI",
+      "At any TRI, follow orders of the company officer",
+      "Many tasks will involve moving equipment and objects",
+      "Other tasks: protecting team and victims or retrieve specialized tools and equipment (be familiar)",
+      "All of these tasks are essential"
+    ],
+    "examTip": "For Chapter 27, test questions usually reward safe sequence, hazard recognition, and correct terminology for assisting rescue crews."
+  },
+  {
+    "id": "ch27-categories-of-specialized-technical-rescue",
+    "chapter": "ch27",
+    "focus": "Ch 27 Categories of Specialized Technical Rescue",
+    "title": "Categories of Specialized Technical Rescue",
+    "listen": "Chapter 27, Assisting Special Rescue Teams. Focus on Categories of Specialized Technical Rescue. Many categories of specialized technical rescue Many problems, hazards, tools, and techniques are shared between categories In other TRIs, tools and techniques from several different categories may be required Many incidents fall into more than one category Vehicle and Machinery Rescue: Safe Approach",
+    "mustKnow": [
+      "Many categories of specialized technical rescue",
+      "Many problems, hazards, tools, and techniques are shared between categories",
+      "In other TRIs, tools and techniques from several different categories may be required",
+      "Many incidents fall into more than one category",
+      "Vehicle and Machinery Rescue: Safe Approach"
+    ],
+    "examTip": "For Chapter 27, test questions usually reward safe sequence, hazard recognition, and correct terminology for categories of specialized technical rescue."
+  },
+  {
+    "id": "ch27-tools-and-equipment",
+    "chapter": "ch27",
+    "focus": "Ch 27 Tools and Equipment",
+    "title": "Tools and Equipment",
+    "listen": "Chapter 27, Assisting Special Rescue Teams. Focus on Tools and Equipment. Power tools and equipment are used for: Lighting Ventilation Overhaul Powerful emergency scene lighting requires a separate source of electricity (generator)",
+    "mustKnow": [
+      "Power tools and equipment are used for:",
+      "Lighting",
+      "Ventilation",
+      "Overhaul",
+      "Powerful emergency scene lighting requires a separate source of electricity (generator)"
+    ],
+    "examTip": "For Chapter 27, test questions usually reward safe sequence, hazard recognition, and correct terminology for tools and equipment."
+  },
+  {
+    "id": "ch29-what-is-a-hazardous-material",
+    "chapter": "ch29",
+    "focus": "Ch 29 What is a Hazardous Material?",
+    "title": "What is a Hazardous Material?",
+    "listen": "Chapter 29, Regulations, Standards, and Laws. Focus on What is a Hazardous Material?. Recognize a Hazardous Materials or WMD Incident Your ability to recognize a potential hazardous materials/weapons of mass destruction incident is a critical first step to ensuring safety for all involved Handling Hazardous Materials Hazardous materials incidents must be handled deliberately: Unknown substances",
+    "mustKnow": [
+      "Recognize a Hazardous Materials or WMD Incident",
+      "Your ability to recognize a potential hazardous materials/weapons of mass destruction incident is a critical first step to ensuring safety for all involved",
+      "Handling Hazardous Materials",
+      "Hazardous materials incidents must be handled deliberately:",
+      "Unknown substances"
+    ],
+    "examTip": "For Chapter 29, test questions usually reward safe sequence, hazard recognition, and correct terminology for what is a hazardous material?."
+  },
+  {
+    "id": "ch29-regulations-and-standards",
+    "chapter": "ch29",
+    "focus": "Ch 29 Regulations and Standards",
+    "title": "Regulations and Standards",
+    "listen": "Chapter 29, Regulations, Standards, and Laws. Focus on Regulations and Standards. Regulations Mandates that are issued and enforced by governmental bodies OSHA regulations are the law that governs hazardous materials/WMD responders Standards Iissued by non-governmental entities and are usually consensus based. They are voluntary or mandatory",
+    "mustKnow": [
+      "Regulations",
+      "Mandates that are issued and enforced by governmental bodies",
+      "OSHA regulations are the law that governs hazardous materials/WMD responders",
+      "Standards",
+      "Iissued by non-governmental entities and are usually consensus based. They are voluntary or mandatory"
+    ],
+    "examTip": "For Chapter 29, test questions usually reward safe sequence, hazard recognition, and correct terminology for regulations and standards."
+  },
+  {
+    "id": "ch29-levels-of-training",
+    "chapter": "ch29",
+    "focus": "Ch 29 Levels of Training",
+    "title": "Levels of Training",
+    "listen": "Chapter 29, Regulations, Standards, and Laws. Focus on Levels of Training. The training levels found in HAZWOPER are like the training levels found in the NFPA 470 standard and are identified as awareness, operations, technician, specialist, and incident commander. HAZWOPER and NFPA 470 HAZWOPER Hazardous Waste Operations and Emergency Response NFPA 470",
+    "mustKnow": [
+      "The training levels found in HAZWOPER are like the training levels found in the NFPA 470 standard and are identified as awareness, operations, technician, specialist, and incident commander.",
+      "HAZWOPER and NFPA 470",
+      "HAZWOPER",
+      "Hazardous Waste Operations and Emergency Response",
+      "NFPA 470"
+    ],
+    "examTip": "For Chapter 29, test questions usually reward safe sequence, hazard recognition, and correct terminology for levels of training."
+  },
+  {
+    "id": "ch29-preplanning",
+    "chapter": "ch29",
+    "focus": "Ch 29 Preplanning",
+    "title": "Preplanning",
+    "listen": "Chapter 29, Regulations, Standards, and Laws. Focus on Preplanning. It is a mistake to assume that a response to a hazardous materials/WMD incident begins when the alarm sounds The response to a hazardous materials/WMD incident begins much before the alarm sounds It begins with initial training, continuing education, and preplanning activities Preplanning activities Focus on the real threats that exist in the community",
+    "mustKnow": [
+      "It is a mistake to assume that a response to a hazardous materials/WMD incident begins when the alarm sounds",
+      "The response to a hazardous materials/WMD incident begins much before the alarm sounds",
+      "It begins with initial training, continuing education, and preplanning activities",
+      "Preplanning activities",
+      "Focus on the real threats that exist in the community"
+    ],
+    "examTip": "For Chapter 29, test questions usually reward safe sequence, hazard recognition, and correct terminology for preplanning."
+  },
+  {
+    "id": "ch30-basic-scene-size-up",
+    "chapter": "ch30",
+    "focus": "Ch 30 Basic Scene Size-Up",
+    "title": "Basic Scene Size-Up",
+    "listen": "Chapter 30, Recognizing and Identifying the Hazards. Focus on Basic Scene Size-Up. Risk-Based Response Process: A systematic process Based on the facts, science, and circumstances Incident Action Plan (IAP): Oral or Written Plan Containing the Incident Objectives Reflecting the Overall Strategy for Managing the Incident Carried out as safely as possible",
+    "mustKnow": [
+      "Risk-Based Response Process:",
+      "A systematic process",
+      "Based on the facts, science, and circumstances",
+      "Incident Action Plan (IAP): Oral or Written Plan Containing the Incident Objectives Reflecting the Overall Strategy for Managing the Incident",
+      "Carried out as safely as possible"
+    ],
+    "examTip": "For Chapter 30, test questions usually reward safe sequence, hazard recognition, and correct terminology for basic scene size-up."
+  },
+  {
+    "id": "ch30-basic-container-recognition",
+    "chapter": "ch30",
+    "focus": "Ch 30 Basic Container Recognition",
+    "title": "Basic Container Recognition",
+    "listen": "Chapter 30, Recognizing and Identifying the Hazards. Focus on Basic Container Recognition. Container: A Receptacle, Piping, or Pipeline Used for Storing or Transporting Material of Any Kind Container size, type, and material of construction provide clues to the substance inside Chemical containers Found in almost all manufacturing facilities 55-gallon drums",
+    "mustKnow": [
+      "Container: A Receptacle, Piping, or Pipeline Used for Storing or Transporting Material of Any Kind",
+      "Container size, type, and material of construction provide clues to the substance inside",
+      "Chemical containers",
+      "Found in almost all manufacturing facilities",
+      "55-gallon drums"
+    ],
+    "examTip": "For Chapter 30, test questions usually reward safe sequence, hazard recognition, and correct terminology for basic container recognition."
+  },
+  {
+    "id": "ch30-transportation-and-facility-markings-and-information",
+    "chapter": "ch30",
+    "focus": "Ch 30 Transportation and Facility Markings and Information Sheets",
+    "title": "Transportation and Facility Markings and Information Sheets",
+    "listen": "Chapter 30, Recognizing and Identifying the Hazards. Focus on Transportation and Facility Markings and Information Sheets. Marking systems and safety data sheets (SDS) help to identify a released chemical Environmental hazard Inhalation hazard Elevated temperature Consumer commodity",
+    "mustKnow": [
+      "Marking systems and safety data sheets (SDS) help to identify a released chemical",
+      "Environmental hazard",
+      "Inhalation hazard",
+      "Elevated temperature",
+      "Consumer commodity"
+    ],
+    "examTip": "For Chapter 30, test questions usually reward safe sequence, hazard recognition, and correct terminology for transportation and facility markings and information sheets."
+  },
+  {
+    "id": "ch30-harmful-substances-routes-of-entry-into-the-human-bo",
+    "chapter": "ch30",
+    "focus": "Ch 30 Harmful Substances\u2019 Routes of Entry into the Human Body",
+    "title": "Harmful Substances\u2019 Routes of Entry into the Human Body",
+    "listen": "Chapter 30, Recognizing and Identifying the Hazards. Focus on Harmful Substances\u2019 Routes of Entry into the Human Body. For a substance to cause harm to a person or animal, it must first get into or onto the body Chemical substances can enter in four ways Inhalation (lungs) Absorption (skin) Ingestion (gastrointestinal tract)",
+    "mustKnow": [
+      "For a substance to cause harm to a person or animal, it must first get into or onto the body",
+      "Chemical substances can enter in four ways",
+      "Inhalation (lungs)",
+      "Absorption (skin)",
+      "Ingestion (gastrointestinal tract)"
+    ],
+    "examTip": "For Chapter 30, test questions usually reward safe sequence, hazard recognition, and correct terminology for harmful substances\u2019 routes of entry into the human body."
+  },
+  {
+    "id": "ch30-managing-exposure-to-harmful-substances",
+    "chapter": "ch30",
+    "focus": "Ch 30 Managing Exposure to Harmful Substances",
+    "title": "Managing Exposure to Harmful Substances",
+    "listen": "Chapter 30, Recognizing and Identifying the Hazards. Focus on Managing Exposure to Harmful Substances. Managing Exposure to Harmful Substances Damage that hazardous materials and WMDs inflict is a function of: The physical and chemical properties of the released substance The conditions under which it was released The duration of the exposure",
+    "mustKnow": [
+      "Managing Exposure to Harmful Substances",
+      "Damage that hazardous materials and WMDs inflict is a function of:",
+      "The physical and chemical properties of the released substance",
+      "The conditions under which it was released",
+      "The duration of the exposure"
+    ],
+    "examTip": "For Chapter 30, test questions usually reward safe sequence, hazard recognition, and correct terminology for managing exposure to harmful substances."
+  },
+  {
+    "id": "ch31-physical-and-chemical-changes",
+    "chapter": "ch31",
+    "focus": "Ch 31 Physical and Chemical Changes",
+    "title": "Physical and Chemical Changes",
+    "listen": "Chapter 31, Properties and Effects. Focus on Physical and Chemical Changes. To safely mitigate hazardous materials/weapons of mass destruction (WMD) incidents, it is important to understand the chemical and physical properties of the substances involved Chemical and physical properties are the characteristics of a substance that are measurable Examples of chemical and physical properties: Vapor density Flammability",
+    "mustKnow": [
+      "To safely mitigate hazardous materials/weapons of mass destruction (WMD) incidents, it is important to understand the chemical and physical properties of the substances involved",
+      "Chemical and physical properties are the characteristics of a substance that are measurable",
+      "Examples of chemical and physical properties:",
+      "Vapor density",
+      "Flammability"
+    ],
+    "examTip": "For Chapter 31, test questions usually reward safe sequence, hazard recognition, and correct terminology for physical and chemical changes."
+  },
+  {
+    "id": "ch31-critical-characteristics-of-flammable-liquids",
+    "chapter": "ch31",
+    "focus": "Ch 31 Critical Characteristics of Flammable Liquids",
+    "title": "Critical Characteristics of Flammable Liquids",
+    "listen": "Chapter 31, Properties and Effects. Focus on Critical Characteristics of Flammable Liquids. All materials must be in a gaseous or vapor state prior to flaming combustion: Solids and liquids do not burn, but rather give off a gas or vapor that is ultimately ignited When considering the fire potential of a flammable liquid, you should consider: Flash point Ignition temperature Flammable range",
+    "mustKnow": [
+      "All materials must be in a gaseous or vapor state prior to flaming combustion: Solids and liquids do not burn, but rather give off a gas or vapor that is ultimately ignited",
+      "When considering the fire potential of a flammable liquid, you should consider:",
+      "Flash point",
+      "Ignition temperature",
+      "Flammable range"
+    ],
+    "examTip": "For Chapter 31, test questions usually reward safe sequence, hazard recognition, and correct terminology for critical characteristics of flammable liquids."
+  },
+  {
+    "id": "ch31-vapor-density",
+    "chapter": "ch31",
+    "focus": "Ch 31 Vapor Density",
+    "title": "Vapor Density",
+    "listen": "Chapter 31, Properties and Effects. Focus on Vapor Density. Why is it important to know vapor density of a substance? Vapor density tells us if a gas will: Float up into the air or ventilation system Settle near the ground or inside of a building It can influence the severity of an incident depending on location",
+    "mustKnow": [
+      "Why is it important to know vapor density of a substance?",
+      "Vapor density tells us if a gas will:",
+      "Float up into the air or ventilation system",
+      "Settle near the ground or inside of a building",
+      "It can influence the severity of an incident depending on location"
+    ],
+    "examTip": "For Chapter 31, test questions usually reward safe sequence, hazard recognition, and correct terminology for vapor density."
+  },
+  {
+    "id": "ch31-specific-gravity",
+    "chapter": "ch31",
+    "focus": "Ch 31 Specific Gravity",
+    "title": "Specific Gravity",
+    "listen": "Chapter 31, Properties and Effects. Focus on Specific Gravity. Specific gravity is to liquids what vapor density is to gases and vapors\u2014namely, a comparison value A comparison between the weight of a liquid chemical and the weight of water Materials that float on water have a specific gravity of < 1.0 Materials that sink in water have a specific gravity > 1.0",
+    "mustKnow": [
+      "Specific gravity is to liquids what vapor density is to gases and vapors\u2014namely, a comparison value",
+      "A comparison between the weight of a liquid chemical and the weight of water",
+      "Materials that float on water have a specific gravity of < 1.0",
+      "Materials that sink in water have a specific gravity > 1.0"
+    ],
+    "examTip": "For Chapter 31, test questions usually reward safe sequence, hazard recognition, and correct terminology for specific gravity."
+  },
+  {
+    "id": "ch31-water-solubility",
+    "chapter": "ch31",
+    "focus": "Ch 31 Water Solubility",
+    "title": "Water Solubility",
+    "listen": "Chapter 31, Properties and Effects. Focus on Water Solubility. The ability of a substance to dissolve in water Water is most commonly used agent, but may not be a good choice to use to extinguish a fire in a chemical emergency because it can react violently with certain chemicals Examples of substances that will react violently with water: Concentrated sulfuric acid Metallic sodium",
+    "mustKnow": [
+      "The ability of a substance to dissolve in water",
+      "Water is most commonly used agent, but may not be a good choice to use to extinguish a fire in a chemical emergency because it can react violently with certain chemicals",
+      "Examples of substances that will react violently with water:",
+      "Concentrated sulfuric acid",
+      "Metallic sodium"
+    ],
+    "examTip": "For Chapter 31, test questions usually reward safe sequence, hazard recognition, and correct terminology for water solubility."
+  },
+  {
+    "id": "ch31-corrosivity-ph",
+    "chapter": "ch31",
+    "focus": "Ch 31 Corrosivity (pH)",
+    "title": "Corrosivity (pH)",
+    "listen": "Chapter 31, Properties and Effects. Focus on Corrosivity (pH). Corrosivity is a property of a material that reflects its ability to cause damage on contact with skin, eyes, or other parts of the body Reflects a material\u2019s ability to cause damage on contact with skin, eyes, or other parts of the body Corrosive materials Acids (pH < 7) Bases (pH > 7)",
+    "mustKnow": [
+      "Corrosivity is a property of a material that reflects its ability to cause damage on contact with skin, eyes, or other parts of the body",
+      "Reflects a material\u2019s ability to cause damage on contact with skin, eyes, or other parts of the body",
+      "Corrosive materials",
+      "Acids (pH < 7)",
+      "Bases (pH > 7)"
+    ],
+    "examTip": "For Chapter 31, test questions usually reward safe sequence, hazard recognition, and correct terminology for corrosivity (ph)."
+  },
+  {
+    "id": "ch32-operations-level-container-recognition",
+    "chapter": "ch32",
+    "focus": "Ch 32 Operations-Level Container Recognition",
+    "title": "Operations-Level Container Recognition",
+    "listen": "Chapter 32, Understanding the Hazards. Focus on Operations-Level Container Recognition. Capacities Greater Than: 119 gallons of liquid Water capacity greater than 1000 lb (for gas) Stationary or Portable Exception: intermodal tank",
+    "mustKnow": [
+      "Capacities Greater Than:",
+      "119 gallons of liquid",
+      "Water capacity greater than 1000 lb (for gas)",
+      "Stationary or Portable",
+      "Exception: intermodal tank"
+    ],
+    "examTip": "For Chapter 32, test questions usually reward safe sequence, hazard recognition, and correct terminology for operations-level container recognition."
+  },
+  {
+    "id": "ch32-transporting-hazardous-materials",
+    "chapter": "ch32",
+    "focus": "Ch 32 Transporting Hazardous Materials",
+    "title": "Transporting Hazardous Materials",
+    "listen": "Chapter 32, Understanding the Hazards. Focus on Transporting Hazardous Materials. It is essential that responders become familiar with the types of chemical transport vehicles they might encounter during a transportation emergency Roadway Transportation: Cargo Tank Bulk packaging Some are permanently attached to a motor vehicle, others are not It is loaded or unloaded without being removed from the motor vehicle",
+    "mustKnow": [
+      "It is essential that responders become familiar with the types of chemical transport vehicles they might encounter during a transportation emergency",
+      "Roadway Transportation: Cargo Tank",
+      "Bulk packaging",
+      "Some are permanently attached to a motor vehicle, others are not",
+      "It is loaded or unloaded without being removed from the motor vehicle"
+    ],
+    "examTip": "For Chapter 32, test questions usually reward safe sequence, hazard recognition, and correct terminology for transporting hazardous materials."
+  },
+  {
+    "id": "ch32-collecting-hazard-and-response-information",
+    "chapter": "ch32",
+    "focus": "Ch 32 Collecting Hazard and Response Information",
+    "title": "Collecting Hazard and Response Information",
+    "listen": "Chapter 32, Understanding the Hazards. Focus on Collecting Hazard and Response Information. Resources that Provide Technical Information Responsible person for any chemical substances maintains the source(s) of information about hazardous cargo When encountering a chemical release, take time to find this responsible person The person who finds or has this information for you is likely to be a great resource The train crew will have information about all the cars on the train",
+    "mustKnow": [
+      "Resources that Provide Technical Information",
+      "Responsible person for any chemical substances maintains the source(s) of information about hazardous cargo",
+      "When encountering a chemical release, take time to find this responsible person",
+      "The person who finds or has this information for you is likely to be a great resource",
+      "The train crew will have information about all the cars on the train"
+    ],
+    "examTip": "For Chapter 32, test questions usually reward safe sequence, hazard recognition, and correct terminology for collecting hazard and response information."
+  },
+  {
+    "id": "ch32-potential-terrorist-incidents",
+    "chapter": "ch32",
+    "focus": "Ch 32 Potential Terrorist Incidents",
+    "title": "Potential Terrorist Incidents",
+    "listen": "Chapter 32, Understanding the Hazards. Focus on Potential Terrorist Incidents. Terrorist Threats Terrorism has changed the way public safety agencies operate First responders are part of a much larger response Any terrorist incident requires assistance and cooperation of: Local resources",
+    "mustKnow": [
+      "Terrorist Threats",
+      "Terrorism has changed the way public safety agencies operate",
+      "First responders are part of a much larger response",
+      "Any terrorist incident requires assistance and cooperation of:",
+      "Local resources"
+    ],
+    "examTip": "For Chapter 32, test questions usually reward safe sequence, hazard recognition, and correct terminology for potential terrorist incidents."
+  },
+  {
+    "id": "ch33-estimating-the-potential-harm-or-severity-of-the-inc",
+    "chapter": "ch33",
+    "focus": "Ch 33 Estimating the Potential Harm or Severity of the incident",
+    "title": "Estimating the Potential Harm or Severity of the incident",
+    "listen": "Chapter 33, Estimating Potential Harm and Planning A Response. Focus on Estimating the Potential Harm or Severity of the incident. Hazardous materials/WMD incident response objectives should be based on the need to protect and reduce the threat to life, property, critical systems, and the environment Two main organizations establish and publish the toxicological data used by hazardous materials/WMD responders to understand the health effects of an identified pool of chemical substances: American Conference of Governmental Industrial Hygienists (ACGIH) Occupational Safety and Health Administration (OSHA)",
+    "mustKnow": [
+      "Hazardous materials/WMD incident response objectives should be based on the need to protect and reduce the threat to life, property, critical systems, and the environment",
+      "Two main organizations establish and publish the toxicological data used by hazardous materials/WMD responders to understand the health effects of an identified pool of chemical substances:",
+      "American Conference of Governmental Industrial Hygienists (ACGIH)",
+      "Occupational Safety and Health Administration (OSHA)"
+    ],
+    "examTip": "For Chapter 33, test questions usually reward safe sequence, hazard recognition, and correct terminology for estimating the potential harm or severity of the incident."
+  },
+  {
+    "id": "ch33-plan-an-initial-response",
+    "chapter": "ch33",
+    "focus": "Ch 33 Plan an Initial Response",
+    "title": "Plan an Initial Response",
+    "listen": "Chapter 33, Estimating Potential Harm and Planning A Response. Focus on Plan an Initial Response. Understanding the nature of an incident and determining a course of action that will favorable change the outcome When planning an initial hazardous materials/WMD incident response, it is important to be mindful of the safety of the responding personnel The responders are there to: And/or remedy the problem Do NOT become part of the problem",
+    "mustKnow": [
+      "Understanding the nature of an incident and determining a course of action that will favorable change the outcome",
+      "When planning an initial hazardous materials/WMD incident response, it is important to be mindful of the safety of the responding personnel",
+      "The responders are there to:",
+      "And/or remedy the problem",
+      "Do NOT become part of the problem"
+    ],
+    "examTip": "For Chapter 33, test questions usually reward safe sequence, hazard recognition, and correct terminology for plan an initial response."
+  },
+  {
+    "id": "ch33-protective-actions-at-the-operations-level",
+    "chapter": "ch33",
+    "focus": "Ch 33 Protective Actions at the Operations Level",
+    "title": "Protective Actions at the Operations Level",
+    "listen": "Chapter 33, Estimating Potential Harm and Planning A Response. Focus on Protective Actions at the Operations Level. Number one response priority at a hazardous materials incident: evaluating the threat of life If there is no life threat, immediate or anticipated: the severity of the incident is diminished Life safety actions include: Ensuring your own safety Searching for and possibly rescuing persons who were immediately exposed to the substance or those who may now be in harm\u2019s way",
+    "mustKnow": [
+      "Number one response priority at a hazardous materials incident: evaluating the threat of life",
+      "If there is no life threat, immediate or anticipated: the severity of the incident is diminished",
+      "Life safety actions include:",
+      "Ensuring your own safety",
+      "Searching for and possibly rescuing persons who were immediately exposed to the substance or those who may now be in harm\u2019s way"
+    ],
+    "examTip": "For Chapter 33, test questions usually reward safe sequence, hazard recognition, and correct terminology for protective actions at the operations level."
+  },
+  {
+    "id": "ch33-reporting-the-size-and-scope-of-the-incident",
+    "chapter": "ch33",
+    "focus": "Ch 33 Reporting the Size and Scope of the Incident",
+    "title": "Reporting the Size and Scope of the Incident",
+    "listen": "Chapter 33, Estimating Potential Harm and Planning A Response. Focus on Reporting the Size and Scope of the Incident. Terrorist Threats Terrorism has changed the way public safety agencies operate Evacuation The removal or relocation of those individuals who may be affected by an approaching release of a hazardous materials If people need to be evacuated, a risk-based method of decision making should be employed",
+    "mustKnow": [
+      "Terrorist Threats",
+      "Terrorism has changed the way public safety agencies operate",
+      "Evacuation",
+      "The removal or relocation of those individuals who may be affected by an approaching release of a hazardous materials",
+      "If people need to be evacuated, a risk-based method of decision making should be employed"
+    ],
+    "examTip": "For Chapter 33, test questions usually reward safe sequence, hazard recognition, and correct terminology for reporting the size and scope of the incident."
+  },
+  {
+    "id": "ch33-personal-protective-equipment",
+    "chapter": "ch33",
+    "focus": "Ch 33 Personal Protective Equipment",
+    "title": "Personal Protective Equipment",
+    "listen": "Chapter 33, Estimating Potential Harm and Planning A Response. Focus on Personal Protective Equipment. Determination of PPE needed is based on: The hazardous material involved Specific hazards present Physical state of the material Consideration of the tasks to be performed by the operations-level responder",
+    "mustKnow": [
+      "Determination of PPE needed is based on:",
+      "The hazardous material involved",
+      "Specific hazards present",
+      "Physical state of the material",
+      "Consideration of the tasks to be performed by the operations-level responder"
+    ],
+    "examTip": "For Chapter 33, test questions usually reward safe sequence, hazard recognition, and correct terminology for personal protective equipment."
+  },
+  {
+    "id": "ch33-respiratory-protection",
+    "chapter": "ch33",
+    "focus": "Ch 33 Respiratory Protection",
+    "title": "Respiratory Protection",
+    "listen": "Chapter 33, Estimating Potential Harm and Planning A Response. Focus on Respiratory Protection. Positive-Pressure Self-Contained Breathing Apparatus Commonly provided by SCBA Prevents inhalation and ingestion exposures Should be mandatory for fire service personnel Supplied air respirator is referred to as a positive-pressure air-line respirator",
+    "mustKnow": [
+      "Positive-Pressure Self-Contained Breathing Apparatus",
+      "Commonly provided by SCBA",
+      "Prevents inhalation and ingestion exposures",
+      "Should be mandatory for fire service personnel",
+      "Supplied air respirator is referred to as a positive-pressure air-line respirator"
+    ],
+    "examTip": "For Chapter 33, test questions usually reward safe sequence, hazard recognition, and correct terminology for respiratory protection."
+  },
+  {
+    "id": "ch34-scene-control-procedures",
+    "chapter": "ch34",
+    "focus": "Ch 34 Scene Control Procedures",
+    "title": "Scene Control Procedures",
+    "listen": "Chapter 34, Implementing the Planned Response. Focus on Scene Control Procedures. Size-up is the process of: Rapidly evaluating the critical visual indicators of an incident (what is happening now) Analyzing that information based on your training and experience (what might happen next) Arriving at a conclusion that will serve as the basis for forming and implementing an action plan (what are you going to do about the situation) Size-up methods:",
+    "mustKnow": [
+      "Size-up is the process of:",
+      "Rapidly evaluating the critical visual indicators of an incident (what is happening now)",
+      "Analyzing that information based on your training and experience (what might happen next)",
+      "Arriving at a conclusion that will serve as the basis for forming and implementing an action plan (what are you going to do about the situation)",
+      "Size-up methods:"
+    ],
+    "examTip": "For Chapter 34, test questions usually reward safe sequence, hazard recognition, and correct terminology for scene control procedures."
+  },
+  {
+    "id": "ch34-the-buddy-system-and-backup-personnel",
+    "chapter": "ch34",
+    "focus": "Ch 34 The Buddy System and Backup Personnel",
+    "title": "The Buddy System and Backup Personnel",
+    "listen": "Chapter 34, Implementing the Planned Response. Focus on The Buddy System and Backup Personnel. The Buddy System Without a partner, a responder has no one to assist if they are hurt or exposed to a chemical It will take longer to reach and rescue a responder if they are alone Many tasks require multiple people for safety reasons A single perspective limits situational awareness of on-scene hazards",
+    "mustKnow": [
+      "The Buddy System",
+      "Without a partner, a responder has no one to assist if they are hurt or exposed to a chemical",
+      "It will take longer to reach and rescue a responder if they are alone",
+      "Many tasks require multiple people for safety reasons",
+      "A single perspective limits situational awareness of on-scene hazards"
+    ],
+    "examTip": "For Chapter 34, test questions usually reward safe sequence, hazard recognition, and correct terminology for the buddy system and backup personnel."
+  },
+  {
+    "id": "ch34-the-incident-command-system",
+    "chapter": "ch34",
+    "focus": "Ch 34 The Incident Command System",
+    "title": "The Incident Command System",
+    "listen": "Chapter 34, Implementing the Planned Response. Focus on The Incident Command System. CAN Report The CAN report allows you to distill a message to its most basic parts Conditions Use a CAN Report: To brief others about a task",
+    "mustKnow": [
+      "CAN Report",
+      "The CAN report allows you to distill a message to its most basic parts",
+      "Conditions",
+      "Use a CAN Report:",
+      "To brief others about a task"
+    ],
+    "examTip": "For Chapter 34, test questions usually reward safe sequence, hazard recognition, and correct terminology for the incident command system."
+  },
+  {
+    "id": "ch35-specific-ppe-for-hazardous-materials-response",
+    "chapter": "ch35",
+    "focus": "Ch 35 Specific PPE for Hazardous Materials Response",
+    "title": "Specific PPE for Hazardous Materials Response",
+    "listen": "Chapter 35, Hazardous Materials Responder Personal Protective Equipment. Focus on Specific PPE for Hazardous Materials Response. There are four levels of PPE A through D Operations-level responders wear chemical-protective clothing and equipment for a variety of reasons Level A: Vapor Protective The highest level of protection",
+    "mustKnow": [
+      "There are four levels of PPE",
+      "A through D",
+      "Operations-level responders wear chemical-protective clothing and equipment for a variety of reasons",
+      "Level A: Vapor Protective",
+      "The highest level of protection"
+    ],
+    "examTip": "For Chapter 35, test questions usually reward safe sequence, hazard recognition, and correct terminology for specific ppe for hazardous materials response."
+  },
+  {
+    "id": "ch35-safety",
+    "chapter": "ch35",
+    "focus": "Ch 35 Safety",
+    "title": "Safety",
+    "listen": "Chapter 35, Hazardous Materials Responder Personal Protective Equipment. Focus on Safety. PPE Safety PPE provides protection from hazardous materials, but it comes with risks Hazardous materials suits are specialized PPE, but they do not make the wearer invincible! Risks posed by: Environmental hazards",
+    "mustKnow": [
+      "PPE Safety",
+      "PPE provides protection from hazardous materials, but it comes with risks",
+      "Hazardous materials suits are specialized PPE, but they do not make the wearer invincible!",
+      "Risks posed by:",
+      "Environmental hazards"
+    ],
+    "examTip": "For Chapter 35, test questions usually reward safe sequence, hazard recognition, and correct terminology for safety."
+  },
+  {
+    "id": "ch35-reporting-and-documenting",
+    "chapter": "ch35",
+    "focus": "Ch 35 Reporting and Documenting",
+    "title": "Reporting and Documenting",
+    "listen": "Chapter 35, Hazardous Materials Responder Personal Protective Equipment. Focus on Reporting and Documenting. Documentation is important for many reasons Documents potential exposures for long-term health monitoring Provides exposure history Supports compensation claims Identifies PPE issues",
+    "mustKnow": [
+      "Documentation is important for many reasons",
+      "Documents potential exposures for long-term health monitoring",
+      "Provides exposure history",
+      "Supports compensation claims",
+      "Identifies PPE issues"
+    ],
+    "examTip": "For Chapter 35, test questions usually reward safe sequence, hazard recognition, and correct terminology for reporting and documenting."
+  },
+  {
+    "id": "ch36-control-options-infectious",
+    "chapter": "ch36",
+    "focus": "Ch 36 Control Options Infectious",
+    "title": "Control Options Infectious",
+    "listen": "Chapter 36, Product Control. Focus on Control Options Infectious. Influences on Product Control Strategies Features of released material influence product control strategies: What is the chemical? What is the potential size of the release? What hazards does the material present?",
+    "mustKnow": [
+      "Influences on Product Control Strategies",
+      "Features of released material influence product control strategies:",
+      "What is the chemical?",
+      "What is the potential size of the release?",
+      "What hazards does the material present?"
+    ],
+    "examTip": "For Chapter 36, test questions usually reward safe sequence, hazard recognition, and correct terminology for control options infectious."
+  },
+  {
+    "id": "ch36-recovery",
+    "chapter": "ch36",
+    "focus": "Ch 36 Recovery",
+    "title": "Recovery",
+    "listen": "Chapter 36, Product Control. Focus on Recovery. Objectives: Return the area to preincident condition Return the facility or mode of transportation to the responsible party Dispose of the hazardous material Recovery of the material",
+    "mustKnow": [
+      "Objectives:",
+      "Return the area to preincident condition",
+      "Return the facility or mode of transportation to the responsible party",
+      "Dispose of the hazardous material",
+      "Recovery of the material"
+    ],
+    "examTip": "For Chapter 36, test questions usually reward safe sequence, hazard recognition, and correct terminology for recovery."
+  }
+];
+
+const finalChapterQuizQuestions = [
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23",
+    "q": "What is the main subject of Chapter 23?",
+    "choices": [
+      "Advanced Fire Suppression",
+      "Assisting Special Rescue Teams",
+      "Regulations, Standards, and Laws",
+      "Recognizing and Identifying the Hazards"
+    ],
+    "answer": 0,
+    "why": "Chapter 23 is titled Advanced Fire Suppression."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23",
+    "q": "In Chapter 23, which point belongs with Tactical Decision Making and Size-Up?",
+    "choices": [
+      "Begin with a decision on strategy",
+      "Technical Rescue Incident (TRI)",
+      "Steps of Technical Rescue",
+      "At any incident scene, the safety of everyone is most important"
+    ],
+    "answer": 0,
+    "why": "This point appears under Tactical Decision Making and Size-Up in Chapter 23."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23",
+    "q": "In Chapter 23, which point belongs with Implementation of Tactics?",
+    "choices": [
+      "Hose Line and Stream Selection",
+      "Technical Rescue Incident (TRI)",
+      "Steps of Technical Rescue",
+      "At any incident scene, the safety of everyone is most important"
+    ],
+    "answer": 0,
+    "why": "This point appears under Implementation of Tactics in Chapter 23."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23",
+    "q": "In Chapter 23, which point belongs with Flammable Gases?",
+    "choices": [
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition",
+      "Technical Rescue Incident (TRI)",
+      "Steps of Technical Rescue",
+      "At any incident scene, the safety of everyone is most important"
+    ],
+    "answer": 0,
+    "why": "This point appears under Flammable Gases in Chapter 23."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23",
+    "q": "In Chapter 23, which point belongs with Liquid-Fuel Fires?",
+    "choices": [
+      "Class B fires involving combustible and flammable liquids are among the most dangerous and challenging to extinguish",
+      "Technical Rescue Incident (TRI)",
+      "Steps of Technical Rescue",
+      "At any incident scene, the safety of everyone is most important"
+    ],
+    "answer": 0,
+    "why": "This point appears under Liquid-Fuel Fires in Chapter 23."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23",
+    "q": "In Chapter 23, which point belongs with Firefighting Foam?",
+    "choices": [
+      "Fire control and extinguishment of flammable and combustible liquids requires:",
+      "Technical Rescue Incident (TRI)",
+      "Steps of Technical Rescue",
+      "At any incident scene, the safety of everyone is most important"
+    ],
+    "answer": 0,
+    "why": "This point appears under Firefighting Foam in Chapter 23."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23",
+    "q": "In Chapter 23, which point belongs with Hose Testing and Records?",
+    "choices": [
+      "Hose Testing and Records",
+      "Technical Rescue Incident (TRI)",
+      "Steps of Technical Rescue",
+      "At any incident scene, the safety of everyone is most important"
+    ],
+    "answer": 0,
+    "why": "This point appears under Hose Testing and Records in Chapter 23."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27",
+    "q": "What is the main subject of Chapter 27?",
+    "choices": [
+      "Assisting Special Rescue Teams",
+      "Advanced Fire Suppression",
+      "Regulations, Standards, and Laws",
+      "Recognizing and Identifying the Hazards"
+    ],
+    "answer": 0,
+    "why": "Chapter 27 is titled Assisting Special Rescue Teams."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27",
+    "q": "In Chapter 27, which point belongs with Types of Rescues Encountered by Firefighters?",
+    "choices": [
+      "Technical Rescue Incident (TRI)",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under Types of Rescues Encountered by Firefighters in Chapter 27."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27",
+    "q": "In Chapter 27, which point belongs with Steps of Technical Rescue?",
+    "choices": [
+      "Steps of Technical Rescue",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under Steps of Technical Rescue in Chapter 27."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27",
+    "q": "In Chapter 27, which point belongs with General Rescue Scene Procedures?",
+    "choices": [
+      "At any incident scene, the safety of everyone is most important",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under General Rescue Scene Procedures in Chapter 27."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27",
+    "q": "In Chapter 27, which point belongs with Assisting Rescue Crews?",
+    "choices": [
+      "Most important thing you can do is prepare for a TRI",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under Assisting Rescue Crews in Chapter 27."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27",
+    "q": "In Chapter 27, which point belongs with Categories of Specialized Technical Rescue?",
+    "choices": [
+      "Many categories of specialized technical rescue",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under Categories of Specialized Technical Rescue in Chapter 27."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27",
+    "q": "In Chapter 27, which point belongs with Tools and Equipment?",
+    "choices": [
+      "Power tools and equipment are used for:",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under Tools and Equipment in Chapter 27."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29",
+    "q": "What is the main subject of Chapter 29?",
+    "choices": [
+      "Regulations, Standards, and Laws",
+      "Advanced Fire Suppression",
+      "Assisting Special Rescue Teams",
+      "Recognizing and Identifying the Hazards"
+    ],
+    "answer": 0,
+    "why": "Chapter 29 is titled Regulations, Standards, and Laws."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29",
+    "q": "In Chapter 29, which point belongs with What is a Hazardous Material??",
+    "choices": [
+      "Recognize a Hazardous Materials or WMD Incident",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under What is a Hazardous Material? in Chapter 29."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29",
+    "q": "In Chapter 29, which point belongs with Regulations and Standards?",
+    "choices": [
+      "Regulations",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under Regulations and Standards in Chapter 29."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29",
+    "q": "In Chapter 29, which point belongs with Levels of Training?",
+    "choices": [
+      "The training levels found in HAZWOPER are like the training levels found in the NFPA 470 standard and are identified as awareness, operations, technician, specialist, and incident commander.",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under Levels of Training in Chapter 29."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29",
+    "q": "In Chapter 29, which point belongs with Preplanning?",
+    "choices": [
+      "It is a mistake to assume that a response to a hazardous materials/WMD incident begins when the alarm sounds",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under Preplanning in Chapter 29."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30",
+    "q": "What is the main subject of Chapter 30?",
+    "choices": [
+      "Recognizing and Identifying the Hazards",
+      "Advanced Fire Suppression",
+      "Assisting Special Rescue Teams",
+      "Regulations, Standards, and Laws"
+    ],
+    "answer": 0,
+    "why": "Chapter 30 is titled Recognizing and Identifying the Hazards."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30",
+    "q": "In Chapter 30, which point belongs with Basic Scene Size-Up?",
+    "choices": [
+      "Risk-Based Response Process:",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under Basic Scene Size-Up in Chapter 30."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30",
+    "q": "In Chapter 30, which point belongs with Basic Container Recognition?",
+    "choices": [
+      "Container: A Receptacle, Piping, or Pipeline Used for Storing or Transporting Material of Any Kind",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under Basic Container Recognition in Chapter 30."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30",
+    "q": "In Chapter 30, which point belongs with Transportation and Facility Markings and Information Sheets?",
+    "choices": [
+      "Marking systems and safety data sheets (SDS) help to identify a released chemical",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under Transportation and Facility Markings and Information Sheets in Chapter 30."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30",
+    "q": "In Chapter 30, which point belongs with Harmful Substances\u2019 Routes of Entry into the Human Body?",
+    "choices": [
+      "For a substance to cause harm to a person or animal, it must first get into or onto the body",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under Harmful Substances\u2019 Routes of Entry into the Human Body in Chapter 30."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30",
+    "q": "In Chapter 30, which point belongs with Managing Exposure to Harmful Substances?",
+    "choices": [
+      "Managing Exposure to Harmful Substances",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under Managing Exposure to Harmful Substances in Chapter 30."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31",
+    "q": "What is the main subject of Chapter 31?",
+    "choices": [
+      "Properties and Effects",
+      "Advanced Fire Suppression",
+      "Assisting Special Rescue Teams",
+      "Regulations, Standards, and Laws"
+    ],
+    "answer": 0,
+    "why": "Chapter 31 is titled Properties and Effects."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31",
+    "q": "In Chapter 31, which point belongs with Physical and Chemical Changes?",
+    "choices": [
+      "To safely mitigate hazardous materials/weapons of mass destruction (WMD) incidents, it is important to understand the chemical and physical properties of the substances involved",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under Physical and Chemical Changes in Chapter 31."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31",
+    "q": "In Chapter 31, which point belongs with Critical Characteristics of Flammable Liquids?",
+    "choices": [
+      "All materials must be in a gaseous or vapor state prior to flaming combustion: Solids and liquids do not burn, but rather give off a gas or vapor that is ultimately ignited",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under Critical Characteristics of Flammable Liquids in Chapter 31."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31",
+    "q": "In Chapter 31, which point belongs with Vapor Density?",
+    "choices": [
+      "Why is it important to know vapor density of a substance?",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under Vapor Density in Chapter 31."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31",
+    "q": "In Chapter 31, which point belongs with Specific Gravity?",
+    "choices": [
+      "Specific gravity is to liquids what vapor density is to gases and vapors\u2014namely, a comparison value",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under Specific Gravity in Chapter 31."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31",
+    "q": "In Chapter 31, which point belongs with Water Solubility?",
+    "choices": [
+      "The ability of a substance to dissolve in water",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under Water Solubility in Chapter 31."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31",
+    "q": "In Chapter 31, which point belongs with Corrosivity (pH)?",
+    "choices": [
+      "Corrosivity is a property of a material that reflects its ability to cause damage on contact with skin, eyes, or other parts of the body",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under Corrosivity (pH) in Chapter 31."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32",
+    "q": "What is the main subject of Chapter 32?",
+    "choices": [
+      "Understanding the Hazards",
+      "Advanced Fire Suppression",
+      "Assisting Special Rescue Teams",
+      "Regulations, Standards, and Laws"
+    ],
+    "answer": 0,
+    "why": "Chapter 32 is titled Understanding the Hazards."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32",
+    "q": "In Chapter 32, which point belongs with Operations-Level Container Recognition?",
+    "choices": [
+      "Capacities Greater Than:",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under Operations-Level Container Recognition in Chapter 32."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32",
+    "q": "In Chapter 32, which point belongs with Transporting Hazardous Materials?",
+    "choices": [
+      "It is essential that responders become familiar with the types of chemical transport vehicles they might encounter during a transportation emergency",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under Transporting Hazardous Materials in Chapter 32."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32",
+    "q": "In Chapter 32, which point belongs with Collecting Hazard and Response Information?",
+    "choices": [
+      "Resources that Provide Technical Information",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under Collecting Hazard and Response Information in Chapter 32."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32",
+    "q": "In Chapter 32, which point belongs with Potential Terrorist Incidents?",
+    "choices": [
+      "Terrorist Threats",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under Potential Terrorist Incidents in Chapter 32."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33",
+    "q": "What is the main subject of Chapter 33?",
+    "choices": [
+      "Estimating Potential Harm and Planning A Response",
+      "Advanced Fire Suppression",
+      "Assisting Special Rescue Teams",
+      "Regulations, Standards, and Laws"
+    ],
+    "answer": 0,
+    "why": "Chapter 33 is titled Estimating Potential Harm and Planning A Response."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33",
+    "q": "In Chapter 33, which point belongs with Estimating the Potential Harm or Severity of the incident?",
+    "choices": [
+      "Hazardous materials/WMD incident response objectives should be based on the need to protect and reduce the threat to life, property, critical systems, and the environment",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under Estimating the Potential Harm or Severity of the incident in Chapter 33."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33",
+    "q": "In Chapter 33, which point belongs with Plan an Initial Response?",
+    "choices": [
+      "Understanding the nature of an incident and determining a course of action that will favorable change the outcome",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under Plan an Initial Response in Chapter 33."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33",
+    "q": "In Chapter 33, which point belongs with Protective Actions at the Operations Level?",
+    "choices": [
+      "Number one response priority at a hazardous materials incident: evaluating the threat of life",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under Protective Actions at the Operations Level in Chapter 33."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33",
+    "q": "In Chapter 33, which point belongs with Reporting the Size and Scope of the Incident?",
+    "choices": [
+      "Terrorist Threats",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under Reporting the Size and Scope of the Incident in Chapter 33."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33",
+    "q": "In Chapter 33, which point belongs with Personal Protective Equipment?",
+    "choices": [
+      "Determination of PPE needed is based on:",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under Personal Protective Equipment in Chapter 33."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33",
+    "q": "In Chapter 33, which point belongs with Respiratory Protection?",
+    "choices": [
+      "Positive-Pressure Self-Contained Breathing Apparatus",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under Respiratory Protection in Chapter 33."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34",
+    "q": "What is the main subject of Chapter 34?",
+    "choices": [
+      "Implementing the Planned Response",
+      "Advanced Fire Suppression",
+      "Assisting Special Rescue Teams",
+      "Regulations, Standards, and Laws"
+    ],
+    "answer": 0,
+    "why": "Chapter 34 is titled Implementing the Planned Response."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34",
+    "q": "In Chapter 34, which point belongs with Scene Control Procedures?",
+    "choices": [
+      "Size-up is the process of:",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under Scene Control Procedures in Chapter 34."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34",
+    "q": "In Chapter 34, which point belongs with The Buddy System and Backup Personnel?",
+    "choices": [
+      "The Buddy System",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under The Buddy System and Backup Personnel in Chapter 34."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34",
+    "q": "In Chapter 34, which point belongs with The Incident Command System?",
+    "choices": [
+      "CAN Report",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under The Incident Command System in Chapter 34."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35",
+    "q": "What is the main subject of Chapter 35?",
+    "choices": [
+      "Hazardous Materials Responder Personal Protective Equipment",
+      "Advanced Fire Suppression",
+      "Assisting Special Rescue Teams",
+      "Regulations, Standards, and Laws"
+    ],
+    "answer": 0,
+    "why": "Chapter 35 is titled Hazardous Materials Responder Personal Protective Equipment."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35",
+    "q": "In Chapter 35, which point belongs with Specific PPE for Hazardous Materials Response?",
+    "choices": [
+      "There are four levels of PPE",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under Specific PPE for Hazardous Materials Response in Chapter 35."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35",
+    "q": "In Chapter 35, which point belongs with Safety?",
+    "choices": [
+      "PPE Safety",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under Safety in Chapter 35."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35",
+    "q": "In Chapter 35, which point belongs with Reporting and Documenting?",
+    "choices": [
+      "Documentation is important for many reasons",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under Reporting and Documenting in Chapter 35."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36",
+    "q": "What is the main subject of Chapter 36?",
+    "choices": [
+      "Product Control",
+      "Advanced Fire Suppression",
+      "Assisting Special Rescue Teams",
+      "Regulations, Standards, and Laws"
+    ],
+    "answer": 0,
+    "why": "Chapter 36 is titled Product Control."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36",
+    "q": "In Chapter 36, which point belongs with Control Options Infectious?",
+    "choices": [
+      "Influences on Product Control Strategies",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under Control Options Infectious in Chapter 36."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36",
+    "q": "In Chapter 36, which point belongs with Recovery?",
+    "choices": [
+      "Objectives:",
+      "Begin with a decision on strategy",
+      "Hose Line and Stream Selection",
+      "Flammable gases burn in the presence of an oxidant when provided with a source of ignition"
+    ],
+    "answer": 0,
+    "why": "This point appears under Recovery in Chapter 36."
+  }
+];
+
+const finalChapterFlashcards = [
+  [
+    "Tactical Decision Making and Size-Up",
+    "Chapter 23 topic in Advanced Fire Suppression: Begin with a decision on strategy",
+    "ch23"
+  ],
+  [
+    "Ch 23 Tactical Decision Making and Size-Up",
+    "Strategy: description of the tactics to use to achieve broad goals of the incident",
+    "ch23"
+  ],
+  [
+    "Implementation of Tactics",
+    "Chapter 23 topic in Advanced Fire Suppression: Hose Line and Stream Selection",
+    "ch23"
+  ],
+  [
+    "Ch 23 Implementation of Tactics",
+    "After size-up is complete, crew leader/IC develops the IAP with an initial determination of strategy and communicates it to all",
+    "ch23"
+  ],
+  [
+    "Flammable Gases",
+    "Chapter 23 topic in Advanced Fire Suppression: Flammable gases burn in the presence of an oxidant when provided with a source of ignition",
+    "ch23"
+  ],
+  [
+    "Ch 23 Flammable Gases",
+    "Liquified petroleum gas (propane)",
+    "ch23"
+  ],
+  [
+    "Liquid-Fuel Fires",
+    "Chapter 23 topic in Advanced Fire Suppression: Class B fires involving combustible and flammable liquids are among the most dangerous and challenging to extinguish",
+    "ch23"
+  ],
+  [
+    "Ch 23 Liquid-Fuel Fires",
+    "Produce huge amounts of heat energy",
+    "ch23"
+  ],
+  [
+    "Firefighting Foam",
+    "Chapter 23 topic in Advanced Fire Suppression: Fire control and extinguishment of flammable and combustible liquids requires:",
+    "ch23"
+  ],
+  [
+    "Ch 23 Firefighting Foam",
+    "Proper foam application",
+    "ch23"
+  ],
+  [
+    "Hose Testing and Records",
+    "Chapter 23 topic in Advanced Fire Suppression: Hose Testing and Records",
+    "ch23"
+  ],
+  [
+    "Ch 23 Hose Testing and Records",
+    "Firefighter II hose testing procedures are complicated and require special equipment",
+    "ch23"
+  ],
+  [
+    "Types of Rescues Encountered by Firefighters",
+    "Chapter 27 topic in Assisting Special Rescue Teams: Technical Rescue Incident (TRI)",
+    "ch27"
+  ],
+  [
+    "Ch 27 Types of Rescues Encountered by Firefighters",
+    "Rescue incident that requires firefighters who have been trained and equipped with specialized tools and techniques and work together as a team within the ICS",
+    "ch27"
+  ],
+  [
+    "Steps of Technical Rescue",
+    "Chapter 27 topic in Assisting Special Rescue Teams: Steps of Technical Rescue",
+    "ch27"
+  ],
+  [
+    "Ch 27 Steps of Technical Rescue",
+    "Preparation",
+    "ch27"
+  ],
+  [
+    "General Rescue Scene Procedures",
+    "Chapter 27 topic in Assisting Special Rescue Teams: At any incident scene, the safety of everyone is most important",
+    "ch27"
+  ],
+  [
+    "Ch 27 General Rescue Scene Procedures",
+    "At a TRI, many issues need to be considered: they can be dangerous",
+    "ch27"
+  ],
+  [
+    "Assisting Rescue Crews",
+    "Chapter 27 topic in Assisting Special Rescue Teams: Most important thing you can do is prepare for a TRI",
+    "ch27"
+  ],
+  [
+    "Ch 27 Assisting Rescue Crews",
+    "At any TRI, follow orders of the company officer",
+    "ch27"
+  ],
+  [
+    "Categories of Specialized Technical Rescue",
+    "Chapter 27 topic in Assisting Special Rescue Teams: Many categories of specialized technical rescue",
+    "ch27"
+  ],
+  [
+    "Ch 27 Categories of Specialized Technical Rescue",
+    "Many problems, hazards, tools, and techniques are shared between categories",
+    "ch27"
+  ],
+  [
+    "Tools and Equipment",
+    "Chapter 27 topic in Assisting Special Rescue Teams: Power tools and equipment are used for:",
+    "ch27"
+  ],
+  [
+    "Ch 27 Tools and Equipment",
+    "Lighting",
+    "ch27"
+  ],
+  [
+    "What is a Hazardous Material?",
+    "Chapter 29 topic in Regulations, Standards, and Laws: Recognize a Hazardous Materials or WMD Incident",
+    "ch29"
+  ],
+  [
+    "Ch 29 What is a Hazardous Material?",
+    "Your ability to recognize a potential hazardous materials/weapons of mass destruction incident is a critical first step to ensuring safety for all involved",
+    "ch29"
+  ],
+  [
+    "Regulations and Standards",
+    "Chapter 29 topic in Regulations, Standards, and Laws: Regulations",
+    "ch29"
+  ],
+  [
+    "Ch 29 Regulations and Standards",
+    "Mandates that are issued and enforced by governmental bodies",
+    "ch29"
+  ],
+  [
+    "Levels of Training",
+    "Chapter 29 topic in Regulations, Standards, and Laws: The training levels found in HAZWOPER are like the training levels found in the NFPA 470 standard and are identified as awareness, operations, technician, specialist, and incident commander.",
+    "ch29"
+  ],
+  [
+    "Ch 29 Levels of Training",
+    "HAZWOPER and NFPA 470",
+    "ch29"
+  ],
+  [
+    "Preplanning",
+    "Chapter 29 topic in Regulations, Standards, and Laws: It is a mistake to assume that a response to a hazardous materials/WMD incident begins when the alarm sounds",
+    "ch29"
+  ],
+  [
+    "Ch 29 Preplanning",
+    "The response to a hazardous materials/WMD incident begins much before the alarm sounds",
+    "ch29"
+  ],
+  [
+    "Basic Scene Size-Up",
+    "Chapter 30 topic in Recognizing and Identifying the Hazards: Risk-Based Response Process:",
+    "ch30"
+  ],
+  [
+    "Ch 30 Basic Scene Size-Up",
+    "A systematic process",
+    "ch30"
+  ],
+  [
+    "Basic Container Recognition",
+    "Chapter 30 topic in Recognizing and Identifying the Hazards: Container: A Receptacle, Piping, or Pipeline Used for Storing or Transporting Material of Any Kind",
+    "ch30"
+  ],
+  [
+    "Ch 30 Basic Container Recognition",
+    "Container size, type, and material of construction provide clues to the substance inside",
+    "ch30"
+  ],
+  [
+    "Transportation and Facility Markings and Information Sheets",
+    "Chapter 30 topic in Recognizing and Identifying the Hazards: Marking systems and safety data sheets (SDS) help to identify a released chemical",
+    "ch30"
+  ],
+  [
+    "Ch 30 Transportation and Facility Markings and Information Sheets",
+    "Environmental hazard",
+    "ch30"
+  ],
+  [
+    "Harmful Substances\u2019 Routes of Entry into the Human Body",
+    "Chapter 30 topic in Recognizing and Identifying the Hazards: For a substance to cause harm to a person or animal, it must first get into or onto the body",
+    "ch30"
+  ],
+  [
+    "Ch 30 Harmful Substances\u2019 Routes of Entry into the Human Body",
+    "Chemical substances can enter in four ways",
+    "ch30"
+  ],
+  [
+    "Managing Exposure to Harmful Substances",
+    "Chapter 30 topic in Recognizing and Identifying the Hazards: Managing Exposure to Harmful Substances",
+    "ch30"
+  ],
+  [
+    "Ch 30 Managing Exposure to Harmful Substances",
+    "Damage that hazardous materials and WMDs inflict is a function of:",
+    "ch30"
+  ],
+  [
+    "Physical and Chemical Changes",
+    "Chapter 31 topic in Properties and Effects: To safely mitigate hazardous materials/weapons of mass destruction (WMD) incidents, it is important to understand the chemical and physical properties of the substances involved",
+    "ch31"
+  ],
+  [
+    "Ch 31 Physical and Chemical Changes",
+    "Chemical and physical properties are the characteristics of a substance that are measurable",
+    "ch31"
+  ],
+  [
+    "Critical Characteristics of Flammable Liquids",
+    "Chapter 31 topic in Properties and Effects: All materials must be in a gaseous or vapor state prior to flaming combustion: Solids and liquids do not burn, but rather give off a gas or vapor that is ultimately ignited",
+    "ch31"
+  ],
+  [
+    "Ch 31 Critical Characteristics of Flammable Liquids",
+    "When considering the fire potential of a flammable liquid, you should consider:",
+    "ch31"
+  ],
+  [
+    "Vapor Density",
+    "Chapter 31 topic in Properties and Effects: Why is it important to know vapor density of a substance?",
+    "ch31"
+  ],
+  [
+    "Ch 31 Vapor Density",
+    "Vapor density tells us if a gas will:",
+    "ch31"
+  ],
+  [
+    "Specific Gravity",
+    "Chapter 31 topic in Properties and Effects: Specific gravity is to liquids what vapor density is to gases and vapors\u2014namely, a comparison value",
+    "ch31"
+  ],
+  [
+    "Ch 31 Specific Gravity",
+    "A comparison between the weight of a liquid chemical and the weight of water",
+    "ch31"
+  ],
+  [
+    "Water Solubility",
+    "Chapter 31 topic in Properties and Effects: The ability of a substance to dissolve in water",
+    "ch31"
+  ],
+  [
+    "Ch 31 Water Solubility",
+    "Water is most commonly used agent, but may not be a good choice to use to extinguish a fire in a chemical emergency because it can react violently with certain chemicals",
+    "ch31"
+  ],
+  [
+    "Corrosivity (pH)",
+    "Chapter 31 topic in Properties and Effects: Corrosivity is a property of a material that reflects its ability to cause damage on contact with skin, eyes, or other parts of the body",
+    "ch31"
+  ],
+  [
+    "Ch 31 Corrosivity (pH)",
+    "Reflects a material\u2019s ability to cause damage on contact with skin, eyes, or other parts of the body",
+    "ch31"
+  ],
+  [
+    "Operations-Level Container Recognition",
+    "Chapter 32 topic in Understanding the Hazards: Capacities Greater Than:",
+    "ch32"
+  ],
+  [
+    "Ch 32 Operations-Level Container Recognition",
+    "119 gallons of liquid",
+    "ch32"
+  ],
+  [
+    "Transporting Hazardous Materials",
+    "Chapter 32 topic in Understanding the Hazards: It is essential that responders become familiar with the types of chemical transport vehicles they might encounter during a transportation emergency",
+    "ch32"
+  ],
+  [
+    "Ch 32 Transporting Hazardous Materials",
+    "Roadway Transportation: Cargo Tank",
+    "ch32"
+  ],
+  [
+    "Collecting Hazard and Response Information",
+    "Chapter 32 topic in Understanding the Hazards: Resources that Provide Technical Information",
+    "ch32"
+  ],
+  [
+    "Ch 32 Collecting Hazard and Response Information",
+    "Responsible person for any chemical substances maintains the source(s) of information about hazardous cargo",
+    "ch32"
+  ],
+  [
+    "Potential Terrorist Incidents",
+    "Chapter 32 topic in Understanding the Hazards: Terrorist Threats",
+    "ch32"
+  ],
+  [
+    "Ch 32 Potential Terrorist Incidents",
+    "Terrorism has changed the way public safety agencies operate",
+    "ch32"
+  ],
+  [
+    "Estimating the Potential Harm or Severity of the incident",
+    "Chapter 33 topic in Estimating Potential Harm and Planning A Response: Hazardous materials/WMD incident response objectives should be based on the need to protect and reduce the threat to life, property, critical systems, and the environment",
+    "ch33"
+  ],
+  [
+    "Ch 33 Estimating the Potential Harm or Severity of the incident",
+    "Two main organizations establish and publish the toxicological data used by hazardous materials/WMD responders to understand the health effects of an identified pool of chemical substances:",
+    "ch33"
+  ],
+  [
+    "Plan an Initial Response",
+    "Chapter 33 topic in Estimating Potential Harm and Planning A Response: Understanding the nature of an incident and determining a course of action that will favorable change the outcome",
+    "ch33"
+  ],
+  [
+    "Ch 33 Plan an Initial Response",
+    "When planning an initial hazardous materials/WMD incident response, it is important to be mindful of the safety of the responding personnel",
+    "ch33"
+  ],
+  [
+    "Protective Actions at the Operations Level",
+    "Chapter 33 topic in Estimating Potential Harm and Planning A Response: Number one response priority at a hazardous materials incident: evaluating the threat of life",
+    "ch33"
+  ],
+  [
+    "Ch 33 Protective Actions at the Operations Level",
+    "If there is no life threat, immediate or anticipated: the severity of the incident is diminished",
+    "ch33"
+  ],
+  [
+    "Reporting the Size and Scope of the Incident",
+    "Chapter 33 topic in Estimating Potential Harm and Planning A Response: Terrorist Threats",
+    "ch33"
+  ],
+  [
+    "Ch 33 Reporting the Size and Scope of the Incident",
+    "Terrorism has changed the way public safety agencies operate",
+    "ch33"
+  ],
+  [
+    "Personal Protective Equipment",
+    "Chapter 33 topic in Estimating Potential Harm and Planning A Response: Determination of PPE needed is based on:",
+    "ch33"
+  ],
+  [
+    "Ch 33 Personal Protective Equipment",
+    "The hazardous material involved",
+    "ch33"
+  ],
+  [
+    "Respiratory Protection",
+    "Chapter 33 topic in Estimating Potential Harm and Planning A Response: Positive-Pressure Self-Contained Breathing Apparatus",
+    "ch33"
+  ],
+  [
+    "Ch 33 Respiratory Protection",
+    "Commonly provided by SCBA",
+    "ch33"
+  ],
+  [
+    "Scene Control Procedures",
+    "Chapter 34 topic in Implementing the Planned Response: Size-up is the process of:",
+    "ch34"
+  ],
+  [
+    "Ch 34 Scene Control Procedures",
+    "Rapidly evaluating the critical visual indicators of an incident (what is happening now)",
+    "ch34"
+  ],
+  [
+    "The Buddy System and Backup Personnel",
+    "Chapter 34 topic in Implementing the Planned Response: The Buddy System",
+    "ch34"
+  ],
+  [
+    "Ch 34 The Buddy System and Backup Personnel",
+    "Without a partner, a responder has no one to assist if they are hurt or exposed to a chemical",
+    "ch34"
+  ],
+  [
+    "The Incident Command System",
+    "Chapter 34 topic in Implementing the Planned Response: CAN Report",
+    "ch34"
+  ],
+  [
+    "Ch 34 The Incident Command System",
+    "The CAN report allows you to distill a message to its most basic parts",
+    "ch34"
+  ],
+  [
+    "Specific PPE for Hazardous Materials Response",
+    "Chapter 35 topic in Hazardous Materials Responder Personal Protective Equipment: There are four levels of PPE",
+    "ch35"
+  ],
+  [
+    "Ch 35 Specific PPE for Hazardous Materials Response",
+    "A through D",
+    "ch35"
+  ],
+  [
+    "Safety",
+    "Chapter 35 topic in Hazardous Materials Responder Personal Protective Equipment: PPE Safety",
+    "ch35"
+  ],
+  [
+    "Ch 35 Safety",
+    "PPE provides protection from hazardous materials, but it comes with risks",
+    "ch35"
+  ],
+  [
+    "Reporting and Documenting",
+    "Chapter 35 topic in Hazardous Materials Responder Personal Protective Equipment: Documentation is important for many reasons",
+    "ch35"
+  ],
+  [
+    "Ch 35 Reporting and Documenting",
+    "Documents potential exposures for long-term health monitoring",
+    "ch35"
+  ],
+  [
+    "Control Options Infectious",
+    "Chapter 36 topic in Product Control: Influences on Product Control Strategies",
+    "ch36"
+  ],
+  [
+    "Ch 36 Control Options Infectious",
+    "Features of released material influence product control strategies:",
+    "ch36"
+  ],
+  [
+    "Recovery",
+    "Chapter 36 topic in Product Control: Objectives:",
+    "ch36"
+  ],
+  [
+    "Ch 36 Recovery",
+    "Return the area to preincident condition",
+    "ch36"
+  ]
+];
+
+const chapter28Sections = [
+  {
+    id: "ch28-why-investigate",
+    chapter: "ch28",
+    focus: "Ch 28 Investigation",
+    title: "Why fires are investigated",
+    listen:
+      "Chapter 28 is understanding fire investigation. Fires are investigated to determine origin and cause, identify accidental hazards, find possible criminal activity, improve fire prevention, support reports, and help prevent similar fires. Firefighters are often the first people to see the scene before conditions are changed by suppression, overhaul, ventilation, weather, and cleanup.",
+    mustKnow: [
+      "Fire investigation seeks the fire's origin and cause.",
+      "Investigation supports prevention, safety, reporting, and possible criminal cases.",
+      "Firefighters may observe important evidence before the formal investigator arrives.",
+      "Scene observations should be communicated and documented accurately."
+    ],
+    examTip: "Investigation questions often reward preserving evidence and reporting observations, not guessing the cause."
+  },
+  {
+    id: "ch28-firefighter-role",
+    chapter: "ch28",
+    focus: "Ch 28 Firefighter Role",
+    title: "The firefighter's role",
+    listen:
+      "A firefighter's role is to protect life, control the fire, preserve possible evidence, observe conditions, and report what they saw. Firefighters should note fire location, smoke and flame conditions, doors and windows, unusual odors, blocked exits, people on scene, statements made, and anything moved during operations. During overhaul, disturb only what is necessary and protect the suspected area of origin when possible.",
+    mustKnow: [
+      "Observe fire, smoke, heat, odors, people, and conditions on arrival.",
+      "Report unusual findings through the chain of command.",
+      "Avoid unnecessary disturbance of the area of origin.",
+      "Document items moved, doors opened, windows broken, and suppression actions when relevant."
+    ],
+    examTip: "The firefighter does not have to solve the case. The firefighter protects, observes, preserves, and reports."
+  },
+  {
+    id: "ch28-after-fire",
+    chapter: "ch28",
+    focus: "Ch 28 After Fire",
+    title: "After the fire is out",
+    listen:
+      "After extinguishment, the scene can still be dangerous and legally important. Firefighters should watch for rekindle, collapse, utilities, toxic products, and sharp debris while also protecting evidence. Injuries and fatalities require careful documentation and preservation of the scene. Access may need to be controlled so evidence is not lost, contaminated, or moved before investigators complete their work.",
+    mustKnow: [
+      "Post-fire scenes still contain safety hazards.",
+      "Fire-related injuries and fatalities increase the need to preserve the scene.",
+      "Control access to protect evidence and maintain scene integrity.",
+      "Overhaul should be balanced with evidence preservation."
+    ],
+    examTip: "After knockdown, think two tracks: firefighter safety and evidence protection."
+  },
+  {
+    id: "ch28-formal-investigation",
+    chapter: "ch28",
+    focus: "Ch 28 Formal Investigation",
+    title: "Formal investigation and legal authority",
+    listen:
+      "Formal fire investigation is performed by trained fire investigators or other authorized officials. They determine point of origin, fire cause, fire spread, and whether the fire was accidental, natural, incendiary, or undetermined. Legal authority matters when entering, securing, or transferring property. Firefighters should follow department policy and avoid giving unsupported opinions about origin, cause, or responsibility.",
+    mustKnow: [
+      "Trained investigators conduct the formal investigation.",
+      "Investigators determine point of origin and fire cause.",
+      "Cause classifications include accidental, natural, incendiary, and undetermined.",
+      "Legal authority matters when entering, securing, or transferring property."
+    ],
+    examTip: "If the question asks who determines cause, choose trained investigators or authorized officials."
+  },
+  {
+    id: "ch28-arson-youth",
+    chapter: "ch28",
+    focus: "Ch 28 Arson",
+    title: "Arson and youth fire-setters",
+    listen:
+      "Arson is the crime of intentionally setting a fire or causing an explosion under unlawful circumstances. Firefighters should treat suspicious indicators carefully, preserve evidence, and report observations. Youth fire-setters are a special concern because the response may include education, intervention, family involvement, and referral through approved local programs, not just punishment.",
+    mustKnow: [
+      "Arson involves intentionally setting a fire or causing an explosion unlawfully.",
+      "Suspicious indicators should be reported and preserved.",
+      "Do not handle or move possible evidence unless necessary for safety.",
+      "Youth fire-setter cases may require education, intervention, and referral."
+    ],
+    examTip: "For suspicious fires, preserve and report. Do not improvise an investigation."
+  }
+];
+
+const chapter28QuizQuestions = [
+  {
+    chapter: "ch28",
+    tag: "Ch 28 Investigation",
+    q: "What is one major purpose of fire investigation?",
+    choices: ["Determine the fire's origin and cause", "Replace SCBA inspections", "Choose hose color", "Skip reports"],
+    answer: 0,
+    why: "Fire investigation seeks to determine where and why the fire started."
+  },
+  {
+    chapter: "ch28",
+    tag: "Ch 28 Role",
+    q: "What is a firefighter's role at a possible fire investigation scene?",
+    choices: ["Observe, preserve, and report", "Guess the final cause immediately", "Move all evidence outside", "Let anyone enter"],
+    answer: 0,
+    why: "Firefighters should protect life, preserve evidence when possible, and report observations."
+  },
+  {
+    chapter: "ch28",
+    tag: "Ch 28 Role",
+    q: "Which observation may be important to report?",
+    choices: ["Unusual odors or fire conditions", "Only the lunch schedule", "Only the apparatus paint", "Only the weather a week later"],
+    answer: 0,
+    why: "Unusual odors, smoke, flame, doors, windows, and people on scene can matter."
+  },
+  {
+    chapter: "ch28",
+    tag: "Ch 28 Evidence",
+    q: "What should firefighters avoid during overhaul when possible?",
+    choices: ["Unnecessary disturbance of the area of origin", "Wearing PPE", "Communicating through command", "Watching for rekindle"],
+    answer: 0,
+    why: "The suspected origin area may contain evidence."
+  },
+  {
+    chapter: "ch28",
+    tag: "Ch 28 Safety",
+    q: "What remains a concern after the fire is out?",
+    choices: ["Scene hazards and evidence protection", "Only station chores", "Only the chapter title", "No safety concerns at all"],
+    answer: 0,
+    why: "Post-fire scenes can still contain collapse, toxic, utility, rekindle, and evidence concerns."
+  },
+  {
+    chapter: "ch28",
+    tag: "Ch 28 Investigation",
+    q: "Who conducts the formal fire investigation?",
+    choices: ["Trained investigators or authorized officials", "Any bystander", "Only the property owner", "Only the newest firefighter"],
+    answer: 0,
+    why: "Formal investigation is handled by trained or legally authorized personnel."
+  },
+  {
+    chapter: "ch28",
+    tag: "Ch 28 Cause",
+    q: "Which is a fire cause classification?",
+    choices: ["Accidental", "Hydraulic", "Ventilated", "Combination department"],
+    answer: 0,
+    why: "Cause classifications include accidental, natural, incendiary, and undetermined."
+  },
+  {
+    chapter: "ch28",
+    tag: "Ch 28 Cause",
+    q: "What does incendiary mean in fire investigation?",
+    choices: ["A fire intentionally set under unlawful circumstances", "A fire caused only by weather", "A sprinkler valve", "A CPR method"],
+    answer: 0,
+    why: "Incendiary fires involve intentional unlawful ignition."
+  },
+  {
+    chapter: "ch28",
+    tag: "Ch 28 Legal",
+    q: "Why does legal authority matter at a fire investigation?",
+    choices: ["It affects entering, securing, and transferring property", "It changes hose diameter", "It replaces scene safety", "It chooses firefighter rank"],
+    answer: 0,
+    why: "Investigators and departments must follow legal authority when handling property and scenes."
+  },
+  {
+    chapter: "ch28",
+    tag: "Ch 28 Youth",
+    q: "What may youth fire-setter cases require?",
+    choices: ["Education, intervention, and referral", "Ignoring the event", "Only painting tools", "Only shutting off sprinklers"],
+    answer: 0,
+    why: "Youth fire-setter response may include approved education, intervention, and referral."
+  }
+];
+
+const chapter28Flashcards = [
+  ["Fire investigation", "Process of determining fire origin, cause, spread, and related circumstances.", "ch28"],
+  ["Origin", "Location where the fire began.", "ch28"],
+  ["Cause", "The event, action, or condition that brought ignition source, fuel, and oxidizer together.", "ch28"],
+  ["Firefighter role", "Protect life, observe, preserve evidence when possible, and report findings.", "ch28"],
+  ["Area of origin", "Suspected area where the fire began and where evidence may be concentrated.", "ch28"],
+  ["Scene integrity", "Protecting the scene from unnecessary movement, contamination, or access.", "ch28"],
+  ["Formal investigation", "Investigation conducted by trained investigators or legally authorized officials.", "ch28"],
+  ["Accidental cause", "Fire cause without intentional human act to start a fire.", "ch28"],
+  ["Natural cause", "Fire cause from natural events such as lightning.", "ch28"],
+  ["Incendiary cause", "Fire intentionally set under unlawful circumstances.", "ch28"],
+  ["Undetermined cause", "Cause classification used when evidence does not support a specific cause.", "ch28"],
+  ["Arson", "Crime of intentionally setting a fire or causing an explosion unlawfully.", "ch28"],
+  ["Youth fire-setter", "Young person involved in fire-setting who may need education, intervention, or referral.", "ch28"]
+];
+
 sections.push(...chapter2Sections);
 sections.push(...chapter3Sections);
 sections.push(...chapter4Sections);
@@ -4258,6 +10794,18 @@ flashcards.push(...chapter4Flashcards);
 flashcards.push(...chapter5Flashcards);
 flashcards.push(...chapter6Flashcards);
 flashcards.push(...chapter7Flashcards);
+sections.push(...middleChapterSections);
+quizQuestions.push(...middleChapterQuizQuestions);
+flashcards.push(...middleChapterFlashcards);
+sections.push(...addedChapterSections);
+quizQuestions.push(...addedChapterQuizQuestions);
+flashcards.push(...addedChapterFlashcards);
+sections.push(...chapter28Sections);
+quizQuestions.push(...chapter28QuizQuestions);
+flashcards.push(...chapter28Flashcards);
+sections.push(...finalChapterSections);
+quizQuestions.push(...finalChapterQuizQuestions);
+flashcards.push(...finalChapterFlashcards);
 
 const CHAPTER_LABELS = {
   "": "Select a chapter",
@@ -4268,8 +10816,45 @@ const CHAPTER_LABELS = {
   ch4: "Chapter 4",
   ch5: "Chapter 5",
   ch6: "Chapter 6",
-  ch7: "Chapter 7"
+  ch7: "Chapter 7",
+  ch8: "Chapter 8",
+  ch9: "Chapter 9",
+  ch10: "Chapter 10",
+  ch11: "Chapter 11",
+  ch12: "Chapter 12",
+  ch13: "Chapter 13",
+  ch14: "Chapter 14",
+  ch15: "Chapter 15",
+  ch16: "Chapter 16",
+  ch17: "Chapter 17",
+  ch18: "Chapter 18",
+  ch19: "Chapter 19",
+  ch20: "Chapter 20",
+  ch21: "Chapter 21",
+  ch22: "Chapter 22",
+  ch23: "Chapter 23",
+  ch24: "Chapter 24",
+  ch25: "Chapter 25",
+  ch26: "Chapter 26",
+  ch27: "Chapter 27",
+  ch28: "Chapter 28",
+  ch29: "Chapter 29",
+  ch30: "Chapter 30",
+  ch31: "Chapter 31",
+  ch32: "Chapter 32",
+  ch33: "Chapter 33",
+  ch34: "Chapter 34",
+  ch35: "Chapter 35",
+  ch36: "Chapter 36",
+  ems: "EMS"
 };
+const CHAPTER_ORDER = ["ch1", "ch2", "ch3", "ch4", "ch5", "ch6", "ch7", "ch8", "ch9", "ch10", "ch11", "ch12", "ch13", "ch14", "ch15", "ch16", "ch17", "ch18", "ch19", "ch20", "ch21", "ch22", "ch23", "ch24", "ch25", "ch26", "ch27", "ch28", "ch29", "ch30", "ch31", "ch32", "ch33", "ch34", "ch35", "ch36", "ems"];
+const CHAPTER_RANK = new Map(CHAPTER_ORDER.map((chapter, index) => [chapter, index]));
+const compareByChapter = (left, right) => (CHAPTER_RANK.get(left.chapter ?? left[2]) ?? 999) - (CHAPTER_RANK.get(right.chapter ?? right[2]) ?? 999);
+sections.sort(compareByChapter);
+quizQuestions.sort(compareByChapter);
+flashcards.sort(compareByChapter);
+
 
 const STORAGE_KEY = "ff-study-coach-v8";
 const VOICE_TUNING_VERSION = 2;

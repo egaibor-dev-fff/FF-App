@@ -1,4 +1,4 @@
-const CACHE_NAME = "ff-study-coach-v11";
+const CACHE_NAME = "ff-study-coach-v15";
 const ASSETS = [
   "./",
   "index.html",
