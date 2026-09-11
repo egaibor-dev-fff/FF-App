@@ -4260,6 +4260,7 @@ flashcards.push(...chapter6Flashcards);
 flashcards.push(...chapter7Flashcards);
 
 const CHAPTER_LABELS = {
+  "": "Select a chapter",
   all: "All Chapters",
   ch1: "Chapter 1",
   ch2: "Chapter 2",
@@ -4270,7 +4271,7 @@ const CHAPTER_LABELS = {
   ch7: "Chapter 7"
 };
 
-const STORAGE_KEY = "ff-study-coach-v7";
+const STORAGE_KEY = "ff-study-coach-v8";
 const VOICE_TUNING_VERSION = 2;
 const synth = window.speechSynthesis;
 
@@ -4342,7 +4343,7 @@ function loadState() {
     const upgradeVoice = saved.voiceTuningVersion !== VOICE_TUNING_VERSION;
     return {
       theme: saved.theme || "dark",
-      chapter: saved.chapter || "ch7",
+      chapter: saved.chapter || "",
       driveIndex: Number.isInteger(saved.driveIndex) ? saved.driveIndex : 0,
       cardIndex: Number.isInteger(saved.cardIndex) ? saved.cardIndex : 0,
       rate: typeof saved.rate === "number" && !upgradeVoice ? saved.rate : 0.88,
@@ -4356,7 +4357,7 @@ function loadState() {
   } catch {
     return {
       theme: "dark",
-      chapter: "ch7",
+      chapter: "",
       driveIndex: 0,
       cardIndex: 0,
       rate: 0.88,
@@ -4375,6 +4376,7 @@ function saveState() {
 }
 
 function clampIndex(value, length) {
+  if (!length) return 0;
   return ((value % length) + length) % length;
 }
 
@@ -4415,7 +4417,12 @@ function activeCards() {
 }
 
 function activeMissed() {
+  if (!appState.chapter) return appState.missed;
   return appState.missed.filter((item) => appState.chapter === "all" || item.chapter === appState.chapter);
+}
+
+function hasChapterSelected() {
+  return Boolean(appState.chapter);
 }
 
 function changeChapter(chapter) {
@@ -4692,6 +4699,18 @@ function getDriveText(section) {
 
 function renderDrive() {
   const currentSections = activeSections();
+  if (!currentSections.length) {
+    appState.driveIndex = 0;
+    elements.driveCounter.textContent = "Pick a chapter";
+    elements.driveFocus.textContent = "Chapter";
+    elements.driveSectionTitle.textContent = "Select a chapter to begin";
+    elements.driveScript.textContent = "Choose a chapter from the chapter list above, then press Play to hear the driving study guide.";
+    elements.playSection.disabled = true;
+    elements.previousSection.disabled = true;
+    elements.nextSection.disabled = true;
+    saveState();
+    return;
+  }
   const index = clampIndex(appState.driveIndex, currentSections.length);
   const section = currentSections[index];
   appState.driveIndex = index;
@@ -4699,11 +4718,15 @@ function renderDrive() {
   elements.driveFocus.textContent = section.focus;
   elements.driveSectionTitle.textContent = section.title;
   elements.driveScript.textContent = section.listen;
+  elements.playSection.disabled = false;
+  elements.previousSection.disabled = false;
+  elements.nextSection.disabled = false;
   saveState();
 }
 
 function playDriveSection() {
   const currentSections = activeSections();
+  if (!currentSections.length) return;
   const section = currentSections[appState.driveIndex];
   elements.pauseSection.textContent = "Pause";
   speak(getDriveText(section), "drive", () => {
@@ -4717,6 +4740,13 @@ function playDriveSection() {
 
 function renderStudy() {
   elements.studyGrid.innerHTML = "";
+  if (!hasChapterSelected()) {
+    const empty = document.createElement("div");
+    empty.className = "empty-state";
+    empty.textContent = "Select a chapter above to show the high-yield study notes.";
+    elements.studyGrid.append(empty);
+    return;
+  }
   activeSections().forEach((section) => {
     const card = document.createElement("article");
     card.className = "study-card";
@@ -4733,12 +4763,22 @@ function renderStudy() {
 }
 
 function readFullGuide() {
+  if (!hasChapterSelected()) return;
   const text = activeSections().map((section) => getDriveText(section)).join(" Take a breath. Next section. ");
   speak(text, "study");
 }
 
 function startQuiz() {
   quizSet = activeQuestions();
+  if (!quizSet.length) {
+    quizOrder = [];
+    quizIndex = 0;
+    quizScore = 0;
+    answeredCurrent = false;
+    currentChoiceMap = [];
+    renderQuizEmpty();
+    return;
+  }
   quizOrder = shuffle([...quizSet.keys()]);
   quizIndex = 0;
   quizScore = 0;
@@ -4753,6 +4793,10 @@ function confirmRestartQuiz() {
 }
 
 function renderQuizQuestion() {
+  if (!quizSet.length) {
+    renderQuizEmpty();
+    return;
+  }
   answeredCurrent = false;
   const question = quizSet[quizOrder[quizIndex]];
   currentChoiceMap = shuffle(question.choices.map((choice, index) => ({ choice, index })));
@@ -4776,6 +4820,19 @@ function renderQuizQuestion() {
     button.addEventListener("click", () => answerQuestion(index, button));
     elements.answers.append(button);
   });
+}
+
+function renderQuizEmpty() {
+  elements.quizCounter.textContent = "Pick a chapter";
+  elements.quizScore.textContent = "0 / 0";
+  elements.bestScore.textContent = `${appState.bestScore}%`;
+  elements.quizProgress.style.width = "0%";
+  elements.quizTag.textContent = "Chapter";
+  elements.questionText.textContent = "Select a chapter to start the practice quiz.";
+  elements.answers.innerHTML = "";
+  elements.feedback.className = "feedback";
+  elements.feedback.textContent = "";
+  elements.nextQuestion.disabled = true;
 }
 
 function answerQuestion(choiceIndex, button) {
@@ -4848,6 +4905,7 @@ function finishQuiz() {
 }
 
 function readCurrentQuestion() {
+  if (!quizSet.length) return;
   const question = quizSet[quizOrder[quizIndex]];
   const answerText = currentChoiceMap
     .map(({ choice }, index) => `${String.fromCharCode(65 + index)}. ${choice}.`)
@@ -4857,6 +4915,15 @@ function readCurrentQuestion() {
 
 function renderCard() {
   const currentCards = activeCards();
+  if (!currentCards.length) {
+    appState.cardIndex = 0;
+    elements.cardCounter.textContent = "Pick a chapter";
+    elements.cardKicker.textContent = "Chapter";
+    elements.cardFront.textContent = "Select a chapter to review flashcards.";
+    elements.cardHint.textContent = "Choose from the chapter list above";
+    saveState();
+    return;
+  }
   const index = clampIndex(appState.cardIndex, currentCards.length);
   appState.cardIndex = index;
   const [front, back] = currentCards[index];
@@ -4868,12 +4935,14 @@ function renderCard() {
 }
 
 function moveCard(offset) {
+  if (!activeCards().length) return;
   cardFlipped = false;
   appState.cardIndex = clampIndex(appState.cardIndex + offset, activeCards().length);
   renderCard();
 }
 
 function markCard(kind) {
+  if (!activeCards().length) return;
   const term = activeCards()[appState.cardIndex][0];
   appState.knownCards = appState.knownCards.filter((item) => item !== term);
   appState.needsWorkCards = appState.needsWorkCards.filter((item) => item !== term);
@@ -4884,6 +4953,7 @@ function markCard(kind) {
 }
 
 function readCurrentCard() {
+  if (!activeCards().length) return;
   const [front, back] = activeCards()[appState.cardIndex];
   speak(`${front}. ${back}`, "card");
 }
@@ -4894,7 +4964,9 @@ function renderMissed() {
   if (!missedItems.length) {
     const empty = document.createElement("div");
     empty.className = "empty-state";
-    empty.textContent = `No missed questions saved for ${CHAPTER_LABELS[appState.chapter]}. Take a quiz and anything missed will show up here.`;
+    empty.textContent = hasChapterSelected()
+      ? `No missed questions saved for ${CHAPTER_LABELS[appState.chapter]}. Take a quiz and anything missed will show up here.`
+      : "Select a chapter above to review missed questions, or choose All Chapters.";
     elements.missedList.append(empty);
     return;
   }
