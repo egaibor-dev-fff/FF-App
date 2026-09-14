@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <meta name="theme-color" content="#111827">
+    <meta name="theme-color" content="#101214">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-title" content="FF Study Coach">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -16,11 +16,18 @@
     <a class="skip-link" href="#main">Skip to study coach</a>
     <div class="app-shell">
       <header class="topbar">
-        <div>
+        <div class="brand-heading">
           <p class="eyebrow">Firefighter Training</p>
-          <h1>Study Coach</h1>
+          <div class="title-row">
+            <h1>Study Coach</h1>
+            <button class="theme-toggle" id="themeToggle" type="button" role="switch" aria-checked="true" aria-label="Switch color mode">
+              <span class="toggle-track" aria-hidden="true">
+                <span class="toggle-thumb"></span>
+              </span>
+              <span class="toggle-label">Dark</span>
+            </button>
+          </div>
         </div>
-        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch color mode">Light</button>
       </header>
 
       <nav class="tabs" aria-label="Study modes">

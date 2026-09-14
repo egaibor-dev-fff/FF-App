@@ -10776,6 +10776,12830 @@ const chapter28Flashcards = [
   ["Youth fire-setter", "Young person involved in fire-setting who may need education, intervention, or referral.", "ch28"]
 ];
 
+const supplementalQuizQuestions = [
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8 Review",
+    "q": "In Chapter 8, which statement best matches Utility rope?",
+    "choices": [
+      "Webbing is used with rope in certain conditions",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 8 outline under Utility rope."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8 Review",
+    "q": "In Chapter 8, which statement best matches Used for suspending people?",
+    "choices": [
+      "Has the most stringent performance requirements",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 8 outline under Used for suspending people."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8 Review",
+    "q": "In Chapter 8, which statement best matches Used for suspending people?",
+    "choices": [
+      "Only used for life-saving purposes",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 8 outline under Used for suspending people."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8 Review",
+    "q": "In Chapter 8, which statement best matches Used for suspending people?",
+    "choices": [
+      "Trailer: a label along the entire length of the rope inside the outer sheath indicating it is life safety rope",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 8 outline under Used for suspending people."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8 Review",
+    "q": "In Chapter 8, which statement best matches Used for suspending people?",
+    "choices": [
+      "Must be resistant to abrasions",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 8 outline under Used for suspending people."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8 Review",
+    "q": "In Chapter 8, which statement best matches Block creel construction?",
+    "choices": [
+      "Made from fibers that run the entire length of the rope without knots or splices",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 8 outline under Block creel construction."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8 Review",
+    "q": "In Chapter 8, which statement best matches Most common?",
+    "choices": [
+      "At least 7/16 in. diameter but not larger than 5/8 in",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 8 outline under Most common."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8 Review",
+    "q": "In Chapter 8, which statement best matches Most common?",
+    "choices": [
+      "Minimum breaking strength 8992 lbf",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 8 outline under Most common."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8 Review",
+    "q": "In Chapter 8, which statement best matches Most common?",
+    "choices": [
+      "Stronger than technical use life safety rope",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 8 outline under Most common."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8 Review",
+    "q": "In Chapter 8, which statement best matches Life Safety Rope: Technical Use?",
+    "choices": [
+      "Technical use life safety rope",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 8 outline under Life Safety Rope: Technical Use."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8 Review",
+    "q": "In Chapter 8, which statement best matches Life Safety Rope: Technical Use?",
+    "choices": [
+      "At least 3/8 in. diameter, not larger than \u00bd in",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 8 outline under Life Safety Rope: Technical Use."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8 Review",
+    "q": "In Chapter 8, which statement best matches Life Safety Rope: Technical Use?",
+    "choices": [
+      "Minimum breaking strength 4496 lbf",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 8 outline under Life Safety Rope: Technical Use."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8 Review",
+    "q": "In Chapter 8, which statement best matches Life Safety Rope: Technical Use?",
+    "choices": [
+      "Not as strong as general use life safety rope",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 8 outline under Life Safety Rope: Technical Use."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8 Review",
+    "q": "In Chapter 8, which statement best matches Lighter?",
+    "choices": [
+      "Used in technical environments (mountainous or wilderness terrain)",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 8 outline under Lighter."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8 Review",
+    "q": "In Chapter 8, which statement best matches Escape Rope vs. Fire Escape Rope?",
+    "choices": [
+      "Escape rope: intended for emergency, self-rescue situations",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 8 outline under Escape Rope vs. Fire Escape Rope."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8 Review",
+    "q": "In Chapter 8, which statement best matches Escape Rope vs. Fire Escape Rope?",
+    "choices": [
+      "Fire escape rope: specifically for emergency self-rescue from an immediately hazardous environment where fire or fire products are involved",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 8 outline under Escape Rope vs. Fire Escape Rope."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8 Review",
+    "q": "In Chapter 8, which statement best matches Escape Rope vs. Fire Escape Rope?",
+    "choices": [
+      "Designed to carry one person",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 8 outline under Escape Rope vs. Fire Escape Rope."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8 Review",
+    "q": "In Chapter 8, which statement best matches Escape Rope vs. Fire Escape Rope?",
+    "choices": [
+      "Designed to be used once",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 8 outline under Escape Rope vs. Fire Escape Rope."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8 Review",
+    "q": "In Chapter 8, which statement best matches Escape Rope vs. Fire Escape Rope?",
+    "choices": [
+      "Thinner and lighter than safety rope",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 8 outline under Escape Rope vs. Fire Escape Rope."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8 Review",
+    "q": "In Chapter 8, which statement best matches Throwline for Water Rescue?",
+    "choices": [
+      "Ropes used during water rescue operations",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 8 outline under Throwline for Water Rescue."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8 Review",
+    "q": "In Chapter 8, which statement best matches Throwline for Water Rescue?",
+    "choices": [
+      "Floats on top of water",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 8 outline under Throwline for Water Rescue."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8 Review",
+    "q": "In Chapter 8, which statement best matches Stores throwlines?",
+    "choices": [
+      "Has a layer of sponge foam so it floats",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 8 outline under Stores throwlines."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8 Review",
+    "q": "In Chapter 8, which statement best matches Utility Rope?",
+    "choices": [
+      "Used when it is not necessary to support the weight of a person",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 8 outline under Utility Rope."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8 Review",
+    "q": "In Chapter 8, which statement best matches Utility Rope?",
+    "choices": [
+      "Hoisting or lowering tools or equipment",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 8 outline under Utility Rope."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8 Review",
+    "q": "In Chapter 8, which statement best matches Utility Rope?",
+    "choices": [
+      "Used to mark off areas or stabilize objects",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 8 outline under Utility Rope."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8 Review",
+    "q": "In Chapter 8, which statement best matches Webbing?",
+    "choices": [
+      "Woven material of flat or tubular weave in a long strip",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 8 outline under Webbing."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8 Review",
+    "q": "In Chapter 8, which statement best matches Webbing?",
+    "choices": [
+      "Used in conjunction with rope",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 8 outline under Webbing."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9 Review",
+    "q": "In Chapter 9, which statement best matches II. Purpose of a Fire Extinguisher?",
+    "choices": [
+      "Each agent is suitable for a specific type of fire",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 9 outline under II. Purpose of a Fire Extinguisher."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9 Review",
+    "q": "In Chapter 9, which statement best matches Familiar with fire extinguisher?",
+    "choices": [
+      "Fire extinguisher is close by",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 9 outline under Familiar with fire extinguisher."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9 Review",
+    "q": "In Chapter 9, which statement best matches Familiar with fire extinguisher?",
+    "choices": [
+      "Can become difficult and dangerous to control if it spreads",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 9 outline under Familiar with fire extinguisher."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9 Review",
+    "q": "In Chapter 9, which statement best matches \\\"Can\\\" person?",
+    "choices": [
+      "Carries an extinguisher into a building",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 9 outline under \"Can\" person."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9 Review",
+    "q": "In Chapter 9, which statement best matches \\\"Can\\\" person?",
+    "choices": [
+      "Fire in incipient stage: \"can\" person controls the growth or extinguishes before the engine crew sets up hose",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 9 outline under \"Can\" person."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9 Review",
+    "q": "In Chapter 9, which statement best matches \\\"One-shot\\\" devices?",
+    "choices": [
+      "Must control the fire before it is completely discharged or it will not be enough",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 9 outline under \"One-shot\" devices."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9 Review",
+    "q": "In Chapter 9, which statement best matches \\\"One-shot\\\" devices?",
+    "choices": [
+      "Do not place yourself in a dangerous situation",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 9 outline under \"One-shot\" devices."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9 Review",
+    "q": "In Chapter 9, which statement best matches NO WATER?",
+    "choices": [
+      "Class B fires (flammable liquids or gases like propane)",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 9 outline under NO WATER."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9 Review",
+    "q": "In Chapter 9, which statement best matches NO WATER?",
+    "choices": [
+      "Class C fires (energized electrical equipment)",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 9 outline under NO WATER."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9 Review",
+    "q": "In Chapter 9, which statement best matches Sustained chemical reaction?",
+    "choices": [
+      "Removing any of these things: no ignition or will extinguish",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 9 outline under Sustained chemical reaction."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9 Review",
+    "q": "In Chapter 9, which statement best matches Extinguishing Agents?",
+    "choices": [
+      "Extinguishing agents in portable fire extinguishers disrupt the fire tetrahedron by",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 9 outline under Extinguishing Agents."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9 Review",
+    "q": "In Chapter 9, which statement best matches Extinguishing Agents?",
+    "choices": [
+      "Stopping the combustion process (cooling fuel to below ignition temp)",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 9 outline under Extinguishing Agents."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9 Review",
+    "q": "In Chapter 9, which statement best matches Extinguishing Agents?",
+    "choices": [
+      "Blocking the supply of oxygen",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 9 outline under Extinguishing Agents."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9 Review",
+    "q": "In Chapter 9, which statement best matches Extinguishing Agents?",
+    "choices": [
+      "Both stopping combustion and blocking oxygen",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 9 outline under Extinguishing Agents."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9 Review",
+    "q": "In Chapter 9, which statement best matches Extinguishing Agents?",
+    "choices": [
+      "Interrupting the complex chemical reaction that occurs between heated fuel and oxygen",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 9 outline under Extinguishing Agents."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9 Review",
+    "q": "In Chapter 9, which statement best matches Barriers as Extinguishing Agents?",
+    "choices": [
+      "A barrier that interrupts the flow of oxygen can extinguish a fire",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 9 outline under Barriers as Extinguishing Agents."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9 Review",
+    "q": "In Chapter 9, which statement best matches Blanket of foam?",
+    "choices": [
+      "Surrounding fuel with carbon dioxide",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 9 outline under Blanket of foam."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9 Review",
+    "q": "In Chapter 9, which statement best matches Blanket of foam?",
+    "choices": [
+      "This does not cool the fuel and the fire could ignite again",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 9 outline under Blanket of foam."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9 Review",
+    "q": "In Chapter 9, which statement best matches IV. Classification and Rating of Fire Extinguishers?",
+    "choices": [
+      "Portable fire extinguishers are classified and rated based on their extinguishing properties and capabilities",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 9 outline under IV. Classification and Rating of Fire Extinguishers."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9 Review",
+    "q": "In Chapter 9, which statement best matches IV. Classification and Rating of Fire Extinguishers?",
+    "choices": [
+      "Use these ratings and classifications to decide",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 9 outline under IV. Classification and Rating of Fire Extinguishers."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9 Review",
+    "q": "In Chapter 9, which statement best matches IV. Classification and Rating of Fire Extinguishers?",
+    "choices": [
+      "Which fire extinguisher to use",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 9 outline under IV. Classification and Rating of Fire Extinguishers."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9 Review",
+    "q": "In Chapter 9, which statement best matches IV. Classification and Rating of Fire Extinguishers?",
+    "choices": [
+      "Which fire extinguisher to put in different locations",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 9 outline under IV. Classification and Rating of Fire Extinguishers."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9 Review",
+    "q": "In Chapter 9, which statement best matches Fire Extinguisher Ratings?",
+    "choices": [
+      "Rated with letters indicating the class of fire",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 9 outline under Fire Extinguisher Ratings."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9 Review",
+    "q": "In Chapter 9, which statement best matches Fire Extinguisher Ratings?",
+    "choices": [
+      "Multiple types of fire: multiple letters",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 9 outline under Fire Extinguisher Ratings."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9 Review",
+    "q": "In Chapter 9, which statement best matches Fire Extinguisher Ratings?",
+    "choices": [
+      "Class A and Class B fire extinguishers also include a number",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 9 outline under Fire Extinguisher Ratings."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9 Review",
+    "q": "In Chapter 9, which statement best matches Fire Extinguisher Ratings?",
+    "choices": [
+      "Equivalent amount of water after multiplying by 1.25 (Class A)",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 9 outline under Fire Extinguisher Ratings."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9 Review",
+    "q": "In Chapter 9, which statement best matches Fire Extinguisher Ratings?",
+    "choices": [
+      "Area in square feet of burning fuel the device can extinguish (Class B)",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 9 outline under Fire Extinguisher Ratings."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10 Review",
+    "q": "In Chapter 10, which statement best matches Review the Knowledge Objectives.?",
+    "choices": [
+      "Securing adequate water supply is a primary objective",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 10 outline under Review the Knowledge Objectives.."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10 Review",
+    "q": "In Chapter 10, which statement best matches Review the Knowledge Objectives.?",
+    "choices": [
+      "Water supply: source of water used by firefighters",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 10 outline under Review the Knowledge Objectives.."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10 Review",
+    "q": "In Chapter 10, which statement best matches Review the Knowledge Objectives.?",
+    "choices": [
+      "Must be reliable and have sufficient volume and pressure",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 10 outline under Review the Knowledge Objectives.."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10 Review",
+    "q": "In Chapter 10, which statement best matches II. Municipal Water Systems?",
+    "choices": [
+      "Owned and operated by a local government agency",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 10 outline under II. Municipal Water Systems."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10 Review",
+    "q": "In Chapter 10, which statement best matches Water Source?",
+    "choices": [
+      "Wells, rivers, streams, lakes, human-made water storage facilities",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 10 outline under Water Source."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10 Review",
+    "q": "In Chapter 10, which statement best matches Water Source?",
+    "choices": [
+      "Source depends on geographic and hydrologic features of the area",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 10 outline under Water Source."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10 Review",
+    "q": "In Chapter 10, which statement best matches Water Source?",
+    "choices": [
+      "Must be large enough to meet the total demands of the area",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 10 outline under Water Source."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10 Review",
+    "q": "In Chapter 10, which statement best matches Water Source?",
+    "choices": [
+      "Many municipal water systems draw water from multiple sources and include a large storage facility",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 10 outline under Water Source."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10 Review",
+    "q": "In Chapter 10, which statement best matches Water Treatment Facilities?",
+    "choices": [
+      "Impurities are removed from water",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 10 outline under Water Treatment Facilities."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10 Review",
+    "q": "In Chapter 10, which statement best matches Water Treatment Facilities?",
+    "choices": [
+      "Depends on the quality of untreated water source",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 10 outline under Water Treatment Facilities."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10 Review",
+    "q": "In Chapter 10, which statement best matches Water Treatment Facilities?",
+    "choices": [
+      "Some systems require extensive filtration",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 10 outline under Water Treatment Facilities."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10 Review",
+    "q": "In Chapter 10, which statement best matches Water Distribution System?",
+    "choices": [
+      "After treatment, water enters the distribution system",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 10 outline under Water Distribution System."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10 Review",
+    "q": "In Chapter 10, which statement best matches Water Distribution System?",
+    "choices": [
+      "Delivers water from the treatment facility to the end users",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 10 outline under Water Distribution System."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10 Review",
+    "q": "In Chapter 10, which statement best matches Water mains?",
+    "choices": [
+      "Pumps, storage tanks, control valves, reservoirs, etc",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 10 outline under Water mains."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10 Review",
+    "q": "In Chapter 10, which statement best matches Pressure requirements differ?",
+    "choices": [
+      "Water pumps with backup power supplies",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 10 outline under Pressure requirements differ."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10 Review",
+    "q": "In Chapter 10, which statement best matches Gravity-Feed System?",
+    "choices": [
+      "Water source, water treatment facility, and water storage facilities are located on high ground",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 10 outline under Gravity-Feed System."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10 Review",
+    "q": "In Chapter 10, which statement best matches Gravity-Feed System?",
+    "choices": [
+      "End users live in lower-lying areas",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 10 outline under Gravity-Feed System."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10 Review",
+    "q": "In Chapter 10, which statement best matches Combination Systems?",
+    "choices": [
+      "Use a combination pump and gravity-feed system to deliver water",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 10 outline under Combination Systems."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10 Review",
+    "q": "In Chapter 10, which statement best matches Combination Systems?",
+    "choices": [
+      "Pumps: deliver water from the treatment facility to elevated water storage towers",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 10 outline under Combination Systems."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10 Review",
+    "q": "In Chapter 10, which statement best matches These maintain pressure?",
+    "choices": [
+      "Combination systems must maintain enough water in tanks and reservoirs to meet demands",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 10 outline under These maintain pressure."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10 Review",
+    "q": "In Chapter 10, which statement best matches Distributor pipes (distributors)?",
+    "choices": [
+      "Size depends on the amount of water needed for normal consumption and fire protection",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 10 outline under Distributor pipes (distributors)."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10 Review",
+    "q": "In Chapter 10, which statement best matches Distributor pipes (distributors)?",
+    "choices": [
+      "Laid out in a grid pattern",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 10 outline under Distributor pipes (distributors)."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10 Review",
+    "q": "In Chapter 10, which statement best matches Control and Shutoff Valves?",
+    "choices": [
+      "Control valves are installed at intervals throughout a water distribution system",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 10 outline under Control and Shutoff Valves."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10 Review",
+    "q": "In Chapter 10, which statement best matches Control and Shutoff Valves?",
+    "choices": [
+      "Allow different sections of water supply to be turned off or isolated",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 10 outline under Control and Shutoff Valves."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10 Review",
+    "q": "In Chapter 10, which statement best matches Control and Shutoff Valves?",
+    "choices": [
+      "Shutoff valves are located at connection points where the underground mains meet the distributor pipes",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 10 outline under Control and Shutoff Valves."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10 Review",
+    "q": "In Chapter 10, which statement best matches Control and Shutoff Valves?",
+    "choices": [
+      "Fire department should notify the water department when fire operations will require prolonged use or large quantities of water",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 10 outline under Control and Shutoff Valves."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10 Review",
+    "q": "In Chapter 10, which statement best matches Fire Hydrants?",
+    "choices": [
+      "Provide water for firefighting purposes",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 10 outline under Fire Hydrants."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11 Review",
+    "q": "In Chapter 11, which statement best matches Fire Hose?",
+    "choices": [
+      "A flexible tube used to convey water or other extinguishing agents",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 11 outline under Fire Hose."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11 Review",
+    "q": "In Chapter 11, which statement best matches Supply hose (supply line)?",
+    "choices": [
+      "Delivers water to an attack engine from a pressurized source like a fire hydrant or supply engine",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 11 outline under Supply hose (supply line)."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11 Review",
+    "q": "In Chapter 11, which statement best matches Hose Sizes?",
+    "choices": [
+      "The inside diameter of the hose",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 11 outline under Hose Sizes."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11 Review",
+    "q": "In Chapter 11, which statement best matches Hose Sizes?",
+    "choices": [
+      "When it is filled with water and under pressure",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 11 outline under Hose Sizes."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11 Review",
+    "q": "In Chapter 11, which statement best matches Hose Sizes?",
+    "choices": [
+      "Range in size from \u00be to 6 inches",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 11 outline under Hose Sizes."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11 Review",
+    "q": "In Chapter 11, which statement best matches Small-Diameter Hose (SDH)?",
+    "choices": [
+      "1\u00bd - or 1\u00be-in. hose (both use the same couplings)",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 11 outline under Small-Diameter Hose (SDH)."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11 Review",
+    "q": "In Chapter 11, which statement best matches 50-foot lengths?",
+    "choices": [
+      "Primary difference is the amount of water that can flow",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 11 outline under 50-foot lengths."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11 Review",
+    "q": "In Chapter 11, which statement best matches 50-foot lengths?",
+    "choices": [
+      "1\u00bd in.: flow between 100 and 200 gallons/min",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 11 outline under 50-foot lengths."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11 Review",
+    "q": "In Chapter 11, which statement best matches 50-foot lengths?",
+    "choices": [
+      "1\u00be in.: between 150 and 250 gallons/min",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 11 outline under 50-foot lengths."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11 Review",
+    "q": "In Chapter 11, which statement best matches 50-foot lengths?",
+    "choices": [
+      "Most often the primary attack hose for most fires",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 11 outline under 50-foot lengths."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11 Review",
+    "q": "In Chapter 11, which statement best matches 50-foot lengths?",
+    "choices": [
+      "Can be operated by one firefighter",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 11 outline under 50-foot lengths."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11 Review",
+    "q": "In Chapter 11, which statement best matches 50-foot lengths?",
+    "choices": [
+      "Second firefighter makes it easier to advance and control the hose",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 11 outline under 50-foot lengths."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11 Review",
+    "q": "In Chapter 11, which statement best matches Medium-Diameter Hose (MDH)?",
+    "choices": [
+      "2\u00bd -in. and 3-in. hose",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 11 outline under Medium-Diameter Hose (MDH)."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11 Review",
+    "q": "In Chapter 11, which statement best matches Comes in 50-ft lengths?",
+    "choices": [
+      "2\u00bd -in hose can be used as attack hose or supply hose",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 11 outline under Comes in 50-ft lengths."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11 Review",
+    "q": "In Chapter 11, which statement best matches Comes in 50-ft lengths?",
+    "choices": [
+      "Most often attack hose when fires are too large to be controlled by 1\u00bd -in. or 1\u00be in. hose",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 11 outline under Comes in 50-ft lengths."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11 Review",
+    "q": "In Chapter 11, which statement best matches 250 gallons per minute?",
+    "choices": [
+      "Needs at least two firefighters needed to control",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 11 outline under 250 gallons per minute."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11 Review",
+    "q": "In Chapter 11, which statement best matches 250 gallons per minute?",
+    "choices": [
+      "50-ft length of dry 2\u00bd -in. hose = 30 lb",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 11 outline under 250 gallons per minute."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11 Review",
+    "q": "In Chapter 11, which statement best matches 250 gallons per minute?",
+    "choices": [
+      "When filled with water = 140 lb",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 11 outline under 250 gallons per minute."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11 Review",
+    "q": "In Chapter 11, which statement best matches 250 gallons per minute?",
+    "choices": [
+      "Used for interior attacks in large buildings and exterior attacks",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 11 outline under 250 gallons per minute."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11 Review",
+    "q": "In Chapter 11, which statement best matches 250 gallons per minute?",
+    "choices": [
+      "3-in. hose is used as both attack and supply hose",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 11 outline under 250 gallons per minute."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11 Review",
+    "q": "In Chapter 11, which statement best matches 250 gallons per minute?",
+    "choices": [
+      "Attack hose: delivers water to master stream appliances",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 11 outline under 250 gallons per minute."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11 Review",
+    "q": "In Chapter 11, which statement best matches 3\\u00bd in. or more?",
+    "choices": [
+      "Standard sizes are 4- and 5-in",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 11 outline under 3\u00bd in. or more."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11 Review",
+    "q": "In Chapter 11, which statement best matches Largest is 6-in.?",
+    "choices": [
+      "Standard: 100-ft lengths (can vary from 25 ft to 350 ft)",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 11 outline under Largest is 6-in.."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11 Review",
+    "q": "In Chapter 11, which statement best matches Largest is 6-in.?",
+    "choices": [
+      "Most are constructed as supply hose",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 11 outline under Largest is 6-in.."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11 Review",
+    "q": "In Chapter 11, which statement best matches Largest is 6-in.?",
+    "choices": [
+      "Some fire departments use LDH that can withstand higher pressures",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 11 outline under Largest is 6-in.."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11 Review",
+    "q": "In Chapter 11, which statement best matches Largest is 6-in.?",
+    "choices": [
+      "Water flow between 350 gallons/min and 1500 gallons/min",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 11 outline under Largest is 6-in.."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11 Review",
+    "q": "In Chapter 11, which statement best matches Largest is 6-in.?",
+    "choices": [
+      "Deliver water to master stream appliances",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 11 outline under Largest is 6-in.."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12 Review",
+    "q": "In Chapter 12, which statement best matches Remove victims?",
+    "choices": [
+      "Give firefighters emergency egress (from window, cockloft, or attic)",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 12 outline under Remove victims."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12 Review",
+    "q": "In Chapter 12, which statement best matches Remove victims?",
+    "choices": [
+      "Provide a safe pathway between floors",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 12 outline under Remove victims."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12 Review",
+    "q": "In Chapter 12, which statement best matches Remove victims?",
+    "choices": [
+      "Provide stable footing and distribute weight during roof operations",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 12 outline under Remove victims."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12 Review",
+    "q": "In Chapter 12, which statement best matches Climb over a fence?",
+    "choices": [
+      "Funnel water out of a building",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 12 outline under Climb over a fence."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12 Review",
+    "q": "In Chapter 12, which statement best matches Uses of Ladders in Non-Firefighting Situations?",
+    "choices": [
+      "Reach an injured person in a ravine",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 12 outline under Uses of Ladders in Non-Firefighting Situations."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12 Review",
+    "q": "In Chapter 12, which statement best matches Uses of Ladders in Non-Firefighting Situations?",
+    "choices": [
+      "Access a victim or bring aid to a person trapped in a collapsed trench",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 12 outline under Uses of Ladders in Non-Firefighting Situations."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12 Review",
+    "q": "In Chapter 12, which statement best matches Uses of Ladders in Non-Firefighting Situations?",
+    "choices": [
+      "Provide access to or escape from other below-grade locations",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 12 outline under Uses of Ladders in Non-Firefighting Situations."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12 Review",
+    "q": "In Chapter 12, which statement best matches Uses of Ladders in Non-Firefighting Situations?",
+    "choices": [
+      "Provide access to and exit from buses, railcars, and airplanes",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 12 outline under Uses of Ladders in Non-Firefighting Situations."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12 Review",
+    "q": "In Chapter 12, which statement best matches Uses of Ladders in Non-Firefighting Situations?",
+    "choices": [
+      "Used during hazardous materials incidents",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 12 outline under Uses of Ladders in Non-Firefighting Situations."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12 Review",
+    "q": "In Chapter 12, which statement best matches Uses of Ladders in Non-Firefighting Situations?",
+    "choices": [
+      "Ramps to move equipment during emergencies",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 12 outline under Uses of Ladders in Non-Firefighting Situations."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12 Review",
+    "q": "In Chapter 12, which statement best matches III. Ladder Construction and Components?",
+    "choices": [
+      "All ladders have two beams connected by a series of parallel rungs",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 12 outline under III. Ladder Construction and Components."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12 Review",
+    "q": "In Chapter 12, which statement best matches Parts of a Ladder?",
+    "choices": [
+      "Tip: very top of the ladder",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 12 outline under Parts of a Ladder."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12 Review",
+    "q": "In Chapter 12, which statement best matches Parts of a Ladder?",
+    "choices": [
+      "Butt (heel or base): end of the ladder placed against the ground",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 12 outline under Parts of a Ladder."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12 Review",
+    "q": "In Chapter 12, which statement best matches Parts of a Ladder?",
+    "choices": [
+      "Butt spurs: metal spikes attached to the butt that prevent the butt from slipping",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 12 outline under Parts of a Ladder."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12 Review",
+    "q": "In Chapter 12, which statement best matches Parts of a Ladder?",
+    "choices": [
+      "Heat sensor labels: change color when the ladder is exposed to heat",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 12 outline under Parts of a Ladder."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12 Review",
+    "q": "In Chapter 12, which statement best matches Parts of a Ladder?",
+    "choices": [
+      "Protection plates: reinforcing pieces on metal and fiberglass ladders",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 12 outline under Parts of a Ladder."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12 Review",
+    "q": "In Chapter 12, which statement best matches Parts of a Ladder?",
+    "choices": [
+      "Tie rod: metal bar under rungs of wood ladders",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 12 outline under Parts of a Ladder."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12 Review",
+    "q": "In Chapter 12, which statement best matches Butt Spurs?",
+    "choices": [
+      "Metal spikes attached to the butt of a ladder",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 12 outline under Butt Spurs."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12 Review",
+    "q": "In Chapter 12, which statement best matches Butt Spurs?",
+    "choices": [
+      "Prevent the butt from slipping out of position",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 12 outline under Butt Spurs."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12 Review",
+    "q": "In Chapter 12, which statement best matches Heat Sensor Labels?",
+    "choices": [
+      "Change color when exposed to heat",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 12 outline under Heat Sensor Labels."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12 Review",
+    "q": "In Chapter 12, which statement best matches Heat Sensor Labels?",
+    "choices": [
+      "Activate when exposed to a temperature of approximately 300\u00b0F",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 12 outline under Heat Sensor Labels."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12 Review",
+    "q": "In Chapter 12, which statement best matches IV. Types of Ladders?",
+    "choices": [
+      "Ladders used in the fire service can be classified into two broad categories: ground and aerial",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 12 outline under IV. Types of Ladders."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12 Review",
+    "q": "In Chapter 12, which statement best matches Ground ladders?",
+    "choices": [
+      "Portable ladders carried on engines and removed to be used as needed",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 12 outline under Ground ladders."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12 Review",
+    "q": "In Chapter 12, which statement best matches Aerial ladders?",
+    "choices": [
+      "Permanently mounted power-operated ladders on an apparatus",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 12 outline under Aerial ladders."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12 Review",
+    "q": "In Chapter 12, which statement best matches Aerial ladders?",
+    "choices": [
+      "Have a working length of between 50 ft and 137 ft",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 12 outline under Aerial ladders."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12 Review",
+    "q": "In Chapter 12, which statement best matches Ground Ladders?",
+    "choices": [
+      "Straight ladder (single ladder or wall ladder)",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 12 outline under Ground Ladders."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12 Review",
+    "q": "In Chapter 12, which statement best matches Can be raised quickly?",
+    "choices": [
+      "Can reach windows and roofs of one- and two-story structures",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 12 outline under Can be raised quickly."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13 Review",
+    "q": "In Chapter 13, which statement best matches Evolutions?",
+    "choices": [
+      "Standard sets of steps for working on the fire ground and during training",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 13 outline under Evolutions."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13 Review",
+    "q": "In Chapter 13, which statement best matches Evolutions?",
+    "choices": [
+      "Practiced to become proficient at moving and placing fire hose",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 13 outline under Evolutions."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13 Review",
+    "q": "In Chapter 13, which statement best matches Evolutions?",
+    "choices": [
+      "All firefighters should know how to perform all standard evolutions quickly and efficiently",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 13 outline under Evolutions."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13 Review",
+    "q": "In Chapter 13, which statement best matches The steps involved with?",
+    "choices": [
+      "Deploying and laying supply hose between a water source and an attack or supply engine",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 13 outline under The steps involved with."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13 Review",
+    "q": "In Chapter 13, which statement best matches The steps involved with?",
+    "choices": [
+      "Attaching hose to the connections on a pump and a hydrant",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 13 outline under The steps involved with."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13 Review",
+    "q": "In Chapter 13, which statement best matches The steps involved with?",
+    "choices": [
+      "Carrying and advancing supply hose",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 13 outline under The steps involved with."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13 Review",
+    "q": "In Chapter 13, which statement best matches The steps involved with?",
+    "choices": [
+      "Loading the hose onto the apparatus so that it can be deployed quickly and easily",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 13 outline under The steps involved with."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13 Review",
+    "q": "In Chapter 13, which statement best matches The steps involved with?",
+    "choices": [
+      "Attack engine: an engine used to pump water through attack lines at the fire ground",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 13 outline under The steps involved with."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13 Review",
+    "q": "In Chapter 13, which statement best matches The steps involved with?",
+    "choices": [
+      "Supply engine: engine used to pump water to an attack engine using supply lines",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 13 outline under The steps involved with."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13 Review",
+    "q": "In Chapter 13, which statement best matches The steps involved with?",
+    "choices": [
+      "Hose bed: most hose is carried here on the apparatus",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 13 outline under The steps involved with."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13 Review",
+    "q": "In Chapter 13, which statement best matches The steps involved with?",
+    "choices": [
+      "The most common way to deliver water to the fire pump on an engine is from a pressurized water source (fire hydrant)",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 13 outline under The steps involved with."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13 Review",
+    "q": "In Chapter 13, which statement best matches Connecting an Engine to a Fire Hydrant?",
+    "choices": [
+      "Supply hose is used to deliver water needed to fight the fire over a short distance",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 13 outline under Connecting an Engine to a Fire Hydrant."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13 Review",
+    "q": "In Chapter 13, which statement best matches Soft sleeve hose?",
+    "choices": [
+      "Used to transport water from a pressurized source to the suction side of the fire pump",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 13 outline under Soft sleeve hose."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13 Review",
+    "q": "In Chapter 13, which statement best matches Laying Supply Hose?",
+    "choices": [
+      "Objective: to remove supply hose from the hose bed and place it between a water supply source and an engine",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 13 outline under Laying Supply Hose."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13 Review",
+    "q": "In Chapter 13, which statement best matches Forward Hose Lay (AKA Straight Hose Lay)?",
+    "choices": [
+      "Most common way of laying hose",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 13 outline under Forward Hose Lay (AKA Straight Hose Lay)."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13 Review",
+    "q": "In Chapter 13, which statement best matches Forward Hose Lay (AKA Straight Hose Lay)?",
+    "choices": [
+      "Supply hose is pulled from the hose bed on the attack engine and anchored near the water source, usually the hydrant",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 13 outline under Forward Hose Lay (AKA Straight Hose Lay)."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13 Review",
+    "q": "In Chapter 13, which statement best matches Forward Hose Lay (AKA Straight Hose Lay)?",
+    "choices": [
+      "Engine is slowly driven forward towards the fire, unfolding the hose from the hose bed as it drives",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 13 outline under Forward Hose Lay (AKA Straight Hose Lay)."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13 Review",
+    "q": "In Chapter 13, which statement best matches Forward Hose Lay (AKA Straight Hose Lay)?",
+    "choices": [
+      "Establishes water supply without assistance",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 13 outline under Forward Hose Lay (AKA Straight Hose Lay)."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13 Review",
+    "q": "In Chapter 13, which statement best matches Forward Hose Lay (AKA Straight Hose Lay)?",
+    "choices": [
+      "Places the attack engine close to the fire",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 13 outline under Forward Hose Lay (AKA Straight Hose Lay)."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13 Review",
+    "q": "In Chapter 13, which statement best matches Forward Hose Lay (AKA Straight Hose Lay)?",
+    "choices": [
+      "Often used by first-arriving company",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 13 outline under Forward Hose Lay (AKA Straight Hose Lay)."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13 Review",
+    "q": "In Chapter 13, which statement best matches Performing the Forward Hose Lay?",
+    "choices": [
+      "Engine stops near the fire hydrant",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 13 outline under Performing the Forward Hose Lay."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13 Review",
+    "q": "In Chapter 13, which statement best matches Steps off the apparatus?",
+    "choices": [
+      "Grasps the coupling on the hose",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 13 outline under Steps off the apparatus."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13 Review",
+    "q": "In Chapter 13, which statement best matches Steps off the apparatus?",
+    "choices": [
+      "Walks toward the hydrant, pulling the hose behind them",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 13 outline under Steps off the apparatus."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13 Review",
+    "q": "In Chapter 13, which statement best matches Steps off the apparatus?",
+    "choices": [
+      "6 ft past the hydrant: returns to the hydrant and loops the end of supply hose around the base",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 13 outline under Steps off the apparatus."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13 Review",
+    "q": "In Chapter 13, which statement best matches Steps off the apparatus?",
+    "choices": [
+      "Apparatus proceeds to the fire and hose unfolds",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 13 outline under Steps off the apparatus."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13 Review",
+    "q": "In Chapter 13, which statement best matches Steps off the apparatus?",
+    "choices": [
+      "Firefighter at hydrant waits for a signal to open the hydrant",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 13 outline under Steps off the apparatus."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13 Review",
+    "q": "In Chapter 13, which statement best matches Reverse Hose Lay?",
+    "choices": [
+      "Opposite of the forward hose lay",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 13 outline under Reverse Hose Lay."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14 Review",
+    "q": "In Chapter 14, which statement best matches Review the Knowledge Objectives?",
+    "choices": [
+      "Fire attack is the process of cooling the fire gases and suppressing the fire",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 14 outline under Review the Knowledge Objectives."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14 Review",
+    "q": "In Chapter 14, which statement best matches Assessment of the Fire Attack Strategies?",
+    "choices": [
+      "Exterior attack: attack conducted from outside the structure",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 14 outline under Assessment of the Fire Attack Strategies."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14 Review",
+    "q": "In Chapter 14, which statement best matches Assessment of the Fire Attack Strategies?",
+    "choices": [
+      "Interior attack: firefighters enter a building to fight the fire",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 14 outline under Assessment of the Fire Attack Strategies."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14 Review",
+    "q": "In Chapter 14, which statement best matches Assessment of the Fire Attack Strategies?",
+    "choices": [
+      "Rapid intervention crew (RIC): two-in/two-out rule. Two firefighters standing ready outside of the danger area",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 14 outline under Assessment of the Fire Attack Strategies."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14 Review",
+    "q": "In Chapter 14, which statement best matches Assessment of the Fire Attack Strategies?",
+    "choices": [
+      "Knock down: initial goal of suppression. Attack the fire to the point where it is almost extinguished and unlikely to extend",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 14 outline under Assessment of the Fire Attack Strategies."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14 Review",
+    "q": "In Chapter 14, which statement best matches Assessment of the Fire Attack Strategies?",
+    "choices": [
+      "Overhaul: finding, exposing, and suppressing any smoldering or hidden pockets of fire",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 14 outline under Assessment of the Fire Attack Strategies."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14 Review",
+    "q": "In Chapter 14, which statement best matches Assessment of the Fire Attack Strategies?",
+    "choices": [
+      "Firefighters must know how to operate small and large handlines",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 14 outline under Assessment of the Fire Attack Strategies."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14 Review",
+    "q": "In Chapter 14, which statement best matches Exterior attack?",
+    "choices": [
+      "Direct water streams toward the fire from a safe distance while moving away from the building or fire",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 14 outline under Exterior attack."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14 Review",
+    "q": "In Chapter 14, which statement best matches Used when?",
+    "choices": [
+      "The structure is heavily involved in fire",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 14 outline under Used when."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14 Review",
+    "q": "In Chapter 14, which statement best matches Used when?",
+    "choices": [
+      "The level of risk to firefighters makes an interior, offensive attack unacceptable",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 14 outline under Used when."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14 Review",
+    "q": "In Chapter 14, which statement best matches Used when?",
+    "choices": [
+      "Objective: prevent the fire from spreading",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 14 outline under Used when."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14 Review",
+    "q": "In Chapter 14, which statement best matches Interior attack?",
+    "choices": [
+      "Conducted by advancing hose lines toward a building or the fire seat to allow firefighters to get close enough to apply extinguishing agents",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 14 outline under Interior attack."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14 Review",
+    "q": "In Chapter 14, which statement best matches Interior attack?",
+    "choices": [
+      "Exposes firefighters to heat and smoke",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 14 outline under Interior attack."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14 Review",
+    "q": "In Chapter 14, which statement best matches Interior attack?",
+    "choices": [
+      "Used when the fire is not too large or too dangerous",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 14 outline under Interior attack."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14 Review",
+    "q": "In Chapter 14, which statement best matches Requires well-planned coordination?",
+    "choices": [
+      "Ventilation, operating hose lines, conducting search and rescue",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 14 outline under Requires well-planned coordination."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14 Review",
+    "q": "In Chapter 14, which statement best matches Requires well-planned coordination?",
+    "choices": [
+      "Primary objective: get to the seat of the fire for extinguishment",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 14 outline under Requires well-planned coordination."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14 Review",
+    "q": "In Chapter 14, which statement best matches Requires well-planned coordination?",
+    "choices": [
+      "When successful: fire is controlled with least amount of property damage",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 14 outline under Requires well-planned coordination."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14 Review",
+    "q": "In Chapter 14, which statement best matches Steps to Offensive Operations?",
+    "choices": [
+      "Type of attack is determined, communicated to all, and continuously re-evaluated",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 14 outline under Steps to Offensive Operations."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14 Review",
+    "q": "In Chapter 14, which statement best matches Always don full PPE and SCBA?",
+    "choices": [
+      "Select the attack line and nozzle",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 14 outline under Always don full PPE and SCBA."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14 Review",
+    "q": "In Chapter 14, which statement best matches Advance the hose line?",
+    "choices": [
+      "Check for high heat behind the door before entering",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 14 outline under Advance the hose line."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14 Review",
+    "q": "In Chapter 14, which statement best matches Direct Attack?",
+    "choices": [
+      "Firefighter delivers water directly onto the base of the fire",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 14 outline under Direct Attack."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14 Review",
+    "q": "In Chapter 14, which statement best matches Direct Attack?",
+    "choices": [
+      "Uses a solid or straight stream to cool the burning surface until its temperature is below its ignition temperature",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 14 outline under Direct Attack."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14 Review",
+    "q": "In Chapter 14, which statement best matches Direct Attack?",
+    "choices": [
+      "Apply water until flame is no longer visible",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 14 outline under Direct Attack."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14 Review",
+    "q": "In Chapter 14, which statement best matches Indirect Attack?",
+    "choices": [
+      "Apply water to the hot gases created by combustion to cool them",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 14 outline under Indirect Attack."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14 Review",
+    "q": "In Chapter 14, which statement best matches Indirect Attack?",
+    "choices": [
+      "Use a straight or solid stream",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 14 outline under Indirect Attack."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14 Review",
+    "q": "In Chapter 14, which statement best matches Indirect Attack?",
+    "choices": [
+      "Sweep the ceiling with water",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 14 outline under Indirect Attack."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14 Review",
+    "q": "In Chapter 14, which statement best matches Indirect Attack?",
+    "choices": [
+      "Goal: absorb the heat radiating from the walls and ceiling and cool hot gases",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 14 outline under Indirect Attack."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14 Review",
+    "q": "In Chapter 14, which statement best matches Indirect Attack?",
+    "choices": [
+      "Water steam may also hit and cool some solid fuel",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 14 outline under Indirect Attack."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14 Review",
+    "q": "In Chapter 14, which statement best matches Indirect Attack?",
+    "choices": [
+      "Can be accomplished from a safer location",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 14 outline under Indirect Attack."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15 Review",
+    "q": "In Chapter 15, which statement best matches II. Size-Up and Priority of Entry?",
+    "choices": [
+      "Company officer decides when and where to force entry and the tactics used",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 15 outline under II. Size-Up and Priority of Entry."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15 Review",
+    "q": "In Chapter 15, which statement best matches II. Size-Up and Priority of Entry?",
+    "choices": [
+      "Select the right tools and tactics for the emergency",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 15 outline under II. Size-Up and Priority of Entry."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15 Review",
+    "q": "In Chapter 15, which statement best matches Alarm but not smoke?",
+    "choices": [
+      "Odor investigations with no odor",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 15 outline under Alarm but not smoke."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15 Review",
+    "q": "In Chapter 15, which statement best matches Alarm but not smoke?",
+    "choices": [
+      "EMS calls with minor complaint",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 15 outline under Alarm but not smoke."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15 Review",
+    "q": "In Chapter 15, which statement best matches III. Building Components Relevant to Forcible Entry?",
+    "choices": [
+      "To negotiate the physical obstacles barring firefighters from entry, it's important to understand",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 15 outline under III. Building Components Relevant to Forcible Entry."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15 Review",
+    "q": "In Chapter 15, which statement best matches Swinging Doors?",
+    "choices": [
+      "Most common type of pedestrian door",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 15 outline under Swinging Doors."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15 Review",
+    "q": "In Chapter 15, which statement best matches Swinging Doors?",
+    "choices": [
+      "Hinges on one side and swing from that side",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 15 outline under Swinging Doors."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15 Review",
+    "q": "In Chapter 15, which statement best matches Swinging Doors?",
+    "choices": [
+      "Open in only one direction",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 15 outline under Swinging Doors."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15 Review",
+    "q": "In Chapter 15, which statement best matches Exterior entry doors to?",
+    "choices": [
+      "Single-family homes: inward swinging doors",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 15 outline under Exterior entry doors to."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15 Review",
+    "q": "In Chapter 15, which statement best matches Hollow core?",
+    "choices": [
+      "Glass storefront doors (commercial buildings)",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 15 outline under Hollow core."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15 Review",
+    "q": "In Chapter 15, which statement best matches Hollow core?",
+    "choices": [
+      "Metal-clad doors: solid-core covered in sheet metal",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 15 outline under Hollow core."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15 Review",
+    "q": "In Chapter 15, which statement best matches Rare in recent construction?",
+    "choices": [
+      "Types of swinging doors: Solid-core door",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 15 outline under Rare in recent construction."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15 Review",
+    "q": "In Chapter 15, which statement best matches Rare in recent construction?",
+    "choices": [
+      "Made of solid wood panels",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 15 outline under Rare in recent construction."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15 Review",
+    "q": "In Chapter 15, which statement best matches Rare in recent construction?",
+    "choices": [
+      "Fit together to look and feel like a single, solid piece",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 15 outline under Rare in recent construction."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15 Review",
+    "q": "In Chapter 15, which statement best matches Rare in recent construction?",
+    "choices": [
+      "Types of swinging doors: Hollow-core door",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 15 outline under Rare in recent construction."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15 Review",
+    "q": "In Chapter 15, which statement best matches Usually not hollow?",
+    "choices": [
+      "Outer covering over a framework with filling material",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 15 outline under Usually not hollow."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15 Review",
+    "q": "In Chapter 15, which statement best matches Mineral-core door?",
+    "choices": [
+      "Types of swinging doors: Glass storefront door",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 15 outline under Mineral-core door."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15 Review",
+    "q": "In Chapter 15, which statement best matches Mineral-core door?",
+    "choices": [
+      "Commercial glass framed in hollow aluminum tubing",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 15 outline under Mineral-core door."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15 Review",
+    "q": "In Chapter 15, which statement best matches Swinging door frames?",
+    "choices": [
+      "Swinging door frames are attached to the wall at the door opening",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 15 outline under Swinging door frames."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15 Review",
+    "q": "In Chapter 15, which statement best matches Metal?",
+    "choices": [
+      "Prevents the door from traveling in the opposite direction of the intended swing",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 15 outline under Metal."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15 Review",
+    "q": "In Chapter 15, which statement best matches Swinging door frames: Metal?",
+    "choices": [
+      "Glass storefront doors are set into a frame made of the same aluminum tubing the door is made with",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 15 outline under Swinging door frames: Metal."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15 Review",
+    "q": "In Chapter 15, which statement best matches Swinging door frames: Metal?",
+    "choices": [
+      "Aluminum door stop bolted or snapped into place",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 15 outline under Swinging door frames: Metal."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15 Review",
+    "q": "In Chapter 15, which statement best matches Swinging door frames: Metal?",
+    "choices": [
+      "Steel door frames: folded steel with a door stop that cannot be removed",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 15 outline under Swinging door frames: Metal."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15 Review",
+    "q": "In Chapter 15, which statement best matches Swinging door frames: Metal?",
+    "choices": [
+      "Metal frame is hollow when put into hollow walls",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 15 outline under Swinging door frames: Metal."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15 Review",
+    "q": "In Chapter 15, which statement best matches Swinging door frames: Metal?",
+    "choices": [
+      "Exterior or load-bearing walls: filled with concrete",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 15 outline under Swinging door frames: Metal."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15 Review",
+    "q": "In Chapter 15, which statement best matches Hinges for swinging doors?",
+    "choices": [
+      "Hinges attach a swinging door to the frame",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 15 outline under Hinges for swinging doors."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15 Review",
+    "q": "In Chapter 15, which statement best matches Hinges for swinging doors?",
+    "choices": [
+      "Frame-side hinge plate connects to the frame",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 15 outline under Hinges for swinging doors."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15 Review",
+    "q": "In Chapter 15, which statement best matches Hinges for swinging doors?",
+    "choices": [
+      "Door-side hinge plate connects to the door",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 15 outline under Hinges for swinging doors."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15 Review",
+    "q": "In Chapter 15, which statement best matches Hinges for swinging doors?",
+    "choices": [
+      "A pin connects the two hinge plates",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 15 outline under Hinges for swinging doors."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15 Review",
+    "q": "In Chapter 15, which statement best matches Sliding Glass Door (Door Wall or Arcadia Door)?",
+    "choices": [
+      "Large sheet of tempered glass framed in wood, vinyl, or metal",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 15 outline under Sliding Glass Door (Door Wall or Arcadia Door)."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15 Review",
+    "q": "In Chapter 15, which statement best matches Sliding Glass Door (Door Wall or Arcadia Door)?",
+    "choices": [
+      "Automatic-opening sliding glass doors: glass storefronts, hotels, etc",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 15 outline under Sliding Glass Door (Door Wall or Arcadia Door)."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16 Review",
+    "q": "In Chapter 16, which statement best matches II. Ventilation and Fire Behavior?",
+    "choices": [
+      "Fire service ventilation can be looked at as a two-step process of assessment and execution",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 16 outline under II. Ventilation and Fire Behavior."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16 Review",
+    "q": "In Chapter 16, which statement best matches II. Ventilation and Fire Behavior?",
+    "choices": [
+      "Assessment: done during size-up, determines need for ventilation, location, and coordination",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 16 outline under II. Ventilation and Fire Behavior."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16 Review",
+    "q": "In Chapter 16, which statement best matches II. Ventilation and Fire Behavior?",
+    "choices": [
+      "Why am I ventilating?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 16 outline under II. Ventilation and Fire Behavior."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16 Review",
+    "q": "In Chapter 16, which statement best matches II. Ventilation and Fire Behavior?",
+    "choices": [
+      "Where do I want to accomplish ventilation?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 16 outline under II. Ventilation and Fire Behavior."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16 Review",
+    "q": "In Chapter 16, which statement best matches II. Ventilation and Fire Behavior?",
+    "choices": [
+      "Horizontal ventilation: open or remove windows or doors for horizontal air flow",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 16 outline under II. Ventilation and Fire Behavior."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16 Review",
+    "q": "In Chapter 16, which statement best matches II. Ventilation and Fire Behavior?",
+    "choices": [
+      "Vertical ventilation: open bulkhead doors and skylights and cut openings in the roof for vertical airflow",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 16 outline under II. Ventilation and Fire Behavior."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16 Review",
+    "q": "In Chapter 16, which statement best matches Before ventilating?",
+    "choices": [
+      "Understand how an action will affect fire behavior",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 16 outline under Before ventilating."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16 Review",
+    "q": "In Chapter 16, which statement best matches Before ventilating?",
+    "choices": [
+      "Is it a ventilation-limited fire or fuel-limited fire?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 16 outline under Before ventilating."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16 Review",
+    "q": "In Chapter 16, which statement best matches Before ventilating?",
+    "choices": [
+      "Fires in structures made of modern, synthetic materials will grow faster than those in older structures with natural-based materials",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 16 outline under Before ventilating."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16 Review",
+    "q": "In Chapter 16, which statement best matches Before ventilating?",
+    "choices": [
+      "Any introduction of oxygen will likely change the fire from ventilation-limited (decay stage) to fuel-limited",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 16 outline under Before ventilating."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16 Review",
+    "q": "In Chapter 16, which statement best matches Before ventilating?",
+    "choices": [
+      "Any opening establishes a potential flow path within the structure",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 16 outline under Before ventilating."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16 Review",
+    "q": "In Chapter 16, which statement best matches Flow Path?",
+    "choices": [
+      "Route along which the heat, smoke, and hot gases move",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 16 outline under Flow Path."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16 Review",
+    "q": "In Chapter 16, which statement best matches Flow Path?",
+    "choices": [
+      "From the higher-pressure area inside the fire compartment to the lower-pressure area outside the fire compartment",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 16 outline under Flow Path."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16 Review",
+    "q": "In Chapter 16, which statement best matches Flow Path?",
+    "choices": [
+      "Neutral plane: the place where the pressure exerted by the lighter hot gases flowing out and the pressure of the cooler air flowing in is equal",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 16 outline under Flow Path."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16 Review",
+    "q": "In Chapter 16, which statement best matches Flow Path?",
+    "choices": [
+      "Bidirectional: occurs when there is one opening at the same level as the fire. Fire gases flow out and air flows in at the same opening",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 16 outline under Flow Path."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16 Review",
+    "q": "In Chapter 16, which statement best matches Flow Path?",
+    "choices": [
+      "Flow path is determined by the building design and which doors and windows are open to the outside",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 16 outline under Flow Path."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16 Review",
+    "q": "In Chapter 16, which statement best matches Impact of Door Control?",
+    "choices": [
+      "After size-up, the next action is usually gaining access to the structure by opening a door",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 16 outline under Impact of Door Control."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16 Review",
+    "q": "In Chapter 16, which statement best matches Impact of Door Control?",
+    "choices": [
+      "May be necessary to fight the fire",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 16 outline under Impact of Door Control."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16 Review",
+    "q": "In Chapter 16, which statement best matches Impact of Door Control?",
+    "choices": [
+      "Changes the ventilation profile of the fire by supplying additional oxygen",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 16 outline under Impact of Door Control."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16 Review",
+    "q": "In Chapter 16, which statement best matches Impact of Door Control?",
+    "choices": [
+      "Pay attention to the air flow through the door when you open it",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 16 outline under Impact of Door Control."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16 Review",
+    "q": "In Chapter 16, which statement best matches Impact of Door Control?",
+    "choices": [
+      "Rapid rush out or a tunneling effect?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 16 outline under Impact of Door Control."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16 Review",
+    "q": "In Chapter 16, which statement best matches Could be ventilation-limited fire?",
+    "choices": [
+      "Sometimes the most effective act in ventilation is to limit it until a coordinated attack can be made",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 16 outline under Could be ventilation-limited fire."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16 Review",
+    "q": "In Chapter 16, which statement best matches Could be ventilation-limited fire?",
+    "choices": [
+      "Keep the door closed as much as possible",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 16 outline under Could be ventilation-limited fire."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16 Review",
+    "q": "In Chapter 16, which statement best matches Could be ventilation-limited fire?",
+    "choices": [
+      "Open it just enough to allow the hose line to be advanced",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 16 outline under Could be ventilation-limited fire."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16 Review",
+    "q": "In Chapter 16, which statement best matches Could be ventilation-limited fire?",
+    "choices": [
+      "Manning the door: positioning a firefighter at the door to maintain a partial door closure",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 16 outline under Could be ventilation-limited fire."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16 Review",
+    "q": "In Chapter 16, which statement best matches Could be ventilation-limited fire?",
+    "choices": [
+      "This firefighter can also assist in advancing the hose line",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 16 outline under Could be ventilation-limited fire."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16 Review",
+    "q": "In Chapter 16, which statement best matches Could be ventilation-limited fire?",
+    "choices": [
+      "Close interior doors after searching a room",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 16 outline under Could be ventilation-limited fire."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Ch 17 Review",
+    "q": "In Chapter 17, which statement best matches Search and Rescue?",
+    "choices": [
+      "Search and rescue are done together",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 17 outline under Search and Rescue."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Ch 17 Review",
+    "q": "In Chapter 17, which statement best matches Primary search?",
+    "choices": [
+      "Rescue: physically removing a victim from a hazardous environment",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 17 outline under Primary search."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Ch 17 Review",
+    "q": "In Chapter 17, which statement best matches Search and Rescue Operations?",
+    "choices": [
+      "Any fire department company or unit can be assigned search and rescue operations",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 17 outline under Search and Rescue Operations."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Ch 17 Review",
+    "q": "In Chapter 17, which statement best matches Search and Rescue Operations?",
+    "choices": [
+      "Search and rescue operations must be done quickly and efficiently",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 17 outline under Search and Rescue Operations."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Ch 17 Review",
+    "q": "In Chapter 17, which statement best matches Search and Rescue Operations?",
+    "choices": [
+      "Never assume a building is unoccupied",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 17 outline under Search and Rescue Operations."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Ch 17 Review",
+    "q": "In Chapter 17, which statement best matches Search and Rescue Operations?",
+    "choices": [
+      "The IC decides if it is safe to enter a building to search",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 17 outline under Search and Rescue Operations."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Ch 17 Review",
+    "q": "In Chapter 17, which statement best matches Coordination with Fire Suppression Operations?",
+    "choices": [
+      "IC and firefighters must plan and coordinate all fire suppression operations",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 17 outline under Coordination with Fire Suppression Operations."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Ch 17 Review",
+    "q": "In Chapter 17, which statement best matches Consider?",
+    "choices": [
+      "Flow and path of the fire",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 17 outline under Consider."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Ch 17 Review",
+    "q": "In Chapter 17, which statement best matches Transitional Attack?",
+    "choices": [
+      "Step 1: cool down the interior with water applied from the exterior",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 17 outline under Transitional Attack."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Ch 17 Review",
+    "q": "In Chapter 17, which statement best matches Transitional Attack?",
+    "choices": [
+      "Step 2: transition to an interior attack for final suppression",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 17 outline under Transitional Attack."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Ch 17 Review",
+    "q": "In Chapter 17, which statement best matches Transitional Attack?",
+    "choices": [
+      "This is when the search and rescue team enters",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 17 outline under Transitional Attack."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Ch 17 Review",
+    "q": "In Chapter 17, which statement best matches Sometimes needed?",
+    "choices": [
+      "Sometimes it's best to limit it",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 17 outline under Sometimes needed."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Ch 17 Review",
+    "q": "In Chapter 17, which statement best matches Sometimes needed?",
+    "choices": [
+      "Ladders raised to provide escape routes",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 17 outline under Sometimes needed."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Ch 17 Review",
+    "q": "In Chapter 17, which statement best matches Information Gathering?",
+    "choices": [
+      "Searching for potential victims can provide information about the location and extent of the fire",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 17 outline under Information Gathering."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Ch 17 Review",
+    "q": "In Chapter 17, which statement best matches Size-Up?",
+    "choices": [
+      "Size-up should include an evaluation of the following",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 17 outline under Size-Up."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Ch 17 Review",
+    "q": "In Chapter 17, which statement best matches Size-Up?",
+    "choices": [
+      "Number of occupants in the building",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 17 outline under Size-Up."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Ch 17 Review",
+    "q": "In Chapter 17, which statement best matches Their location(s)?",
+    "choices": [
+      "The degree of risk to their lives",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 17 outline under Their location(s)."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Ch 17 Review",
+    "q": "In Chapter 17, which statement best matches Their location(s)?",
+    "choices": [
+      "The probability of finding them",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 17 outline under Their location(s)."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Ch 17 Review",
+    "q": "In Chapter 17, which statement best matches Their location(s)?",
+    "choices": [
+      "Their ability to evacuate themselves",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 17 outline under Their location(s)."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Ch 17 Review",
+    "q": "In Chapter 17, which statement best matches Their location(s)?",
+    "choices": [
+      "If important size-up information isn't available, use observations and expectations based on",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 17 outline under Their location(s)."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Ch 17 Review",
+    "q": "In Chapter 17, which statement best matches Type of occupancy?",
+    "choices": [
+      "Size, construction, and arrangement of the building",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 17 outline under Type of occupancy."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Ch 17 Review",
+    "q": "In Chapter 17, which statement best matches Type of occupancy?",
+    "choices": [
+      "Time of day and day of the week",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 17 outline under Type of occupancy."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Ch 17 Review",
+    "q": "In Chapter 17, which statement best matches Include the following information?",
+    "choices": [
+      "The location of the fire within the building",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 17 outline under Include the following information."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Ch 17 Review",
+    "q": "In Chapter 17, which statement best matches Include the following information?",
+    "choices": [
+      "The direction of the fire spread",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 17 outline under Include the following information."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Ch 17 Review",
+    "q": "In Chapter 17, which statement best matches Include the following information?",
+    "choices": [
+      "The speed and direction of the wind",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 17 outline under Include the following information."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Ch 18 Review",
+    "q": "In Chapter 18, which statement best matches II. Lighting?",
+    "choices": [
+      "Lighting is an important concern at many fires and other emergency incidents",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 18 outline under II. Lighting."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Ch 18 Review",
+    "q": "In Chapter 18, which statement best matches Potential hazards?",
+    "choices": [
+      "Lights can be portable or mounted on an apparatus",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 18 outline under Potential hazards."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Ch 18 Review",
+    "q": "In Chapter 18, which statement best matches Potential hazards?",
+    "choices": [
+      "Apparatus operators should turn on their floodlights and position for effectiveness",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 18 outline under Potential hazards."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Ch 18 Review",
+    "q": "In Chapter 18, which statement best matches Potential hazards?",
+    "choices": [
+      "Spotlight: narrow, concentrated beam of light",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 18 outline under Potential hazards."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Ch 18 Review",
+    "q": "In Chapter 18, which statement best matches Potential hazards?",
+    "choices": [
+      "Floodlight: projects a more diffuse light over a wide area",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 18 outline under Potential hazards."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Ch 18 Review",
+    "q": "In Chapter 18, which statement best matches Portable Lighting?",
+    "choices": [
+      "Portable lights can provide interior lighting",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 18 outline under Portable Lighting."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Ch 18 Review",
+    "q": "In Chapter 18, which statement best matches Portable Lighting?",
+    "choices": [
+      "Remember: smoke consists of particulates that lighting cannot penetrate",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 18 outline under Portable Lighting."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Ch 18 Review",
+    "q": "In Chapter 18, which statement best matches Smoke diffuses light?",
+    "choices": [
+      "Salvage and overhaul phase: interior lighting is important for safe work",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 18 outline under Smoke diffuses light."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Ch 18 Review",
+    "q": "In Chapter 18, which statement best matches Can be?",
+    "choices": [
+      "Taken into buildings for illumination",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 18 outline under Can be."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Ch 18 Review",
+    "q": "In Chapter 18, which statement best matches Can be?",
+    "choices": [
+      "Set up outside to illuminate the fire or emergency incident scene",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 18 outline under Can be."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Ch 18 Review",
+    "q": "In Chapter 18, which statement best matches Can be?",
+    "choices": [
+      "Electricity by a generator, an inverter, a building's electrical system, or a battery",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 18 outline under Can be."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Ch 18 Review",
+    "q": "In Chapter 18, which statement best matches Junction boxes?",
+    "choices": [
+      "Connectors and plugs for fire department lighting have special connectors",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 18 outline under Junction boxes."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Ch 18 Review",
+    "q": "In Chapter 18, which statement best matches Junction boxes?",
+    "choices": [
+      "Attach with a clockwise twist",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 18 outline under Junction boxes."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Ch 18 Review",
+    "q": "In Chapter 18, which statement best matches Lighting Equipment: Permanently Mounted Lights?",
+    "choices": [
+      "Lights can be permanently mounted on an apparatus to illuminate incident scenes",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 18 outline under Lighting Equipment: Permanently Mounted Lights."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Ch 18 Review",
+    "q": "In Chapter 18, which statement best matches Generator?",
+    "choices": [
+      "Some can be manually raised to illuminate a larger area",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 18 outline under Generator."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Ch 18 Review",
+    "q": "In Chapter 18, which statement best matches Generator?",
+    "choices": [
+      "Mechanically operated light towers: create near daylight conditions",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 18 outline under Generator."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Ch 18 Review",
+    "q": "In Chapter 18, which statement best matches Easily transported?",
+    "choices": [
+      "Do not require power cords",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 18 outline under Easily transported."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Ch 18 Review",
+    "q": "In Chapter 18, which statement best matches Can be used immediately?",
+    "choices": [
+      "Personal lighting or scene lighting",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 18 outline under Can be used immediately."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Ch 18 Review",
+    "q": "In Chapter 18, which statement best matches Can be used immediately?",
+    "choices": [
+      "Large hand lights: project a powerful beam of light are preferred for interior operations over personal flashlights",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 18 outline under Can be used immediately."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Ch 18 Review",
+    "q": "In Chapter 18, which statement best matches Can be used immediately?",
+    "choices": [
+      "Always carry a flashlight as part of PPE",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 18 outline under Can be used immediately."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Ch 18 Review",
+    "q": "In Chapter 18, which statement best matches Safety Principles and Practices?",
+    "choices": [
+      "Lighting and power equipment not battery powered operate on 110-volt AC",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 18 outline under Safety Principles and Practices."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Ch 18 Review",
+    "q": "In Chapter 18, which statement best matches Safety Principles and Practices?",
+    "choices": [
+      "Important to maintain all electrical cords, junction boxes, lights, and power tools and handle carefully to avoid electrical shocks",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 18 outline under Safety Principles and Practices."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Ch 18 Review",
+    "q": "In Chapter 18, which statement best matches Safety Principles and Practices?",
+    "choices": [
+      "All electrical equipment must be grounded",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 18 outline under Safety Principles and Practices."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Ch 18 Review",
+    "q": "In Chapter 18, which statement best matches Safety Principles and Practices?",
+    "choices": [
+      "Cords must be well insulated",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 18 outline under Safety Principles and Practices."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Ch 18 Review",
+    "q": "In Chapter 18, which statement best matches Safety Principles and Practices?",
+    "choices": [
+      "Generators should have a GFI to prevent shock",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 18 outline under Safety Principles and Practices."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Ch 19 Review",
+    "q": "In Chapter 19, which statement best matches Assessment of the Fire Attack Strategies Risk-Benefit Analysis?",
+    "choices": [
+      "Assessment of the potential risks and benefits of a specific course of action",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 19 outline under Assessment of the Fire Attack Strategies Risk-Benefit Analysis."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Ch 19 Review",
+    "q": "In Chapter 19, which statement best matches Assessment of the Fire Attack Strategies Risk-Benefit Analysis?",
+    "choices": [
+      "The potential positive results that can be achieved versus",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 19 outline under Assessment of the Fire Attack Strategies Risk-Benefit Analysis."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Ch 19 Review",
+    "q": "In Chapter 19, which statement best matches Assessment of the Fire Attack Strategies Risk-Benefit Analysis?",
+    "choices": [
+      "The probability and severity of harm that might occur",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 19 outline under Assessment of the Fire Attack Strategies Risk-Benefit Analysis."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Ch 19 Review",
+    "q": "In Chapter 19, which statement best matches Key decision-making tool?",
+    "choices": [
+      "Should be part of SOPs of all departments",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 19 outline under Key decision-making tool."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Ch 19 Review",
+    "q": "In Chapter 19, which statement best matches Key decision-making tool?",
+    "choices": [
+      "Should be practiced by everyone on the fire ground",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 19 outline under Key decision-making tool."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Ch 19 Review",
+    "q": "In Chapter 19, which statement best matches Key decision-making tool?",
+    "choices": [
+      "IC and all firefighters continually assess",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 19 outline under Key decision-making tool."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Ch 19 Review",
+    "q": "In Chapter 19, which statement best matches Risk-Benefit Analysis?",
+    "choices": [
+      "Risk a lot to save a lot, risk a little to save a little, and risk nothing for what is already lost. -Chief Alan Brunacini",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 19 outline under Risk-Benefit Analysis."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Ch 19 Review",
+    "q": "In Chapter 19, which statement best matches Hazardous Conditions?",
+    "choices": [
+      "Any conditions that may directly or indirectly harm firefighters in the course of their duties",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 19 outline under Hazardous Conditions."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Ch 19 Review",
+    "q": "In Chapter 19, which statement best matches Hazardous Conditions?",
+    "choices": [
+      "Direct hazards: cause immediate harm",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 19 outline under Hazardous Conditions."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Ch 19 Review",
+    "q": "In Chapter 19, which statement best matches Unstable structures or surfaces?",
+    "choices": [
+      "Exposed electrical elements or sharp objects",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 19 outline under Unstable structures or surfaces."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Ch 19 Review",
+    "q": "In Chapter 19, which statement best matches Hazardous chemicals?",
+    "choices": [
+      "Indirect hazards: could potentially cause harm",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 19 outline under Hazardous chemicals."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Ch 19 Review",
+    "q": "In Chapter 19, which statement best matches Recognize potential structural collapse?",
+    "choices": [
+      "Occupancy and use of building can give clues to potential hazards",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 19 outline under Recognize potential structural collapse."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Ch 19 Review",
+    "q": "In Chapter 19, which statement best matches Weather?",
+    "choices": [
+      "Snow adds weight to a roof",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 19 outline under Weather."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Ch 19 Review",
+    "q": "In Chapter 19, which statement best matches Weather?",
+    "choices": [
+      "Wind can change a fire's flow path and/or increase the intensity of a fire",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 19 outline under Weather."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Ch 19 Review",
+    "q": "In Chapter 19, which statement best matches Weather?",
+    "choices": [
+      "Heavy rain or ice could make it hard to foot or ascend a ladder",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 19 outline under Weather."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Ch 19 Review",
+    "q": "In Chapter 19, which statement best matches Weather?",
+    "choices": [
+      "Hot weather could fatigue firefighters faster",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 19 outline under Weather."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Ch 19 Review",
+    "q": "In Chapter 19, which statement best matches IV. Safe Operating Procedures?",
+    "choices": [
+      "SOPs describe the way a fire department conducts operations at an emergency incident",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 19 outline under IV. Safe Operating Procedures."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Ch 19 Review",
+    "q": "In Chapter 19, which statement best matches IV. Safe Operating Procedures?",
+    "choices": [
+      "Procedures developed to protect firefighters' health and safety",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 19 outline under IV. Safe Operating Procedures."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Ch 19 Review",
+    "q": "In Chapter 19, which statement best matches IV. Safe Operating Procedures?",
+    "choices": [
+      "SOPs must be learned and practiced",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 19 outline under IV. Safe Operating Procedures."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Ch 19 Review",
+    "q": "In Chapter 19, which statement best matches IV. Safe Operating Procedures?",
+    "choices": [
+      "Training and experience are the only way to become proficient",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 19 outline under IV. Safe Operating Procedures."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Ch 19 Review",
+    "q": "In Chapter 19, which statement best matches IV. Safe Operating Procedures?",
+    "choices": [
+      "When survival is at stake, well-practiced habits can be a lifesaver",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 19 outline under IV. Safe Operating Procedures."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Ch 19 Review",
+    "q": "In Chapter 19, which statement best matches Rules of Engagement for Firefighter Survival?",
+    "choices": [
+      "Size up your tactical area of operation",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 19 outline under Rules of Engagement for Firefighter Survival."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Ch 19 Review",
+    "q": "In Chapter 19, which statement best matches Rules of Engagement for Firefighter Survival?",
+    "choices": [
+      "Determine the occupant survival profile",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 19 outline under Rules of Engagement for Firefighter Survival."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Ch 19 Review",
+    "q": "In Chapter 19, which statement best matches Rules of Engagement for Firefighter Survival?",
+    "choices": [
+      "DO NOT risk your life for lives or property that cannot be saved",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 19 outline under Rules of Engagement for Firefighter Survival."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Ch 19 Review",
+    "q": "In Chapter 19, which statement best matches Extend LIMITED risk to protect SAVABLE property?",
+    "choices": [
+      "Extend VIGILANT and MEASURED risk to protect and rescue SAVABLE lives",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 19 outline under Extend LIMITED risk to protect SAVABLE property."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Ch 20 Review",
+    "q": "In Chapter 20, which statement best matches Review the Knowledge Objectives?",
+    "choices": [
+      "Operations require great physical demands",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 20 outline under Review the Knowledge Objectives."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Ch 20 Review",
+    "q": "In Chapter 20, which statement best matches Review the Knowledge Objectives?",
+    "choices": [
+      "Firefighting also requires great mental and emotional demands",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 20 outline under Review the Knowledge Objectives."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Ch 20 Review",
+    "q": "In Chapter 20, which statement best matches Erratic schedule?",
+    "choices": [
+      "Quality of performance can be life and death",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 20 outline under Erratic schedule."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Ch 20 Review",
+    "q": "In Chapter 20, which statement best matches Erratic schedule?",
+    "choices": [
+      "Be ready to respond anytime, anywhere",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 20 outline under Erratic schedule."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Ch 20 Review",
+    "q": "In Chapter 20, which statement best matches Erratic schedule?",
+    "choices": [
+      "Firefighters must be ready to respond at any time",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 20 outline under Erratic schedule."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Ch 20 Review",
+    "q": "In Chapter 20, which statement best matches Erratic schedule?",
+    "choices": [
+      "They must ensure their bodies are always prepared for the next call",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 20 outline under Erratic schedule."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Ch 20 Review",
+    "q": "In Chapter 20, which statement best matches Rest?",
+    "choices": [
+      "Clothing appropriate for the weather",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 20 outline under Rest."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Ch 20 Review",
+    "q": "In Chapter 20, which statement best matches Risk-based Emergency Incident Rehabilitation?",
+    "choices": [
+      "Firefighters require relief from extreme environmental conditions",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 20 outline under Risk-based Emergency Incident Rehabilitation."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Ch 20 Review",
+    "q": "In Chapter 20, which statement best matches Rehabilitate (Rehab)?",
+    "choices": [
+      "Restore someone or something to a condition of health or a state of useful and constructive activity",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 20 outline under Rehabilitate (Rehab)."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Ch 20 Review",
+    "q": "In Chapter 20, which statement best matches Rehabilitation?",
+    "choices": [
+      "Goal: take time to recharge your body's batteries so you can continue to be a productive member of the team",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 20 outline under Rehabilitation."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Ch 20 Review",
+    "q": "In Chapter 20, which statement best matches Rehabilitation?",
+    "choices": [
+      "Critical factor in maintaining your health and well-being",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 20 outline under Rehabilitation."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Ch 20 Review",
+    "q": "In Chapter 20, which statement best matches Rehabilitation?",
+    "choices": [
+      "Enables firefighters to perform more safely and effectively",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 20 outline under Rehabilitation."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Ch 20 Review",
+    "q": "In Chapter 20, which statement best matches Rehabilitation?",
+    "choices": [
+      "Many conditions come together during an operation to create a stressful environment",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 20 outline under Rehabilitation."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Ch 20 Review",
+    "q": "In Chapter 20, which statement best matches PPE?",
+    "choices": [
+      "Wearing PPE contributes to heat stress",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 20 outline under PPE."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Ch 20 Review",
+    "q": "In Chapter 20, which statement best matches PPE?",
+    "choices": [
+      "PPE protects the body from the smoke, flames, heat, and steam of a fire",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 20 outline under PPE."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Ch 20 Review",
+    "q": "In Chapter 20, which statement best matches PPE?",
+    "choices": [
+      "It also traps almost all body heat inside",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 20 outline under PPE."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Ch 20 Review",
+    "q": "In Chapter 20, which statement best matches PPE?",
+    "choices": [
+      "Perspiration soaks the inner clothing and does not evaporate",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 20 outline under PPE."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Ch 20 Review",
+    "q": "In Chapter 20, which statement best matches PPE?",
+    "choices": [
+      "Temperature and humidity inside PPE quickly rises",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 20 outline under PPE."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Ch 20 Review",
+    "q": "In Chapter 20, which statement best matches PPE?",
+    "choices": [
+      "PPE can weight 40 lb or more",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 20 outline under PPE."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Ch 20 Review",
+    "q": "In Chapter 20, which statement best matches Dehydration?",
+    "choices": [
+      "When the body's fluid losses are greater than fluid intake",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 20 outline under Dehydration."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Ch 20 Review",
+    "q": "In Chapter 20, which statement best matches Death?",
+    "choices": [
+      "Substantial amount of water loss (sweat) during firefighting",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 20 outline under Death."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Ch 20 Review",
+    "q": "In Chapter 20, which statement best matches Death?",
+    "choices": [
+      "Can go unnoticed until subjected to physical exertion or heat stress",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 20 outline under Death."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Ch 20 Review",
+    "q": "In Chapter 20, which statement best matches Death?",
+    "choices": [
+      "Dehydration reduces strength, endurance, and mental judgement",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 20 outline under Death."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Ch 20 Review",
+    "q": "In Chapter 20, which statement best matches Keep your body pre-hydrated?",
+    "choices": [
+      "Signs and symptoms of dehydration",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 20 outline under Keep your body pre-hydrated."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Ch 20 Review",
+    "q": "In Chapter 20, which statement best matches Energy Consumption?",
+    "choices": [
+      "Food provides fuel for your muscles to work correctly",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 20 outline under Energy Consumption."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Ch 21 Review",
+    "q": "In Chapter 21, which statement best matches II. History of Wildland Fire Management?",
+    "choices": [
+      "Devastating wildland fires occur with high winds",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 21 outline under II. History of Wildland Fire Management."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Ch 21 Review",
+    "q": "In Chapter 21, which statement best matches Fire labs?",
+    "choices": [
+      "Other federal land management organizations with responsibility to suppress wildland fires",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 21 outline under Fire labs."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Ch 21 Review",
+    "q": "In Chapter 21, which statement best matches In local communities?",
+    "choices": [
+      "Structural firefighters and wildland firefighters are separate and independent",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 21 outline under In local communities."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Ch 21 Review",
+    "q": "In Chapter 21, which statement best matches In local communities?",
+    "choices": [
+      "All need basic understanding of wildland fires, tools, equipment, and strategy",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 21 outline under In local communities."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Ch 21 Review",
+    "q": "In Chapter 21, which statement best matches Area of Origin: Where the Fire Begins?",
+    "choices": [
+      "Head of the Fire: The Traveling Edge or Most Rapidly Moving Area",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 21 outline under Area of Origin: Where the Fire Begins."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Ch 21 Review",
+    "q": "In Chapter 21, which statement best matches Area of Origin: Where the Fire Begins?",
+    "choices": [
+      "Heel of the Fire/Rear of the Fire: Area Close to the Area of Origin",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 21 outline under Area of Origin: Where the Fire Begins."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Ch 21 Review",
+    "q": "In Chapter 21, which statement best matches Area of Origin: Where the Fire Begins?",
+    "choices": [
+      "Flank of the Fire: Edge Between the Head and the Heel that Runs Parallel to the Direction of Fire Spread",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 21 outline under Area of Origin: Where the Fire Begins."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Ch 21 Review",
+    "q": "In Chapter 21, which statement best matches Finger: Projection of Fire into a Long, Narrow Extension?",
+    "choices": [
+      "Caused by change in weather, topography, or fuel",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 21 outline under Finger: Projection of Fire into a Long, Narrow Extension."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Ch 21 Review",
+    "q": "In Chapter 21, which statement best matches Finger: Projection of Fire into a Long, Narrow Extension?",
+    "choices": [
+      "Pocket: Area of Unburned Fuel Surrounded on Three Sides by Fire",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 21 outline under Finger: Projection of Fire into a Long, Narrow Extension."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Ch 21 Review",
+    "q": "In Chapter 21, which statement best matches Extremely dangerous?",
+    "choices": [
+      "Island: Area of Land Untouched by Fire but Surrounded by Burned Land",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 21 outline under Extremely dangerous."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Ch 21 Review",
+    "q": "In Chapter 21, which statement best matches Extremely dangerous?",
+    "choices": [
+      "Spot Fire: Fire that Starts Outside the Perimeter of the Main Fire",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 21 outline under Extremely dangerous."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Ch 21 Review",
+    "q": "In Chapter 21, which statement best matches Green Area: Containing Unburned Fuels?",
+    "choices": [
+      "More likely the become involved in the fire",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 21 outline under Green Area: Containing Unburned Fuels."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Ch 21 Review",
+    "q": "In Chapter 21, which statement best matches Topography?",
+    "choices": [
+      "Wildland Fire Behavior: Flame Length and the Rate of Spread of a Fire",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 21 outline under Topography."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Ch 21 Review",
+    "q": "In Chapter 21, which statement best matches Rate of Spread (ROS)?",
+    "choices": [
+      "Speed at which the flaming front is moving",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 21 outline under Rate of Spread (ROS)."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Ch 21 Review",
+    "q": "In Chapter 21, which statement best matches Rate of Spread (ROS)?",
+    "choices": [
+      "Slow ROS: slower than a person walks",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 21 outline under Rate of Spread (ROS)."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Ch 21 Review",
+    "q": "In Chapter 21, which statement best matches Rate of Spread (ROS)?",
+    "choices": [
+      "Moderate ROS: as fast as a person walking with a purpose",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 21 outline under Rate of Spread (ROS)."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Ch 21 Review",
+    "q": "In Chapter 21, which statement best matches Rate of Spread (ROS)?",
+    "choices": [
+      "Rapid ROS: faster than a person walking with a purpose",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 21 outline under Rate of Spread (ROS)."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Ch 21 Review",
+    "q": "In Chapter 21, which statement best matches Rate of Spread (ROS)?",
+    "choices": [
+      "Critical or extreme ROS: wind-driven fires",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 21 outline under Rate of Spread (ROS)."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Ch 21 Review",
+    "q": "In Chapter 21, which statement best matches Rate of Spread (ROS)?",
+    "choices": [
+      "The fuel ahead of the fire has been superheated from convection or conduction",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 21 outline under Rate of Spread (ROS)."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Ch 21 Review",
+    "q": "In Chapter 21, which statement best matches Rate of Spread (ROS)?",
+    "choices": [
+      "ROS is often described in feet per hour or chains per hour",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 21 outline under Rate of Spread (ROS)."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Ch 21 Review",
+    "q": "In Chapter 21, which statement best matches Rate of Spread (ROS)?",
+    "choices": [
+      "One chain equals 66 feet",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 21 outline under Rate of Spread (ROS)."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Ch 21 Review",
+    "q": "In Chapter 21, which statement best matches Rate of Spread (ROS)?",
+    "choices": [
+      "Knowing ROS gives you an idea of how much time you have until you move to a safety zone",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 21 outline under Rate of Spread (ROS)."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Ch 21 Review",
+    "q": "In Chapter 21, which statement best matches Fuel?",
+    "choices": [
+      "Wildland fire fuel is characterized by location",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 21 outline under Fuel."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Ch 21 Review",
+    "q": "In Chapter 21, which statement best matches Slash?",
+    "choices": [
+      "Fuel moisture: can predict when fuels will burn with dangerous flame lengths and rapid rates of spread",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 21 outline under Slash."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Ch 21 Review",
+    "q": "In Chapter 21, which statement best matches Fuel Groups?",
+    "choices": [
+      "Live surface fuels are divided into 4 fuel groups and 13 fuel models to determine flame lengths and rate of spread",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 21 outline under Fuel Groups."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Ch 22 Review",
+    "q": "In Chapter 22, which statement best matches Review the Knowledge Objectives.?",
+    "choices": [
+      "Fire departments operate within a paramilitary-style command structure",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 22 outline under Review the Knowledge Objectives.."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Ch 22 Review",
+    "q": "In Chapter 22, which statement best matches Firefighter I: basic firefighting duties?",
+    "choices": [
+      "Using hose and tools properly",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 22 outline under Firefighter I: basic firefighting duties."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Ch 22 Review",
+    "q": "In Chapter 22, which statement best matches Search and rescue operations?",
+    "choices": [
+      "Attacking fires using basic methods under supervision",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 22 outline under Search and rescue operations."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Ch 22 Review",
+    "q": "In Chapter 22, which statement best matches Firefighter II?",
+    "choices": [
+      "Perform an analysis of a scene",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 22 outline under Firefighter II."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Ch 22 Review",
+    "q": "In Chapter 22, which statement best matches Firefighter II?",
+    "choices": [
+      "Determine the level of the Incident Command System (ICS) needed to safely and efficiently mitigate the emergency",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 22 outline under Firefighter II."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Ch 22 Review",
+    "q": "In Chapter 22, which statement best matches Firefighter II?",
+    "choices": [
+      "Arrange and coordinate the ICS until command is transferred",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 22 outline under Firefighter II."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Ch 22 Review",
+    "q": "In Chapter 22, which statement best matches Prepare reports?",
+    "choices": [
+      "Communicate the need for assistance",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 22 outline under Prepare reports."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Ch 22 Review",
+    "q": "In Chapter 22, which statement best matches Prepare reports?",
+    "choices": [
+      "Coordinate an interior attack line team",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 22 outline under Prepare reports."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Ch 22 Review",
+    "q": "In Chapter 22, which statement best matches Prepare reports?",
+    "choices": [
+      "Extinguish an ignitable liquid fire",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 22 outline under Prepare reports."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Ch 22 Review",
+    "q": "In Chapter 22, which statement best matches Prepare reports?",
+    "choices": [
+      "Control a flammable gas cylinder fire",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 22 outline under Prepare reports."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Ch 22 Review",
+    "q": "In Chapter 22, which statement best matches Prepare reports?",
+    "choices": [
+      "Operate a thermal imaging camera (TIC)",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 22 outline under Prepare reports."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Ch 22 Review",
+    "q": "In Chapter 22, which statement best matches Prepare reports?",
+    "choices": [
+      "Locate the origin area of a fire",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 22 outline under Prepare reports."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Ch 22 Review",
+    "q": "In Chapter 22, which statement best matches Prepare reports?",
+    "choices": [
+      "Protect evidence of fire cause and origin",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 22 outline under Prepare reports."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Ch 22 Review",
+    "q": "In Chapter 22, which statement best matches Prepare reports?",
+    "choices": [
+      "Assess and disentangle victims from motor vehicle collisions",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 22 outline under Prepare reports."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Ch 22 Review",
+    "q": "In Chapter 22, which statement best matches Prepare reports?",
+    "choices": [
+      "Assist special rescue team operations",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 22 outline under Prepare reports."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Ch 22 Review",
+    "q": "In Chapter 22, which statement best matches Prepare reports?",
+    "choices": [
+      "Perform a fire safety survey",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 22 outline under Prepare reports."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Ch 22 Review",
+    "q": "In Chapter 22, which statement best matches Present fire safety information?",
+    "choices": [
+      "Prepare descriptions and drawings of areas in the community to be used by firefighters during an incident",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 22 outline under Present fire safety information."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Ch 22 Review",
+    "q": "In Chapter 22, which statement best matches Maintain fire power equipment?",
+    "choices": [
+      "Perform annual service tests on fire hose",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 22 outline under Maintain fire power equipment."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Ch 22 Review",
+    "q": "In Chapter 22, which statement best matches Overview?",
+    "choices": [
+      "Chain of command: rank-based hierarchical structure that creates an orderly line of authority",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 22 outline under Overview."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Ch 22 Review",
+    "q": "In Chapter 22, which statement best matches Overview?",
+    "choices": [
+      "Results in the upward and downward flow of information and assignments",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 22 outline under Overview."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Ch 22 Review",
+    "q": "In Chapter 22, which statement best matches Overview?",
+    "choices": [
+      "Needed to manage routine operations and critical emergencies",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 22 outline under Overview."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Ch 22 Review",
+    "q": "In Chapter 22, which statement best matches Overview?",
+    "choices": [
+      "Incident Management System (IMS): formal system with defined roles and responsibilities for handling unexpected or emergency incidents",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 22 outline under Overview."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Ch 22 Review",
+    "q": "In Chapter 22, which statement best matches Incident commander (IC)?",
+    "choices": [
+      "Responsible for all aspects of managing the incident",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 22 outline under Incident commander (IC)."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Ch 22 Review",
+    "q": "In Chapter 22, which statement best matches Unified command?",
+    "choices": [
+      "Creates a single set of incident goals and objectives",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 22 outline under Unified command."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Ch 22 Review",
+    "q": "In Chapter 22, which statement best matches Unified command?",
+    "choices": [
+      "Fosters mutual communication and cooperation among agencies",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 22 outline under Unified command."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23 Review",
+    "q": "In Chapter 23, which statement best matches Review the Knowledge Objectives.?",
+    "choices": [
+      "Both scenarios mean they may get involved in tactical decision making at a wide variety of incidents",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 23 outline under Review the Knowledge Objectives.."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23 Review",
+    "q": "In Chapter 23, which statement best matches II. Tactical Decision Making and Size-Up?",
+    "choices": [
+      "Begin with a decision on strategy",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 23 outline under II. Tactical Decision Making and Size-Up."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23 Review",
+    "q": "In Chapter 23, which statement best matches II. Tactical Decision Making and Size-Up?",
+    "choices": [
+      "Strategy: description of the tactics to use to achieve broad goals of the incident",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 23 outline under II. Tactical Decision Making and Size-Up."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23 Review",
+    "q": "In Chapter 23, which statement best matches II. Tactical Decision Making and Size-Up?",
+    "choices": [
+      "Tactics: specific actions taken to achieve those goals",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 23 outline under II. Tactical Decision Making and Size-Up."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23 Review",
+    "q": "In Chapter 23, which statement best matches II. Tactical Decision Making and Size-Up?",
+    "choices": [
+      "Establishing an incident action plan (IAP) begins with",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 23 outline under II. Tactical Decision Making and Size-Up."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23 Review",
+    "q": "In Chapter 23, which statement best matches On-scene decision making?",
+    "choices": [
+      "Once that plan is decided upon, the tactical assignments support the strategy chosen (RECEO-VS and S.L.I.C.E.-R.S.)",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 23 outline under On-scene decision making."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23 Review",
+    "q": "In Chapter 23, which statement best matches Locate the fire?",
+    "choices": [
+      "Identify and control the flow path",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 23 outline under Locate the fire."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23 Review",
+    "q": "In Chapter 23, which statement best matches Locate the fire?",
+    "choices": [
+      "Cool from a safe location",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 23 outline under Locate the fire."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23 Review",
+    "q": "In Chapter 23, which statement best matches Role of the Crew Leader?",
+    "choices": [
+      "If there is no officer on the first-arriving apparatus, the first-arriving crew leader will be the initial IC responsible for creating the IAP",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 23 outline under Role of the Crew Leader."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23 Review",
+    "q": "In Chapter 23, which statement best matches Role of the Crew Leader?",
+    "choices": [
+      "Tactically, when advancing hose line, crew leader is the first one in",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 23 outline under Role of the Crew Leader."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23 Review",
+    "q": "In Chapter 23, which statement best matches Role of the Crew Leader?",
+    "choices": [
+      "If the crew is met at the point of entry with a large volume of fire, crew leader should be next to the nozzle firefighter",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 23 outline under Role of the Crew Leader."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23 Review",
+    "q": "In Chapter 23, which statement best matches Offensive or defensive operation?",
+    "choices": [
+      "If offensive: direct, indirect, combination, or transitional",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 23 outline under Offensive or defensive operation."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23 Review",
+    "q": "In Chapter 23, which statement best matches Offensive or defensive operation?",
+    "choices": [
+      "Use the following factors before deciding on an offensive operation",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 23 outline under Offensive or defensive operation."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23 Review",
+    "q": "In Chapter 23, which statement best matches Offensive or defensive operation?",
+    "choices": [
+      "Are there viable occupants who need to be rescued?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 23 outline under Offensive or defensive operation."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23 Review",
+    "q": "In Chapter 23, which statement best matches Offensive or defensive operation?",
+    "choices": [
+      "What are risks vs. benefits?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 23 outline under Offensive or defensive operation."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23 Review",
+    "q": "In Chapter 23, which statement best matches Offensive or defensive operation?",
+    "choices": [
+      "Is it safe to send firefighters into the building? Hostile conditions?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 23 outline under Offensive or defensive operation."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23 Review",
+    "q": "In Chapter 23, which statement best matches Offensive or defensive operation?",
+    "choices": [
+      "Potential collapse indicators?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 23 outline under Offensive or defensive operation."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23 Review",
+    "q": "In Chapter 23, which statement best matches Offensive or defensive operation?",
+    "choices": [
+      "Enough firefighters for an interior attack effectively",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 23 outline under Offensive or defensive operation."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23 Review",
+    "q": "In Chapter 23, which statement best matches Offensive or defensive operation?",
+    "choices": [
+      "Adequate water supply?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 23 outline under Offensive or defensive operation."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23 Review",
+    "q": "In Chapter 23, which statement best matches Risk-Benefit Analysis for Life Safety?",
+    "choices": [
+      "Rapidly consider risks to firefighters and weigh them against benefits",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 23 outline under Risk-Benefit Analysis for Life Safety."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23 Review",
+    "q": "In Chapter 23, which statement best matches Property conservation?",
+    "choices": [
+      "Assess risks associated with aggressive search and rescue operations if there are victims in the burning building",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 23 outline under Property conservation."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23 Review",
+    "q": "In Chapter 23, which statement best matches Property conservation?",
+    "choices": [
+      "Given conditions, are victims still alive?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 23 outline under Property conservation."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23 Review",
+    "q": "In Chapter 23, which statement best matches Property conservation?",
+    "choices": [
+      "Are fire conditions so severe that any interior operation is unsafe?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 23 outline under Property conservation."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23 Review",
+    "q": "In Chapter 23, which statement best matches Property conservation?",
+    "choices": [
+      "If victims are alive, how will rescue attempts be made? Can firefighters rescue the victims without taking unacceptable risk?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 23 outline under Property conservation."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23 Review",
+    "q": "In Chapter 23, which statement best matches Property conservation?",
+    "choices": [
+      "Where will initial handlines be placed to best protect firefighters and make rescue possible?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 23 outline under Property conservation."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23 Review",
+    "q": "In Chapter 23, which statement best matches Structural Collapse?",
+    "choices": [
+      "Any firefighter inside the building should be aware of building conditions",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 23 outline under Structural Collapse."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23 Review",
+    "q": "In Chapter 23, which statement best matches Structural collapse: significant risk?",
+    "choices": [
+      "Roof operations: be aware of signs of roof collapse",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 23 outline under Structural collapse: significant risk."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Ch 24 Review",
+    "q": "In Chapter 24, which statement best matches II. Fire Protection System?",
+    "choices": [
+      "Understand how fire protection systems operate to",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 24 outline under II. Fire Protection System."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Ch 24 Review",
+    "q": "In Chapter 24, which statement best matches Provide effective customer service?",
+    "choices": [
+      "Understand the operational capabilities and limitations of each type of fire protection system",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 24 outline under Provide effective customer service."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Ch 24 Review",
+    "q": "In Chapter 24, which statement best matches Provide effective customer service?",
+    "choices": [
+      "Explain workings of fire protections systems to owners and occupants",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 24 outline under Provide effective customer service."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Ch 24 Review",
+    "q": "In Chapter 24, which statement best matches A simple smoke alarm?",
+    "choices": [
+      "Complex fire detection, smoke control, and fire suppression systems for high-rise buildings",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 24 outline under A simple smoke alarm."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Ch 24 Review",
+    "q": "In Chapter 24, which statement best matches Fire Alarm Control Unit?",
+    "choices": [
+      "Also called fire alarm control panel (FACP)",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 24 outline under Fire Alarm Control Unit."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Ch 24 Review",
+    "q": "In Chapter 24, which statement best matches Fire Alarm Control Unit?",
+    "choices": [
+      "Manages and monitors the operation of the fire alarm system",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 24 outline under Fire Alarm Control Unit."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Ch 24 Review",
+    "q": "In Chapter 24, which statement best matches Fire Alarm Control Unit?",
+    "choices": [
+      "Links the alarm initiating devices and alarm notification appliances",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 24 outline under Fire Alarm Control Unit."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Ch 24 Review",
+    "q": "In Chapter 24, which statement best matches Fire Alarm Control Unit?",
+    "choices": [
+      "Manages the primary and backup power supplies",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 24 outline under Fire Alarm Control Unit."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Ch 24 Review",
+    "q": "In Chapter 24, which statement best matches Fire Alarm Control Systems?",
+    "choices": [
+      "Noncoded systems: older systems that sound an audible alarm when activated",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 24 outline under Fire Alarm Control Systems."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Ch 24 Review",
+    "q": "In Chapter 24, which statement best matches Fire Alarm Control Systems?",
+    "choices": [
+      "Coded systems: older systems that provide limited information through audible or visual coded signals",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 24 outline under Fire Alarm Control Systems."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Ch 24 Review",
+    "q": "In Chapter 24, which statement best matches Fire Alarm Control Systems?",
+    "choices": [
+      "Zoned systems: identify the type or location of initiating devices by identifying the zone where each device is located",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 24 outline under Fire Alarm Control Systems."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Ch 24 Review",
+    "q": "In Chapter 24, which statement best matches Fire Alarm Control Systems?",
+    "choices": [
+      "Addressable system: assigns a number to each initiating device and notification appliance",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 24 outline under Fire Alarm Control Systems."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Ch 24 Review",
+    "q": "In Chapter 24, which statement best matches Near the building entrances?",
+    "choices": [
+      "Display information shown on the annunciator at the FACU",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 24 outline under Near the building entrances."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Ch 24 Review",
+    "q": "In Chapter 24, which statement best matches Near the building entrances?",
+    "choices": [
+      "Depending on the system, a fire alarm may sound throughout the building or only in areas where a fire is detected",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 24 outline under Near the building entrances."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Ch 24 Review",
+    "q": "In Chapter 24, which statement best matches Near the building entrances?",
+    "choices": [
+      "High-rise buildings: often only alert occupants on the floor of the alarm and immediately above and below",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 24 outline under Near the building entrances."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Ch 24 Review",
+    "q": "In Chapter 24, which statement best matches Fire Alarm System Power?",
+    "choices": [
+      "120-volt circuit on the building's electrical system",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 24 outline under Fire Alarm System Power."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Ch 24 Review",
+    "q": "In Chapter 24, which statement best matches Fire Alarm System Power?",
+    "choices": [
+      "NFPA requires a secondary power source",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 24 outline under Fire Alarm System Power."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Ch 24 Review",
+    "q": "In Chapter 24, which statement best matches Other Functions of the FACU?",
+    "choices": [
+      "Monitor status of the alarm system",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 24 outline under Other Functions of the FACU."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Ch 24 Review",
+    "q": "In Chapter 24, which statement best matches Trouble signals?",
+    "choices": [
+      "Monitor changes in the normal ready status of other fire protection systems and building systems integrated with the FACU",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 24 outline under Trouble signals."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Ch 24 Review",
+    "q": "In Chapter 24, which statement best matches Supervisory conditions (supervisory signal)?",
+    "choices": [
+      "FACUs should always be locked",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 24 outline under Supervisory conditions (supervisory signal)."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Ch 24 Review",
+    "q": "In Chapter 24, which statement best matches Supervisory conditions (supervisory signal)?",
+    "choices": [
+      "Alarms should not be silenced or reset until the source has been identified",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 24 outline under Supervisory conditions (supervisory signal)."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Ch 24 Review",
+    "q": "In Chapter 24, which statement best matches Manually by a person?",
+    "choices": [
+      "Automatically when a fire condition is detected",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 24 outline under Manually by a person."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Ch 24 Review",
+    "q": "In Chapter 24, which statement best matches Manually by a person?",
+    "choices": [
+      "Automatically by a fire suppression system",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 24 outline under Manually by a person."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Ch 24 Review",
+    "q": "In Chapter 24, which statement best matches Manual Initiating Devices?",
+    "choices": [
+      "Allow building occupants to activate the alarm system by pulling a level or turning a switch",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 24 outline under Manual Initiating Devices."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Ch 24 Review",
+    "q": "In Chapter 24, which statement best matches Double-action pull station?",
+    "choices": [
+      "Stay activated until manually reset",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 24 outline under Double-action pull station."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Ch 25 Review",
+    "q": "In Chapter 25, which statement best matches Overview?",
+    "choices": [
+      "Community risk reduction (CRR) goal: provide the public with fire and life safety education to",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 25 outline under Overview."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Ch 25 Review",
+    "q": "In Chapter 25, which statement best matches Teaching Exit Drills in the Home (EDITH)?",
+    "choices": [
+      "Have a plan for safety and exit",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 25 outline under Teaching Exit Drills in the Home (EDITH)."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Ch 25 Review",
+    "q": "In Chapter 25, which statement best matches Teaching Exit Drills in the Home (EDITH)?",
+    "choices": [
+      "Practice the plan with all family members and caretakers, including those with disabilities",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 25 outline under Teaching Exit Drills in the Home (EDITH)."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Ch 25 Review",
+    "q": "In Chapter 25, which statement best matches Teaching Exit Drills in the Home (EDITH)?",
+    "choices": [
+      "Follow the pre-established escape route",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 25 outline under Teaching Exit Drills in the Home (EDITH)."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Ch 25 Review",
+    "q": "In Chapter 25, which statement best matches Teaching Exit Drills in the Home (EDITH)?",
+    "choices": [
+      "Ensure the fire department has been called after exiting the residence",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 25 outline under Teaching Exit Drills in the Home (EDITH)."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Ch 25 Review",
+    "q": "In Chapter 25, which statement best matches Teaching Exit Drills in the Home (EDITH)?",
+    "choices": [
+      "Describe the importance of having plenty of working smoke alarms",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 25 outline under Teaching Exit Drills in the Home (EDITH)."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Ch 25 Review",
+    "q": "In Chapter 25, which statement best matches Teaching Exit Drills in the Home (EDITH)?",
+    "choices": [
+      "Explain why everyone should sleep with their bedroom doors closed",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 25 outline under Teaching Exit Drills in the Home (EDITH)."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Ch 25 Review",
+    "q": "In Chapter 25, which statement best matches Teaching Exit Drills in the Home (EDITH)?",
+    "choices": [
+      "Have children draw a map of each level of their house, showing all windows and doors",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 25 outline under Teaching Exit Drills in the Home (EDITH)."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Ch 25 Review",
+    "q": "In Chapter 25, which statement best matches Teaching Exit Drills in the Home (EDITH)?",
+    "choices": [
+      "Have at least two escape routes from each room and make sure all doors and windows work and are accessible",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 25 outline under Teaching Exit Drills in the Home (EDITH)."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Ch 25 Review",
+    "q": "In Chapter 25, which statement best matches Teaching Exit Drills in the Home (EDITH)?",
+    "choices": [
+      "Designate a place outside as a meeting place",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 25 outline under Teaching Exit Drills in the Home (EDITH)."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Ch 25 Review",
+    "q": "In Chapter 25, which statement best matches Differentiating Between Fire Safety and Fire Prevention?",
+    "choices": [
+      "Fire safety keeps people safe if a fire occurs",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 25 outline under Differentiating Between Fire Safety and Fire Prevention."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Ch 25 Review",
+    "q": "In Chapter 25, which statement best matches Differentiating Between Fire Safety and Fire Prevention?",
+    "choices": [
+      "Fire prevention reduces the number of fires in the community (but can be hard to measure)",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 25 outline under Differentiating Between Fire Safety and Fire Prevention."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Ch 25 Review",
+    "q": "In Chapter 25, which statement best matches Differentiating Between Fire Safety and Fire Prevention?",
+    "choices": [
+      "Fire prevention is divided into three categories",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 25 outline under Differentiating Between Fire Safety and Fire Prevention."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Ch 25 Review",
+    "q": "In Chapter 25, which statement best matches Vision 20/20 Community Risk Reduction?",
+    "choices": [
+      "Demographics, fire and EMS incidents, model CRR programs",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 25 outline under Vision 20/20 Community Risk Reduction."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Ch 25 Review",
+    "q": "In Chapter 25, which statement best matches Fire is Everyone's Fight?",
+    "choices": [
+      "Other organizations with the mission of reducing injuries and deaths",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 25 outline under Fire is Everyone's Fight."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Ch 25 Review",
+    "q": "In Chapter 25, which statement best matches Overview?",
+    "choices": [
+      "What is community risk reduction and how is it applied?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 25 outline under Overview."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Ch 25 Review",
+    "q": "In Chapter 25, which statement best matches Overview?",
+    "choices": [
+      "A comprehensive approach to reduce the incidence and impact of all types of emergencies",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 25 outline under Overview."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Ch 25 Review",
+    "q": "In Chapter 25, which statement best matches Overview?",
+    "choices": [
+      "Identifying the potential risks and creating plans and procedures to mitigate those risks",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 25 outline under Overview."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Ch 25 Review",
+    "q": "In Chapter 25, which statement best matches Overview?",
+    "choices": [
+      "Understanding the risks inherent to your community is essential",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 25 outline under Overview."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Ch 25 Review",
+    "q": "In Chapter 25, which statement best matches Prevent injuries?",
+    "choices": [
+      "Protect property and the environment",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 25 outline under Prevent injuries."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Ch 25 Review",
+    "q": "In Chapter 25, which statement best matches Prevent injuries?",
+    "choices": [
+      "Teach how to react if an emergency does occur",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 25 outline under Prevent injuries."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Ch 25 Review",
+    "q": "In Chapter 25, which statement best matches Prevent injuries?",
+    "choices": [
+      "Ways that organizations can come together to collaborate on CRR initiatives",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 25 outline under Prevent injuries."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Ch 25 Review",
+    "q": "In Chapter 25, which statement best matches Prevent injuries?",
+    "choices": [
+      "Set up a safety camp",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 25 outline under Prevent injuries."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Ch 25 Review",
+    "q": "In Chapter 25, which statement best matches Prevent injuries?",
+    "choices": [
+      "Develop a home safety survey",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 25 outline under Prevent injuries."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Ch 25 Review",
+    "q": "In Chapter 25, which statement best matches Prevent injuries?",
+    "choices": [
+      "Establish a partnership with other organizations",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 25 outline under Prevent injuries."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Ch 26 Review",
+    "q": "In Chapter 26, which statement best matches Advanced high-strength steel?",
+    "choices": [
+      "Areas of the vehicle might be difficult to spread or cut because of high-strength steel",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 26 outline under Advanced high-strength steel."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Ch 26 Review",
+    "q": "In Chapter 26, which statement best matches Motor Vehicle Components?",
+    "choices": [
+      "Use standard terminology when referring to parts of vehicles",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 26 outline under Motor Vehicle Components."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Ch 26 Review",
+    "q": "In Chapter 26, which statement best matches Three compartments?",
+    "choices": [
+      "Engine: front of the vehicle; covered by hood",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 26 outline under Three compartments."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Ch 26 Review",
+    "q": "In Chapter 26, which statement best matches Upper rails?",
+    "choices": [
+      "Passenger compartment/occupant cage: front and back seats",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 26 outline under Upper rails."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Ch 26 Review",
+    "q": "In Chapter 26, which statement best matches Upper rails?",
+    "choices": [
+      "Trunk: rear of vehicle; may be exposed to the back seats",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 26 outline under Upper rails."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Ch 26 Review",
+    "q": "In Chapter 26, which statement best matches Support the roof?",
+    "choices": [
+      "Labeled alphabetically starting from the front and continuing toward the back as A, B, C",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 26 outline under Support the roof."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Ch 26 Review",
+    "q": "In Chapter 26, which statement best matches Support the roof?",
+    "choices": [
+      "A-post (hinge pillar): closest to the front of the vehicle",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 26 outline under Support the roof."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Ch 26 Review",
+    "q": "In Chapter 26, which statement best matches Support the roof?",
+    "choices": [
+      "B-post: between front and rear doors",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 26 outline under Support the roof."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Ch 26 Review",
+    "q": "In Chapter 26, which statement best matches Support the roof?",
+    "choices": [
+      "Reinforced from the rocker panel (section of frame below the doors)",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 26 outline under Support the roof."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Ch 26 Review",
+    "q": "In Chapter 26, which statement best matches Support the roof?",
+    "choices": [
+      "May be challenging to rescuers",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 26 outline under Support the roof."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Ch 26 Review",
+    "q": "In Chapter 26, which statement best matches Designed not to break?",
+    "choices": [
+      "If broken, does not shatter into long, sharp shards",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 26 outline under Designed not to break."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Ch 26 Review",
+    "q": "In Chapter 26, which statement best matches Designed not to break?",
+    "choices": [
+      "Laminated safety glass (LSG) or laminated glass",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 26 outline under Designed not to break."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Ch 26 Review",
+    "q": "In Chapter 26, which statement best matches Usually found in windshields?",
+    "choices": [
+      "Recently used more in side and rear windows because it prevents ejection",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 26 outline under Usually found in windshields."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Ch 26 Review",
+    "q": "In Chapter 26, which statement best matches Usually found in windshields?",
+    "choices": [
+      "Tempered safety glass or tempered glass",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 26 outline under Usually found in windshields."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Ch 26 Review",
+    "q": "In Chapter 26, which statement best matches Glass?",
+    "choices": [
+      "Dual-pane class and polycarbonate and ballistic-type glass may be found in some vehicles",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 26 outline under Glass."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Ch 26 Review",
+    "q": "In Chapter 26, which statement best matches Glass?",
+    "choices": [
+      "It's important to identify the type of glass: this determines which tool to use",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 26 outline under Glass."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Ch 26 Review",
+    "q": "In Chapter 26, which statement best matches Body-over-frame construction?",
+    "choices": [
+      "Two large beams (frame rails)",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 26 outline under Body-over-frame construction."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Ch 26 Review",
+    "q": "In Chapter 26, which statement best matches Body-over-frame construction?",
+    "choices": [
+      "Run the length of the vehicle",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 26 outline under Body-over-frame construction."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Ch 26 Review",
+    "q": "In Chapter 26, which statement best matches Body-over-frame construction?",
+    "choices": [
+      "Tied together by cross member beams",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 26 outline under Body-over-frame construction."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Ch 26 Review",
+    "q": "In Chapter 26, which statement best matches Unibody construction?",
+    "choices": [
+      "Combined the vehicle body and frame into a single component",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 26 outline under Unibody construction."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Ch 26 Review",
+    "q": "In Chapter 26, which statement best matches Unibody construction?",
+    "choices": [
+      "Subframe houses the main components of the vehicle",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 26 outline under Unibody construction."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Ch 26 Review",
+    "q": "In Chapter 26, which statement best matches Space frame construction?",
+    "choices": [
+      "Multiple tubes welded into a rigid, but light, cage-like structure",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 26 outline under Space frame construction."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Ch 26 Review",
+    "q": "In Chapter 26, which statement best matches Have a 12-volt battery?",
+    "choices": [
+      "Used for starting the car and powering electrical components",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 26 outline under Have a 12-volt battery."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Ch 26 Review",
+    "q": "In Chapter 26, which statement best matches Electric-drive vehicles?",
+    "choices": [
+      "Have a 12-volt battery to start and power electrical components",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 26 outline under Electric-drive vehicles."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Ch 26 Review",
+    "q": "In Chapter 26, which statement best matches Electric-drive vehicles?",
+    "choices": [
+      "Use high-voltage batteries for powering the propulsion system",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 26 outline under Electric-drive vehicles."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27 Review",
+    "q": "In Chapter 27, which statement best matches Fire Departments: All-Hazard Agencies?",
+    "choices": [
+      "Technical rescue incidents require many firefighters",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 27 outline under Fire Departments: All-Hazard Agencies."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27 Review",
+    "q": "In Chapter 27, which statement best matches Fire Departments: All-Hazard Agencies?",
+    "choices": [
+      "All need to know how to assist in a technical rescue incident",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 27 outline under Fire Departments: All-Hazard Agencies."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27 Review",
+    "q": "In Chapter 27, which statement best matches Fire Departments: All-Hazard Agencies?",
+    "choices": [
+      "Training in technical rescue areas is at three levels",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 27 outline under Fire Departments: All-Hazard Agencies."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27 Review",
+    "q": "In Chapter 27, which statement best matches Technical Rescue Incidents Encountered by Fire Departments?",
+    "choices": [
+      "Fire departments prepare for the types of technical rescues they are likely to encounter",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 27 outline under Technical Rescue Incidents Encountered by Fire Departments."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27 Review",
+    "q": "In Chapter 27, which statement best matches Technical Rescue Incidents Encountered by Fire Departments?",
+    "choices": [
+      "Responders trained to the awareness level must understand the hazards and requirements of these special types of rescues",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 27 outline under Technical Rescue Incidents Encountered by Fire Departments."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27 Review",
+    "q": "In Chapter 27, which statement best matches Technical Rescue Incidents Encountered by Fire Departments?",
+    "choices": [
+      "First unit to arrive is often a fire department engine or truck company",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 27 outline under Technical Rescue Incidents Encountered by Fire Departments."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27 Review",
+    "q": "In Chapter 27, which statement best matches Transport?",
+    "choices": [
+      "Security of the scene and preparation for the next call",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 27 outline under Transport."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27 Review",
+    "q": "In Chapter 27, which statement best matches Preparing for the Response?",
+    "choices": [
+      "Train with specialized rescue teams",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 27 outline under Preparing for the Response."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27 Review",
+    "q": "In Chapter 27, which statement best matches Preparing for the Response?",
+    "choices": [
+      "Learn about techniques and equipment",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 27 outline under Preparing for the Response."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27 Review",
+    "q": "In Chapter 27, which statement best matches Preparing for the Response?",
+    "choices": [
+      "How you can assist them",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 27 outline under Preparing for the Response."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27 Review",
+    "q": "In Chapter 27, which statement best matches Consider the following questions?",
+    "choices": [
+      "Does the department have the personnel and equipment to handle a TRI from start to finish?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 27 outline under Consider the following questions."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27 Review",
+    "q": "In Chapter 27, which statement best matches Consider the following questions?",
+    "choices": [
+      "Does the department meet NFPA and OSHA standards for technical rescue calls?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 27 outline under Consider the following questions."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27 Review",
+    "q": "In Chapter 27, which statement best matches Consider the following questions?",
+    "choices": [
+      "Which equipment and personnel will the department send?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 27 outline under Consider the following questions."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27 Review",
+    "q": "In Chapter 27, which statement best matches Consider the following questions?",
+    "choices": [
+      "Do members of the department know the hazards located within the department's response area? Have they visited these areas?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 27 outline under Consider the following questions."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27 Review",
+    "q": "In Chapter 27, which statement best matches Responding to the Incident?",
+    "choices": [
+      "Specific dispatch protocol for a TRI",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 27 outline under Responding to the Incident."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27 Review",
+    "q": "In Chapter 27, which statement best matches Responding to the Incident?",
+    "choices": [
+      "Technical rescue team: respond with a rescue unit supported by other equipment and personnel",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 27 outline under Responding to the Incident."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27 Review",
+    "q": "In Chapter 27, which statement best matches Responding to the Incident?",
+    "choices": [
+      "Makeup of the response team is based on the ability of the agency or department to provide resources for the response",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 27 outline under Responding to the Incident."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27 Review",
+    "q": "In Chapter 27, which statement best matches Responding to the Incident?",
+    "choices": [
+      "Even if a technical rescue team is available, it may not be trained or equipped to handle all types of incidents",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 27 outline under Responding to the Incident."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27 Review",
+    "q": "In Chapter 27, which statement best matches Arrival and Size-Up?",
+    "choices": [
+      "First company to arrive assumes command",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 27 outline under Arrival and Size-Up."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27 Review",
+    "q": "In Chapter 27, which statement best matches Arrival and Size-Up?",
+    "choices": [
+      "Rapid and accurate size-up is needed",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 27 outline under Arrival and Size-Up."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27 Review",
+    "q": "In Chapter 27, which statement best matches Identify all hazards?",
+    "choices": [
+      "Determine if a TRI is a rescue event or a body recovery operation",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 27 outline under Identify all hazards."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27 Review",
+    "q": "In Chapter 27, which statement best matches Identify all hazards?",
+    "choices": [
+      "Don't rush into the scene until you have assessed the situation",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 27 outline under Identify all hazards."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27 Review",
+    "q": "In Chapter 27, which statement best matches Identify all hazards?",
+    "choices": [
+      "Be alert for dangers like electrical hazards or oxygen-deficient or poisonous atmospheres",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 27 outline under Identify all hazards."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27 Review",
+    "q": "In Chapter 27, which statement best matches Identify all hazards?",
+    "choices": [
+      "Don't attempt to rescue victims or mitigate the incident if it is beyond your training",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 27 outline under Identify all hazards."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27 Review",
+    "q": "In Chapter 27, which statement best matches Stabilizing the Incident?",
+    "choices": [
+      "Establish an outer perimeter to keep public and media out",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 27 outline under Stabilizing the Incident."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27 Review",
+    "q": "In Chapter 27, which statement best matches Stabilizing the Incident?",
+    "choices": [
+      "Special rescue team will establish a smaller perimeter",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 27 outline under Stabilizing the Incident."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27 Review",
+    "q": "In Chapter 27, which statement best matches Ensure a safe environments?",
+    "choices": [
+      "In some emergencies all power must be turned off and locked out",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 27 outline under Ensure a safe environments."
+  },
+  {
+    "chapter": "ch28",
+    "tag": "Ch 28 Review",
+    "q": "In Chapter 28, which statement best matches Fire Patterns and Potential Evidence?",
+    "choices": [
+      "Understand basic principles of fire investigation to assist with an investigation",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 28 outline under Fire Patterns and Potential Evidence."
+  },
+  {
+    "chapter": "ch28",
+    "tag": "Ch 28 Review",
+    "q": "In Chapter 28, which statement best matches Fire Patterns and Potential Evidence?",
+    "choices": [
+      "Make note of what is witnessed upon arrival and during fireground operations",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 28 outline under Fire Patterns and Potential Evidence."
+  },
+  {
+    "chapter": "ch28",
+    "tag": "Ch 28 Review",
+    "q": "In Chapter 28, which statement best matches Who they saw?",
+    "choices": [
+      "Who opened or closed doors",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 28 outline under Who they saw."
+  },
+  {
+    "chapter": "ch28",
+    "tag": "Ch 28 Review",
+    "q": "In Chapter 28, which statement best matches What tasks they performed?",
+    "choices": [
+      "Investigate every fire, even if origin and cause are obvious",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 28 outline under What tasks they performed."
+  },
+  {
+    "chapter": "ch28",
+    "tag": "Ch 28 Review",
+    "q": "In Chapter 28, which statement best matches What tasks they performed?",
+    "choices": [
+      "Fire prevention and education programs come from statistics from fire investigations",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 28 outline under What tasks they performed."
+  },
+  {
+    "chapter": "ch28",
+    "tag": "Ch 28 Review",
+    "q": "In Chapter 28, which statement best matches What tasks they performed?",
+    "choices": [
+      "Objective of fire investigation: identify the origin and cause of the fire",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 28 outline under What tasks they performed."
+  },
+  {
+    "chapter": "ch28",
+    "tag": "Ch 28 Review",
+    "q": "In Chapter 28, which statement best matches What tasks they performed?",
+    "choices": [
+      "Different than the criminal investigation of arson",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 28 outline under What tasks they performed."
+  },
+  {
+    "chapter": "ch28",
+    "tag": "Ch 28 Review",
+    "q": "In Chapter 28, which statement best matches What tasks they performed?",
+    "choices": [
+      "Be careful to avoid expectation bias",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 28 outline under What tasks they performed."
+  },
+  {
+    "chapter": "ch28",
+    "tag": "Ch 28 Review",
+    "q": "In Chapter 28, which statement best matches Ignore important evidence?",
+    "choices": [
+      "Fire department has the legal responsibility to determine the causes of fires",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 28 outline under Ignore important evidence."
+  },
+  {
+    "chapter": "ch28",
+    "tag": "Ch 28 Review",
+    "q": "In Chapter 28, which statement best matches Ignore important evidence?",
+    "choices": [
+      "Role of fire investigator, IC, special unit",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 28 outline under Ignore important evidence."
+  },
+  {
+    "chapter": "ch28",
+    "tag": "Ch 28 Review",
+    "q": "In Chapter 28, which statement best matches Ignore important evidence?",
+    "choices": [
+      "Firefighters are a valuable information source for the investigator",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 28 outline under Ignore important evidence."
+  },
+  {
+    "chapter": "ch28",
+    "tag": "Ch 28 Review",
+    "q": "In Chapter 28, which statement best matches Ignore important evidence?",
+    "choices": [
+      "Suppression and overhaul operations begin before investigator arrives",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 28 outline under Ignore important evidence."
+  },
+  {
+    "chapter": "ch28",
+    "tag": "Ch 28 Review",
+    "q": "In Chapter 28, which statement best matches Ignore important evidence?",
+    "choices": [
+      "Avoid moving, altering, or destroying evidence (spoilation) unless necessary",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 28 outline under Ignore important evidence."
+  },
+  {
+    "chapter": "ch28",
+    "tag": "Ch 28 Review",
+    "q": "In Chapter 28, which statement best matches IV. The Firefighter's Role?",
+    "choices": [
+      "Primary focus for firefighter is saving lives and property",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 28 outline under IV. The Firefighter's Role."
+  },
+  {
+    "chapter": "ch28",
+    "tag": "Ch 28 Review",
+    "q": "In Chapter 28, which statement best matches IV. The Firefighter's Role?",
+    "choices": [
+      "Firefighters also make observations and gather information",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 28 outline under IV. The Firefighter's Role."
+  },
+  {
+    "chapter": "ch28",
+    "tag": "Ch 28 Review",
+    "q": "In Chapter 28, which statement best matches IV. The Firefighter's Role?",
+    "choices": [
+      "Fire investigator contacts firefighters who were at the incident-especially first arriving",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 28 outline under IV. The Firefighter's Role."
+  },
+  {
+    "chapter": "ch28",
+    "tag": "Ch 28 Review",
+    "q": "In Chapter 28, which statement best matches IV. The Firefighter's Role?",
+    "choices": [
+      "Observations and information provided to the investigator supplements what they find during investigation",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 28 outline under IV. The Firefighter's Role."
+  },
+  {
+    "chapter": "ch28",
+    "tag": "Ch 28 Review",
+    "q": "In Chapter 28, which statement best matches Dispatch and Response?",
+    "choices": [
+      "Develop a mental image of the scene you expect to encounter during dispatch and response",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 28 outline under Dispatch and Response."
+  },
+  {
+    "chapter": "ch28",
+    "tag": "Ch 28 Review",
+    "q": "In Chapter 28, which statement best matches Bystanders?",
+    "choices": [
+      "Any other details you observe",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 28 outline under Bystanders."
+  },
+  {
+    "chapter": "ch28",
+    "tag": "Ch 28 Review",
+    "q": "In Chapter 28, which statement best matches Bystanders?",
+    "choices": [
+      "Time of day and type of occupancy can indicate number and type of people at the incident",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 28 outline under Bystanders."
+  },
+  {
+    "chapter": "ch28",
+    "tag": "Ch 28 Review",
+    "q": "In Chapter 28, which statement best matches Bystanders?",
+    "choices": [
+      "Offices, stores, and other businesses are full of people during the day but mostly empty at night",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 28 outline under Bystanders."
+  },
+  {
+    "chapter": "ch28",
+    "tag": "Ch 28 Review",
+    "q": "In Chapter 28, which statement best matches Bystanders?",
+    "choices": [
+      "Restaurants and nightclubs are crowded after dark",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 28 outline under Bystanders."
+  },
+  {
+    "chapter": "ch28",
+    "tag": "Ch 28 Review",
+    "q": "In Chapter 28, which statement best matches Bystanders?",
+    "choices": [
+      "Residential occupancies more likely to be occupied",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 28 outline under Bystanders."
+  },
+  {
+    "chapter": "ch28",
+    "tag": "Ch 28 Review",
+    "q": "In Chapter 28, which statement best matches Clear?",
+    "choices": [
+      "If conditions in the burning structure match the weather",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 28 outline under Clear."
+  },
+  {
+    "chapter": "ch28",
+    "tag": "Ch 28 Review",
+    "q": "In Chapter 28, which statement best matches Clear?",
+    "choices": [
+      "On a cold day, windows should be closed",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 28 outline under Clear."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29 Review",
+    "q": "In Chapter 29, which statement best matches Handling Hazardous Materials?",
+    "choices": [
+      "Hazardous materials incidents must be handled deliberately",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 29 outline under Handling Hazardous Materials."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29 Review",
+    "q": "In Chapter 29, which statement best matches Unknown substances?",
+    "choices": [
+      "Time to get oriented to the potential hazards",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 29 outline under Unknown substances."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29 Review",
+    "q": "In Chapter 29, which statement best matches Unknown substances?",
+    "choices": [
+      "Time to define the approach without exposures",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 29 outline under Unknown substances."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29 Review",
+    "q": "In Chapter 29, which statement best matches Unknown substances?",
+    "choices": [
+      "Your level of training will determine the actions you take",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 29 outline under Unknown substances."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29 Review",
+    "q": "In Chapter 29, which statement best matches Influences on Hazardous Materials or WMD Incidents?",
+    "choices": [
+      "The chemicals or hazards involved",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 29 outline under Influences on Hazardous Materials or WMD Incidents."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29 Review",
+    "q": "In Chapter 29, which statement best matches Influences on Hazardous Materials or WMD Incidents?",
+    "choices": [
+      "Environmental influences (wind, rain, temperature)",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 29 outline under Influences on Hazardous Materials or WMD Incidents."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29 Review",
+    "q": "In Chapter 29, which statement best matches Influences on Hazardous Materials or WMD Incidents?",
+    "choices": [
+      "The way chemicals behave during the release",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 29 outline under Influences on Hazardous Materials or WMD Incidents."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29 Review",
+    "q": "In Chapter 29, which statement best matches Evidence?",
+    "choices": [
+      "It's important to be conscious of the potential law enforcement aspect of the incident",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 29 outline under Evidence."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29 Review",
+    "q": "In Chapter 29, which statement best matches Evidence?",
+    "choices": [
+      "Potential evidence may help identify, capture, and prosecute the person(s) responsible",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 29 outline under Evidence."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29 Review",
+    "q": "In Chapter 29, which statement best matches Evidence?",
+    "choices": [
+      "What is Hazardous Materials?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 29 outline under Evidence."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29 Review",
+    "q": "In Chapter 29, which statement best matches Evidence?",
+    "choices": [
+      "Hazardous material (AKA dangerous goods): any substance or material that can pose an unreasonable risk to human health, safety, or the environment",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 29 outline under Evidence."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29 Review",
+    "q": "In Chapter 29, which statement best matches Weapons of Mass Destruction (WMD)?",
+    "choices": [
+      "Cause death or serious injury",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 29 outline under Weapons of Mass Destruction (WMD)."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29 Review",
+    "q": "In Chapter 29, which statement best matches Weapons of Mass Destruction (WMD)?",
+    "choices": [
+      "Damage to buildings, structures, the environment",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 29 outline under Weapons of Mass Destruction (WMD)."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29 Review",
+    "q": "In Chapter 29, which statement best matches Example?",
+    "choices": [
+      "Explosive or incendiary bomb, rocket, or grenade containing or delivering a toxic or dangerous chemical, biological agent, or toxin",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 29 outline under Example."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29 Review",
+    "q": "In Chapter 29, which statement best matches Chemical?",
+    "choices": [
+      "Nerve agents or mustard gas",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 29 outline under Chemical."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29 Review",
+    "q": "In Chapter 29, which statement best matches Radiological?",
+    "choices": [
+      "\"Dirty bomb\" or improvised nuclear device (IND)",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 29 outline under Radiological."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29 Review",
+    "q": "In Chapter 29, which statement best matches Hazardous Waste?",
+    "choices": [
+      "What remains after a process or manufacturing activity has used a substance and the material is no longer pure",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 29 outline under Hazardous Waste."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29 Review",
+    "q": "In Chapter 29, which statement best matches Hazardous Waste?",
+    "choices": [
+      "Can be just as dangerous as pure chemicals",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 29 outline under Hazardous Waste."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29 Review",
+    "q": "In Chapter 29, which statement best matches Hazardous Waste?",
+    "choices": [
+      "Can consist of a mixture of chemicals",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 29 outline under Hazardous Waste."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29 Review",
+    "q": "In Chapter 29, which statement best matches Hazardous Waste?",
+    "choices": [
+      "A mixture of several chemicals can be more difficult to handle because it's difficult to",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 29 outline under Hazardous Waste."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29 Review",
+    "q": "In Chapter 29, which statement best matches Hazardous Waste?",
+    "choices": [
+      "Identify what the mixture is made of",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 29 outline under Hazardous Waste."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29 Review",
+    "q": "In Chapter 29, which statement best matches Hazardous Waste?",
+    "choices": [
+      "Know how it will react with other chemicals",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 29 outline under Hazardous Waste."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29 Review",
+    "q": "In Chapter 29, which statement best matches Hazardous Waste?",
+    "choices": [
+      "Determine if it's safe to release",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 29 outline under Hazardous Waste."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29 Review",
+    "q": "In Chapter 29, which statement best matches Regulations?",
+    "choices": [
+      "Mandates that are issued and enforced by governmental bodies",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 29 outline under Regulations."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29 Review",
+    "q": "In Chapter 29, which statement best matches Regulations?",
+    "choices": [
+      "OSHA regulations are the law that governs hazardous materials/WMD responders",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 29 outline under Regulations."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29 Review",
+    "q": "In Chapter 29, which statement best matches Standards?",
+    "choices": [
+      "Iissued by non-governmental entities and are usually consensus based. They are voluntary or mandatory",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 29 outline under Standards."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29 Review",
+    "q": "In Chapter 29, which statement best matches Standards?",
+    "choices": [
+      "NFPA standards are guidelines that agencies can choose to adopt",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 29 outline under Standards."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29 Review",
+    "q": "In Chapter 29, which statement best matches NFPA 470?",
+    "choices": [
+      "Organized to spell out tasks that a responder may have to perform at a scene and training competencies",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 29 outline under NFPA 470."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29 Review",
+    "q": "In Chapter 29, which statement best matches Nonintervention Mode?",
+    "choices": [
+      "Responders don't operate near the hazardous materials container",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 29 outline under Nonintervention Mode."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29 Review",
+    "q": "In Chapter 29, which statement best matches Nonintervention Mode?",
+    "choices": [
+      "Focus efforts on public protection actions only",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 29 outline under Nonintervention Mode."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29 Review",
+    "q": "In Chapter 29, which statement best matches Nonintervention Mode?",
+    "choices": [
+      "The hazardous materials container or product takes its natural course",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 29 outline under Nonintervention Mode."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30 Review",
+    "q": "In Chapter 30, which statement best matches A systematic process?",
+    "choices": [
+      "Based on the facts, science, and circumstances",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 30 outline under A systematic process."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30 Review",
+    "q": "In Chapter 30, which statement best matches A systematic process?",
+    "choices": [
+      "Incident Action Plan (IAP): Oral or Written Plan Containing the Incident Objectives Reflecting the Overall Strategy for Managing the Incident",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 30 outline under A systematic process."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30 Review",
+    "q": "In Chapter 30, which statement best matches A systematic process?",
+    "choices": [
+      "Carried out as safely as possible",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 30 outline under A systematic process."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30 Review",
+    "q": "In Chapter 30, which statement best matches A systematic process?",
+    "choices": [
+      "Should not involve contacting released substance",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 30 outline under A systematic process."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30 Review",
+    "q": "In Chapter 30, which statement best matches A systematic process?",
+    "choices": [
+      "Must be well thought out",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 30 outline under A systematic process."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30 Review",
+    "q": "In Chapter 30, which statement best matches A systematic process?",
+    "choices": [
+      "IAP should be in the nonintervention or defensive mode",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 30 outline under A systematic process."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30 Review",
+    "q": "In Chapter 30, which statement best matches Actions at a Hazardous Materials Incident?",
+    "choices": [
+      "Approach the scene from a safe location and direction",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 30 outline under Actions at a Hazardous Materials Incident."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30 Review",
+    "q": "In Chapter 30, which statement best matches Use binoculars?",
+    "choices": [
+      "Question anyone involved in the incident",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 30 outline under Use binoculars."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30 Review",
+    "q": "In Chapter 30, which statement best matches Use binoculars?",
+    "choices": [
+      "Take time to assess the scene and interpret clues",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 30 outline under Use binoculars."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30 Review",
+    "q": "In Chapter 30, which statement best matches Detecting the Presence of Hazardous Materials?",
+    "choices": [
+      "You may know it's a hazardous materials incident based on",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 30 outline under Detecting the Presence of Hazardous Materials."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30 Review",
+    "q": "In Chapter 30, which statement best matches Your own knowledge?",
+    "choices": [
+      "You may have to be a detective and search for clues",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 30 outline under Your own knowledge."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30 Review",
+    "q": "In Chapter 30, which statement best matches Your own knowledge?",
+    "choices": [
+      "Use departmental SOPs and your level of training to guide initial actions",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 30 outline under Your own knowledge."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30 Review",
+    "q": "In Chapter 30, which statement best matches Your own knowledge?",
+    "choices": [
+      "The farther you are from an incident when you notice a problem, the better",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 30 outline under Your own knowledge."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30 Review",
+    "q": "In Chapter 30, which statement best matches Clarify the problem?",
+    "choices": [
+      "Decide if taking an offensive action is within your training",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 30 outline under Clarify the problem."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30 Review",
+    "q": "In Chapter 30, which statement best matches Clarify the problem?",
+    "choices": [
+      "Formulate a plan for addressing the incident",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 30 outline under Clarify the problem."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30 Review",
+    "q": "In Chapter 30, which statement best matches Scene size-up is critical?",
+    "choices": [
+      "Interpret and weave together clues to make informed decisions and operate safely",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 30 outline under Scene size-up is critical."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30 Review",
+    "q": "In Chapter 30, which statement best matches Chemical Incident at a Fixed Facility?",
+    "choices": [
+      "Locate key personnel early in the incident",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 30 outline under Chemical Incident at a Fixed Facility."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30 Review",
+    "q": "In Chapter 30, which statement best matches Safety data sheets (SDS)?",
+    "choices": [
+      "Be prepared to find inaccurate information",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 30 outline under Safety data sheets (SDS)."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30 Review",
+    "q": "In Chapter 30, which statement best matches Initial Actions for Awareness-Level Personnel?",
+    "choices": [
+      "The following steps are suggested for awareness-level personnel",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 30 outline under Initial Actions for Awareness-Level Personnel."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30 Review",
+    "q": "In Chapter 30, which statement best matches Initial Actions for Awareness-Level Personnel?",
+    "choices": [
+      "Stay upwind, uphill, and out of the problem",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 30 outline under Initial Actions for Awareness-Level Personnel."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30 Review",
+    "q": "In Chapter 30, which statement best matches Initial Actions for Awareness-Level Personnel?",
+    "choices": [
+      "Obtain a briefing from those involved in the incident prior to acting",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 30 outline under Initial Actions for Awareness-Level Personnel."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30 Review",
+    "q": "In Chapter 30, which statement best matches Initial Actions for Awareness-Level Personnel?",
+    "choices": [
+      "Attempt to make a positive identification from a safe distance",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 30 outline under Initial Actions for Awareness-Level Personnel."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30 Review",
+    "q": "In Chapter 30, which statement best matches Isolate?",
+    "choices": [
+      "Isolate and deny entry to the scene",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 30 outline under Isolate."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30 Review",
+    "q": "In Chapter 30, which statement best matches Isolate?",
+    "choices": [
+      "Separate people from the problem",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 30 outline under Isolate."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30 Review",
+    "q": "In Chapter 30, which statement best matches Establish hazard control zones?",
+    "choices": [
+      "Establish clear and visible command",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 30 outline under Establish hazard control zones."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30 Review",
+    "q": "In Chapter 30, which statement best matches Establish hazard control zones?",
+    "choices": [
+      "Determine your response objectives and formulate a basic IAP",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 30 outline under Establish hazard control zones."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30 Review",
+    "q": "In Chapter 30, which statement best matches Establish hazard control zones?",
+    "choices": [
+      "Identify and remotely secure potential ignition sources",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 30 outline under Establish hazard control zones."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30 Review",
+    "q": "In Chapter 30, which statement best matches Notify?",
+    "choices": [
+      "Notify and seek assistance of other responders",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 30 outline under Notify."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30 Review",
+    "q": "In Chapter 30, which statement best matches Notify?",
+    "choices": [
+      "Large-scale incidents usually draw upon resources of many agencies",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 30 outline under Notify."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31 Review",
+    "q": "In Chapter 31, which statement best matches II. Physical and Chemical Changes?",
+    "choices": [
+      "Chemical and physical properties are the characteristics of a substance that are measurable",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 31 outline under II. Physical and Chemical Changes."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31 Review",
+    "q": "In Chapter 31, which statement best matches II. Physical and Chemical Changes?",
+    "choices": [
+      "Examples of chemical and physical properties",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 31 outline under II. Physical and Chemical Changes."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31 Review",
+    "q": "In Chapter 31, which statement best matches Physical Changes?",
+    "choices": [
+      "Transform from one state of matter to another",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 31 outline under Physical Changes."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31 Review",
+    "q": "In Chapter 31, which statement best matches Physical Changes?",
+    "choices": [
+      "Chemicals undergo physical change when they are subjected to environmental influences like heat, cold, and pressure",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 31 outline under Physical Changes."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31 Review",
+    "q": "In Chapter 31, which statement best matches Physical Changes?",
+    "choices": [
+      "Water can change from a liquid to a solid (water to ice)",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 31 outline under Physical Changes."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31 Review",
+    "q": "In Chapter 31, which statement best matches Physical Changes?",
+    "choices": [
+      "Water can change from a liquid to a gas (water to steam)",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 31 outline under Physical Changes."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31 Review",
+    "q": "In Chapter 31, which statement best matches Wood burning?",
+    "choices": [
+      "The reactive nature of any substance can be influenced in many ways, such as",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 31 outline under Wood burning."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31 Review",
+    "q": "In Chapter 31, which statement best matches Wood burning?",
+    "choices": [
+      "Mixing it with another substance",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 31 outline under Wood burning."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31 Review",
+    "q": "In Chapter 31, which statement best matches Applying heat?",
+    "choices": [
+      "Polymers are examples of reactive substances",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 31 outline under Applying heat."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31 Review",
+    "q": "In Chapter 31, which statement best matches Critical Characteristics of Flammable Liquids?",
+    "choices": [
+      "When considering the fire potential of a flammable liquid, you should consider",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 31 outline under Critical Characteristics of Flammable Liquids."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31 Review",
+    "q": "In Chapter 31, which statement best matches III. Critical Characteristics of Flammable Liquids?",
+    "choices": [
+      "When considering the fire potential of a flammable liquid, you should consider",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 31 outline under III. Critical Characteristics of Flammable Liquids."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31 Review",
+    "q": "In Chapter 31, which statement best matches Flash Point?",
+    "choices": [
+      "The minimum temperature at which a liquid or solid gives off enough vapor so it will ignite when there is an ignition source",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 31 outline under Flash Point."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31 Review",
+    "q": "In Chapter 31, which statement best matches Ignition Temperature?",
+    "choices": [
+      "The minimum temperature at which a substance will ignite without an ignition source",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 31 outline under Ignition Temperature."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31 Review",
+    "q": "In Chapter 31, which statement best matches Flammable Range?",
+    "choices": [
+      "The upper and lower limits of air and fuel mixtures for proper burning",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 31 outline under Flammable Range."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31 Review",
+    "q": "In Chapter 31, which statement best matches Flammable Range?",
+    "choices": [
+      "LEL: the lowest concentration for ignition",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 31 outline under Flammable Range."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31 Review",
+    "q": "In Chapter 31, which statement best matches Flammable Range?",
+    "choices": [
+      "UEL: the highest concentration for ignition",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 31 outline under Flammable Range."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31 Review",
+    "q": "In Chapter 31, which statement best matches Flammable Range?",
+    "choices": [
+      "If a mixture of gasoline falls between the upper and lower explosive limits and has an ignition source, a flash fire will occur",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 31 outline under Flammable Range."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31 Review",
+    "q": "In Chapter 31, which statement best matches Fuel Flash Points?",
+    "choices": [
+      "Direct relationship between temperature and vapor production",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 31 outline under Fuel Flash Points."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31 Review",
+    "q": "In Chapter 31, which statement best matches Fuel Flash Points?",
+    "choices": [
+      "When temperature increases, the vapor production increases",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 31 outline under Fuel Flash Points."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31 Review",
+    "q": "In Chapter 31, which statement best matches Fuel Flash Points?",
+    "choices": [
+      "When a liquid fuel is heated beyond ignition temperature, it will ignite without an external ignition source",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 31 outline under Fuel Flash Points."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31 Review",
+    "q": "In Chapter 31, which statement best matches Vapor Pressure?",
+    "choices": [
+      "Pressure exerted by a liquid",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 31 outline under Vapor Pressure."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31 Review",
+    "q": "In Chapter 31, which statement best matches Vapor Pressure?",
+    "choices": [
+      "Vapors released by a liquid must be contained for them to exert pressure",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 31 outline under Vapor Pressure."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31 Review",
+    "q": "In Chapter 31, which statement best matches Millimeters of mercury?",
+    "choices": [
+      "Temperature has a direct influence",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 31 outline under Millimeters of mercury."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31 Review",
+    "q": "In Chapter 31, which statement best matches Millimeters of mercury?",
+    "choices": [
+      "Liquids with high vapor pressures will evaporate quickly when spilled out of their containers",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 31 outline under Millimeters of mercury."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31 Review",
+    "q": "In Chapter 31, which statement best matches Boiling Point?",
+    "choices": [
+      "The temperature at which the vapor pressure of a liquid equals the surrounding atmospheric pressure",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 31 outline under Boiling Point."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31 Review",
+    "q": "In Chapter 31, which statement best matches Boiling Point?",
+    "choices": [
+      "At higher elevations above sea level, the atmospheric pressure is lower, so water boils faster and at a lower temperature",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 31 outline under Boiling Point."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31 Review",
+    "q": "In Chapter 31, which statement best matches Important Considerations When Gases are Released?",
+    "choices": [
+      "Is it heavier or lighter than air?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 31 outline under Important Considerations When Gases are Released."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32 Review",
+    "q": "In Chapter 32, which statement best matches Review the Knowledge Objectives.?",
+    "choices": [
+      "Even the most common chemical substances and the containers they are held in can become dangerous when released or involved in an accident",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 32 outline under Review the Knowledge Objectives.."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32 Review",
+    "q": "In Chapter 32, which statement best matches 882 lb?",
+    "choices": [
+      "Water capacity greater than 1000 lb (for gas)",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 32 outline under 882 lb."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32 Review",
+    "q": "In Chapter 32, which statement best matches Exception: intermodal tank?",
+    "choices": [
+      "Intermediate bulk containers store volumes less than cargo tanks and more than drums or bags",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 32 outline under Exception: intermodal tank."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32 Review",
+    "q": "In Chapter 32, which statement best matches Pressure or Nonpressure Containers?",
+    "choices": [
+      "Surrounded by a secondary containment system",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 32 outline under Pressure or Nonpressure Containers."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32 Review",
+    "q": "In Chapter 32, which statement best matches Liquified Compressed Gas Cylinders?",
+    "choices": [
+      "A typical, high-volume, liquified compressed gas cylinder has rounded edges and large vents",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 32 outline under Liquified Compressed Gas Cylinders."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32 Review",
+    "q": "In Chapter 32, which statement best matches Liquified ammonia?",
+    "choices": [
+      "10-15 percent of the total container capacity is vapor",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 32 outline under Liquified ammonia."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32 Review",
+    "q": "In Chapter 32, which statement best matches Small Liquified Compressed Gas Cylinders?",
+    "choices": [
+      "Can be bulk or nonbulk containers",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 32 outline under Small Liquified Compressed Gas Cylinders."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32 Review",
+    "q": "In Chapter 32, which statement best matches Ton Containers?",
+    "choices": [
+      "Hold about 2000 lb of product",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 32 outline under Ton Containers."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32 Review",
+    "q": "In Chapter 32, which statement best matches Ton Containers?",
+    "choices": [
+      "8 feet long and 3 feet in diameter",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 32 outline under Ton Containers."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32 Review",
+    "q": "In Chapter 32, which statement best matches Ton Containers?",
+    "choices": [
+      "Fusible plug pressure relief valve",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 32 outline under Ton Containers."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32 Review",
+    "q": "In Chapter 32, which statement best matches Ton Containers?",
+    "choices": [
+      "Can weigh about 3500 lb",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 32 outline under Ton Containers."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32 Review",
+    "q": "In Chapter 32, which statement best matches Intermediate Bulk Containers?",
+    "choices": [
+      "Volume falls between nonbulk containers and bulk containers",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 32 outline under Intermediate Bulk Containers."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32 Review",
+    "q": "In Chapter 32, which statement best matches Rigid Intermediate Bulk Containers?",
+    "choices": [
+      "Rigid stainless-steel frame or a square metal tank",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 32 outline under Rigid Intermediate Bulk Containers."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32 Review",
+    "q": "In Chapter 32, which statement best matches Containers are often stacked?",
+    "choices": [
+      "Containers are moved with a forklift",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 32 outline under Containers are often stacked."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32 Review",
+    "q": "In Chapter 32, which statement best matches No secondary containment system?",
+    "choices": [
+      "Steel webbing: difficult to access and patch leaks",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 32 outline under No secondary containment system."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32 Review",
+    "q": "In Chapter 32, which statement best matches Intermodal tanks (IM or IMO)?",
+    "choices": [
+      "Used as both shipping and storage containers",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 32 outline under Intermodal tanks (IM or IMO)."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32 Review",
+    "q": "In Chapter 32, which statement best matches Intermodal tanks (IM or IMO)?",
+    "choices": [
+      "Surrounded by a box-like steel framework",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 32 outline under Intermodal tanks (IM or IMO)."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32 Review",
+    "q": "In Chapter 32, which statement best matches Intermodal tanks (IM or IMO)?",
+    "choices": [
+      "May contain a wide range of hazardous and nonhazardous materials",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 32 outline under Intermodal tanks (IM or IMO)."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32 Review",
+    "q": "In Chapter 32, which statement best matches Intermodal tanks (IM or IMO)?",
+    "choices": [
+      "Can be pressure or nonpressure containers",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 32 outline under Intermodal tanks (IM or IMO)."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32 Review",
+    "q": "In Chapter 32, which statement best matches Usually carry nonhazardous materials?",
+    "choices": [
+      "May contain flammable liquids and corrosives",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 32 outline under Usually carry nonhazardous materials."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32 Review",
+    "q": "In Chapter 32, which statement best matches Pressure IM tank (IM Type 5)?",
+    "choices": [
+      "Usually contain liquified compressed gasses",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 32 outline under Pressure IM tank (IM Type 5)."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32 Review",
+    "q": "In Chapter 32, which statement best matches Usually contain cryogenic materials?",
+    "choices": [
+      "Have temperatures less than -150\u00baF",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 32 outline under Usually contain cryogenic materials."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32 Review",
+    "q": "In Chapter 32, which statement best matches Multiple Element Gas Containers (MECGs)?",
+    "choices": [
+      "Made of several high-pressure tubes attached to a frame",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 32 outline under Multiple Element Gas Containers (MECGs)."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32 Review",
+    "q": "In Chapter 32, which statement best matches Nonbulk Packaging?",
+    "choices": [
+      "Includes all containers that are smaller than bulk packaging",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 32 outline under Nonbulk Packaging."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32 Review",
+    "q": "In Chapter 32, which statement best matches III. Transporting Hazardous Materials?",
+    "choices": [
+      "It is essential that responders become familiar with the types of chemical transport vehicles they might encounter during a transportation emergency",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 32 outline under III. Transporting Hazardous Materials."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32 Review",
+    "q": "In Chapter 32, which statement best matches Bulk packaging?",
+    "choices": [
+      "Some are permanently attached to a motor vehicle, others are not",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 32 outline under Bulk packaging."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32 Review",
+    "q": "In Chapter 32, which statement best matches Bulk packaging?",
+    "choices": [
+      "It is loaded or unloaded without being removed from the motor vehicle",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 32 outline under Bulk packaging."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32 Review",
+    "q": "In Chapter 32, which statement best matches MC-306/DOT 406 cargo tank?",
+    "choices": [
+      "Oval shaped and pulled by a diesel (or LNG/CNG) tractor",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 32 outline under MC-306/DOT 406 cargo tank."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32 Review",
+    "q": "In Chapter 32, which statement best matches Round or horseshoe-shaped tank?",
+    "choices": [
+      "Transports flammable liquids, mild corrosives, and poisons",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 32 outline under Round or horseshoe-shaped tank."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32 Review",
+    "q": "In Chapter 32, which statement best matches Round or horseshoe-shaped tank?",
+    "choices": [
+      "May be insulated (horseshoe) or uninsulated (round)",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 32 outline under Round or horseshoe-shaped tank."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32 Review",
+    "q": "In Chapter 32, which statement best matches Carries corrosives?",
+    "choices": [
+      "Smaller diameter than nonpressure liquid cargo tank",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 32 outline under Carries corrosives."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33 Review",
+    "q": "In Chapter 33, which statement best matches Initial Response?",
+    "choices": [
+      "What should you do immediately, maybe even before you have a full plan?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 33 outline under Initial Response."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33 Review",
+    "q": "In Chapter 33, which statement best matches Initial Response?",
+    "choices": [
+      "Identify response options and objectives",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 33 outline under Initial Response."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33 Review",
+    "q": "In Chapter 33, which statement best matches Decontamination?",
+    "choices": [
+      "When might you need to adapt your plan?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 33 outline under Decontamination."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33 Review",
+    "q": "In Chapter 33, which statement best matches Decontamination?",
+    "choices": [
+      "Learn car carries another type of threat",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 33 outline under Decontamination."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33 Review",
+    "q": "In Chapter 33, which statement best matches Conditions change?",
+    "choices": [
+      "Success or failure with actions",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 33 outline under Conditions change."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33 Review",
+    "q": "In Chapter 33, which statement best matches Conditions change?",
+    "choices": [
+      "Basic priorities guide your decision making at the scene of a hazardous materials/weapons of mass destruction (WMD) incident",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 33 outline under Conditions change."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33 Review",
+    "q": "In Chapter 33, which statement best matches Conditions change?",
+    "choices": [
+      "First objective should be to ensure your own safety while operating at the scene",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 33 outline under Conditions change."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33 Review",
+    "q": "In Chapter 33, which statement best matches Conditions change?",
+    "choices": [
+      "Second objective should be to address the potential life safety of those persons affected or potentially affected by the incident",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 33 outline under Conditions change."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33 Review",
+    "q": "In Chapter 33, which statement best matches III. Plan an Initial Response?",
+    "choices": [
+      "Understanding the nature of an incident and determining a course of action that will favorable change the outcome",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 33 outline under III. Plan an Initial Response."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33 Review",
+    "q": "In Chapter 33, which statement best matches III. Plan an Initial Response?",
+    "choices": [
+      "When planning an initial hazardous materials/WMD incident response, it is important to be mindful of the safety of the responding personnel",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 33 outline under III. Plan an Initial Response."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33 Review",
+    "q": "In Chapter 33, which statement best matches And/or remedy the problem?",
+    "choices": [
+      "Do NOT become part of the problem",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 33 outline under And/or remedy the problem."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33 Review",
+    "q": "In Chapter 33, which statement best matches Initial Call for Help?",
+    "choices": [
+      "Responders need to know as much a possible about the material involved",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 33 outline under Initial Call for Help."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33 Review",
+    "q": "In Chapter 33, which statement best matches Resources for Determining the Size of the Incident?",
+    "choices": [
+      "Vital to understand the incident as a whole",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 33 outline under Resources for Determining the Size of the Incident."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33 Review",
+    "q": "In Chapter 33, which statement best matches Wires and pipelines?",
+    "choices": [
+      "Locations of storm or sewer drains",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 33 outline under Wires and pipelines."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33 Review",
+    "q": "In Chapter 33, which statement best matches Adjacent land use?",
+    "choices": [
+      "Inside building (floor drains, ventilation ducts, and air returns)",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 33 outline under Adjacent land use."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33 Review",
+    "q": "In Chapter 33, which statement best matches Time sensitive?",
+    "choices": [
+      "Based on the chosen strategy",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 33 outline under Time sensitive."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33 Review",
+    "q": "In Chapter 33, which statement best matches Time sensitive?",
+    "choices": [
+      "Carried out with clear and achievable tactics",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 33 outline under Time sensitive."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33 Review",
+    "q": "In Chapter 33, which statement best matches IV. Protective Actions at the Operations Level?",
+    "choices": [
+      "Number one response priority at a hazardous materials incident: evaluating the threat of life",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 33 outline under IV. Protective Actions at the Operations Level."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33 Review",
+    "q": "In Chapter 33, which statement best matches IV. Protective Actions at the Operations Level?",
+    "choices": [
+      "If there is no life threat, immediate or anticipated: the severity of the incident is diminished",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 33 outline under IV. Protective Actions at the Operations Level."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33 Review",
+    "q": "In Chapter 33, which statement best matches Ensuring your own safety?",
+    "choices": [
+      "Searching for and possibly rescuing persons who were immediately exposed to the substance or those who may now be in harm's way",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 33 outline under Ensuring your own safety."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33 Review",
+    "q": "In Chapter 33, which statement best matches Terrorist Threats?",
+    "choices": [
+      "Terrorism has changed the way public safety agencies operate",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 33 outline under Terrorist Threats."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33 Review",
+    "q": "In Chapter 33, which statement best matches Evacuation?",
+    "choices": [
+      "The removal or relocation of those individuals who may be affected by an approaching release of a hazardous materials",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 33 outline under Evacuation."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33 Review",
+    "q": "In Chapter 33, which statement best matches Evacuation?",
+    "choices": [
+      "If people need to be evacuated, a risk-based method of decision making should be employed",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 33 outline under Evacuation."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33 Review",
+    "q": "In Chapter 33, which statement best matches Evacuation?",
+    "choices": [
+      "The IC weighs the severity of the threat against the potential effort, impact, and resource requirements of moving people from one location to another",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 33 outline under Evacuation."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33 Review",
+    "q": "In Chapter 33, which statement best matches The IC must consider?",
+    "choices": [
+      "Nature and duration of the release",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 33 outline under The IC must consider."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33 Review",
+    "q": "In Chapter 33, which statement best matches The IC must consider?",
+    "choices": [
+      "The nature of the evacuees",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 33 outline under The IC must consider."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33 Review",
+    "q": "In Chapter 33, which statement best matches The IC must consider?",
+    "choices": [
+      "The ability to support the evacuees with basic services",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 33 outline under The IC must consider."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Review",
+    "q": "In Chapter 34, which statement best matches Size-Up?",
+    "choices": [
+      "Rapidly evaluating the critical visual indicators of an incident (what is happening now)",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 34 outline under Size-Up."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Review",
+    "q": "In Chapter 34, which statement best matches Size-Up?",
+    "choices": [
+      "Analyzing that information based on your training and experience (what might happen next)",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 34 outline under Size-Up."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Review",
+    "q": "In Chapter 34, which statement best matches Size-Up?",
+    "choices": [
+      "Arriving at a conclusion that will serve as the basis for forming and implementing an action plan (what are you going to do about the situation)",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 34 outline under Size-Up."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Review",
+    "q": "In Chapter 34, which statement best matches Report findings?",
+    "choices": [
+      "Size-up is a work in progress",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 34 outline under Report findings."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Review",
+    "q": "In Chapter 34, which statement best matches Report findings?",
+    "choices": [
+      "As an incident progresses, everyone on the scene should keep sizing up their own piece of the problem",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 34 outline under Report findings."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Review",
+    "q": "In Chapter 34, which statement best matches Action Plan?",
+    "choices": [
+      "An action plan is a detailed proposal describing the strategies and tactics within the incident action plan that",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 34 outline under Action Plan."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Review",
+    "q": "In Chapter 34, which statement best matches Action Plan?",
+    "choices": [
+      "Will safely accomplish the objectives",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 34 outline under Action Plan."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Review",
+    "q": "In Chapter 34, which statement best matches Will favorably influence outcomes?",
+    "choices": [
+      "Will increase the safety of everyone",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 34 outline under Will favorably influence outcomes."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Review",
+    "q": "In Chapter 34, which statement best matches Will favorably influence outcomes?",
+    "choices": [
+      "Can be an aggressive offensive posture or a defensive or nonintervention posture",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 34 outline under Will favorably influence outcomes."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Review",
+    "q": "In Chapter 34, which statement best matches Gaining Control?",
+    "choices": [
+      "Scene control is the starting point for implementing a response",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 34 outline under Gaining Control."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Review",
+    "q": "In Chapter 34, which statement best matches Gaining Control?",
+    "choices": [
+      "Manage access to the material",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 34 outline under Gaining Control."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Review",
+    "q": "In Chapter 34, which statement best matches Gaining Control?",
+    "choices": [
+      "Protect personnel and the public",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 34 outline under Gaining Control."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Review",
+    "q": "In Chapter 34, which statement best matches Gaining Control?",
+    "choices": [
+      "It requires setting up a safe perimeter around the material",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 34 outline under Gaining Control."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Review",
+    "q": "In Chapter 34, which statement best matches Gaining Control?",
+    "choices": [
+      "It may be very challenging",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 34 outline under Gaining Control."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Review",
+    "q": "In Chapter 34, which statement best matches Gaining Control?",
+    "choices": [
+      "You often will work with police, EMS, and other fire departments",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 34 outline under Gaining Control."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Review",
+    "q": "In Chapter 34, which statement best matches The DECIDE Model?",
+    "choices": [
+      "It's important to follow a decision-making process when facing a hazardous materials incident",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 34 outline under The DECIDE Model."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Review",
+    "q": "In Chapter 34, which statement best matches The DECIDE Model?",
+    "choices": [
+      "The DECIDE model can help you develop an action plan and to focus your thinking",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 34 outline under The DECIDE Model."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Review",
+    "q": "In Chapter 34, which statement best matches Detect hazardous materials?",
+    "choices": [
+      "Estimate likely harm without intervention",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 34 outline under Detect hazardous materials."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Review",
+    "q": "In Chapter 34, which statement best matches Hazard Control Zones?",
+    "choices": [
+      "Areas designated at a hazardous materials/WMD incident based on",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 34 outline under Hazard Control Zones."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Review",
+    "q": "In Chapter 34, which statement best matches Hazard Control Zones?",
+    "choices": [
+      "The chemical and physical properties of the released material",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 34 outline under Hazard Control Zones."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Review",
+    "q": "In Chapter 34, which statement best matches Hazard Control Zones?",
+    "choices": [
+      "The environmental factors at the time of the release",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 34 outline under Hazard Control Zones."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Review",
+    "q": "In Chapter 34, which statement best matches Hazard Control Zones?",
+    "choices": [
+      "The layout of the scene",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 34 outline under Hazard Control Zones."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Review",
+    "q": "In Chapter 34, which statement best matches Inside a structure?",
+    "choices": [
+      "Control access at normal points of exit and entry",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 34 outline under Inside a structure."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Review",
+    "q": "In Chapter 34, which statement best matches Outdoor incidents?",
+    "choices": [
+      "Secure access points around the hazard",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 34 outline under Outdoor incidents."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Review",
+    "q": "In Chapter 34, which statement best matches Outdoor incidents?",
+    "choices": [
+      "Control intersections, on/off-ramps, service roads, etc",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 34 outline under Outdoor incidents."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Review",
+    "q": "In Chapter 34, which statement best matches Establishing Control Zones?",
+    "choices": [
+      "Control zones at a hazardous materials incident are labeled",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 34 outline under Establishing Control Zones."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Review",
+    "q": "In Chapter 34, which statement best matches Hot (exclusionary zone)?",
+    "choices": [
+      "The area immediately surrounding the release",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 34 outline under Hot (exclusionary zone)."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Review",
+    "q": "In Chapter 34, which statement best matches Hot (exclusionary zone)?",
+    "choices": [
+      "Only the entry team can enter",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 34 outline under Hot (exclusionary zone)."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Review",
+    "q": "In Chapter 34, which statement best matches Hot (exclusionary zone)?",
+    "choices": [
+      "All responders should avoid contact with the product to the greatest extent possible",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 34 outline under Hot (exclusionary zone)."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Review",
+    "q": "In Chapter 34, which statement best matches Hot (exclusionary zone)?",
+    "choices": [
+      "All personnel must wear complete, appropriate protective clothing",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 34 outline under Hot (exclusionary zone)."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Review",
+    "q": "In Chapter 34, which statement best matches Warm (contamination reduction zone)?",
+    "choices": [
+      "The area outside the hot zone",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 34 outline under Warm (contamination reduction zone)."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Review",
+    "q": "In Chapter 34, which statement best matches Warm (contamination reduction zone)?",
+    "choices": [
+      "Where personnel and equipment transition into and out of the hot zone",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 34 outline under Warm (contamination reduction zone)."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Review",
+    "q": "In Chapter 34, which statement best matches Warm (contamination reduction zone)?",
+    "choices": [
+      "Contains control points to access the hot zone and the decontamination corridor",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 34 outline under Warm (contamination reduction zone)."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Review",
+    "q": "In Chapter 35, which statement best matches Review the Knowledge Objectives.?",
+    "choices": [
+      "All responders who wear any type of PPE should read and understand",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 35 outline under Review the Knowledge Objectives.."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Review",
+    "q": "In Chapter 35, which statement best matches The performance-based requirements?",
+    "choices": [
+      "The manufacturer/AHJ's specifications and procedures for",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 35 outline under The performance-based requirements."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Review",
+    "q": "In Chapter 35, which statement best matches Reasons for Wearing PPE?",
+    "choices": [
+      "Operations-level responders wear chemical-protective clothing for a variety of reasons, including",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 35 outline under Reasons for Wearing PPE."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Review",
+    "q": "In Chapter 35, which statement best matches NFPA 1990: Types of PPE?",
+    "choices": [
+      "Vapor-protective ensembles and ensemble elements",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 35 outline under NFPA 1990: Types of PPE."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Review",
+    "q": "In Chapter 35, which statement best matches NFPA 1990: Types of PPE?",
+    "choices": [
+      "Liquid splash-protective ensembles and ensemble elements",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 35 outline under NFPA 1990: Types of PPE."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Review",
+    "q": "In Chapter 35, which statement best matches NFPA 1990: Types of PPE?",
+    "choices": [
+      "Hazardous materials and CBRN-protective ensembles and elements",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 35 outline under NFPA 1990: Types of PPE."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Review",
+    "q": "In Chapter 35, which statement best matches PPE?",
+    "choices": [
+      "There are four levels of PPE",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 35 outline under PPE."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Review",
+    "q": "In Chapter 35, which statement best matches A through D?",
+    "choices": [
+      "Operations-level responders wear chemical-protective clothing and equipment for a variety of reasons",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 35 outline under A through D."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Review",
+    "q": "In Chapter 35, which statement best matches Level A: Vapor Protective?",
+    "choices": [
+      "The highest level of protection",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 35 outline under Level A: Vapor Protective."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Review",
+    "q": "In Chapter 35, which statement best matches Level A: Vapor Protective?",
+    "choices": [
+      "One-piece ensemble with attached gloves",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 35 outline under Level A: Vapor Protective."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Review",
+    "q": "In Chapter 35, which statement best matches Level A: Vapor Protective?",
+    "choices": [
+      "Completely covers the wearer and SCBA",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 35 outline under Level A: Vapor Protective."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Review",
+    "q": "In Chapter 35, which statement best matches Level A: Vapor Protective?",
+    "choices": [
+      "Very limited flash fire protection, even with the flash-fire component in place",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 35 outline under Level A: Vapor Protective."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Review",
+    "q": "In Chapter 35, which statement best matches Protects from?",
+    "choices": [
+      "Some (not all) risks of vapor, liquid, splash, and particulate environments",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 35 outline under Protects from."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Review",
+    "q": "In Chapter 35, which statement best matches Use when?",
+    "choices": [
+      "You need the highest level of protection for the skin, eyes, and lungs",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 35 outline under Use when."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Review",
+    "q": "In Chapter 35, which statement best matches Use when?",
+    "choices": [
+      "Use for any kind of hazardous gas, especially inside",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 35 outline under Use when."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Review",
+    "q": "In Chapter 35, which statement best matches Level B: Liquid-Splash Protective?",
+    "choices": [
+      "One-piece or multi-piece chemical protective garment",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 35 outline under Level B: Liquid-Splash Protective."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Review",
+    "q": "In Chapter 35, which statement best matches Includes boots, gloves, and SCBA?",
+    "choices": [
+      "The minimum level of protection for an unknown environment",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 35 outline under Includes boots, gloves, and SCBA."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Review",
+    "q": "In Chapter 35, which statement best matches Includes boots, gloves, and SCBA?",
+    "choices": [
+      "Little or no flash-fire protection",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 35 outline under Includes boots, gloves, and SCBA."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Review",
+    "q": "In Chapter 35, which statement best matches Protects from?",
+    "choices": [
+      "Some (not all) risks of hazardous material operations involving liquids",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 35 outline under Protects from."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Review",
+    "q": "In Chapter 35, which statement best matches Use in a situation?",
+    "choices": [
+      "That requires a high level of respiratory protection and a moderate level of skin protection",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 35 outline under Use in a situation."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Review",
+    "q": "In Chapter 35, which statement best matches Use in a situation?",
+    "choices": [
+      "Where hazards won't burn your skin but will irritate your lungs",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 35 outline under Use in a situation."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Review",
+    "q": "In Chapter 35, which statement best matches Level C: Liquid-Splash Protective?",
+    "choices": [
+      "One-piece or multipiece chemical protective garment",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 35 outline under Level C: Liquid-Splash Protective."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Review",
+    "q": "In Chapter 35, which statement best matches Level C: Liquid-Splash Protective?",
+    "choices": [
+      "Includes boots, gloves, respiratory protection other than SCBA or SAR",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 35 outline under Level C: Liquid-Splash Protective."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Review",
+    "q": "In Chapter 35, which statement best matches Full-face mask?",
+    "choices": [
+      "Little or no flash-fire protection",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 35 outline under Full-face mask."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Review",
+    "q": "In Chapter 35, which statement best matches Use in situations when?",
+    "choices": [
+      "The airborne contamination and concentration are known and within permissible exposure limits",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 35 outline under Use in situations when."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Review",
+    "q": "In Chapter 35, which statement best matches Use in situations when?",
+    "choices": [
+      "Potentially harmful dermal or respiratory exposure is unlikely",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 35 outline under Use in situations when."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Review",
+    "q": "In Chapter 35, which statement best matches Use in situations when?",
+    "choices": [
+      "There is no known hazard",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 35 outline under Use in situations when."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Review",
+    "q": "In Chapter 35, which statement best matches Do NOT use when?",
+    "choices": [
+      "Respiratory or skin hazards exist",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 35 outline under Do NOT use when."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Review",
+    "q": "In Chapter 35, which statement best matches Structural Firefighting Protective Clothing?",
+    "choices": [
+      "Also known as bunker or turnout gear",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 35 outline under Structural Firefighting Protective Clothing."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Review",
+    "q": "In Chapter 35, which statement best matches Not considered chemical protection?",
+    "choices": [
+      "Fabric might break down when exposed to chemical",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 35 outline under Not considered chemical protection."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Review",
+    "q": "In Chapter 35, which statement best matches Not considered chemical protection?",
+    "choices": [
+      "Does not have an official level",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 35 outline under Not considered chemical protection."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Review",
+    "q": "In Chapter 35, which statement best matches Not considered chemical protection?",
+    "choices": [
+      "Structural firefighting gear primarily protects from thermal and mechanical hazards (e.g., broken glass)",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 35 outline under Not considered chemical protection."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Review",
+    "q": "In Chapter 35, which statement best matches PPE Safety?",
+    "choices": [
+      "PPE provides protection from hazardous materials, but it comes with risks",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 35 outline under PPE Safety."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Review",
+    "q": "In Chapter 36, which statement best matches Product Control Situations?",
+    "choices": [
+      "Every product control situation is unique and must be responded to uniquely!",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 36 outline under Product Control Situations."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Review",
+    "q": "In Chapter 36, which statement best matches Product Control Situations?",
+    "choices": [
+      "You must initially and continually size up the situation to determine the best strategies and tactics",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 36 outline under Product Control Situations."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Review",
+    "q": "In Chapter 36, which statement best matches Influences on Product Control Strategies?",
+    "choices": [
+      "Features of released material influence product control strategies",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 36 outline under Influences on Product Control Strategies."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Review",
+    "q": "In Chapter 36, which statement best matches Influences on Product Control Strategies?",
+    "choices": [
+      "What is the chemical?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 36 outline under Influences on Product Control Strategies."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Review",
+    "q": "In Chapter 36, which statement best matches Influences on Product Control Strategies?",
+    "choices": [
+      "What is the potential size of the release?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 36 outline under Influences on Product Control Strategies."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Review",
+    "q": "In Chapter 36, which statement best matches Influences on Product Control Strategies?",
+    "choices": [
+      "What hazards does the material present?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 36 outline under Influences on Product Control Strategies."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Review",
+    "q": "In Chapter 36, which statement best matches Considerations for Product Control Strategies?",
+    "choices": [
+      "Considerations of you and your crew also influence product control",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 36 outline under Considerations for Product Control Strategies."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Review",
+    "q": "In Chapter 36, which statement best matches Considerations for Product Control Strategies?",
+    "choices": [
+      "Do you have proper PPE?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 36 outline under Considerations for Product Control Strategies."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Review",
+    "q": "In Chapter 36, which statement best matches Considerations for Product Control Strategies?",
+    "choices": [
+      "What equipment and supplies are available?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 36 outline under Considerations for Product Control Strategies."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Review",
+    "q": "In Chapter 36, which statement best matches Considerations for Product Control Strategies?",
+    "choices": [
+      "How far away are additional resources?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 36 outline under Considerations for Product Control Strategies."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Review",
+    "q": "In Chapter 36, which statement best matches Considerations for Product Control Strategies?",
+    "choices": [
+      "Does your crew have the training level to execute the desired actions?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 36 outline under Considerations for Product Control Strategies."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Review",
+    "q": "In Chapter 36, which statement best matches Surrounding Area's Influence on Product Control?",
+    "choices": [
+      "Circumstances regarding the surroundings might also influence product control tactics and strategies",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 36 outline under Surrounding Area's Influence on Product Control."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Review",
+    "q": "In Chapter 36, which statement best matches Surrounding Area's Influence on Product Control?",
+    "choices": [
+      "Could the product get into waterways?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 36 outline under Surrounding Area's Influence on Product Control."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Review",
+    "q": "In Chapter 36, which statement best matches Surrounding Area's Influence on Product Control?",
+    "choices": [
+      "What exposures are nearby?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 36 outline under Surrounding Area's Influence on Product Control."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Review",
+    "q": "In Chapter 36, which statement best matches Surrounding Area's Influence on Product Control?",
+    "choices": [
+      "Are there victims needing rescue?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 36 outline under Surrounding Area's Influence on Product Control."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Review",
+    "q": "In Chapter 36, which statement best matches Surrounding Area's Influence on Product Control?",
+    "choices": [
+      "How will weather impact the spread of the material?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 36 outline under Surrounding Area's Influence on Product Control."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Review",
+    "q": "In Chapter 36, which statement best matches Surrounding Area's Influence on Product Control?",
+    "choices": [
+      "As with all strategies and tactics, product control action plans must follow the policies and procedures of the AHJ",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 36 outline under Surrounding Area's Influence on Product Control."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Review",
+    "q": "In Chapter 36, which statement best matches Confine?",
+    "choices": [
+      "Direct the flow of the material",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 36 outline under Confine."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Review",
+    "q": "In Chapter 36, which statement best matches Collect the material?",
+    "choices": [
+      "Stop the flow of the material",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 36 outline under Collect the material."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Review",
+    "q": "In Chapter 36, which statement best matches Collect the material?",
+    "choices": [
+      "Suppress the release of vapors",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 36 outline under Collect the material."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Review",
+    "q": "In Chapter 36, which statement best matches Extinguish the fire?",
+    "choices": [
+      "BUT! It's important to identify the hazardous material before selecting a suppression tactic",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 36 outline under Extinguish the fire."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Review",
+    "q": "In Chapter 36, which statement best matches Challenge of Product Control?",
+    "choices": [
+      "Hazardous materials product control is like chess: each decision and action is connected",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 36 outline under Challenge of Product Control."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Review",
+    "q": "In Chapter 36, which statement best matches Challenge of Product Control?",
+    "choices": [
+      "Finding a solution that can be initiated quickly and safely is one of the biggest product control challenges",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 36 outline under Challenge of Product Control."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Review",
+    "q": "In Chapter 36, which statement best matches Deciding to Control or Not to Control?",
+    "choices": [
+      "What's the maximum quantity of material that can be released?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 36 outline under Deciding to Control or Not to Control."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Review",
+    "q": "In Chapter 36, which statement best matches Deciding to Control or Not to Control?",
+    "choices": [
+      "How long will the incident last without intervention?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 36 outline under Deciding to Control or Not to Control."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Review",
+    "q": "In Chapter 36, which statement best matches Deciding to Control or Not to Control?",
+    "choices": [
+      "Will environmental factors mitigate the material faster than product control tactics will?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 36 outline under Deciding to Control or Not to Control."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Review",
+    "q": "In Chapter 36, which statement best matches Deciding to Control or Not to Control?",
+    "choices": [
+      "Do we have the tools, supplies, and resources to execute the necessary actions?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 36 outline under Deciding to Control or Not to Control."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Review",
+    "q": "In Chapter 36, which statement best matches Deciding to Control or Not to Control?",
+    "choices": [
+      "What are the risks versus benefits of a response?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 36 outline under Deciding to Control or Not to Control."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Review",
+    "q": "In Chapter 36, which statement best matches Hands-Off Approach?",
+    "choices": [
+      "The sun can evaporate the product or the wind can blow it away",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 36 outline under Hands-Off Approach."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Review",
+    "q": "In Chapter 36, which statement best matches Hands-Off Approach?",
+    "choices": [
+      "Responders don't have the right PPE",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 36 outline under Hands-Off Approach."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Review",
+    "q": "In Chapter 36, which statement best matches Hands-Off Approach?",
+    "choices": [
+      "Letting an extremely cold material evaporate naturally",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 36 outline under Hands-Off Approach."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Review",
+    "q": "In Chapter 36, which statement best matches Hands-Off Approach?",
+    "choices": [
+      "Allowing the reaction of incompatible chemicals to run its course",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 36 outline under Hands-Off Approach."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Review",
+    "q": "In Chapter 36, which statement best matches Hands-Off Approach?",
+    "choices": [
+      "Letting a fire burn itself out if there isn't enough foam",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 36 outline under Hands-Off Approach."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Review",
+    "q": "In Chapter 36, which statement best matches Liquid Control Tactics?",
+    "choices": [
+      "Tactics used to control liquids",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 36 outline under Liquid Control Tactics."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Review",
+    "q": "In Chapter 36, which statement best matches Absorption?",
+    "choices": [
+      "Absorption uses spongy material or specially designed spill pads to soak up a liquid",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the Chapter 36 outline under Absorption."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS Review",
+    "q": "In EMS, which statement best matches Basic Understanding of the Most Common Infectious Diseases?",
+    "choices": [
+      "Protects you from unnecessary exposure",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the EMS outline under Basic Understanding of the Most Common Infectious Diseases."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS Review",
+    "q": "In EMS, which statement best matches Basic Understanding of the Most Common Infectious Diseases?",
+    "choices": [
+      "Ensures you do not become alarmed when encountering people with these diseases",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the EMS outline under Basic Understanding of the Most Common Infectious Diseases."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS Review",
+    "q": "In EMS, which statement best matches Basic Understanding of the Most Common Infectious Diseases?",
+    "choices": [
+      "Infectious diseases can be contracted in several ways",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the EMS outline under Basic Understanding of the Most Common Infectious Diseases."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS Review",
+    "q": "In EMS, which statement best matches Eating contaminated food?",
+    "choices": [
+      "Coming in contact with infected blood or contaminated airborne droplets",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the EMS outline under Eating contaminated food."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS Review",
+    "q": "In EMS, which statement best matches Through a small cut?",
+    "choices": [
+      "Via direct contact with a mucous membrane",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the EMS outline under Through a small cut."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS Review",
+    "q": "In EMS, which statement best matches Routes of Transmission of Infectious Diseases?",
+    "choices": [
+      "Three most common transmission routes that you will be exposed to during your work as a firefighter are",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the EMS outline under Routes of Transmission of Infectious Diseases."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS Review",
+    "q": "In EMS, which statement best matches Routes of Transmission of Infectious Diseases?",
+    "choices": [
+      "Contact with infected blood or other bodily fluids (OPIM)",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the EMS outline under Routes of Transmission of Infectious Diseases."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS Review",
+    "q": "In EMS, which statement best matches Breathing infectious airborne droplets?",
+    "choices": [
+      "Direct contact with infectious agents",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the EMS outline under Breathing infectious airborne droplets."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS Review",
+    "q": "In EMS, which statement best matches Breathing infectious airborne droplets?",
+    "choices": [
+      "Disease-causing agents spread through bloodborne pathogens",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the EMS outline under Breathing infectious airborne droplets."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS Review",
+    "q": "In EMS, which statement best matches Bloodborne Pathogens?",
+    "choices": [
+      "HIV is transmitted by contact with infected blood, semen, or vaginal secretions",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the EMS outline under Bloodborne Pathogens."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS Review",
+    "q": "In EMS, which statement best matches Bloodborne Pathogens?",
+    "choices": [
+      "Some people infected with HIV do not know it and others don't show symptoms",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the EMS outline under Bloodborne Pathogens."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS Review",
+    "q": "In EMS, which statement best matches Bloodborne Pathogens?",
+    "choices": [
+      "Healthcare workers are required to wear PPE any time they might come in contact with any victim",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the EMS outline under Bloodborne Pathogens."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS Review",
+    "q": "In EMS, which statement best matches Cover any open wounds?",
+    "choices": [
+      "Hepatitis B also spread by direct contact",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the EMS outline under Cover any open wounds."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS Review",
+    "q": "In EMS, which statement best matches Follow standard precautious?",
+    "choices": [
+      "Check with medical director about getting preventative vaccines",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the EMS outline under Follow standard precautious."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS Review",
+    "q": "In EMS, which statement best matches Follow standard precautious?",
+    "choices": [
+      "Meningitis and syphilis are also spread through contaminated blood",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the EMS outline under Follow standard precautious."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS Review",
+    "q": "In EMS, which statement best matches Airborne Pathogens?",
+    "choices": [
+      "Contagious diseases spread by droplets from the respiratory system",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the EMS outline under Airborne Pathogens."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS Review",
+    "q": "In EMS, which statement best matches Wear a facemask?",
+    "choices": [
+      "Wear an N95 high-efficiency particulate air respirator",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the EMS outline under Wear a facemask."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS Review",
+    "q": "In EMS, which statement best matches MRSA?",
+    "choices": [
+      "Strain of staph that is resistant to broad-spectrum antibiotics",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the EMS outline under MRSA."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS Review",
+    "q": "In EMS, which statement best matches MRSA?",
+    "choices": [
+      "Most MRSA infections occur in healthcare settings",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the EMS outline under MRSA."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS Review",
+    "q": "In EMS, which statement best matches MRSA?",
+    "choices": [
+      "Infections can also occur in healthy people",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the EMS outline under MRSA."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS Review",
+    "q": "In EMS, which statement best matches MRSA?",
+    "choices": [
+      "May show up as a skin sore",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the EMS outline under MRSA."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS Review",
+    "q": "In EMS, which statement best matches MRSA?",
+    "choices": [
+      "Follow standard precautions to avoid potentially contracting MRSA",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the EMS outline under MRSA."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS Review",
+    "q": "In EMS, which statement best matches MRSA?",
+    "choices": [
+      "Avoid sharing towels, razors, and other personal care items",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the EMS outline under MRSA."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS Review",
+    "q": "In EMS, which statement best matches MRSA?",
+    "choices": [
+      "Wash towels in hot water and dry thoroughly",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the EMS outline under MRSA."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS Review",
+    "q": "In EMS, which statement best matches Standard Precautions?",
+    "choices": [
+      "Always wear approved, protective, non-latex gloves when handling victims",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This point is listed in the EMS outline under Standard Precautions."
+  }
+];
+
+const extraDepthQuizQuestions = [
+  {
+    "chapter": "ch3",
+    "tag": "Ch 3 Extra Practice",
+    "q": "In Chapter 3, which statement best matches Review the Knowledge Objectives.?",
+    "choices": [
+      "Two safety component used by firefighters require special consideration",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 3 review outline under Review the Knowledge Objectives.."
+  },
+  {
+    "chapter": "ch3",
+    "tag": "Ch 3 Extra Practice",
+    "q": "In Chapter 3, which statement best matches II. Personal Protective Equipment?",
+    "choices": [
+      "Essential component to a firefighter's safety system",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 3 review outline under II. Personal Protective Equipment."
+  },
+  {
+    "chapter": "ch4",
+    "tag": "Ch 4 Extra Practice",
+    "q": "In Chapter 4, which statement best matches Coordination of Communication?",
+    "choices": [
+      "To manage incoming calls for emergency assistance, fire departments need to have good",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 4 review outline under Coordination of Communication."
+  },
+  {
+    "chapter": "ch4",
+    "tag": "Ch 4 Extra Practice",
+    "q": "In Chapter 4, which statement best matches Equipment?",
+    "choices": [
+      "Communication center (public safety communications center)",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 4 review outline under Equipment."
+  },
+  {
+    "chapter": "ch4",
+    "tag": "Ch 4 Extra Practice",
+    "q": "In Chapter 4, which statement best matches Several types?",
+    "choices": [
+      "Stand-alone: serve a single fire department",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 4 review outline under Several types."
+  },
+  {
+    "chapter": "ch4",
+    "tag": "Ch 4 Extra Practice",
+    "q": "In Chapter 4, which statement best matches Telecommunicators (dispatchers)?",
+    "choices": [
+      "Receive, process, and disseminate information",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 4 review outline under Telecommunicators (dispatchers)."
+  },
+  {
+    "chapter": "ch4",
+    "tag": "Ch 4 Extra Practice",
+    "q": "In Chapter 4, which statement best matches Require special qualities?",
+    "choices": [
+      "Communicate effectively even when the caller is highly stressed or in extreme danger",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 4 review outline under Require special qualities."
+  },
+  {
+    "chapter": "ch4",
+    "tag": "Ch 4 Extra Practice",
+    "q": "In Chapter 4, which statement best matches Communications Facility Center Requirements?",
+    "choices": [
+      "Designed so the mission can be performed with a high degree of reliability",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 4 review outline under Communications Facility Center Requirements."
+  },
+  {
+    "chapter": "ch4",
+    "tag": "Ch 4 Extra Practice",
+    "q": "In Chapter 4, which statement best matches Emergency generators?",
+    "choices": [
+      "There must be more than one way of transmitting a message from the communications center to each agency",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 4 review outline under Emergency generators."
+  },
+  {
+    "chapter": "ch4",
+    "tag": "Ch 4 Extra Practice",
+    "q": "In Chapter 4, which statement best matches Backup radio transmitter?",
+    "choices": [
+      "Backup center at a different location",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 4 review outline under Backup radio transmitter."
+  },
+  {
+    "chapter": "ch7",
+    "tag": "Ch 7 Extra Practice",
+    "q": "In Chapter 7, which statement best matches Assessment of the Fire Attack Strategies?",
+    "choices": [
+      "Hand tools are used to",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 7 review outline under Assessment of the Fire Attack Strategies."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8 Extra Practice",
+    "q": "In Chapter 8, which statement best matches Rope Types and Webbing?",
+    "choices": [
+      "There are four types of rope primarily used",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 8 review outline under Rope Types and Webbing."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8 Extra Practice",
+    "q": "In Chapter 8, which statement best matches Life Safety Rope: General Use?",
+    "choices": [
+      "General use life safety rope",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 8 review outline under Life Safety Rope: General Use."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8 Extra Practice",
+    "q": "In Chapter 8, which statement best matches Example: rigging applications?",
+    "choices": [
+      "Made of nylon or polyester",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 8 review outline under Example: rigging applications."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8 Extra Practice",
+    "q": "In Chapter 8, which statement best matches Rope Materials?",
+    "choices": [
+      "Ropes are made from many different materials",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 8 review outline under Rope Materials."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8 Extra Practice",
+    "q": "In Chapter 8, which statement best matches Synthetic Fiber Advantages?",
+    "choices": [
+      "Stronger than natural fibers: smaller diameter, same strength",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 8 review outline under Synthetic Fiber Advantages."
+  },
+  {
+    "chapter": "ch8",
+    "tag": "Ch 8 Extra Practice",
+    "q": "In Chapter 8, which statement best matches Longer lifespan?",
+    "choices": [
+      "More resistant to rotting and mildew",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 8 review outline under Longer lifespan."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9 Extra Practice",
+    "q": "In Chapter 9, which statement best matches \"Can\" person?",
+    "choices": [
+      "Carries an extinguisher into a building",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 9 review outline under \"Can\" person."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9 Extra Practice",
+    "q": "In Chapter 9, which statement best matches \"One-shot\" devices?",
+    "choices": [
+      "Must control the fire before it is completely discharged or it will not be enough",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 9 review outline under \"One-shot\" devices."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9 Extra Practice",
+    "q": "In Chapter 9, which statement best matches Pictograph System?",
+    "choices": [
+      "A more modern labeling style uses a universal pictograph system",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 9 review outline under Pictograph System."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9 Extra Practice",
+    "q": "In Chapter 9, which statement best matches Two factors are considered?",
+    "choices": [
+      "Class of fire likely to occur",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 9 review outline under Two factors are considered."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9 Extra Practice",
+    "q": "In Chapter 9, which statement best matches Classifying Area Hazards?",
+    "choices": [
+      "Consider the following when determining the number and type of fire extinguishers",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 9 review outline under Classifying Area Hazards."
+  },
+  {
+    "chapter": "ch9",
+    "tag": "Ch 9 Extra Practice",
+    "q": "In Chapter 9, which statement best matches Extra (high) hazard?",
+    "choices": [
+      "Fire load: total quantity of combustible materials present",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 9 review outline under Extra (high) hazard."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10 Extra Practice",
+    "q": "In Chapter 10, which statement best matches Water Mains?",
+    "choices": [
+      "Three sizes of water mains",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 10 review outline under Water Mains."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10 Extra Practice",
+    "q": "In Chapter 10, which statement best matches Dry Barrel Hydrants (Frost-Proof Hydrants)?",
+    "choices": [
+      "Used in climates where temperatures fall below freezing",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 10 review outline under Dry Barrel Hydrants (Frost-Proof Hydrants)."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10 Extra Practice",
+    "q": "In Chapter 10, which statement best matches Operating system?",
+    "choices": [
+      "Opening at the bottom of the barrel",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 10 review outline under Operating system."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10 Extra Practice",
+    "q": "In Chapter 10, which statement best matches Gate Valve?",
+    "choices": [
+      "Large valves that control the flow of water to all outlets",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 10 review outline under Gate Valve."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10 Extra Practice",
+    "q": "In Chapter 10, which statement best matches Wet Barrel Hydrants?",
+    "choices": [
+      "Used in locations where temperatures do not drop below freezing",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 10 review outline under Wet Barrel Hydrants."
+  },
+  {
+    "chapter": "ch10",
+    "tag": "Ch 10 Extra Practice",
+    "q": "In Chapter 10, which statement best matches Always full of water?",
+    "choices": [
+      "Chance water will flow uncontrolled",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 10 review outline under Always full of water."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11 Extra Practice",
+    "q": "In Chapter 11, which statement best matches 3\u00bd in. or more?",
+    "choices": [
+      "Standard sizes are 4- and 5-in",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 11 review outline under 3\u00bd in. or more."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11 Extra Practice",
+    "q": "In Chapter 11, which statement best matches Hose Construction?",
+    "choices": [
+      "Constructed with an inner waterproof liner surrounded by one or more outer layers or reinforcements",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 11 review outline under Hose Construction."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11 Extra Practice",
+    "q": "In Chapter 11, which statement best matches Double-jacket fire hose?",
+    "choices": [
+      "Durable rubber-like compound on the outer layer of the jacket",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 11 review outline under Double-jacket fire hose."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11 Extra Practice",
+    "q": "In Chapter 11, which statement best matches Collapsible and Non-Collapsible Hose?",
+    "choices": [
+      "Collapsible fire hose: designed to be compact and lay flat",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 11 review outline under Collapsible and Non-Collapsible Hose."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11 Extra Practice",
+    "q": "In Chapter 11, which statement best matches Flexible and foldable?",
+    "choices": [
+      "Convenient to transport and for storage",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 11 review outline under Flexible and foldable."
+  },
+  {
+    "chapter": "ch11",
+    "tag": "Ch 11 Extra Practice",
+    "q": "In Chapter 11, which statement best matches Inner liner provides rigidity?",
+    "choices": [
+      "Made of durable materials like PVC or synthetic rubber",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 11 review outline under Inner liner provides rigidity."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12 Extra Practice",
+    "q": "In Chapter 12, which statement best matches II. Use of Ladders?",
+    "choices": [
+      "Access to upper floors to",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 12 review outline under II. Use of Ladders."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12 Extra Practice",
+    "q": "In Chapter 12, which statement best matches Roof Ladder (Hook Ladder)?",
+    "choices": [
+      "Straight ground ladder equipped with roof hooks at one or both ends",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 12 review outline under Roof Ladder (Hook Ladder)."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12 Extra Practice",
+    "q": "In Chapter 12, which statement best matches Extension Ladder?",
+    "choices": [
+      "Adjustable-length ground ladder with two or more connected sections",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 12 review outline under Extension Ladder."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12 Extra Practice",
+    "q": "In Chapter 12, which statement best matches Guides?",
+    "choices": [
+      "Pawls (ladder locks, dogs, rung locks)",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 12 review outline under Guides."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12 Extra Practice",
+    "q": "In Chapter 12, which statement best matches Narrow, two-section extension ladder?",
+    "choices": [
+      "Designed to provide attic access",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 12 review outline under Narrow, two-section extension ladder."
+  },
+  {
+    "chapter": "ch12",
+    "tag": "Ch 12 Extra Practice",
+    "q": "In Chapter 12, which statement best matches Extension ladders with staypoles?",
+    "choices": [
+      "Staypoles: long metal poles attached with a swivel joint to the beams at the top of the bed section of the ladder",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 12 review outline under Extension ladders with staypoles."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13 Extra Practice",
+    "q": "In Chapter 13, which statement best matches Performing the Reverse Hose Lay?",
+    "choices": [
+      "Supply engine stops with its hose bed close to an intake on the attack engine",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 13 review outline under Performing the Reverse Hose Lay."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13 Extra Practice",
+    "q": "In Chapter 13, which statement best matches Split Hose Lay?",
+    "choices": [
+      "Performed by two engine companies when hose can or must be laid in two directions to establish water supply",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 13 review outline under Split Hose Lay."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13 Extra Practice",
+    "q": "In Chapter 13, which statement best matches Attack engine?",
+    "choices": [
+      "Drops the end of its supply hose where the hose from the two engines will meet",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 13 review outline under Attack engine."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13 Extra Practice",
+    "q": "In Chapter 13, which statement best matches Supply engine?",
+    "choices": [
+      "Stops at the same location",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 13 review outline under Supply engine."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13 Extra Practice",
+    "q": "In Chapter 13, which statement best matches Four-Way Hydrant Valve?",
+    "choices": [
+      "Allows the attack engine to connect to the water supply and a second engine to connect to provide additional pressure",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 13 review outline under Four-Way Hydrant Valve."
+  },
+  {
+    "chapter": "ch13",
+    "tag": "Ch 13 Extra Practice",
+    "q": "In Chapter 13, which statement best matches Loading Supply Hose?",
+    "choices": [
+      "Hose can be loaded into the hose bed in several ways",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 13 review outline under Loading Supply Hose."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14 Extra Practice",
+    "q": "In Chapter 14, which statement best matches Transitional Attack (Blitz Attack)?",
+    "choices": [
+      "Similar to combination attack but begins with a brief, exterior, indirect attack",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 14 review outline under Transitional Attack (Blitz Attack)."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14 Extra Practice",
+    "q": "In Chapter 14, which statement best matches Coordination with ventilation?",
+    "choices": [
+      "Can be started using a preconnected hose line or a master stream appliance before permanent water supply is established",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 14 review outline under Coordination with ventilation."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14 Extra Practice",
+    "q": "In Chapter 14, which statement best matches Benefits of a Transitional Attack?",
+    "choices": [
+      "Water on the seat of the fire sooner makes conditions more tenable for trapped occupants",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 14 review outline under Benefits of a Transitional Attack."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14 Extra Practice",
+    "q": "In Chapter 14, which statement best matches Cools fire gases?",
+    "choices": [
+      "Allows firefighters to enter the fire compartment quickly",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 14 review outline under Cools fire gases."
+  },
+  {
+    "chapter": "ch14",
+    "tag": "Ch 14 Extra Practice",
+    "q": "In Chapter 14, which statement best matches Flow Path?",
+    "choices": [
+      "The route within a structure along which hot gases and smoke travel",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 14 review outline under Flow Path."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15 Extra Practice",
+    "q": "In Chapter 15, which statement best matches Revolving Doors?",
+    "choices": [
+      "Large commercial buildings or mass occupancies",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 15 review outline under Revolving Doors."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15 Extra Practice",
+    "q": "In Chapter 15, which statement best matches Overhead Doors?",
+    "choices": [
+      "Swing or roll upward from the ground to above the door frame",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 15 review outline under Overhead Doors."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15 Extra Practice",
+    "q": "In Chapter 15, which statement best matches Commercial: metal?",
+    "choices": [
+      "Forcible entry: cut through the door",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 15 review outline under Commercial: metal."
+  },
+  {
+    "chapter": "ch15",
+    "tag": "Ch 15 Extra Practice",
+    "q": "In Chapter 15, which statement best matches Locksets?",
+    "choices": [
+      "Hardware in a door system that holds the door shut within its frame",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 15 review outline under Locksets."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16 Extra Practice",
+    "q": "In Chapter 16, which statement best matches Impact of Ventilation Location?",
+    "choices": [
+      "Location of the ventilation opening",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 16 review outline under Impact of Ventilation Location."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16 Extra Practice",
+    "q": "In Chapter 16, which statement best matches Impact of Ventilation Hole Size?",
+    "choices": [
+      "Larger-sized vertical ventilation openings do not localize the growth of a fire",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 16 review outline under Impact of Ventilation Hole Size."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16 Extra Practice",
+    "q": "In Chapter 16, which statement best matches Improves visibility?",
+    "choices": [
+      "Reduces temperature in the fire compartment",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 16 review outline under Improves visibility."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16 Extra Practice",
+    "q": "In Chapter 16, which statement best matches Impact of Wind?",
+    "choices": [
+      "Wind can change the direction, speed, and flow path of a fire",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 16 review outline under Impact of Wind."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16 Extra Practice",
+    "q": "In Chapter 16, which statement best matches Impact of Exterior Suppression?",
+    "choices": [
+      "Ventilation must be coordinated with effective suppression to avoid flashover",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 16 review outline under Impact of Exterior Suppression."
+  },
+  {
+    "chapter": "ch16",
+    "tag": "Ch 16 Extra Practice",
+    "q": "In Chapter 16, which statement best matches III. Size-Up and Ventilation?",
+    "choices": [
+      "Thorough size-up is important and determines which actions need to be taken and the order",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 16 review outline under III. Size-Up and Ventilation."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Ch 17 Extra Practice",
+    "q": "In Chapter 17, which statement best matches Making Observations for Occupant Information?",
+    "choices": [
+      "Cars parked in the driveway or parking lot",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 17 review outline under Making Observations for Occupant Information."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Ch 17 Extra Practice",
+    "q": "In Chapter 17, which statement best matches Search for Occupants?",
+    "choices": [
+      "The IC orders a search in case someone is inside",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 17 review outline under Search for Occupants."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Ch 17 Extra Practice",
+    "q": "In Chapter 17, which statement best matches Location of occupants?",
+    "choices": [
+      "Close to the fire, above the fire, or in the flow path are in greater danger",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 17 review outline under Location of occupants."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Ch 17 Extra Practice",
+    "q": "In Chapter 17, which statement best matches Occupancy Type?",
+    "choices": [
+      "Young children and elderly people",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 17 review outline under Occupancy Type."
+  },
+  {
+    "chapter": "ch17",
+    "tag": "Ch 17 Extra Practice",
+    "q": "In Chapter 17, which statement best matches Building Size, Construction, and Arrangement?",
+    "choices": [
+      "Important factors to consider when planning and conducting a search",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 17 review outline under Building Size, Construction, and Arrangement."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Ch 18 Extra Practice",
+    "q": "In Chapter 18, which statement best matches Salvage Overview?",
+    "choices": [
+      "Damage caused by smoke and water can be more extensive and costly to repair or replace than property that is burned",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 18 review outline under Salvage Overview."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Ch 18 Extra Practice",
+    "q": "In Chapter 18, which statement best matches Controlling water runoff?",
+    "choices": [
+      "Removing water from the building",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 18 review outline under Controlling water runoff."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Ch 18 Extra Practice",
+    "q": "In Chapter 18, which statement best matches Salvage Priorities: Commercial or Industrial Fires?",
+    "choices": [
+      "Salvage priorities are different from residential fires",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 18 review outline under Salvage Priorities: Commercial or Industrial Fires."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Ch 18 Extra Practice",
+    "q": "In Chapter 18, which statement best matches Wear full PPE during salvage?",
+    "choices": [
+      "PPE might differ if salvage operations are in another building",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 18 review outline under Wear full PPE during salvage."
+  },
+  {
+    "chapter": "ch18",
+    "tag": "Ch 18 Extra Practice",
+    "q": "In Chapter 18, which statement best matches IV. Using Salvage Techniques to Prevent Water Damage?",
+    "choices": [
+      "The best way to prevent water damage at a fire scene is to limit the amount of water used to fight the fire",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 18 review outline under IV. Using Salvage Techniques to Prevent Water Damage."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Ch 19 Extra Practice",
+    "q": "In Chapter 19, which statement best matches Taking appropriate actions?",
+    "choices": [
+      "Essential to learn and practice",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 19 review outline under Taking appropriate actions."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Ch 19 Extra Practice",
+    "q": "In Chapter 19, which statement best matches Team Integrity (Crew Integrity)?",
+    "choices": [
+      "Team: two or more individuals working together",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 19 review outline under Team Integrity (Crew Integrity)."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Ch 19 Extra Practice",
+    "q": "In Chapter 19, which statement best matches The team stays together?",
+    "choices": [
+      "Everyone works as a team",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 19 review outline under The team stays together."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Ch 19 Extra Practice",
+    "q": "In Chapter 19, which statement best matches Standard operating team?",
+    "choices": [
+      "Two to five firefighters under direct supervision of a company officer",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 19 review outline under Standard operating team."
+  },
+  {
+    "chapter": "ch19",
+    "tag": "Ch 19 Extra Practice",
+    "q": "In Chapter 19, which statement best matches Personnel Accountability System?",
+    "choices": [
+      "Provides a systematic way to keep track of every company, crew, or team of firefighters operating at the scene of an incident",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 19 review outline under Personnel Accountability System."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Ch 20 Extra Practice",
+    "q": "In Chapter 20, which statement best matches Pre-habilitation?",
+    "choices": [
+      "Maintaining physical readiness by ensuring",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 20 review outline under Pre-habilitation."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Ch 20 Extra Practice",
+    "q": "In Chapter 20, which statement best matches These must be replenished?",
+    "choices": [
+      "Sufficient supply of the right types of food for energy is important so you can perform at peak level",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 20 review outline under These must be replenished."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Ch 20 Extra Practice",
+    "q": "In Chapter 20, which statement best matches Tolerance for Stress?",
+    "choices": [
+      "Everyone has different tolerance for stress",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 20 review outline under Tolerance for Stress."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Ch 20 Extra Practice",
+    "q": "In Chapter 20, which statement best matches Physical and mental condition?",
+    "choices": [
+      "Even the most impressive conditioning will not keep a firefighter from becoming exhausted under physically stressful situations",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 20 review outline under Physical and mental condition."
+  },
+  {
+    "chapter": "ch20",
+    "tag": "Ch 20 Extra Practice",
+    "q": "In Chapter 20, which statement best matches III. When Rehabilitation Is Needed?",
+    "choices": [
+      "Perform self-rehabilitation for a minimum of 20 minutes",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 20 review outline under III. When Rehabilitation Is Needed."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Ch 21 Extra Practice",
+    "q": "In Chapter 21, which statement best matches Characterized by the?",
+    "choices": [
+      "Diameter of the dead material",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 21 review outline under Characterized by the."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Ch 21 Extra Practice",
+    "q": "In Chapter 21, which statement best matches Changes in Fire Behavior Due to Fuel Groups?",
+    "choices": [
+      "Be aware of the fire behavior changes that occur between fuel groups",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 21 review outline under Changes in Fire Behavior Due to Fuel Groups."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Ch 21 Extra Practice",
+    "q": "In Chapter 21, which statement best matches Weather?",
+    "choices": [
+      "Weather is the most powerful and dangerous of the three major influences of wildland fire behavior",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 21 review outline under Weather."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Ch 21 Extra Practice",
+    "q": "In Chapter 21, which statement best matches Relative humidity?",
+    "choices": [
+      "Ratio of the amount of water vapor in the air compared to the maximum amount of water vapor the air can hold at a given temperature",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 21 review outline under Relative humidity."
+  },
+  {
+    "chapter": "ch21",
+    "tag": "Ch 21 Extra Practice",
+    "q": "In Chapter 21, which statement best matches Precipitation?",
+    "choices": [
+      "Precipitation is absorbed by plants causing their moisture content to increase",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 21 review outline under Precipitation."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Ch 22 Extra Practice",
+    "q": "In Chapter 22, which statement best matches Terminology?",
+    "choices": [
+      "Operational procedure to organize and manage any operation",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 22 review outline under Terminology."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Ch 22 Extra Practice",
+    "q": "In Chapter 22, which statement best matches History of the ICS?",
+    "choices": [
+      "Prior to 1970s, each department had its own method for commanding and managing incidents",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 22 review outline under History of the ICS."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Ch 22 Extra Practice",
+    "q": "In Chapter 22, which statement best matches National Fire Academy (NFA) used FIRESCOPE ICS for its courses?",
+    "choices": [
+      "FEMA and FBI also used the model for disasters or terrorist events",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 22 review outline under National Fire Academy (NFA) used FIRESCOPE ICS for its courses."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Ch 22 Extra Practice",
+    "q": "In Chapter 22, which statement best matches Developed by the National Fire Service Incident Management System Consor?",
+    "choices": [
+      "Goal: to produce guides for implementing effective incident management systems at various types of incidents",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 22 review outline under Developed by the National Fire Service Incident Management System Consor."
+  },
+  {
+    "chapter": "ch22",
+    "tag": "Ch 22 Extra Practice",
+    "q": "In Chapter 22, which statement best matches Incident Command System (ICS)?",
+    "choices": [
+      "Part of NIMS that formally defines roles and responsibilities for managing emergency incidents of all sizes",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 22 review outline under Incident Command System (ICS)."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23 Extra Practice",
+    "q": "In Chapter 23, which statement best matches General Building Collapse?",
+    "choices": [
+      "Retreat and stay out of the collapse zone if any of the following are noticed",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 23 review outline under General Building Collapse."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23 Extra Practice",
+    "q": "In Chapter 23, which statement best matches Fire Conditions?",
+    "choices": [
+      "Some fire scenes are more dangerous than others",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 23 review outline under Fire Conditions."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23 Extra Practice",
+    "q": "In Chapter 23, which statement best matches Flashover possibility?",
+    "choices": [
+      "Rapidly deteriorating smoke, flame, heat conditions",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 23 review outline under Flashover possibility."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23 Extra Practice",
+    "q": "In Chapter 23, which statement best matches Thermal Imager (TI) or Thermal Imager Camera (TIC)?",
+    "choices": [
+      "Converts infrared radiation into visible light",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 23 review outline under Thermal Imager (TI) or Thermal Imager Camera (TIC)."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23 Extra Practice",
+    "q": "In Chapter 23, which statement best matches Has strengths and weaknesses?",
+    "choices": [
+      "Information from TIC can assist with",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 23 review outline under Has strengths and weaknesses."
+  },
+  {
+    "chapter": "ch23",
+    "tag": "Ch 23 Extra Practice",
+    "q": "In Chapter 23, which statement best matches Identifying flow paths?",
+    "choices": [
+      "Identifying the most efficient line and stream placement for attack",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 23 review outline under Identifying flow paths."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Ch 24 Extra Practice",
+    "q": "In Chapter 24, which statement best matches III. Fire Alarm Systems?",
+    "choices": [
+      "Fire alarm and detection systems range from",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 24 review outline under III. Fire Alarm Systems."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Ch 24 Extra Practice",
+    "q": "In Chapter 24, which statement best matches Automatic Initiating Devices?",
+    "choices": [
+      "Detect fire conditions and initiate the alarm when one of the conditions is detected",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 24 review outline under Automatic Initiating Devices."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Ch 24 Extra Practice",
+    "q": "In Chapter 24, which statement best matches Smoke Detectors?",
+    "choices": [
+      "Activate the alarm when they detect smoke",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 24 review outline under Smoke Detectors."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Ch 24 Extra Practice",
+    "q": "In Chapter 24, which statement best matches Photoelectric smoke detector?",
+    "choices": [
+      "Projected beam-type detector (beam detector)",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 24 review outline under Photoelectric smoke detector."
+  },
+  {
+    "chapter": "ch24",
+    "tag": "Ch 24 Extra Practice",
+    "q": "In Chapter 24, which statement best matches Most common smoke detectors?",
+    "choices": [
+      "Individual units can be spaced throughout an occupancy",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 24 review outline under Most common smoke detectors."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Ch 25 Extra Practice",
+    "q": "In Chapter 25, which statement best matches Education?",
+    "choices": [
+      "The first and usually least expensive",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 25 review outline under Education."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Ch 25 Extra Practice",
+    "q": "In Chapter 25, which statement best matches Enforcement?",
+    "choices": [
+      "Is the \"teeth\" of the 5 Es",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 25 review outline under Enforcement."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Ch 25 Extra Practice",
+    "q": "In Chapter 25, which statement best matches Fire code?",
+    "choices": [
+      "Educational approach to fire code enforcement",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 25 review outline under Fire code."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Ch 25 Extra Practice",
+    "q": "In Chapter 25, which statement best matches Enactment of fire codes?",
+    "choices": [
+      "What is a code?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 25 review outline under Enactment of fire codes."
+  },
+  {
+    "chapter": "ch25",
+    "tag": "Ch 25 Extra Practice",
+    "q": "In Chapter 25, which statement best matches Remodeled?",
+    "choices": [
+      "So they are safe for people to live and work in them",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 25 review outline under Remodeled."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Ch 26 Extra Practice",
+    "q": "In Chapter 26, which statement best matches Lead acid battery?",
+    "choices": [
+      "Wet cell battery (flooded cell battery)",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 26 review outline under Lead acid battery."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Ch 26 Extra Practice",
+    "q": "In Chapter 26, which statement best matches Turn the motor off?",
+    "choices": [
+      "Locate and disconnect the low-voltage battery",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 26 review outline under Turn the motor off."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Ch 26 Extra Practice",
+    "q": "In Chapter 26, which statement best matches Supplemental Restraint System?",
+    "choices": [
+      "Found in most passenger vehicles",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 26 review outline under Supplemental Restraint System."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Ch 26 Extra Practice",
+    "q": "In Chapter 26, which statement best matches Airbags and seat belts?",
+    "choices": [
+      "Locations of airbags are marked with SRS, SIIR, HPS, SIPS, IC, and AIR BAG",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 26 review outline under Airbags and seat belts."
+  },
+  {
+    "chapter": "ch26",
+    "tag": "Ch 26 Extra Practice",
+    "q": "In Chapter 26, which statement best matches Air bag system?",
+    "choices": [
+      "Inflator: system that fills air bags",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 26 review outline under Air bag system."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27 Extra Practice",
+    "q": "In Chapter 27, which statement best matches Technical Rescue Incident (TRI)?",
+    "choices": [
+      "Rescue incident that requires firefighters who have been trained and equipped with specialized tools and techniques and work together as a team within the ICS",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 27 review outline under Technical Rescue Incident (TRI)."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27 Extra Practice",
+    "q": "In Chapter 27, which statement best matches Trapped by debris?",
+    "choices": [
+      "Hazards may require more specialized tools and equipment",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 27 review outline under Trapped by debris."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27 Extra Practice",
+    "q": "In Chapter 27, which statement best matches Disentangling the Victim?",
+    "choices": [
+      "Victim needs to be freed as safely and efficiently as possible",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 27 review outline under Disentangling the Victim."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27 Extra Practice",
+    "q": "In Chapter 27, which statement best matches Trench incident?",
+    "choices": [
+      "Digging to free the victim",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 27 review outline under Trench incident."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27 Extra Practice",
+    "q": "In Chapter 27, which statement best matches Vehicle or machinery entrapment?",
+    "choices": [
+      "Cutting or disassembling the machinery or vehicle",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 27 review outline under Vehicle or machinery entrapment."
+  },
+  {
+    "chapter": "ch27",
+    "tag": "Ch 27 Extra Practice",
+    "q": "In Chapter 27, which statement best matches Removal varies?",
+    "choices": [
+      "Assist the victim up a ladder",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 27 review outline under Removal varies."
+  },
+  {
+    "chapter": "ch28",
+    "tag": "Ch 28 Extra Practice",
+    "q": "In Chapter 28, which statement best matches Weather conditions?",
+    "choices": [
+      "As the incident progresses, note",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 28 review outline under Weather conditions."
+  },
+  {
+    "chapter": "ch28",
+    "tag": "Ch 28 Extra Practice",
+    "q": "In Chapter 28, which statement best matches Weather Conditions?",
+    "choices": [
+      "Note if the day is",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 28 review outline under Weather Conditions."
+  },
+  {
+    "chapter": "ch28",
+    "tag": "Ch 28 Extra Practice",
+    "q": "In Chapter 28, which statement best matches Arrival and Size-Up?",
+    "choices": [
+      "Size-up operations can provide valuable information to investigators",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 28 review outline under Arrival and Size-Up."
+  },
+  {
+    "chapter": "ch28",
+    "tag": "Ch 28 Extra Practice",
+    "q": "In Chapter 28, which statement best matches Building characteristics?",
+    "choices": [
+      "Positions of doors and windows",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 28 review outline under Building characteristics."
+  },
+  {
+    "chapter": "ch28",
+    "tag": "Ch 28 Extra Practice",
+    "q": "In Chapter 28, which statement best matches Description of the Fire?",
+    "choices": [
+      "Fire investigator will compare the dispatcher's description with the actual fire conditions",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 28 review outline under Description of the Fire."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29 Extra Practice",
+    "q": "In Chapter 29, which statement best matches Recognize a Hazardous Materials or WMD Incident?",
+    "choices": [
+      "Your ability to recognize a potential hazardous materials/weapons of mass destruction incident is a critical first step to ensuring safety for all involved",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 29 review outline under Recognize a Hazardous Materials or WMD Incident."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29 Extra Practice",
+    "q": "In Chapter 29, which statement best matches Defensive Mode?",
+    "choices": [
+      "Direct contact with the material or container is avoided",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 29 review outline under Defensive Mode."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29 Extra Practice",
+    "q": "In Chapter 29, which statement best matches Offensive Mode?",
+    "choices": [
+      "Responders have direct contact with the material or container",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 29 review outline under Offensive Mode."
+  },
+  {
+    "chapter": "ch29",
+    "tag": "Ch 29 Extra Practice",
+    "q": "In Chapter 29, which statement best matches Carries a higher risk?",
+    "choices": [
+      "Beyond the scope of awareness-level responders",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 29 review outline under Carries a higher risk."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30 Extra Practice",
+    "q": "In Chapter 30, which statement best matches Hazardous Materials?",
+    "choices": [
+      "Chemicals are used and/or stored in",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 30 review outline under Hazardous Materials."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30 Extra Practice",
+    "q": "In Chapter 30, which statement best matches SIN?",
+    "choices": [
+      "Thorough and thoughtful size-up will help",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 30 review outline under SIN."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30 Extra Practice",
+    "q": "In Chapter 30, which statement best matches III. Basic Container Recognition?",
+    "choices": [
+      "Container: A Receptacle, Piping, or Pipeline Used for Storing or Transporting Material of Any Kind",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 30 review outline under III. Basic Container Recognition."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30 Extra Practice",
+    "q": "In Chapter 30, which statement best matches Chemical containers?",
+    "choices": [
+      "Found in almost all manufacturing facilities",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 30 review outline under Chemical containers."
+  },
+  {
+    "chapter": "ch30",
+    "tag": "Ch 30 Extra Practice",
+    "q": "In Chapter 30, which statement best matches Compressed gas cylinders?",
+    "choices": [
+      "Stainless steel containers may hold dangerous chemicals",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 30 review outline under Compressed gas cylinders."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31 Extra Practice",
+    "q": "In Chapter 31, which statement best matches High Flash Points and Low Vapor Pressures?",
+    "choices": [
+      "High flash points lead to",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 31 review outline under High Flash Points and Low Vapor Pressures."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31 Extra Practice",
+    "q": "In Chapter 31, which statement best matches Low Flash Points and High Vapor Pressures?",
+    "choices": [
+      "Low flash points lead to",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 31 review outline under Low Flash Points and High Vapor Pressures."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31 Extra Practice",
+    "q": "In Chapter 31, which statement best matches Types of container breaches?",
+    "choices": [
+      "Three types of stress can cause a container to fail",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 31 review outline under Types of container breaches."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31 Extra Practice",
+    "q": "In Chapter 31, which statement best matches Boiling liquid/expanding vapor explosion?",
+    "choices": [
+      "Can occur with uncontrolled expansion of any substance in a sealed container",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 31 review outline under Boiling liquid/expanding vapor explosion."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31 Extra Practice",
+    "q": "In Chapter 31, which statement best matches IV. Vapor Density?",
+    "choices": [
+      "Why is it important to know vapor density of a substance?",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 31 review outline under IV. Vapor Density."
+  },
+  {
+    "chapter": "ch31",
+    "tag": "Ch 31 Extra Practice",
+    "q": "In Chapter 31, which statement best matches V. Specific Gravity?",
+    "choices": [
+      "Specific gravity is to liquids what vapor density is to gases and vapors-namely, a comparison value",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 31 review outline under V. Specific Gravity."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32 Extra Practice",
+    "q": "In Chapter 32, which statement best matches Rounded ends?",
+    "choices": [
+      "Constructed of steel or stainless steel with a single tank component",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 32 review outline under Rounded ends."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32 Extra Practice",
+    "q": "In Chapter 32, which statement best matches MC-338?",
+    "choices": [
+      "Box-like structure containing the tank control valves at the rear of the tank",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 32 review outline under MC-338."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32 Extra Practice",
+    "q": "In Chapter 32, which statement best matches High-volume transport vehicle?",
+    "choices": [
+      "Several individual cylinders banded together and attached to a trailer",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 32 review outline under High-volume transport vehicle."
+  },
+  {
+    "chapter": "ch32",
+    "tag": "Ch 32 Extra Practice",
+    "q": "In Chapter 32, which statement best matches Methane?",
+    "choices": [
+      "One trailer may have several gases in different tubes",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 32 review outline under Methane."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33 Extra Practice",
+    "q": "In Chapter 33, which statement best matches Transportation challenges?",
+    "choices": [
+      "It may be helpful to consider the host of \"shun\" associated with the task of evacuation",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 33 review outline under Transportation challenges."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33 Extra Practice",
+    "q": "In Chapter 33, which statement best matches Shelter-in-Place?",
+    "choices": [
+      "Method of safeguarding people in a hazardous area by keeping them in an enclosed atmosphere",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 33 review outline under Shelter-in-Place."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33 Extra Practice",
+    "q": "In Chapter 33, which statement best matches Isolate and Deny Entry?",
+    "choices": [
+      "Vital first step in the beginning to establish safe work zones and identify the areas of high hazard",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 33 review outline under Isolate and Deny Entry."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33 Extra Practice",
+    "q": "In Chapter 33, which statement best matches Search and Rescue?",
+    "choices": [
+      "In a hazardous materials incident, all response personnel must first recognize and identify the released substance",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 33 review outline under Search and Rescue."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33 Extra Practice",
+    "q": "In Chapter 33, which statement best matches Consider Exposures?",
+    "choices": [
+      "The on-scene crews must consider how exposures might be affected",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 33 review outline under Consider Exposures."
+  },
+  {
+    "chapter": "ch33",
+    "tag": "Ch 33 Extra Practice",
+    "q": "In Chapter 33, which statement best matches Location of incident?",
+    "choices": [
+      "Physical and chemical properties of the released substance",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 33 review outline under Location of incident."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Extra Practice",
+    "q": "In Chapter 34, which statement best matches Cold (outer perimeter)?",
+    "choices": [
+      "Contains the incident command post and other support functions",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 34 review outline under Cold (outer perimeter)."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Extra Practice",
+    "q": "In Chapter 34, which statement best matches PPE is not required?",
+    "choices": [
+      "It's generally easier, quicker, and safer to reduce the size of the control zones than to enlarge them",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 34 review outline under PPE is not required."
+  },
+  {
+    "chapter": "ch34",
+    "tag": "Ch 34 Extra Practice",
+    "q": "In Chapter 34, which statement best matches Factors to Evaluate When Setting the Hazard Control Zones?",
+    "choices": [
+      "The goal is to set zone boundaries far enough to maintain responder safety but not so far that the area cannot be effectively controlled",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 34 review outline under Factors to Evaluate When Setting the Hazard Control Zones."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Extra Practice",
+    "q": "In Chapter 35, which statement best matches Performing decontamination?",
+    "choices": [
+      "Constructing isolation barriers, such as",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 35 review outline under Performing decontamination."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Extra Practice",
+    "q": "In Chapter 35, which statement best matches Overheating?",
+    "choices": [
+      "Overheating is a major risk of PPE",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 35 review outline under Overheating."
+  },
+  {
+    "chapter": "ch35",
+    "tag": "Ch 35 Extra Practice",
+    "q": "In Chapter 35, which statement best matches Reduced field of vision?",
+    "choices": [
+      "Face piece of SCBA or APR or the encapsulating garment can get in the way",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 35 review outline under Reduced field of vision."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Extra Practice",
+    "q": "In Chapter 36, which statement best matches Approaching a Hazardous Materials Incident?",
+    "choices": [
+      "Be aware of natural control points",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 36 review outline under Approaching a Hazardous Materials Incident."
+  },
+  {
+    "chapter": "ch36",
+    "tag": "Ch 36 Extra Practice",
+    "q": "In Chapter 36, which statement best matches Concrete, pavement?",
+    "choices": [
+      "Used on small- to medium-sized spills",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the Chapter 36 review outline under Concrete, pavement."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS Extra Practice",
+    "q": "In EMS, which statement best matches III. Immunizations?",
+    "choices": [
+      "Certain immunizations are recommended for emergency medical care providers",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the EMS review outline under III. Immunizations."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS Extra Practice",
+    "q": "In EMS, which statement best matches Measles, mumps, and rubella (MMR)?",
+    "choices": [
+      "Tuberculin testing may also be recommended",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the EMS review outline under Measles, mumps, and rubella (MMR)."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS Extra Practice",
+    "q": "In EMS, which statement best matches IV. Cleaning and Decontamination for Bloodborne Pathogens?",
+    "choices": [
+      "All spills of blood or OPIM must be cleaned by properly trained people using PPE and a disinfectant",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the EMS review outline under IV. Cleaning and Decontamination for Bloodborne Pathogens."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS Extra Practice",
+    "q": "In EMS, which statement best matches EPA-registered tuberculocidal disinfectant?",
+    "choices": [
+      "Spray disinfectant on contaminated area and let it stand for 10 minutes",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the EMS review outline under EPA-registered tuberculocidal disinfectant."
+  },
+  {
+    "chapter": "ems",
+    "tag": "EMS Extra Practice",
+    "q": "In EMS, which statement best matches Disposal of Biohazard Contaminated Waste?",
+    "choices": [
+      "Federal regulations guide the disposal of contaminated items",
+      "It removes the need to follow department procedures",
+      "It applies only after the incident is completely over",
+      "It is mainly used to choose station assignments"
+    ],
+    "answer": 0,
+    "why": "This detail is part of the EMS review outline under Disposal of Biohazard Contaminated Waste."
+  }
+];
+
 sections.push(...chapter2Sections);
 sections.push(...chapter3Sections);
 sections.push(...chapter4Sections);
@@ -10806,6 +23630,8 @@ flashcards.push(...chapter28Flashcards);
 sections.push(...finalChapterSections);
 quizQuestions.push(...finalChapterQuizQuestions);
 flashcards.push(...finalChapterFlashcards);
+quizQuestions.push(...supplementalQuizQuestions);
+quizQuestions.push(...extraDepthQuizQuestions);
 
 const CHAPTER_LABELS = {
   "": "Select a chapter",
@@ -10977,7 +23803,11 @@ function shuffle(items) {
 function setTheme(theme) {
   appState.theme = theme;
   document.documentElement.dataset.theme = theme;
-  elements.themeToggle.textContent = theme === "dark" ? "Light" : "Dark";
+  elements.themeToggle.setAttribute("aria-checked", String(theme === "dark"));
+  const toggleLabel = elements.themeToggle.querySelector(".toggle-label");
+  if (toggleLabel) toggleLabel.textContent = theme === "dark" ? "Dark" : "Light";
+  const themeColor = document.querySelector('meta[name="theme-color"]');
+  if (themeColor) themeColor.setAttribute("content", theme === "dark" ? "#101214" : "#f5f7fa");
   saveState();
 }
 
