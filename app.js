@@ -23678,34 +23678,1196 @@ const CHAPTER_ORDER = ["ch1", "ch2", "ch3", "ch4", "ch5", "ch6", "ch7", "ch8", "
 const CHAPTER_RANK = new Map(CHAPTER_ORDER.map((chapter, index) => [chapter, index]));
 const compareByChapter = (left, right) => (CHAPTER_RANK.get(left.chapter ?? left[2]) ?? 999) - (CHAPTER_RANK.get(right.chapter ?? right[2]) ?? 999);
 
-function questionAspect(value) {
-  const text = String(value);
-  if (/\d|percent|diameter|length|distance|pressure|temperature|weight|strength|rating/i.test(text)) return "the specified measurement, limit, or rating";
-  if (/used? (?:for|to)|purpose|intended|function/i.test(text)) return "its intended use or function";
-  if (/made (?:of|from)|construct|material|fiber|layer|component/i.test(text)) return "its construction or material";
-  if (/inspect|damage|abrasion|wear|defect|condition/i.test(text)) return "inspection and serviceability";
-  if (/clean|wash|dry|store|maintain|maintenance|care/i.test(text)) return "care and maintenance";
-  if (/warning|alarm|indicator|signal|notify/i.test(text)) return "warning and notification";
-  if (/risk|hazard|danger|exposure|contamin/i.test(text)) return "hazard recognition and exposure control";
-  if (/command|report|radio|communicat|accountability/i.test(text)) return "command, accountability, or communication";
-  if (/water|flow|pressure|nozzle|hose|hydrant|stream/i.test(text)) return "water delivery and equipment use";
-  if (/rescue|victim|occupant|search|life safety/i.test(text)) return "life safety and rescue";
-  if (/must|required|only|prohibit|never/i.test(text)) return "a required limitation or safety rule";
-  return "the chapter's specific operational guidance";
+const QUESTION_CHAPTER_TOPICS = {
+  ch1: "the fire service",
+  ch2: "firefighter health and safety",
+  ch3: "personal protective equipment and SCBA",
+  ch4: "fire service communications",
+  ch5: "fire behavior",
+  ch6: "building construction",
+  ch7: "firefighter tools and equipment",
+  ch8: "ropes, webbing, knots, and hoisting",
+  ch9: "portable fire extinguishers",
+  ch10: "water supply systems",
+  ch11: "fire hose, appliances, and nozzles",
+  ch12: "ground ladders",
+  ch13: "supply-line and attack-line evolutions",
+  ch14: "fire suppression",
+  ch15: "forcible entry",
+  ch16: "ventilation",
+  ch17: "search and rescue",
+  ch18: "salvage and overhaul",
+  ch19: "firefighter survival",
+  ch20: "firefighter rehabilitation",
+  ch21: "wildland and ground-cover fires",
+  ch22: "establishing and transferring command",
+  ch23: "advanced fire suppression",
+  ch24: "fire detection, suppression, and smoke-control systems",
+  ch25: "fire and life safety initiatives",
+  ch26: "vehicle rescue and extrication",
+  ch27: "assisting special rescue teams",
+  ch28: "fire investigation",
+  ch29: "hazardous-materials regulations, standards, and training",
+  ch30: "hazard recognition and identification",
+  ch31: "hazardous-material properties and effects",
+  ch32: "hazard assessment",
+  ch33: "estimating harm and planning a response",
+  ch34: "implementing a hazardous-materials response",
+  ch35: "hazardous-materials PPE",
+  ch36: "hazardous-material product control",
+  ems: "emergency medical care and infection control"
+};
+
+/* SOURCE_TOPIC_OVERRIDES_START */
+const QUESTION_SOURCE_TOPICS = Object.freeze({
+  "ch10|after treatment, water enters the distribution system": "Water Distribution System",
+  "ch10|allow different sections of water supply to be turned off or isolated": "Control and Shutoff Valves",
+  "ch10|chance water will flow uncontrolled": "Wet Barrel Hydrants",
+  "ch10|combination systems must maintain enough water in tanks and reservoirs to meet demands": "Combination Systems",
+  "ch10|control valves are installed at intervals throughout a water distribution system": "Control and Shutoff Valves",
+  "ch10|delivers water from the treatment facility to the end users": "Water Distribution System",
+  "ch10|depends on the quality of untreated water source": "Water Treatment Facilities",
+  "ch10|end users live in lower-lying areas": "Gravity-Feed System",
+  "ch10|fire department should notify the water department when fire operations will require prolonged use or large quantities of water": "Control and Shutoff Valves",
+  "ch10|firefighters must be proficient in operating fire hydrants": "Fire Hydrant Operation",
+  "ch10|impurities are removed from water": "Water Treatment Facilities",
+  "ch10|laid out in a grid pattern": "Water Mains",
+  "ch10|large valves that control the flow of water to all outlets": "Gate Valve",
+  "ch10|located according to local standards and nationally recognized practices": "Fire Hydrant Locations",
+  "ch10|many municipal water systems draw water from multiple sources and include a large storage facility": "Water Source",
+  "ch10|must be large enough to meet the total demands of the area": "Water Source",
+  "ch10|opening at the bottom of the barrel": "Dry Barrel Hydrants (Frost-Proof Hydrants)",
+  "ch10|owned and operated by a local government agency": "Municipal Water Systems",
+  "ch10|provide water for firefighting purposes": "Fire Hydrants",
+  "ch10|pumps, storage tanks, control valves, reservoirs, etc": "Water Distribution System",
+  "ch10|pumps: deliver water from the treatment facility to elevated water storage towers": "Combination Systems",
+  "ch10|shutoff valves are located at connection points where the underground mains meet the distributor pipes": "Control and Shutoff Valves",
+  "ch10|size depends on the amount of water needed for normal consumption and fire protection": "Water Mains",
+  "ch10|some systems require extensive filtration": "Water Treatment Facilities",
+  "ch10|source depends on geographic and hydrologic features of the area": "Water Source",
+  "ch10|the procedures for testing hydrants are relatively simple, but a basic understanding of the concepts of hydraulics and careful attention to detail are required": "Fire Hydraulics",
+  "ch10|three sizes of water mains": "Water Mains",
+  "ch10|use a combination pump and gravity-feed system to deliver water": "Combination Systems",
+  "ch10|used in climates where temperatures fall below freezing": "Dry Barrel Hydrants (Frost-Proof Hydrants)",
+  "ch10|used in locations where temperatures do not drop below freezing": "Wet Barrel Hydrants",
+  "ch10|water pumps with backup power supplies": "Water Distribution System",
+  "ch10|water source, water treatment facility, and water storage facilities are located on high ground": "Gravity-Feed System",
+  "ch10|wells, rivers, streams, lakes, human-made water storage facilities": "Water Source",
+  "ch10|when inspecting a fire hydrant, the first thing to check is its visibility and accessibility": "Inspecting, Maintaining, and Testing Fire Hydrants",
+  "ch11|1½ - or 1¾-in. hose (both use the same couplings)": "Small-Diameter Hose (SDH)",
+  "ch11|1½ in.: flow between 100 and 200 gallons/min": "Small-Diameter Hose (SDH)",
+  "ch11|1¾ in.: between 150 and 250 gallons/min": "Small-Diameter Hose (SDH)",
+  "ch11|2½ -in hose can be used as attack hose or supply hose": "Medium-Diameter Hose (MDH)",
+  "ch11|2½ -in. and 3-in. hose": "Medium-Diameter Hose (MDH)",
+  "ch11|3-in. hose is used as both attack and supply hose": "Medium-Diameter Hose (MDH)",
+  "ch11|50-ft length of dry 2½ -in. hose = 30 lb": "Medium-Diameter Hose (MDH)",
+  "ch11|a flexible tube used to convey water or other extinguishing agents": "Fire Hose",
+  "ch11|an efficient way to transport a single section of fire hose is in the form of a roll": "Hose Rolls",
+  "ch11|attack hose: delivers water to master stream appliances": "Medium-Diameter Hose (MDH)",
+  "ch11|can be operated by one firefighter": "Small-Diameter Hose (SDH)",
+  "ch11|collapsible fire hose: designed to be compact and lay flat": "Collapsible and Non-Collapsible Hose",
+  "ch11|constructed with an inner waterproof liner surrounded by one or more outer layers or reinforcements": "Hose Construction",
+  "ch11|convenient to transport and for storage": "Collapsible and Non-Collapsible Hose",
+  "ch11|deliver water to master stream appliances": "Large-Diameter Hose (LDH)",
+  "ch11|delivers water to an attack engine from a pressurized source like a fire hydrant or supply engine": "Fire Hose",
+  "ch11|durable rubber-like compound on the outer layer of the jacket": "Rubber-Covered Hose",
+  "ch11|made of durable materials like pvc or synthetic rubber": "Collapsible and Non-Collapsible Hose",
+  "ch11|most are constructed as supply hose": "Large-Diameter Hose (LDH)",
+  "ch11|most often attack hose when fires are too large to be controlled by 1½ -in. or 1¾ in. hose": "Medium-Diameter Hose (MDH)",
+  "ch11|most often the primary attack hose for most fires": "Small-Diameter Hose (SDH)",
+  "ch11|needs at least two firefighters needed to control": "Medium-Diameter Hose (MDH)",
+  "ch11|primary difference is the amount of water that can flow": "Small-Diameter Hose (SDH)",
+  "ch11|range in size from ¾ to 6 inches": "Hose Sizes",
+  "ch11|second firefighter makes it easier to advance and control the hose": "Small-Diameter Hose (SDH)",
+  "ch11|some fire departments use ldh that can withstand higher pressures": "Large-Diameter Hose (LDH)",
+  "ch11|standard sizes are 4- and 5-in": "Large-Diameter Hose (LDH)",
+  "ch11|standard: 100-ft lengths (can vary from 25 ft to 350 ft)": "Large-Diameter Hose (LDH)",
+  "ch11|supply hose": "Types of Hose",
+  "ch11|the inside diameter of the hose": "Hose Sizes",
+  "ch11|used for interior attacks in large buildings and exterior attacks": "Medium-Diameter Hose (MDH)",
+  "ch11|water flow between 350 gallons/min and 1500 gallons/min": "Large-Diameter Hose (LDH)",
+  "ch11|when filled with water = 140 lb": "Medium-Diameter Hose (MDH)",
+  "ch11|when it is filled with water and under pressure": "Hose Sizes",
+  "ch12|access a victim or bring aid to a person trapped in a collapsed trench": "Uses of Ladders in Non-Firefighting Situations",
+  "ch12|access to upper floors to": "Use of Ladders",
+  "ch12|activate when exposed to a temperature of approximately 300°f": "Heat Sensor Labels",
+  "ch12|adjustable-length ground ladder with two or more connected sections": "Extension Ladder",
+  "ch12|all ladders have two beams connected by a series of parallel rungs": "Ladder Construction and Components",
+  "ch12|as you work on learning the skills needed to perform ladder operations, do not lose sight of the dangers inherent in working with ladders": "Ladder Safety",
+  "ch12|at a fire scene, ground ladders are used to gain access to upper floors to search for possible victims, to remove victims, or to give firefighters emergency egress": "Use of Ladders",
+  "ch12|butt (heel or base): end of the ladder placed against the ground": "Parts of a Ladder",
+  "ch12|butt spurs: metal spikes attached to the butt that prevent the butt from slipping": "Parts of a Ladder",
+  "ch12|can reach windows and roofs of one- and two-story structures": "Straight Ladder (Single Ladder or Wall Ladder)",
+  "ch12|change color when exposed to heat": "Heat Sensor Labels",
+  "ch12|designed to provide attic access": "Fresno Ladder",
+  "ch12|funnel water out of a building": "Use of Ladders",
+  "ch12|give firefighters emergency egress (from window, cockloft, or attic)": "Use of Ladders",
+  "ch12|ground ladders are often urgently needed during emergency incidents": "Using Ground Ladders",
+  "ch12|ground ladders must be able to withstand extreme conditions": "Cleaning, Inspection, Maintenance, Service Testing, and Storing",
+  "ch12|have a working length of between 50 ft and 137 ft": "Types of Ladders",
+  "ch12|heat sensor labels: change color when the ladder is exposed to heat": "Parts of a Ladder",
+  "ch12|ladders used in the fire service can be classified into two broad categories: ground and aerial": "Types of Ladders",
+  "ch12|metal spikes attached to the butt of a ladder": "Butt Spurs",
+  "ch12|pawls (ladder locks, dogs, rung locks)": "Parts of an Extension Ladder",
+  "ch12|permanently mounted power-operated ladders on an apparatus": "Types of Ladders",
+  "ch12|portable ladders carried on engines and removed to be used as needed": "Types of Ladders",
+  "ch12|prevent the butt from slipping out of position": "Butt Spurs",
+  "ch12|protection plates: reinforcing pieces on metal and fiberglass ladders": "Parts of a Ladder",
+  "ch12|provide a safe pathway between floors": "Use of Ladders",
+  "ch12|provide access to and exit from buses, railcars, and airplanes": "Uses of Ladders in Non-Firefighting Situations",
+  "ch12|provide access to or escape from other below-grade locations": "Uses of Ladders in Non-Firefighting Situations",
+  "ch12|provide stable footing and distribute weight during roof operations": "Use of Ladders",
+  "ch12|ramps to move equipment during emergencies": "Uses of Ladders in Non-Firefighting Situations",
+  "ch12|reach an injured person in a ravine": "Uses of Ladders in Non-Firefighting Situations",
+  "ch12|staypoles: long metal poles attached with a swivel joint to the beams at the top of the bed section of the ladder": "Bangor Ladder",
+  "ch12|straight ground ladder equipped with roof hooks at one or both ends": "Roof Ladder (Hook Ladder)",
+  "ch12|straight ladder (single ladder or wall ladder)": "Ground Ladders",
+  "ch12|tie rod: metal bar under rungs of wood ladders": "Parts of a Ladder",
+  "ch12|tip: very top of the ladder": "Parts of a Ladder",
+  "ch12|used during hazardous materials incidents": "Uses of Ladders in Non-Firefighting Situations",
+  "ch13|6 ft past the hydrant: returns to the hydrant and loops the end of supply hose around the base": "Performing the Forward Hose Lay",
+  "ch13|all firefighters should know how to perform all standard evolutions quickly and efficiently": "Evolutions",
+  "ch13|allows the attack engine to connect to the water supply and a second engine to connect to provide additional pressure": "Four-Way Hydrant Valve",
+  "ch13|apparatus proceeds to the fire and hose unfolds": "Performing the Forward Hose Lay",
+  "ch13|attaching hose to the connections on a pump and a hydrant": "Supply Line Evolutions",
+  "ch13|attack engine: an engine used to pump water through attack lines at the fire ground": "Supply Line Evolutions",
+  "ch13|attack line evolutions (operations)": "Attack Line Evolutions",
+  "ch13|carrying and advancing supply hose": "Supply Line Evolutions",
+  "ch13|deploying and laying supply hose between a water source and an attack or supply engine": "Supply Line Evolutions",
+  "ch13|drain hose of water before it is put back into service": "Draining and Picking Up Hose",
+  "ch13|drops the end of its supply hose where the hose from the two engines will meet": "Performing a Split Hose Lay",
+  "ch13|each length of hose should be tested annually": "Replacing a Defective Section of Hose",
+  "ch13|engine is slowly driven forward towards the fire, unfolding the hose from the hose bed as it drives": "Forward Hose Lay (AKA Straight Hose Lay)",
+  "ch13|engine stops near the fire hydrant": "Performing the Forward Hose Lay",
+  "ch13|establishes water supply without assistance": "Forward Hose Lay (AKA Straight Hose Lay)",
+  "ch13|evolutions": "Supply Line Evolutions",
+  "ch13|firefighter at hydrant waits for a signal to open the hydrant": "Performing the Forward Hose Lay",
+  "ch13|grasps the coupling on the hose": "Performing the Forward Hose Lay",
+  "ch13|hose bed: most hose is carried here on the apparatus": "Supply Line Evolutions",
+  "ch13|hose can be loaded into the hose bed in several ways": "Loading Supply Hose",
+  "ch13|hose should be unloaded from the hose bed and reloaded on a regular basis to place bends in different positions": "Unloading the Hose Bed",
+  "ch13|loading the hose onto the apparatus so that it can be deployed quickly and easily": "Supply Line Evolutions",
+  "ch13|most common way of laying hose": "Forward Hose Lay (AKA Straight Hose Lay)",
+  "ch13|objective: to remove supply hose from the hose bed and place it between a water supply source and an engine": "Laying Supply Hose",
+  "ch13|often used by first-arriving company": "Forward Hose Lay (AKA Straight Hose Lay)",
+  "ch13|opposite of the forward hose lay": "Reverse Hose Lay",
+  "ch13|performed by two engine companies when hose can or must be laid in two directions to establish water supply": "Split Hose Lay",
+  "ch13|places the attack engine close to the fire": "Forward Hose Lay (AKA Straight Hose Lay)",
+  "ch13|practiced to become proficient at moving and placing fire hose": "Evolutions",
+  "ch13|standard sets of steps for working on the fire ground and during training": "Evolutions",
+  "ch13|standpipe: vertical pipe that connects a water supply to hose outlets in a multilevel building": "Connecting Lines to Standpipes",
+  "ch13|stops at the same location": "Performing a Split Hose Lay",
+  "ch13|supply engine stops with its hose bed close to an intake on the attack engine": "Performing the Reverse Hose Lay",
+  "ch13|supply engine: engine used to pump water to an attack engine using supply lines": "Supply Line Evolutions",
+  "ch13|supply hose is pulled from the hose bed on the attack engine and anchored near the water source, usually the hydrant": "Forward Hose Lay (AKA Straight Hose Lay)",
+  "ch13|supply hose is used to deliver water needed to fight the fire over a short distance": "Connecting an Engine to a Fire Hydrant",
+  "ch13|the most common way to deliver water to the fire pump on an engine is from a pressurized water source (fire hydrant)": "Supply Line Evolutions",
+  "ch13|used to transport water from a pressurized source to the suction side of the fire pump": "Connecting an Engine to a Fire Hydrant",
+  "ch13|walks toward the hydrant, pulling the hose behind them": "Performing the Forward Hose Lay",
+  "ch14|allows firefighters to enter the fire compartment quickly": "Benefits of a Transitional Attack",
+  "ch14|apply water to the hot gases created by combustion to cool them": "Indirect Attack",
+  "ch14|apply water until flame is no longer visible": "Direct Attack",
+  "ch14|assessment of the fire attack strategies": "Fire Attack Strategies",
+  "ch14|before operating a handline, decide which type of nozzle and stream to use": "Handlines and Master Stream Appliances",
+  "ch14|can be accomplished from a safer location": "Indirect Attack",
+  "ch14|can be started using a preconnected hose line or a master stream appliance before permanent water supply is established": "Transitional Attack (Blitz Attack)",
+  "ch14|check for high heat behind the door before entering": "Steps to Offensive Operations",
+  "ch14|conducted by advancing hose lines toward a building or the fire seat to allow firefighters to get close enough to apply extinguishing agents": "Offensive Operations",
+  "ch14|direct water streams toward the fire from a safe distance while moving away from the building or fire": "Defensive Operations",
+  "ch14|exposes firefighters to heat and smoke": "Offensive Operations",
+  "ch14|exterior attack: attack conducted from outside the structure": "Assessment of the Fire Attack Strategies",
+  "ch14|fire attack depends on fire location": "Specific Operations on the Fire Ground",
+  "ch14|firefighter delivers water directly onto the base of the fire": "Direct Attack",
+  "ch14|firefighters must know how to operate small and large handlines": "Assessment of the Fire Attack Strategies",
+  "ch14|goal: absorb the heat radiating from the walls and ceiling and cool hot gases": "Indirect Attack",
+  "ch14|interior attack: firefighters enter a building to fight the fire": "Assessment of the Fire Attack Strategies",
+  "ch14|knock down: initial goal of suppression. attack the fire to the point where it is almost extinguished and unlikely to extend": "Assessment of the Fire Attack Strategies",
+  "ch14|make observations and gather information": "Origin and Cause of Fires",
+  "ch14|objective: prevent the fire from spreading": "Defensive Operations",
+  "ch14|overhaul: finding, exposing, and suppressing any smoldering or hidden pockets of fire": "Assessment of the Fire Attack Strategies",
+  "ch14|primary objective: get to the seat of the fire for extinguishment": "Offensive Operations",
+  "ch14|rapid intervention crew (ric): two-in/two-out rule. two firefighters standing ready outside of the danger area": "Assessment of the Fire Attack Strategies",
+  "ch14|select the attack line and nozzle": "Steps to Offensive Operations",
+  "ch14|shutting off gas service": "Handlines and Master Stream Appliances",
+  "ch14|similar to combination attack but begins with a brief, exterior, indirect attack": "Transitional Attack (Blitz Attack)",
+  "ch14|sweep the ceiling with water": "Indirect Attack",
+  "ch14|the level of risk to firefighters makes an interior, offensive attack unacceptable": "Defensive Operations",
+  "ch14|the route within a structure along which hot gases and smoke travel": "Flow Path",
+  "ch14|the structure is heavily involved in fire": "Defensive Operations",
+  "ch14|type of attack is determined, communicated to all, and continuously re-evaluated": "Steps to Offensive Operations",
+  "ch14|use a straight or solid stream": "Indirect Attack",
+  "ch14|used when the fire is not too large or too dangerous": "Offensive Operations",
+  "ch14|uses a solid or straight stream to cool the burning surface until its temperature is below its ignition temperature": "Direct Attack",
+  "ch14|ventilation, operating hose lines, conducting search and rescue": "Offensive Operations",
+  "ch14|water on the seat of the fire sooner makes conditions more tenable for trapped occupants": "Benefits of a Transitional Attack",
+  "ch14|water steam may also hit and cool some solid fuel": "Indirect Attack",
+  "ch14|when successful: fire is controlled with least amount of property damage": "Offensive Operations",
+  "ch15|a pin connects the two hinge plates": "Swinging Doors",
+  "ch15|aluminum door stop bolted or snapped into place": "Swinging Doors",
+  "ch15|automatic-opening sliding glass doors: glass storefronts, hotels, etc": "Sliding Glass Door (Door Wall or Arcadia Door)",
+  "ch15|commercial glass framed in hollow aluminum tubing": "Swinging Doors",
+  "ch15|company officer decides when and where to force entry and the tactics used": "Size-Up and Priority of Entry",
+  "ch15|door-side hinge plate connects to the door": "Swinging Doors",
+  "ch15|ems calls with minor complaint": "Company officer decides when and where to force entry and the tactics used",
+  "ch15|exterior or load-bearing walls: filled with concrete": "Swinging Doors",
+  "ch15|fit together to look and feel like a single, solid piece": "Swinging Doors",
+  "ch15|forcible entry: cut through the door": "Overhead Doors",
+  "ch15|frame-side hinge plate connects to the frame": "Swinging Doors",
+  "ch15|glass storefront doors (commercial buildings)": "Swinging Doors",
+  "ch15|glass storefront doors are set into a frame made of the same aluminum tubing the door is made with": "Swinging Doors",
+  "ch15|hardware in a door system that holds the door shut within its frame": "Locksets",
+  "ch15|hinges attach a swinging door to the frame": "Swinging Doors",
+  "ch15|hinges on one side and swing from that side": "Swinging Doors",
+  "ch15|large commercial buildings or mass occupancies": "Revolving Doors",
+  "ch15|large sheet of tempered glass framed in wood, vinyl, or metal": "Sliding Glass Door (Door Wall or Arcadia Door)",
+  "ch15|made of solid wood panels": "Swinging Doors",
+  "ch15|metal frame is hollow when put into hollow walls": "Swinging Doors",
+  "ch15|metal-clad doors: solid-core covered in sheet metal": "Swinging Doors",
+  "ch15|most common type of pedestrian door": "Swinging Doors",
+  "ch15|odor investigations with no odor": "Company officer decides when and where to force entry and the tactics used",
+  "ch15|open in only one direction": "Swinging Doors",
+  "ch15|outer covering over a framework with filling material": "Swinging Doors",
+  "ch15|prevents the door from traveling in the opposite direction of the intended swing": "Swinging Doors",
+  "ch15|select the right tools and tactics for the emergency": "Company officer decides when and where to force entry and the tactics used",
+  "ch15|single-family homes: inward swinging doors": "Swinging Doors",
+  "ch15|steel door frames: folded steel with a door stop that cannot be removed": "Swinging Doors",
+  "ch15|swing or roll upward from the ground to above the door frame": "Overhead Doors",
+  "ch15|swinging door frames are attached to the wall at the door opening": "Swinging Doors",
+  "ch15|to negotiate the physical obstacles barring firefighters from entry, it's important to understand": "Size-Up and Priority of Entry",
+  "ch15|try before you pry": "Rules of Forcible Entry",
+  "ch15|types of swinging doors: glass storefront door": "Swinging Doors",
+  "ch15|types of swinging doors: hollow-core door": "Swinging Doors",
+  "ch15|types of swinging doors: solid-core door": "Swinging Doors",
+  "ch16|after size-up, the next action is usually gaining access to the structure by opening a door": "Impact of Door Control",
+  "ch16|any introduction of oxygen will likely change the fire from ventilation-limited (decay stage) to fuel-limited": "Understand Ventilation’s Impacts",
+  "ch16|any opening establishes a potential flow path within the structure": "Understand Ventilation’s Impacts",
+  "ch16|assessment: done during size-up, determines need for ventilation, location, and coordination": "Ventilation and Fire Behavior",
+  "ch16|bidirectional: occurs when there is one opening at the same level as the fire. fire gases flow out and air flows in at the same opening": "Flow Path",
+  "ch16|changes the ventilation profile of the fire by supplying additional oxygen": "Impact of Door Control",
+  "ch16|close interior doors after searching a room": "Impact of Door Control",
+  "ch16|fire service ventilation can be looked at as a two-step process of assessment and execution": "Ventilation and Fire Behavior",
+  "ch16|fires in structures made of modern, synthetic materials will grow faster than those in older structures with natural-based materials": "Understand Ventilation’s Impacts",
+  "ch16|flow path is determined by the building design and which doors and windows are open to the outside": "Flow Path",
+  "ch16|from the higher-pressure area inside the fire compartment to the lower-pressure area outside the fire compartment": "Flow Path",
+  "ch16|horizontal ventilation: open or remove windows or doors for horizontal air flow": "Ventilation and Fire Behavior",
+  "ch16|is it a ventilation-limited fire or fuel-limited fire": "Understand Ventilation’s Impacts",
+  "ch16|keep the door closed as much as possible": "Impact of Door Control",
+  "ch16|larger-sized vertical ventilation openings do not localize the growth of a fire": "Impact of Ventilation Hole Size",
+  "ch16|location of the ventilation opening": "Impact of Ventilation Location",
+  "ch16|manning the door: positioning a firefighter at the door to maintain a partial door closure": "Impact of Door Control",
+  "ch16|may be necessary to fight the fire": "Impact of Door Control",
+  "ch16|neutral plane: the place where the pressure exerted by the lighter hot gases flowing out and the pressure of the cooler air flowing in is equal": "Flow Path",
+  "ch16|open it just enough to allow the hose line to be advanced": "Impact of Door Control",
+  "ch16|pay attention to the air flow through the door when you open it": "Impact of Door Control",
+  "ch16|portable fire extinguishers are classified and rated based on their extinguishing properties and capabilities": "Timing and Coordination of Ventilation and Suppression",
+  "ch16|rapid rush out or a tunneling effect": "Impact of Door Control",
+  "ch16|reduces temperature in the fire compartment": "Impact of Ventilation Hole Size",
+  "ch16|route along which the heat, smoke, and hot gases move": "Flow Path",
+  "ch16|sometimes the most effective act in ventilation is to limit it until a coordinated attack can be made": "Impact of Door Control",
+  "ch16|this firefighter can also assist in advancing the hose line": "Impact of Door Control",
+  "ch16|thorough size-up is important and determines which actions need to be taken and the order": "Size-Up and Ventilation",
+  "ch16|to remove the products of combustion and other airborne contaminants from a structure, firefighters use horizontal and vertical ventilation": "Principles of Ventilation",
+  "ch16|understand how an action will affect fire behavior": "Understand Ventilation’s Impacts",
+  "ch16|uses doors, windows, and other openings at the same level as the fire": "Horizontal Ventilation",
+  "ch16|ventilation is a major factor in backdrafts and flashovers": "Minimizing Backdrafts and Flashovers",
+  "ch16|ventilation must be coordinated with effective suppression to avoid flashover": "Impact of Exterior Suppression",
+  "ch16|vertical ventilation: open bulkhead doors and skylights and cut openings in the roof for vertical airflow": "Ventilation and Fire Behavior",
+  "ch16|where do i want to accomplish ventilation": "Ventilation and Fire Behavior",
+  "ch16|why am i ventilating": "Ventilation and Fire Behavior",
+  "ch16|wind can change the direction, speed, and flow path of a fire": "Impact of Wind",
+  "ch17|any fire department company or unit can be assigned search and rescue operations": "Search and Rescue Operations",
+  "ch17|cars parked in the driveway or parking lot": "Making Observations for Occupant Information",
+  "ch17|close to the fire, above the fire, or in the flow path are in greater danger": "Search for Occupants",
+  "ch17|flow and path of the fire": "Coordination with Fire Suppression Operations",
+  "ch17|ic and firefighters must plan and coordinate all fire suppression operations": "Coordination with Fire Suppression Operations",
+  "ch17|if important size-up information isn't available, use observations and expectations based on": "Size-Up",
+  "ch17|important factors to consider when planning and conducting a search": "Building Size, Construction, and Arrangement",
+  "ch17|ladders raised to provide escape routes": "Other Activities to Coordinate",
+  "ch17|never assume a building is unoccupied": "Search and Rescue Operations",
+  "ch17|number of occupants in the building": "Size-Up",
+  "ch17|rescue: physically removing a victim from a hazardous environment": "Search and Rescue",
+  "ch17|search and rescue are done together": "Search and Rescue",
+  "ch17|search and rescue operations must be done quickly and efficiently": "Search and Rescue Operations",
+  "ch17|searching for potential victims can provide information about the location and extent of the fire": "Information Gathering",
+  "ch17|size, construction, and arrangement of the building": "Size-Up",
+  "ch17|size-up should include an evaluation of the following": "Size-Up",
+  "ch17|sometimes it's best to limit it": "Other Activities to Coordinate",
+  "ch17|step 1: cool down the interior with water applied from the exterior": "Transitional Attack",
+  "ch17|step 2: transition to an interior attack for final suppression": "Transitional Attack",
+  "ch17|the degree of risk to their lives": "Size-Up",
+  "ch17|the direction of the fire spread": "Determine the Level of Risk",
+  "ch17|the ic decides if it is safe to enter a building to search": "Search and Rescue Operations",
+  "ch17|the ic orders a search in case someone is inside": "Search for Occupants",
+  "ch17|the location of the fire within the building": "Determine the Level of Risk",
+  "ch17|the probability of finding them": "Size-Up",
+  "ch17|the speed and direction of the wind": "Determine the Level of Risk",
+  "ch17|their ability to evacuate themselves": "Size-Up",
+  "ch17|this is when the search and rescue team enters": "Transitional Attack",
+  "ch17|time of day and day of the week": "Size-Up",
+  "ch17|young children and elderly people": "Occupancy Type",
+  "ch18|all electrical equipment must be grounded": "Safety Principles and Practices",
+  "ch18|always carry a flashlight as part of ppe": "Lighting Equipment: Battery-Powered Lights",
+  "ch18|apparatus operators should turn on their floodlights and position for effectiveness": "Lighting is an important concern at many fires and other emergency incidents",
+  "ch18|attach with a clockwise twist": "Lighting Equipment: Portable Lights",
+  "ch18|connectors and plugs for fire department lighting have special connectors": "Lighting Equipment: Portable Lights",
+  "ch18|cords must be well insulated": "Safety Principles and Practices",
+  "ch18|damage caused by smoke and water can be more extensive and costly to repair or replace than property that is burned": "Salvage Overview",
+  "ch18|do not require power cords": "Lighting Equipment: Battery-Powered Lights",
+  "ch18|electricity by a generator, an inverter, a building's electrical system, or a battery": "Lighting Equipment: Portable Lights",
+  "ch18|floodlight: projects a more diffuse light over a wide area": "Lighting is an important concern at many fires and other emergency incidents",
+  "ch18|generators should have a gfi to prevent shock": "Safety Principles and Practices",
+  "ch18|important to maintain all electrical cords, junction boxes, lights, and power tools and handle carefully to avoid electrical shocks": "Safety Principles and Practices",
+  "ch18|large hand lights: project a powerful beam of light are preferred for interior operations over personal flashlights": "Lighting Equipment: Battery-Powered Lights",
+  "ch18|lighting and power equipment not battery powered operate on 110-volt ac": "Safety Principles and Practices",
+  "ch18|lighting is an important concern at many fires and other emergency incidents": "Lighting",
+  "ch18|lights can be permanently mounted on an apparatus to illuminate incident scenes": "Lighting Equipment: Permanently Mounted Lights",
+  "ch18|lights can be portable or mounted on an apparatus": "Lighting is an important concern at many fires and other emergency incidents",
+  "ch18|mechanically operated light towers: create near daylight conditions": "Lighting Equipment: Permanently Mounted Lights",
+  "ch18|personal lighting or scene lighting": "Lighting Equipment: Battery-Powered Lights",
+  "ch18|portable lights can provide interior lighting": "Portable Lighting",
+  "ch18|ppe might differ if salvage operations are in another building": "Safety Considerations during Salvage Operations",
+  "ch18|remember: smoke consists of particulates that lighting cannot penetrate": "Portable Lighting",
+  "ch18|removing water from the building": "Salvage Overview",
+  "ch18|salvage and overhaul phase: interior lighting is important for safe work": "Portable Lighting",
+  "ch18|salvage priorities are different from residential fires": "Salvage Priorities: Commercial or Industrial Fires",
+  "ch18|set up outside to illuminate the fire or emergency incident scene": "Lighting Equipment: Portable Lights",
+  "ch18|some can be manually raised to illuminate a larger area": "Lighting Equipment: Permanently Mounted Lights",
+  "ch18|spotlight: narrow, concentrated beam of light": "Lighting is an important concern at many fires and other emergency incidents",
+  "ch18|taken into buildings for illumination": "Lighting Equipment: Portable Lights",
+  "ch18|the best way to prevent water damage at a fire scene is to limit the amount of water used to fight the fire": "Using Salvage Techniques to Prevent Water Damage",
+  "ch19|any conditions that may directly or indirectly harm firefighters in the course of their duties": "Hazardous Conditions",
+  "ch19|assessment of the potential risks and benefits of a specific course of action": "Assessment of the Fire Attack Strategies Risk-Benefit Analysis",
+  "ch19|determine the occupant survival profile": "Rules of Engagement for Firefighter Survival",
+  "ch19|direct hazards: cause immediate harm": "Hazardous Conditions",
+  "ch19|do not risk your life for lives or property that cannot be saved": "Rules of Engagement for Firefighter Survival",
+  "ch19|everyone works as a team": "Team Integrity (Crew Integrity)",
+  "ch19|exposed electrical elements or sharp objects": "Hazardous Conditions",
+  "ch19|extend vigilant and measured risk to protect and rescue savable lives": "Rules of Engagement for Firefighter Survival",
+  "ch19|heavy rain or ice could make it hard to foot or ascend a ladder": "Weather",
+  "ch19|hot weather could fatigue firefighters faster": "Weather",
+  "ch19|ic and all firefighters continually assess": "Assessment of the Fire Attack Strategies Risk-Benefit Analysis",
+  "ch19|indirect hazards: could potentially cause harm": "Hazardous Conditions",
+  "ch19|occupancy and use of building can give clues to potential hazards": "Hazard Indicators",
+  "ch19|procedures developed to protect firefighters' health and safety": "Hazard Indicators",
+  "ch19|provides a systematic way to keep track of every company, crew, or team of firefighters operating at the scene of an incident": "Personnel Accountability System",
+  "ch19|should be part of sops of all departments": "Assessment of the Fire Attack Strategies Risk-Benefit Analysis",
+  "ch19|should be practiced by everyone on the fire ground": "Assessment of the Fire Attack Strategies Risk-Benefit Analysis",
+  "ch19|size up your tactical area of operation": "Rules of Engagement for Firefighter Survival",
+  "ch19|snow adds weight to a roof": "Weather",
+  "ch19|sops describe the way a fire department conducts operations at an emergency incident": "Hazard Indicators",
+  "ch19|sops must be learned and practiced": "Hazard Indicators",
+  "ch19|team: two or more individuals working together": "Team Integrity (Crew Integrity)",
+  "ch19|the potential positive results that can be achieved versus": "Assessment of the Fire Attack Strategies Risk-Benefit Analysis",
+  "ch19|the probability and severity of harm that might occur": "Assessment of the Fire Attack Strategies Risk-Benefit Analysis",
+  "ch19|training and experience are the only way to become proficient": "SOPs must be learned and practiced",
+  "ch19|two to five firefighters under direct supervision of a company officer": "Operating Teams",
+  "ch19|when survival is at stake, well-practiced habits can be a lifesaver": "SOPs must be learned and practiced",
+  "ch19|wind can change a fire's flow path and/or increase the intensity of a fire": "Weather",
+  "ch20|be ready to respond anytime, anywhere": "Firefighting also requires great mental and emotional demands",
+  "ch20|can go unnoticed until subjected to physical exertion or heat stress": "Dehydration",
+  "ch20|clothing appropriate for the weather": "They must ensure their bodies are always prepared for the next call",
+  "ch20|critical factor in maintaining your health and well-being": "Rehabilitation",
+  "ch20|dehydration reduces strength, endurance, and mental judgement": "Dehydration",
+  "ch20|enables firefighters to perform more safely and effectively": "Rehabilitation",
+  "ch20|even the most impressive conditioning will not keep a firefighter from becoming exhausted under physically stressful situations": "Tolerance for Stress",
+  "ch20|everyone has different tolerance for stress": "Tolerance for Stress",
+  "ch20|firefighters require relief from extreme environmental conditions": "The Purpose of Rehabilitation",
+  "ch20|food provides fuel for your muscles to work correctly": "Energy Consumption",
+  "ch20|goal: take time to recharge your body's batteries so you can continue to be a productive member of the team": "Rehabilitation",
+  "ch20|it also traps almost all body heat inside": "PPE",
+  "ch20|maintaining physical readiness by ensuring": "They must ensure their bodies are always prepared for the next call",
+  "ch20|many conditions come together during an operation to create a stressful environment": "Rehabilitation",
+  "ch20|perform self-rehabilitation for a minimum of 20 minutes": "When Rehabilitation Is Needed",
+  "ch20|perspiration soaks the inner clothing and does not evaporate": "PPE",
+  "ch20|ppe can weight 40 lb or more": "PPE",
+  "ch20|ppe protects the body from the smoke, flames, heat, and steam of a fire": "PPE",
+  "ch20|quality of performance can be life and death": "Firefighting also requires great mental and emotional demands",
+  "ch20|restore someone or something to a condition of health or a state of useful and constructive activity": "Rehabilitate (Rehab)",
+  "ch20|signs and symptoms of dehydration": "Dehydration",
+  "ch20|substantial amount of water loss (sweat) during firefighting": "Dehydration",
+  "ch20|sufficient supply of the right types of food for energy is important so you can perform at peak level": "Energy Consumption",
+  "ch20|temperature and humidity inside ppe quickly rises": "PPE",
+  "ch20|wearing ppe contributes to heat stress": "PPE",
+  "ch20|when the body's fluid losses are greater than fluid intake": "Dehydration",
+  "ch21|all need basic understanding of wildland fires, tools, equipment, and strategy": "In local communities",
+  "ch21|be aware of the fire behavior changes that occur between fuel groups": "Changes in Fire Behavior Due to Fuel Groups",
+  "ch21|caused by change in weather, topography, or fuel": "Finger: Projection of Fire into a Long, Narrow Extension",
+  "ch21|critical or extreme ros: wind-driven fires": "Rate of Spread (ROS)",
+  "ch21|devastating wildland fires occur with high winds": "History of Wildland Fire Management",
+  "ch21|diameter of the dead material": "Fuel Groups",
+  "ch21|flank of the fire: edge between the head and the heel that runs parallel to the direction of fire spread": "History of Wildland Fire Management",
+  "ch21|fuel moisture: can predict when fuels will burn with dangerous flame lengths and rapid rates of spread": "Fuel",
+  "ch21|head of the fire: the traveling edge or most rapidly moving area": "History of Wildland Fire Management",
+  "ch21|heel of the fire/rear of the fire: area close to the area of origin": "History of Wildland Fire Management",
+  "ch21|island: area of land untouched by fire but surrounded by burned land": "History of Wildland Fire Management",
+  "ch21|knowing ros gives you an idea of how much time you have until you move to a safety zone": "Rate of Spread (ROS)",
+  "ch21|live surface fuels are divided into 4 fuel groups and 13 fuel models to determine flame lengths and rate of spread": "Fuel Groups",
+  "ch21|moderate ros: as fast as a person walking with a purpose": "Rate of Spread (ROS)",
+  "ch21|more likely the become involved in the fire": "Green Area: Containing Unburned Fuels",
+  "ch21|one chain equals 66 feet": "Rate of Spread (ROS)",
+  "ch21|other federal land management organizations with responsibility to suppress wildland fires": "History of Wildland Fire Management",
+  "ch21|pocket: area of unburned fuel surrounded on three sides by fire": "History of Wildland Fire Management",
+  "ch21|precipitation is absorbed by plants causing their moisture content to increase": "Weather",
+  "ch21|rapid ros: faster than a person walking with a purpose": "Rate of Spread (ROS)",
+  "ch21|ratio of the amount of water vapor in the air compared to the maximum amount of water vapor the air can hold at a given temperature": "Weather",
+  "ch21|ros is often described in feet per hour or chains per hour": "Rate of Spread (ROS)",
+  "ch21|slow ros: slower than a person walks": "Rate of Spread (ROS)",
+  "ch21|speed at which the flaming front is moving": "Rate of Spread (ROS)",
+  "ch21|spot fire: fire that starts outside the perimeter of the main fire": "History of Wildland Fire Management",
+  "ch21|structural firefighters and wildland firefighters are separate and independent": "In local communities",
+  "ch21|the fuel ahead of the fire has been superheated from convection or conduction": "Rate of Spread (ROS)",
+  "ch21|weather is the most powerful and dangerous of the three major influences of wildland fire behavior": "Weather",
+  "ch21|wildland fire behavior: flame length and the rate of spread of a fire": "Fire Behavior",
+  "ch21|wildland fire fuel is characterized by location": "Fuel",
+  "ch22|arrange and coordinate the ics until command is transferred": "Firefighter II",
+  "ch22|assess and disentangle victims from motor vehicle collisions": "Firefighter II",
+  "ch22|assist special rescue team operations": "Firefighter II",
+  "ch22|attacking fires using basic methods under supervision": "Firefighter I: basic firefighting duties",
+  "ch22|chain of command: rank-based hierarchical structure that creates an orderly line of authority": "Overview",
+  "ch22|communicate the need for assistance": "Firefighter II",
+  "ch22|control a flammable gas cylinder fire": "Firefighter II",
+  "ch22|coordinate an interior attack line team": "Firefighter II",
+  "ch22|creates a single set of incident goals and objectives": "Overview",
+  "ch22|determine the level of the incident command system (ics) needed to safely and efficiently mitigate the emergency": "Firefighter II",
+  "ch22|extinguish an ignitable liquid fire": "Firefighter II",
+  "ch22|fema and fbi also used the model for disasters or terrorist events": "History of the ICS",
+  "ch22|fosters mutual communication and cooperation among agencies": "Overview",
+  "ch22|goal: to produce guides for implementing effective incident management systems at various types of incidents": "NIMS Model",
+  "ch22|incident management system (ims): formal system with defined roles and responsibilities for handling unexpected or emergency incidents": "Overview",
+  "ch22|locate the origin area of a fire": "Firefighter II",
+  "ch22|needed to manage routine operations and critical emergencies": "Overview",
+  "ch22|operate a thermal imaging camera (tic)": "Firefighter II",
+  "ch22|operational procedure to organize and manage any operation": "Overview",
+  "ch22|part of nims that formally defines roles and responsibilities for managing emergency incidents of all sizes": "NIMS Model",
+  "ch22|perform a fire safety survey": "Firefighter II",
+  "ch22|perform an analysis of a scene": "Firefighter II",
+  "ch22|perform annual service tests on fire hose": "Firefighter II",
+  "ch22|prepare descriptions and drawings of areas in the community to be used by firefighters during an incident": "Firefighter II",
+  "ch22|prior to 1970s, each department had its own method for commanding and managing incidents": "History of the ICS",
+  "ch22|protect evidence of fire cause and origin": "Firefighter II",
+  "ch22|responsible for all aspects of managing the incident": "Overview",
+  "ch22|results in the upward and downward flow of information and assignments": "Overview",
+  "ch22|using hose and tools properly": "Firefighter I: basic firefighting duties",
+  "ch23|adequate water supply": "Factors the Crew Leader Evaluates",
+  "ch23|any firefighter inside the building should be aware of building conditions": "Structural Collapse",
+  "ch23|are fire conditions so severe that any interior operation is unsafe": "Risk–Benefit Analysis for Life Safety",
+  "ch23|are there viable occupants who need to be rescued": "Factors the Crew Leader Evaluates",
+  "ch23|assess risks associated with aggressive search and rescue operations if there are victims in the burning building": "Risk–Benefit Analysis for Life Safety",
+  "ch23|begin with a decision on strategy": "Tactical Decision Making and Size-Up",
+  "ch23|class b fires involving combustible and flammable liquids are among the most dangerous and challenging to extinguish": "Liquid-Fuel Fires",
+  "ch23|converts infrared radiation into visible light": "Thermal Imager (TI) or Thermal Imager Camera (TIC)",
+  "ch23|cool from a safe location": "Tactical Decision Making and Size-Up",
+  "ch23|enough firefighters for an interior attack effectively": "Factors the Crew Leader Evaluates",
+  "ch23|establishing an incident action plan (iap) begins with": "Tactical Decision Making and Size-Up",
+  "ch23|flammable gases burn in the presence of an oxidant when provided with a source of ignition": "Flammable Gases",
+  "ch23|given conditions, are victims still alive": "Risk–Benefit Analysis for Life Safety",
+  "ch23|hose line and stream selection": "Implementation of Tactics",
+  "ch23|identify and control the flow path": "Tactical Decision Making and Size-Up",
+  "ch23|identifying the most efficient line and stream placement for attack": "Thermal Imager (TI) or Thermal Imager Camera (TIC)",
+  "ch23|if offensive: direct, indirect, combination, or transitional": "Factors the Crew Leader Evaluates",
+  "ch23|if the crew is met at the point of entry with a large volume of fire, crew leader should be next to the nozzle firefighter": "Role of the Crew Leader",
+  "ch23|if there is no officer on the first-arriving apparatus, the first-arriving crew leader will be the initial ic responsible for creating the iap": "Role of the Crew Leader",
+  "ch23|if victims are alive, how will rescue attempts be made? can firefighters rescue the victims without taking unacceptable risk": "Risk–Benefit Analysis for Life Safety",
+  "ch23|information from tic can assist with": "Thermal Imager (TI) or Thermal Imager Camera (TIC)",
+  "ch23|is it safe to send firefighters into the building? hostile conditions": "Factors the Crew Leader Evaluates",
+  "ch23|once that plan is decided upon, the tactical assignments support the strategy chosen (receo-vs and s.l.i.c.e.-r.s.)": "Tactical Decision Making and Size-Up",
+  "ch23|potential collapse indicators": "Factors the Crew Leader Evaluates",
+  "ch23|rapidly consider risks to firefighters and weigh them against benefits": "Risk–Benefit Analysis for Life Safety",
+  "ch23|rapidly deteriorating smoke, flame, heat conditions": "Fire Conditions",
+  "ch23|retreat and stay out of the collapse zone if any of the following are noticed": "General Building Collapse",
+  "ch23|roof operations: be aware of signs of roof collapse": "Structural Collapse",
+  "ch23|some fire scenes are more dangerous than others": "Fire Conditions",
+  "ch23|strategy: description of the tactics to use to achieve broad goals of the incident": "Tactical Decision Making and Size-Up",
+  "ch23|tactically, when advancing hose line, crew leader is the first one in": "Role of the Crew Leader",
+  "ch23|tactics: specific actions taken to achieve those goals": "Tactical Decision Making and Size-Up",
+  "ch23|use the following factors before deciding on an offensive operation": "Factors the Crew Leader Evaluates",
+  "ch23|what are risks vs. benefits": "Factors the Crew Leader Evaluates",
+  "ch23|where will initial handlines be placed to best protect firefighters and make rescue possible": "Risk–Benefit Analysis for Life Safety",
+  "ch24|120-volt circuit on the building's electrical system": "Fire Alarm System Power",
+  "ch24|activate the alarm when they detect smoke": "Smoke Detectors",
+  "ch24|addressable system: assigns a number to each initiating device and notification appliance": "Fire Alarm Control Systems",
+  "ch24|alarms should not be silenced or reset until the source has been identified": "Other Functions of the FACU",
+  "ch24|allow building occupants to activate the alarm system by pulling a level or turning a switch": "Manual Initiating Devices",
+  "ch24|also called fire alarm control panel (facp)": "Fire Alarm Control Unit",
+  "ch24|automatically by a fire suppression system": "Alarm Initiating Devices",
+  "ch24|automatically when a fire condition is detected": "Alarm Initiating Devices",
+  "ch24|coded systems: older systems that provide limited information through audible or visual coded signals": "Fire Alarm Control Systems",
+  "ch24|complex fire detection, smoke control, and fire suppression systems for high-rise buildings": "Fire alarm and detection systems range from",
+  "ch24|depending on the system, a fire alarm may sound throughout the building or only in areas where a fire is detected": "Fire Alarm Control Systems",
+  "ch24|detect fire conditions and initiate the alarm when one of the conditions is detected": "Automatic Initiating Devices",
+  "ch24|display information shown on the annunciator at the facu": "Fire Alarm Control Systems",
+  "ch24|explain workings of fire protections systems to owners and occupants": "Understand how fire protection systems operate to",
+  "ch24|facus should always be locked": "Other Functions of the FACU",
+  "ch24|fire alarm and detection systems range from": "Fire Alarm Systems",
+  "ch24|high-rise buildings: often only alert occupants on the floor of the alarm and immediately above and below": "Fire Alarm Control Systems",
+  "ch24|individual units can be spaced throughout an occupancy": "Spot-Type Detectors",
+  "ch24|links the alarm initiating devices and alarm notification appliances": "Fire Alarm Control Unit",
+  "ch24|manages and monitors the operation of the fire alarm system": "Fire Alarm Control Unit",
+  "ch24|manages the primary and backup power supplies": "Fire Alarm Control Unit",
+  "ch24|monitor changes in the normal ready status of other fire protection systems and building systems integrated with the facu": "Other Functions of the FACU",
+  "ch24|monitor status of the alarm system": "Other Functions of the FACU",
+  "ch24|nfpa requires a secondary power source": "Fire Alarm System Power",
+  "ch24|noncoded systems: older systems that sound an audible alarm when activated": "Fire Alarm Control Systems",
+  "ch24|projected beam-type detector (beam detector)": "Smoke Detectors",
+  "ch24|stay activated until manually reset": "Manual Initiating Devices",
+  "ch24|understand how fire protection systems operate to": "Fire Protection System",
+  "ch24|understand the operational capabilities and limitations of each type of fire protection system": "Understand how fire protection systems operate to",
+  "ch24|zoned systems: identify the type or location of initiating devices by identifying the zone where each device is located": "Fire Alarm Control Systems",
+  "ch25|a comprehensive approach to reduce the incidence and impact of all types of emergencies": "Overview",
+  "ch25|community risk reduction (crr) goal: provide the public with fire and life safety education to": "Overview",
+  "ch25|demographics, fire and ems incidents, model crr programs": "Resources for Educational Messaging and Community Data",
+  "ch25|describe the importance of having plenty of working smoke alarms": "Understanding and Updating Fire Safety Messages",
+  "ch25|designate a place outside as a meeting place": "Understanding and Updating Fire Safety Messages",
+  "ch25|develop a home safety survey": "Overview",
+  "ch25|educational approach to fire code enforcement": "Enforcement",
+  "ch25|ensure the fire department has been called after exiting the residence": "Understanding and Updating Fire Safety Messages",
+  "ch25|establish a partnership with other organizations": "Overview",
+  "ch25|explain why everyone should sleep with their bedroom doors closed": "Understanding and Updating Fire Safety Messages",
+  "ch25|fire prevention is divided into three categories": "Differentiating Between Fire Safety and Fire Prevention",
+  "ch25|fire prevention reduces the number of fires in the community (but can be hard to measure)": "Differentiating Between Fire Safety and Fire Prevention",
+  "ch25|fire safety keeps people safe if a fire occurs": "Differentiating Between Fire Safety and Fire Prevention",
+  "ch25|follow the pre-established escape route": "Understanding and Updating Fire Safety Messages",
+  "ch25|have a plan for safety and exit": "Understanding and Updating Fire Safety Messages",
+  "ch25|have at least two escape routes from each room and make sure all doors and windows work and are accessible": "Understanding and Updating Fire Safety Messages",
+  "ch25|have children draw a map of each level of their house, showing all windows and doors": "Understanding and Updating Fire Safety Messages",
+  "ch25|identifying the potential risks and creating plans and procedures to mitigate those risks": "Overview",
+  "ch25|is the \"teeth\" of the 5 es": "Enforcement",
+  "ch25|other organizations with the mission of reducing injuries and deaths": "Resources for Educational Messaging and Community Data",
+  "ch25|practice the plan with all family members and caretakers, including those with disabilities": "Understanding and Updating Fire Safety Messages",
+  "ch25|protect property and the environment": "Overview",
+  "ch25|set up a safety camp": "Overview",
+  "ch25|so they are safe for people to live and work in them": "Enforcement",
+  "ch25|teach how to react if an emergency does occur": "Overview",
+  "ch25|the first and usually least expensive": "Education",
+  "ch25|understanding the risks inherent to your community is essential": "Overview",
+  "ch25|ways that organizations can come together to collaborate on crr initiatives": "Overview",
+  "ch25|what is a code": "Enforcement",
+  "ch25|what is community risk reduction and how is it applied": "Overview",
+  "ch26|a-post (hinge pillar): closest to the front of the vehicle": "Posts/Pillars",
+  "ch26|areas of the vehicle might be difficult to spread or cut because of high-strength steel": "Vehicle Composition",
+  "ch26|b-post: between front and rear doors": "Posts/Pillars",
+  "ch26|combined the vehicle body and frame into a single component": "Frames",
+  "ch26|dual-pane class and polycarbonate and ballistic-type glass may be found in some vehicles": "Glass",
+  "ch26|engine: front of the vehicle; covered by hood": "Motor Vehicle Components",
+  "ch26|found in most passenger vehicles": "Supplemental Restraint System",
+  "ch26|have a 12-volt battery to start and power electrical components": "Electrical Systems",
+  "ch26|if broken, does not shatter into long, sharp shards": "Safety Glass",
+  "ch26|inflator: system that fills air bags": "Supplemental Restraint System",
+  "ch26|it's important to identify the type of glass: this determines which tool to use": "Glass",
+  "ch26|labeled alphabetically starting from the front and continuing toward the back as a, b, c": "Posts/Pillars",
+  "ch26|laminated safety glass (lsg) or laminated glass": "Safety Glass",
+  "ch26|locate and disconnect the low-voltage battery": "Disabling the Vehicle",
+  "ch26|locations of airbags are marked with srs, siir, hps, sips, ic, and air bag": "Supplemental Restraint System",
+  "ch26|may be challenging to rescuers": "Posts/Pillars",
+  "ch26|multiple tubes welded into a rigid, but light, cage-like structure": "Frames",
+  "ch26|passenger compartment/occupant cage: front and back seats": "Motor Vehicle Components",
+  "ch26|recently used more in side and rear windows because it prevents ejection": "Safety Glass",
+  "ch26|reinforced from the rocker panel (section of frame below the doors)": "Posts/Pillars",
+  "ch26|run the length of the vehicle": "Frames",
+  "ch26|subframe houses the main components of the vehicle": "Frames",
+  "ch26|tempered safety glass or tempered glass": "Safety Glass",
+  "ch26|tied together by cross member beams": "Frames",
+  "ch26|trunk: rear of vehicle; may be exposed to the back seats": "Motor Vehicle Components",
+  "ch26|two large beams (frame rails)": "Frames",
+  "ch26|use high-voltage batteries for powering the propulsion system": "Electrical Systems",
+  "ch26|use standard terminology when referring to parts of vehicles": "Motor Vehicle Components",
+  "ch26|used for starting the car and powering electrical components": "Electrical Systems",
+  "ch26|wet cell battery (flooded cell battery)": "Dangers of Batteries",
+  "ch27|assist the victim up a ladder": "Removing the Victim",
+  "ch27|at any incident scene, the safety of everyone is most important": "General Rescue Scene Procedures",
+  "ch27|be alert for dangers like electrical hazards or oxygen-deficient or poisonous atmospheres": "Arrival and Size-Up",
+  "ch27|cutting or disassembling the machinery or vehicle": "Disentangling the Victim",
+  "ch27|determine if a tri is a rescue event or a body recovery operation": "Arrival and Size-Up",
+  "ch27|digging to free the victim": "Disentangling the Victim",
+  "ch27|do members of the department know the hazards located within the department's response area? have they visited these areas": "Preparing for the Response",
+  "ch27|does the department have the personnel and equipment to handle a tri from start to finish": "Preparing for the Response",
+  "ch27|does the department meet nfpa and osha standards for technical rescue calls": "Preparing for the Response",
+  "ch27|don't attempt to rescue victims or mitigate the incident if it is beyond your training": "Arrival and Size-Up",
+  "ch27|don't rush into the scene until you have assessed the situation": "Arrival and Size-Up",
+  "ch27|establish an outer perimeter to keep public and media out": "Stabilizing the Incident",
+  "ch27|even if a technical rescue team is available, it may not be trained or equipped to handle all types of incidents": "Responding to the Incident",
+  "ch27|fire departments prepare for the types of technical rescues they are likely to encounter": "Technical Rescue Incidents Encountered by Fire Departments",
+  "ch27|first company to arrive assumes command": "Arrival and Size-Up",
+  "ch27|first unit to arrive is often a fire department engine or truck company": "Technical Rescue Incidents Encountered by Fire Departments",
+  "ch27|hazards may require more specialized tools and equipment": "Gaining Access to the Victim",
+  "ch27|how you can assist them": "Preparing for the Response",
+  "ch27|in some emergencies all power must be turned off and locked out": "Stabilizing the Incident",
+  "ch27|learn about techniques and equipment": "Preparing for the Response",
+  "ch27|makeup of the response team is based on the ability of the agency or department to provide resources for the response": "Responding to the Incident",
+  "ch27|many categories of specialized technical rescue": "Categories of Specialized Technical Rescue",
+  "ch27|most important thing you can do is prepare for a tri": "Assisting Rescue Crews",
+  "ch27|rapid and accurate size-up is needed": "Arrival and Size-Up",
+  "ch27|rescue incident that requires firefighters who have been trained and equipped with specialized tools and techniques and work together as a team within the ics": "Technical Rescue Incident (TRI)",
+  "ch27|responders trained to the awareness level must understand the hazards and requirements of these special types of rescues": "Technical Rescue Incidents Encountered by Fire Departments",
+  "ch27|security of the scene and preparation for the next call": "Steps of Technical Rescue",
+  "ch27|special rescue team will establish a smaller perimeter": "Stabilizing the Incident",
+  "ch27|specific dispatch protocol for a tri": "Responding to the Incident",
+  "ch27|technical rescue incident (tri)": "Types of Rescues Encountered by Firefighters",
+  "ch27|technical rescue team: respond with a rescue unit supported by other equipment and personnel": "Responding to the Incident",
+  "ch27|train with specialized rescue teams": "Preparing for the Response",
+  "ch27|training in technical rescue areas is at three levels": "All need to know how to assist in a technical rescue incident",
+  "ch27|victim needs to be freed as safely and efficiently as possible": "Disentangling the Victim",
+  "ch27|which equipment and personnel will the department send": "Preparing for the Response",
+  "ch28|any other details you observe": "Dispatch and Response",
+  "ch28|as the incident progresses, note": "Dispatch and Response",
+  "ch28|avoid moving, altering, or destroying evidence (spoilation) unless necessary": "Fire department has the legal responsibility to determine the causes of fires",
+  "ch28|be careful to avoid expectation bias": "Investigate every fire, even if origin and cause are obvious",
+  "ch28|develop a mental image of the scene you expect to encounter during dispatch and response": "Dispatch and Response",
+  "ch28|different than the criminal investigation of arson": "Investigate every fire, even if origin and cause are obvious",
+  "ch28|fire investigator will compare the dispatcher's description with the actual fire conditions": "Description of the Fire",
+  "ch28|fire prevention and education programs come from statistics from fire investigations": "Investigate every fire, even if origin and cause are obvious",
+  "ch28|firefighters also make observations and gather information": "Primary focus for firefighter is saving lives and property",
+  "ch28|firefighters are a valuable information source for the investigator": "Fire department has the legal responsibility to determine the causes of fires",
+  "ch28|if conditions in the burning structure match the weather": "Weather Conditions",
+  "ch28|note if the day is": "Weather Conditions",
+  "ch28|objective of fire investigation: identify the origin and cause of the fire": "Investigate every fire, even if origin and cause are obvious",
+  "ch28|observations and information provided to the investigator supplements what they find during investigation": "Primary focus for firefighter is saving lives and property",
+  "ch28|offices, stores, and other businesses are full of people during the day but mostly empty at night": "Dispatch and Response",
+  "ch28|on a cold day, windows should be closed": "Weather Conditions",
+  "ch28|positions of doors and windows": "Arrival and Size-Up",
+  "ch28|residential occupancies more likely to be occupied": "Dispatch and Response",
+  "ch28|restaurants and nightclubs are crowded after dark": "Dispatch and Response",
+  "ch28|role of fire investigator, ic, special unit": "Fire department has the legal responsibility to determine the causes of fires",
+  "ch28|size-up operations can provide valuable information to investigators": "Arrival and Size-Up",
+  "ch28|suppression and overhaul operations begin before investigator arrives": "Fire department has the legal responsibility to determine the causes of fires",
+  "ch28|time of day and type of occupancy can indicate number and type of people at the incident": "Dispatch and Response",
+  "ch28|who opened or closed doors": "Make note of what is witnessed upon arrival and during fireground operations",
+  "ch29|\"dirty bomb\" or improvised nuclear device (ind)": "Weapons of Mass Destruction (WMD)",
+  "ch29|a mixture of several chemicals can be more difficult to handle because it's difficult to": "Hazardous Waste",
+  "ch29|beyond the scope of awareness-level responders": "Offensive Mode",
+  "ch29|can be just as dangerous as pure chemicals": "Hazardous Waste",
+  "ch29|can consist of a mixture of chemicals": "Hazardous Waste",
+  "ch29|cause death or serious injury": "Weapons of Mass Destruction (WMD)",
+  "ch29|damage to buildings, structures, the environment": "Weapons of Mass Destruction (WMD)",
+  "ch29|determine if it's safe to release": "Hazardous Waste",
+  "ch29|direct contact with the material or container is avoided": "Defensive Mode",
+  "ch29|environmental influences (wind, rain, temperature)": "Influences on Hazardous Materials or WMD Incidents",
+  "ch29|explosive or incendiary bomb, rocket, or grenade containing or delivering a toxic or dangerous chemical, biological agent, or toxin": "Weapons of Mass Destruction (WMD)",
+  "ch29|focus efforts on public protection actions only": "Nonintervention Mode",
+  "ch29|hazardous material (aka dangerous goods): any substance or material that can pose an unreasonable risk to human health, safety, or the environment": "What is Hazardous Materials",
+  "ch29|hazardous materials incidents must be handled deliberately": "Handling Hazardous Materials",
+  "ch29|identify what the mixture is made of": "Hazardous Waste",
+  "ch29|iissued by non-governmental entities and are usually consensus based. they are voluntary or mandatory": "Standards",
+  "ch29|it is a mistake to assume that a response to a hazardous materials/wmd incident begins when the alarm sounds": "Preplanning",
+  "ch29|it's important to be conscious of the potential law enforcement aspect of the incident": "Evidence",
+  "ch29|know how it will react with other chemicals": "Hazardous Waste",
+  "ch29|mandates that are issued and enforced by governmental bodies": "Regulations",
+  "ch29|nerve agents or mustard gas": "Weapons of Mass Destruction (WMD)",
+  "ch29|nfpa standards are guidelines that agencies can choose to adopt": "Standards",
+  "ch29|organized to spell out tasks that a responder may have to perform at a scene and training competencies": "Levels of Training",
+  "ch29|osha regulations are the law that governs hazardous materials/wmd responders": "Regulations",
+  "ch29|potential evidence may help identify, capture, and prosecute the person(s) responsible": "Evidence",
+  "ch29|recognize a hazardous materials or wmd incident": "What is a Hazardous Material",
+  "ch29|regulations": "Regulations and Standards",
+  "ch29|responders don't operate near the hazardous materials container": "Nonintervention Mode",
+  "ch29|responders have direct contact with the material or container": "Offensive Mode",
+  "ch29|the chemicals or hazards involved": "Influences on Hazardous Materials or WMD Incidents",
+  "ch29|the hazardous materials container or product takes its natural course": "Nonintervention Mode",
+  "ch29|the training levels found in hazwoper are like the training levels found in the nfpa 470 standard and are identified as awareness, operations, technician, specialist, and incident commander": "Levels of Training",
+  "ch29|the way chemicals behave during the release": "Influences on Hazardous Materials or WMD Incidents",
+  "ch29|time to define the approach without exposures": "Handling Hazardous Materials",
+  "ch29|time to get oriented to the potential hazards": "Handling Hazardous Materials",
+  "ch29|what is hazardous materials": "What is a Hazardous Material",
+  "ch29|what remains after a process or manufacturing activity has used a substance and the material is no longer pure": "Hazardous Waste",
+  "ch29|your ability to recognize a potential hazardous materials/weapons of mass destruction incident is a critical first step to ensuring safety for all involved": "Recognize a Hazardous Materials or WMD Incident",
+  "ch29|your level of training will determine the actions you take": "Handling Hazardous Materials",
+  "ch30|approach the scene from a safe location and direction": "Actions at a Hazardous Materials Incident",
+  "ch30|attempt to make a positive identification from a safe distance": "Initial Actions for Awareness-Level Personnel",
+  "ch30|based on the facts, science, and circumstances": "Risk-Based Response Process",
+  "ch30|be prepared to find inaccurate information": "Chemical Incident at a Fixed Facility",
+  "ch30|carried out as safely as possible": "Basic Scene Size-Up",
+  "ch30|chemicals are used and/or stored in": "Hazardous Materials",
+  "ch30|container: a receptacle, piping, or pipeline used for storing or transporting material of any kind": "Basic Container Recognition",
+  "ch30|decide if taking an offensive action is within your training": "SIN",
+  "ch30|determine your response objectives and formulate a basic iap": "Initial Actions for Awareness-Level Personnel",
+  "ch30|establish clear and visible command": "Initial Actions for Awareness-Level Personnel",
+  "ch30|for a substance to cause harm to a person or animal, it must first get into or onto the body": "Harmful Substances’ Routes of Entry into the Human Body",
+  "ch30|formulate a plan for addressing the incident": "SIN",
+  "ch30|found in almost all manufacturing facilities": "Basic Container Recognition",
+  "ch30|iap should be in the nonintervention or defensive mode": "Basic Scene Size-Up",
+  "ch30|identify and remotely secure potential ignition sources": "Initial Actions for Awareness-Level Personnel",
+  "ch30|incident action plan (iap): oral or written plan containing the incident objectives reflecting the overall strategy for managing the incident": "Basic Scene Size-Up",
+  "ch30|interpret and weave together clues to make informed decisions and operate safely": "Safety",
+  "ch30|isolate and deny entry to the scene": "Initial Actions for Awareness-Level Personnel",
+  "ch30|large-scale incidents usually draw upon resources of many agencies": "Initial Actions for Awareness-Level Personnel",
+  "ch30|locate key personnel early in the incident": "Chemical Incident at a Fixed Facility",
+  "ch30|marking systems and safety data sheets (sds) help to identify a released chemical": "Transportation and Facility Markings and Information Sheets",
+  "ch30|must be well thought out": "Basic Scene Size-Up",
+  "ch30|notify and seek assistance of other responders": "Initial Actions for Awareness-Level Personnel",
+  "ch30|obtain a briefing from those involved in the incident prior to acting": "Initial Actions for Awareness-Level Personnel",
+  "ch30|question anyone involved in the incident": "Actions at a Hazardous Materials Incident",
+  "ch30|separate people from the problem": "Initial Actions for Awareness-Level Personnel",
+  "ch30|should not involve contacting released substance": "Basic Scene Size-Up",
+  "ch30|stainless steel containers may hold dangerous chemicals": "Basic Container Recognition",
+  "ch30|stay upwind, uphill, and out of the problem": "Initial Actions for Awareness-Level Personnel",
+  "ch30|take time to assess the scene and interpret clues": "Actions at a Hazardous Materials Incident",
+  "ch30|the farther you are from an incident when you notice a problem, the better": "Detecting the Presence of Hazardous Materials",
+  "ch30|the following steps are suggested for awareness-level personnel": "Initial Actions for Awareness-Level Personnel",
+  "ch30|thorough and thoughtful size-up will help": "SIN",
+  "ch30|use departmental sops and your level of training to guide initial actions": "Detecting the Presence of Hazardous Materials",
+  "ch30|you may have to be a detective and search for clues": "Detecting the Presence of Hazardous Materials",
+  "ch30|you may know it's a hazardous materials incident based on": "Detecting the Presence of Hazardous Materials",
+  "ch31|all materials must be in a gaseous or vapor state prior to flaming combustion: solids and liquids do not burn, but rather give off a gas or vapor that is ultimately ignited": "Critical Characteristics of Flammable Liquids",
+  "ch31|at higher elevations above sea level, the atmospheric pressure is lower, so water boils faster and at a lower temperature": "Boiling Point",
+  "ch31|can occur with uncontrolled expansion of any substance in a sealed container": "Important Considerations When Gases are Released",
+  "ch31|chemical and physical properties are the characteristics of a substance that are measurable": "Physical and Chemical Changes",
+  "ch31|chemicals undergo physical change when they are subjected to environmental influences like heat, cold, and pressure": "Physical Changes",
+  "ch31|corrosivity is a property of a material that reflects its ability to cause damage on contact with skin, eyes, or other parts of the body": "Corrosivity (pH)",
+  "ch31|direct relationship between temperature and vapor production": "Fuel Flash Points",
+  "ch31|examples of chemical and physical properties": "Physical and Chemical Changes",
+  "ch31|high flash points lead to": "High Flash Points and Low Vapor Pressures",
+  "ch31|if a mixture of gasoline falls between the upper and lower explosive limits and has an ignition source, a flash fire will occur": "Flammable Range",
+  "ch31|is it heavier or lighter than air": "Important Considerations When Gases are Released",
+  "ch31|lel: the lowest concentration for ignition": "Flammable Range",
+  "ch31|liquids with high vapor pressures will evaporate quickly when spilled out of their containers": "Vapor Pressure",
+  "ch31|low flash points lead to": "Low Flash Points and High Vapor Pressures",
+  "ch31|mixing it with another substance": "Physical and Chemical Changes",
+  "ch31|polymers are examples of reactive substances": "Physical and Chemical Changes",
+  "ch31|pressure exerted by a liquid": "Vapor Pressure",
+  "ch31|specific gravity is to liquids what vapor density is to gases and vapors—namely, a comparison value": "Specific Gravity",
+  "ch31|temperature has a direct influence": "Vapor Pressure",
+  "ch31|the ability of a substance to dissolve in water": "Water Solubility",
+  "ch31|the minimum temperature at which a liquid or solid gives off enough vapor so it will ignite when there is an ignition source": "Flash Point",
+  "ch31|the minimum temperature at which a substance will ignite without an ignition source": "Ignition Temperature",
+  "ch31|the reactive nature of any substance can be influenced in many ways, such as": "Physical and Chemical Changes",
+  "ch31|the temperature at which the vapor pressure of a liquid equals the surrounding atmospheric pressure": "Boiling Point",
+  "ch31|the upper and lower limits of air and fuel mixtures for proper burning": "Flammable Range",
+  "ch31|three types of stress can cause a container to fail": "Important Considerations When Gases are Released",
+  "ch31|to safely mitigate hazardous materials/weapons of mass destruction (wmd) incidents, it is important to understand the chemical and physical properties of the substances involved": "Physical and Chemical Changes",
+  "ch31|transform from one state of matter to another": "Physical Changes",
+  "ch31|uel: the highest concentration for ignition": "Flammable Range",
+  "ch31|vapors released by a liquid must be contained for them to exert pressure": "Vapor Pressure",
+  "ch31|water can change from a liquid to a gas (water to steam)": "Physical changes water can go through",
+  "ch31|water can change from a liquid to a solid (water to ice)": "Physical changes water can go through",
+  "ch31|when a liquid fuel is heated beyond ignition temperature, it will ignite without an external ignition source": "Fuel Flash Points",
+  "ch31|when considering the fire potential of a flammable liquid, you should consider": "Critical Characteristics of Flammable Liquids",
+  "ch31|when temperature increases, the vapor production increases": "Fuel Flash Points",
+  "ch31|why is it important to know vapor density of a substance": "Vapor Density",
+  "ch32|8 feet long and 3 feet in diameter": "Ton Containers",
+  "ch32|a typical, high-volume, liquified compressed gas cylinder has rounded edges and large vents": "Liquified Compressed Gas Cylinders",
+  "ch32|box-like structure containing the tank control valves at the rear of the tank": "Cryogenic Liquid Cargo Tank",
+  "ch32|can be bulk or nonbulk containers": "Liquified Compressed Gas Cylinders",
+  "ch32|can be pressure or nonpressure containers": "Hazards of Shipping and Storing Totes",
+  "ch32|can weigh about 3500 lb": "Fusible plug pressure relief valve",
+  "ch32|constructed of steel or stainless steel with a single tank component": "Pressure Cargo Tank",
+  "ch32|containers are moved with a forklift": "Hazards of Shipping and Storing Totes",
+  "ch32|fusible plug pressure relief valve": "Ton Containers",
+  "ch32|hold about 2000 lb of product": "Ton Containers",
+  "ch32|includes all containers that are smaller than bulk packaging": "Hazards of Shipping and Storing Totes",
+  "ch32|intermediate bulk containers store volumes less than cargo tanks and more than drums or bags": "Operations-Level Container Recognition",
+  "ch32|it is essential that responders become familiar with the types of chemical transport vehicles they might encounter during a transportation emergency": "Transporting Hazardous Materials",
+  "ch32|it is loaded or unloaded without being removed from the motor vehicle": "Roadway Transportation: Cargo Tank",
+  "ch32|made of several high-pressure tubes attached to a frame": "Hazards of Shipping and Storing Totes",
+  "ch32|may be insulated (horseshoe) or uninsulated (round)": "Low-Pressure Chemical Cargo Tank",
+  "ch32|may contain a wide range of hazardous and nonhazardous materials": "Hazards of Shipping and Storing Totes",
+  "ch32|may contain flammable liquids and corrosives": "Hazards of Shipping and Storing Totes",
+  "ch32|one trailer may have several gases in different tubes": "Tube Trailer",
+  "ch32|oval shaped and pulled by a diesel (or lng/cng) tractor": "Nonpressure Liquid Cargo Tank",
+  "ch32|resources that provide technical information": "Collecting Hazard an Response Information",
+  "ch32|rigid stainless-steel frame or a square metal tank": "Rigid Intermediate Bulk Containers",
+  "ch32|several individual cylinders banded together and attached to a trailer": "Tube Trailer",
+  "ch32|smaller diameter than nonpressure liquid cargo tank": "Chemical Cargo Tank",
+  "ch32|some are permanently attached to a motor vehicle, others are not": "Roadway Transportation: Cargo Tank",
+  "ch32|steel webbing: difficult to access and patch leaks": "Hazards of Shipping and Storing Totes",
+  "ch32|surrounded by a box-like steel framework": "Hazards of Shipping and Storing Totes",
+  "ch32|surrounded by a secondary containment system": "Operations-Level Container Recognition",
+  "ch32|terrorist threats": "Potential Terrorist Incidents",
+  "ch32|transports flammable liquids, mild corrosives, and poisons": "Low-Pressure Chemical Cargo Tank",
+  "ch32|used as both shipping and storage containers": "Hazards of Shipping and Storing Totes",
+  "ch32|usually contain liquified compressed gasses": "Hazards of Shipping and Storing Totes",
+  "ch32|volume falls between nonbulk containers and bulk containers": "Intermediate Bulk Containers",
+  "ch32|water capacity greater than 1000 lb (for gas)": "Capacities Greater Than",
+  "ch33|based on the chosen strategy": "Resources for Determining the Size of the Incident",
+  "ch33|basic priorities guide your decision making at the scene of a hazardous materials/weapons of mass destruction (wmd) incident": "Initial Response",
+  "ch33|carried out with clear and achievable tactics": "Resources for Determining the Size of the Incident",
+  "ch33|do not become part of the problem": "Plan an Initial Response",
+  "ch33|first objective should be to ensure your own safety while operating at the scene": "Initial Response",
+  "ch33|hazardous materials/wmd incident response objectives should be based on the need to protect and reduce the threat to life, property, critical systems, and the environment": "Estimating the Potential Harm or Severity of the incident",
+  "ch33|identify response options and objectives": "Initial Response",
+  "ch33|if people need to be evacuated, a risk-based method of decision making should be employed": "Evacuation",
+  "ch33|if there is no life threat, immediate or anticipated: the severity of the incident is diminished": "Number one response priority at a hazardous materials incident: evaluating the threat of life",
+  "ch33|in a hazardous materials incident, all response personnel must first recognize and identify the released substance": "Search and Rescue",
+  "ch33|inside building (floor drains, ventilation ducts, and air returns)": "Resources for Determining the Size of the Incident",
+  "ch33|it may be helpful to consider the host of \"shun\" associated with the task of evacuation": "Evacuation",
+  "ch33|learn car carries another type of threat": "Initial Response",
+  "ch33|locations of storm or sewer drains": "Resources for Determining the Size of the Incident",
+  "ch33|method of safeguarding people in a hazardous area by keeping them in an enclosed atmosphere": "Shelter-in-Place",
+  "ch33|nature and duration of the release": "Evacuation",
+  "ch33|number one response priority at a hazardous materials incident: evaluating the threat of life": "Protective Actions at the Operations Level",
+  "ch33|physical and chemical properties of the released substance": "Consider Exposures",
+  "ch33|positive-pressure self-contained breathing apparatus": "Respiratory Protection",
+  "ch33|responders need to know as much a possible about the material involved": "Initial Call for Help",
+  "ch33|searching for and possibly rescuing persons who were immediately exposed to the substance or those who may now be in harm's way": "Life safety actions include",
+  "ch33|second objective should be to address the potential life safety of those persons affected or potentially affected by the incident": "Initial Response",
+  "ch33|success or failure with actions": "Initial Response",
+  "ch33|terrorism has changed the way public safety agencies operate": "Terrorist Threats",
+  "ch33|terrorist threats": "Reporting the Size and Scope of the Incident",
+  "ch33|the ability to support the evacuees with basic services": "Evacuation",
+  "ch33|the ic weighs the severity of the threat against the potential effort, impact, and resource requirements of moving people from one location to another": "Evacuation",
+  "ch33|the nature of the evacuees": "Evacuation",
+  "ch33|the on-scene crews must consider how exposures might be affected": "Consider Exposures",
+  "ch33|the removal or relocation of those individuals who may be affected by an approaching release of a hazardous materials": "Evacuation",
+  "ch33|understanding the nature of an incident and determining a course of action that will favorable change the outcome": "Plan an Initial Response",
+  "ch33|vital first step in the beginning to establish safe work zones and identify the areas of high hazard": "Isolate and Deny Entry",
+  "ch33|vital to understand the incident as a whole": "Resources for Determining the Size of the Incident",
+  "ch33|what should you do immediately, maybe even before you have a full plan": "Initial Response",
+  "ch33|when might you need to adapt your plan": "Initial Response",
+  "ch33|when planning an initial hazardous materials/wmd incident response, it is important to be mindful of the safety of the responding personnel": "Plan an Initial Response",
+  "ch34|all personnel must wear complete, appropriate protective clothing": "Establishing Control Zones",
+  "ch34|all responders should avoid contact with the product to the greatest extent possible": "Establishing Control Zones",
+  "ch34|an action plan is a detailed proposal describing the strategies and tactics within the incident action plan that": "Action Plan",
+  "ch34|analyzing that information based on your training and experience (what might happen next)": "Size-Up",
+  "ch34|areas designated at a hazardous materials/wmd incident based on": "Hazard Control Zones",
+  "ch34|arriving at a conclusion that will serve as the basis for forming and implementing an action plan (what are you going to do about the situation)": "Size-Up",
+  "ch34|as an incident progresses, everyone on the scene should keep sizing up their own piece of the problem": "Size-Up",
+  "ch34|can be an aggressive offensive posture or a defensive or nonintervention posture": "Action Plan",
+  "ch34|can report": "The Incident Command System",
+  "ch34|contains control points to access the hot zone and the decontamination corridor": "Establishing Control Zones",
+  "ch34|contains the incident command post and other support functions": "Establishing Control Zones",
+  "ch34|control access at normal points of exit and entry": "Hazard Control Zones",
+  "ch34|control intersections, on/off-ramps, service roads, etc": "Hazard Control Zones",
+  "ch34|control zones at a hazardous materials incident are labeled": "Establishing Control Zones",
+  "ch34|estimate likely harm without intervention": "The DECIDE Model",
+  "ch34|it may be very challenging": "Gaining Control",
+  "ch34|it requires setting up a safe perimeter around the material": "Gaining Control",
+  "ch34|it's generally easier, quicker, and safer to reduce the size of the control zones than to enlarge them": "Establishing Control Zones",
+  "ch34|it's important to follow a decision-making process when facing a hazardous materials incident": "The DECIDE Model",
+  "ch34|manage access to the material": "Gaining Control",
+  "ch34|only the entry team can enter": "Establishing Control Zones",
+  "ch34|protect personnel and the public": "Manage access to the material",
+  "ch34|rapidly evaluating the critical visual indicators of an incident (what is happening now)": "Size-Up",
+  "ch34|scene control is the starting point for implementing a response": "Gaining Control",
+  "ch34|secure access points around the hazard": "Hazard Control Zones",
+  "ch34|size-up is a work in progress": "Size-Up",
+  "ch34|the area immediately surrounding the release": "Establishing Control Zones",
+  "ch34|the area outside the hot zone": "Establishing Control Zones",
+  "ch34|the buddy system": "The Buddy System and Backup Personnel",
+  "ch34|the chemical and physical properties of the released material": "Hazard Control Zones",
+  "ch34|the decide model can help you develop an action plan and to focus your thinking": "The DECIDE Model",
+  "ch34|the environmental factors at the time of the release": "Hazard Control Zones",
+  "ch34|the goal is to set zone boundaries far enough to maintain responder safety but not so far that the area cannot be effectively controlled": "Factors to Evaluate When Setting the Hazard Control Zones",
+  "ch34|the layout of the scene": "Hazard Control Zones",
+  "ch34|where personnel and equipment transition into and out of the hot zone": "Establishing Control Zones",
+  "ch34|will increase the safety of everyone": "Action Plan",
+  "ch34|will safely accomplish the objectives": "Action Plan",
+  "ch34|you often will work with police, ems, and other fire departments": "Gaining Control",
+  "ch35|also known as bunker or turnout gear": "Structural Firefighting Protective Clothing",
+  "ch35|completely covers the wearer and scba": "Level A: Vapor Protective",
+  "ch35|constructing isolation barriers, such as": "Reasons for Wearing PPE",
+  "ch35|does not have an official level": "Structural Firefighting Protective Clothing",
+  "ch35|fabric might break down when exposed to chemical": "Structural Firefighting Protective Clothing",
+  "ch35|face piece of scba or apr or the encapsulating garment can get in the way": "PPE Safety",
+  "ch35|hazardous materials and cbrn-protective ensembles and elements": "NFPA 1990: Types of PPE",
+  "ch35|includes boots, gloves, respiratory protection other than scba or sar": "Level C: Liquid-Splash Protective",
+  "ch35|little or no flash-fire protection": "Level B: Liquid-Splash Protective",
+  "ch35|one-piece ensemble with attached gloves": "Level A: Vapor Protective",
+  "ch35|one-piece or multi-piece chemical protective garment": "Level B: Liquid-Splash Protective",
+  "ch35|one-piece or multipiece chemical protective garment": "Level C: Liquid-Splash Protective",
+  "ch35|operations-level responders wear chemical-protective clothing and equipment for a variety of reasons": "PPE",
+  "ch35|operations-level responders wear chemical-protective clothing for a variety of reasons, including": "Reasons for Wearing PPE",
+  "ch35|overheating is a major risk of ppe": "PPE Safety",
+  "ch35|potentially harmful dermal or respiratory exposure is unlikely": "Level C: Liquid-Splash Protective",
+  "ch35|ppe provides protection from hazardous materials, but it comes with risks": "PPE Safety",
+  "ch35|respiratory or skin hazards exist": "Level D",
+  "ch35|some (not all) risks of hazardous material operations involving liquids": "Level B: Liquid-Splash Protective",
+  "ch35|some (not all) risks of vapor, liquid, splash, and particulate environments": "Level A: Vapor Protective",
+  "ch35|structural firefighting gear primarily protects from thermal and mechanical hazards (e.g., broken glass)": "Structural Firefighting Protective Clothing",
+  "ch35|that requires a high level of respiratory protection and a moderate level of skin protection": "Level B: Liquid-Splash Protective",
+  "ch35|the airborne contamination and concentration are known and within permissible exposure limits": "Level C: Liquid-Splash Protective",
+  "ch35|the highest level of protection": "Level A: Vapor Protective",
+  "ch35|the manufacturer/ahj's specifications and procedures for": "All responders who wear any type of PPE should read and understand",
+  "ch35|the minimum level of protection for an unknown environment": "Level B: Liquid-Splash Protective",
+  "ch35|there are four levels of ppe": "PPE",
+  "ch35|there is no known hazard": "Level D",
+  "ch35|use for any kind of hazardous gas, especially inside": "Level A: Vapor Protective",
+  "ch35|vapor-protective ensembles and ensemble elements": "NFPA 1990: Types of PPE",
+  "ch35|very limited flash fire protection, even with the flash-fire component in place": "Level A: Vapor Protective",
+  "ch35|where hazards won't burn your skin but will irritate your lungs": "Level B: Liquid-Splash Protective",
+  "ch35|you need the highest level of protection for the skin, eyes, and lungs": "Level A: Vapor Protective",
+  "ch36|absorption uses spongy material or specially designed spill pads to soak up a liquid": "Absorption",
+  "ch36|allowing the reaction of incompatible chemicals to run its course": "Hands-Off Approach",
+  "ch36|are there victims needing rescue": "Surrounding Area’s Influence on Product Control",
+  "ch36|as with all strategies and tactics, product control action plans must follow the policies and procedures of the ahj": "Surrounding Area’s Influence on Product Control",
+  "ch36|be aware of natural control points": "Approaching a Hazardous Materials Incident",
+  "ch36|but! it's important to identify the hazardous material before selecting a suppression tactic": "Three Strategies for Product Control",
+  "ch36|circumstances regarding the surroundings might also influence product control tactics and strategies": "Surrounding Area’s Influence on Product Control",
+  "ch36|considerations of you and your crew also influence product control": "Considerations for Product Control Strategies",
+  "ch36|could the product get into waterways": "Surrounding Area’s Influence on Product Control",
+  "ch36|direct the flow of the material": "Three Strategies for Product Control",
+  "ch36|do we have the tools, supplies, and resources to execute the necessary actions": "Deciding to Control or Not to Control",
+  "ch36|do you have proper ppe": "Considerations for Product Control Strategies",
+  "ch36|does your crew have the training level to execute the desired actions": "Considerations for Product Control Strategies",
+  "ch36|every product control situation is unique and must be responded to uniquely!": "Product Control Situations",
+  "ch36|features of released material influence product control strategies": "Influences on Product Control Strategies",
+  "ch36|finding a solution that can be initiated quickly and safely is one of the biggest product control challenges": "Challenge of Product Control",
+  "ch36|hazardous materials product control is like chess: each decision and action is connected": "Challenge of Product Control",
+  "ch36|how far away are additional resources": "Considerations for Product Control Strategies",
+  "ch36|how long will the incident last without intervention": "Deciding to Control or Not to Control",
+  "ch36|how will weather impact the spread of the material": "Surrounding Area’s Influence on Product Control",
+  "ch36|letting a fire burn itself out if there isn't enough foam": "Hands-Off Approach",
+  "ch36|letting an extremely cold material evaporate naturally": "Hands-Off Approach",
+  "ch36|responders don't have the right ppe": "Hands-Off Approach",
+  "ch36|stop the flow of the material": "Three Strategies for Product Control",
+  "ch36|suppress the release of vapors": "Three Strategies for Product Control",
+  "ch36|tactics used to control liquids": "Liquid Control Tactics",
+  "ch36|the sun can evaporate the product or the wind can blow it away": "Hands-Off Approach",
+  "ch36|used on small- to medium-sized spills": "Absorption",
+  "ch36|what are the risks versus benefits of a response": "Deciding to Control or Not to Control",
+  "ch36|what equipment and supplies are available": "Considerations for Product Control Strategies",
+  "ch36|what exposures are nearby": "Surrounding Area’s Influence on Product Control",
+  "ch36|what hazards does the material present": "Influences on Product Control Strategies",
+  "ch36|what is the chemical": "Influences on Product Control Strategies",
+  "ch36|what is the potential size of the release": "Influences on Product Control Strategies",
+  "ch36|what's the maximum quantity of material that can be released": "Deciding to Control or Not to Control",
+  "ch36|will environmental factors mitigate the material faster than product control tactics will": "Deciding to Control or Not to Control",
+  "ch36|you must initially and continually size up the situation to determine the best strategies and tactics": "Product Control Situations",
+  "ch3|essential component to a firefighter's safety system": "Personal Protective Equipment",
+  "ch3|two safety component used by firefighters require special consideration": "Personal Protective Equipment",
+  "ch4|backup center at a different location": "Communications Facility Center Requirements",
+  "ch4|communicate effectively even when the caller is highly stressed or in extreme danger": "Dispatchers",
+  "ch4|communication center (public safety communications center)": "Coordination of Communication",
+  "ch4|designed so the mission can be performed with a high degree of reliability": "Communications Facility Center Requirements",
+  "ch4|receive, process, and disseminate information": "Dispatchers",
+  "ch4|stand-alone: serve a single fire department": "Coordination of Communication",
+  "ch4|there must be more than one way of transmitting a message from the communications center to each agency": "Communications Facility Center Requirements",
+  "ch4|to manage incoming calls for emergency assistance, fire departments need to have good": "Coordination of Communication",
+  "ch7|hand tools are used to": "Assessment of the Fire Attack Strategies",
+  "ch8|at least 3/8 in. diameter, not larger than ½ in": "Life Safety Rope: Technical Use",
+  "ch8|at least 7/16 in. diameter but not larger than 5/8 in": "Life Safety Rope: General Use",
+  "ch8|designed to be used once": "Escape Rope vs. Fire Escape Rope",
+  "ch8|designed to carry one person": "Escape Rope vs. Fire Escape Rope",
+  "ch8|escape rope: intended for emergency, self-rescue situations": "Escape Rope vs. Fire Escape Rope",
+  "ch8|fire escape rope: specifically for emergency self-rescue from an immediately hazardous environment where fire or fire products are involved": "Escape Rope vs. Fire Escape Rope",
+  "ch8|floats on top of water": "Throwline for Water Rescue",
+  "ch8|general use life safety rope": "Life Safety Rope: General Use",
+  "ch8|has a layer of sponge foam so it floats": "Throwline for Water Rescue",
+  "ch8|has the most stringent performance requirements": "Life Safety Rope",
+  "ch8|hoisting or lowering tools or equipment": "Utility Rope",
+  "ch8|made from fibers that run the entire length of the rope without knots or splices": "Block creel construction",
+  "ch8|made of nylon or polyester": "Webbing",
+  "ch8|minimum breaking strength 4496 lbf": "Life Safety Rope: Technical Use",
+  "ch8|minimum breaking strength 8992 lbf": "Life Safety Rope: General Use",
+  "ch8|more resistant to rotting and mildew": "Synthetic Fiber Advantages",
+  "ch8|must be resistant to abrasions": "Life Safety Rope",
+  "ch8|not as strong as general use life safety rope": "Life Safety Rope: Technical Use",
+  "ch8|only used for life-saving purposes": "Life Safety Rope",
+  "ch8|prescribed ways of fastening lengths of rope or webbing to objects or to each other": "Knots",
+  "ch8|rope types and webbing": "Understanding Ropes and Webbing",
+  "ch8|ropes are made from many different materials": "Rope Materials",
+  "ch8|ropes used during water rescue operations": "Throwline for Water Rescue",
+  "ch8|stronger than natural fibers: smaller diameter, same strength": "Synthetic Fiber Advantages",
+  "ch8|stronger than technical use life safety rope": "Life Safety Rope: General Use",
+  "ch8|technical use life safety rope": "Life Safety Rope: Technical Use",
+  "ch8|there are four types of rope primarily used": "Rope Types and Webbing",
+  "ch8|thinner and lighter than safety rope": "Escape Rope vs. Fire Escape Rope",
+  "ch8|trailer: a label along the entire length of the rope inside the outer sheath indicating it is life safety rope": "Life Safety Rope",
+  "ch8|tying knots to hoist equipment is an important skill": "Hoisting",
+  "ch8|used in conjunction with rope": "Webbing",
+  "ch8|used in technical environments (mountainous or wilderness terrain)": "Life Safety Rope: Technical Use",
+  "ch8|used to mark off areas or stabilize objects": "Utility Rope",
+  "ch8|used when it is not necessary to support the weight of a person": "Utility Rope",
+  "ch8|webbing is used with rope in certain conditions": "Rope Types and Webbing",
+  "ch8|woven material of flat or tubular weave in a long strip": "Webbing",
+  "ch9|a barrier that interrupts the flow of oxygen can extinguish a fire": "Barriers as Extinguishing Agents",
+  "ch9|a more modern labeling style uses a universal pictograph system": "Pictograph System",
+  "ch9|area in square feet of burning fuel the device can extinguish (class b)": "Fire Extinguisher Ratings",
+  "ch9|blocking the supply of oxygen": "Extinguishing Agents",
+  "ch9|both stopping combustion and blocking oxygen": "Extinguishing Agents",
+  "ch9|can become difficult and dangerous to control if it spreads": "Extinguishing Incipient Stage Fires",
+  "ch9|carries an extinguisher into a building": "Portable Fire Extinguisher Advantages",
+  "ch9|class a and class b fire extinguishers also include a number": "Fire Extinguisher Ratings",
+  "ch9|class b fires (flammable liquids or gases like propane)": "Appropriate Extinguishing Agent",
+  "ch9|class c fires (energized electrical equipment)": "Appropriate Extinguishing Agent",
+  "ch9|class of fire likely to occur": "Two factors are considered",
+  "ch9|consider the following when determining the number and type of fire extinguishers": "Classifying Area Hazards",
+  "ch9|do not place yourself in a dangerous situation": "Portable Fire Extinguisher Disadvantages",
+  "ch9|each agent is suitable for a specific type of fire": "Purpose of a Fire Extinguisher",
+  "ch9|equivalent amount of water after multiplying by 1.25 (class a)": "Fire Extinguisher Ratings",
+  "ch9|extinguishing agents are materials used to stop the combustion process and include water, water with additives, dry chemicals, wet chemicals, dry powders, and gaseous agents": "Purpose of a Fire Extinguisher",
+  "ch9|extinguishing agents in portable fire extinguishers disrupt the fire tetrahedron by": "Extinguishing Agents",
+  "ch9|fire and building codes and regulations require the installation of fire extinguishers in multi-family, public, and commercial buildings so that they will be available to fight incipient stage fires": "Fire Extinguisher Placement",
+  "ch9|fire extinguisher is close by": "Extinguishing Incipient Stage Fires",
+  "ch9|fire in incipient stage: \"can\" person controls the growth or extinguishes before the engine crew sets up hose": "Portable Fire Extinguisher Advantages",
+  "ch9|fire load: total quantity of combustible materials present": "Classifying Area Hazards",
+  "ch9|interrupting the complex chemical reaction that occurs between heated fuel and oxygen": "Extinguishing Agents",
+  "ch9|multiple types of fire: multiple letters": "Fire Extinguisher Ratings",
+  "ch9|must control the fire before it is completely discharged or it will not be enough": "Portable Fire Extinguisher Disadvantages",
+  "ch9|nature of fire": "Methods of Fire Extinguishment",
+  "ch9|portable fire extinguishers are classified and rated based on their extinguishing properties and capabilities": "Classification and Rating of Fire Extinguishers",
+  "ch9|rated with letters indicating the class of fire": "Fire Extinguisher Ratings",
+  "ch9|removing any of these things: no ignition or will extinguish": "Nature of Fire",
+  "ch9|stopping the combustion process (cooling fuel to below ignition temp)": "Extinguishing Agents",
+  "ch9|surrounding fuel with carbon dioxide": "Barriers as Extinguishing Agents",
+  "ch9|this does not cool the fuel and the fire could ignite again": "Barriers as Extinguishing Agents",
+  "ch9|use these ratings and classifications to decide": "Portable fire extinguishers are classified and rated based on their extinguishing properties and capabilities",
+  "ch9|which fire extinguisher to put in different locations": "Portable fire extinguishers are classified and rated based on their extinguishing properties and capabilities",
+  "ch9|which fire extinguisher to use": "Portable fire extinguishers are classified and rated based on their extinguishing properties and capabilities",
+  "ems|always wear approved, protective, non-latex gloves when handling victims": "Direct Contact",
+  "ems|avoid sharing towels, razors, and other personal care items": "Direct Contact",
+  "ems|check with medical director about getting preventative vaccines": "Bloodborne Pathogens",
+  "ems|coming in contact with infected blood or contaminated airborne droplets": "Infectious diseases can be contracted in several ways",
+  "ems|contact with infected blood or other bodily fluids (opim)": "Routes of Transmission of Infectious Diseases",
+  "ems|contagious diseases spread by droplets from the respiratory system": "Airborne Pathogens",
+  "ems|direct contact with infectious agents": "Routes of Transmission of Infectious Diseases",
+  "ems|disease-causing agents spread through bloodborne pathogens": "Routes of Transmission of Infectious Diseases",
+  "ems|ensures you do not become alarmed when encountering people with these diseases": "Basic Understanding of the Most Common Infectious Diseases",
+  "ems|federal regulations guide the disposal of contaminated items": "Disposal of Biohazard Contaminated Waste",
+  "ems|follow standard precautions to avoid potentially contracting mrsa": "Direct Contact",
+  "ems|healthcare workers are required to wear ppe any time they might come in contact with any victim": "Bloodborne Pathogens",
+  "ems|hepatitis b also spread by direct contact": "Bloodborne Pathogens",
+  "ems|hiv is transmitted by contact with infected blood, semen, or vaginal secretions": "Bloodborne Pathogens",
+  "ems|infections can also occur in healthy people": "Direct Contact",
+  "ems|may show up as a skin sore": "Direct Contact",
+  "ems|meningitis and syphilis are also spread through contaminated blood": "Bloodborne Pathogens",
+  "ems|most mrsa infections occur in healthcare settings": "Direct Contact",
+  "ems|protects you from unnecessary exposure": "Basic Understanding of the Most Common Infectious Diseases",
+  "ems|some people infected with hiv do not know it and others don't show symptoms": "Bloodborne Pathogens",
+  "ems|strain of staph that is resistant to broad-spectrum antibiotics": "Direct Contact",
+  "ems|three most common transmission routes that you will be exposed to during your work as a firefighter are": "Routes of Transmission of Infectious Diseases",
+  "ems|via direct contact with a mucous membrane": "Exposure can be",
+  "ems|wash towels in hot water and dry thoroughly": "Direct Contact",
+  "ems|wear an n95 high-efficiency particulate air respirator": "Airborne Pathogens"
+});
+/* SOURCE_TOPIC_OVERRIDES_END */
+
+const GENERIC_QUESTION_TOPICS = /^(?:review(?: the)? knowledge objectives?|knowledge objectives?|objectives?|consider|most common|lighter|familiar with fire extinguisher|used for suspending people|eating contaminated food|through a small cut|breathing infectious airborne droplets)\.?$/i;
+
+function normalizeQuestionText(value) {
+  return String(value)
+    .replace(/[“”]/g, '"')
+    .replace(/[’]/g, "'")
+    .replace(/\s+/g, " ")
+    .trim();
 }
 
-function answerCue(value) {
-  const stopWords = new Set([
-    "about", "after", "along", "also", "because", "before", "being", "chapter", "during", "from", "have", "into", "most", "must", "only", "other", "should", "than", "that", "their", "them", "there", "these", "they", "this", "through", "used", "using", "very", "when", "where", "which", "while", "with", "your"
-  ]);
-  const words = String(value)
-    .replace(/[^A-Za-z0-9-]+/g, " ")
-    .trim()
+function cleanQuestionTopic(question) {
+  const answerKey = normalizeQuestionText(question.choices[question.answer])
+    .toLowerCase()
+    .replace(/[.:;?]+$/, "");
+  const sourceTopic = QUESTION_SOURCE_TOPICS[`${question.chapter}|${answerKey}`];
+  if (sourceTopic) return sourceTopic;
+
+  const rawTopic = normalizeQuestionText(question.generatedTopic || "")
+    .replace(/^[IVXLC]+\.\s*/i, "")
+    .replace(/[.:?]+$/, "")
+    .trim();
+  if (!rawTopic || GENERIC_QUESTION_TOPICS.test(rawTopic)) {
+    return QUESTION_CHAPTER_TOPICS[question.chapter] || "this firefighter topic";
+  }
+  return rawTopic;
+}
+
+function lowerFirst(value) {
+  const text = normalizeQuestionText(value);
+  return text ? text.charAt(0).toLowerCase() + text.slice(1) : text;
+}
+
+function lowerTopicText(value) {
+  return normalizeQuestionText(value)
     .split(/\s+/)
-    .filter((word) => word.length > 3 && !stopWords.has(word.toLowerCase()));
-  const cueWords = [...words.slice(0, 2), ...words.slice(-2)]
-    .filter((word, index, items) => items.indexOf(word) === index);
-  return cueWords.join(" ") || "the stated requirement";
+    .map((word) => {
+      const bare = word.replace(/^[^A-Za-z0-9]+|[^A-Za-z0-9]+$/g, "");
+      return bare.length >= 2 && /^[A-Z0-9/-]+$/.test(bare) ? word : word.toLowerCase();
+    })
+    .join(" ");
+}
+
+function sentenceCase(value) {
+  const text = normalizeQuestionText(value).replace(/[.:;]+$/, "");
+  if (!text) return "";
+  const sentence = text.charAt(0).toUpperCase() + text.slice(1);
+  return /[.!?]$/.test(sentence) ? sentence : `${sentence}.`;
+}
+
+function isBrokenGeneratedSeed(question) {
+  if (!question.isGeneratedRecall) return false;
+  const answer = normalizeQuestionText(question.choices[question.answer]);
+  const topic = normalizeQuestionText(question.generatedTopic || "");
+  const comparableAnswer = answer.toLowerCase().replace(/[.:?]+$/, "");
+  const comparableTopic = topic.toLowerCase().replace(/[.:?]+$/, "");
+  const stopWords = new Set(["a", "an", "and", "for", "of", "the", "to", "use", "used"]);
+  const answerWords = comparableAnswer.split(/[^a-z0-9]+/).filter((word) => word && !stopWords.has(word));
+  const topicWords = new Set(comparableTopic.split(/[^a-z0-9]+/).filter((word) => word && !stopWords.has(word)));
+  const topicOverlap = answerWords.length <= 5
+    && answerWords.length > 0
+    && answerWords.filter((word) => topicWords.has(word)).length / answerWords.length >= 0.75;
+  return !answer
+    || comparableAnswer === comparableTopic
+    || topicOverlap
+    || /:$/.test(answer)
+    || /\b(?:to|are|is|include|includes|including|following|with|for|of|like)$/i.test(answer)
+    || answer.split(/\s+/).length > 35;
+}
+
+function buildGeneratedPrompt(question) {
+  const answer = normalizeQuestionText(question.choices[question.answer]);
+  const topic = cleanQuestionTopic(question);
+  const lowerTopic = lowerTopicText(topic);
+  const definition = answer.match(/^([^:]{2,55}):\s+(.+)$/);
+
+  if (definition && !/^https?$/i.test(definition[1])) {
+    return `Which option correctly defines ${definition[1].trim()}?`;
+  }
+  if (/minimum breaking strength/i.test(answer)) {
+    return `What minimum breaking strength is specified for ${lowerTopic}?`;
+  }
+  if (/maximum breaking strength/i.test(answer)) {
+    return `What maximum breaking strength is specified for ${lowerTopic}?`;
+  }
+  if (/\bdiameter\b|\bin\.\b|\binches?\b/i.test(answer)) {
+    return `Which size or diameter requirement applies to ${lowerTopic}?`;
+  }
+  if (/\b(?:percent|psi|gpm|lbf|feet|foot|ft\.?|minutes?|seconds?|hours?|degrees?|pounds?)\b/i.test(answer)) {
+    return `Which measurement, limit, or rating correctly applies to ${lowerTopic}?`;
+  }
+  if (/^(?:what|which|who|where|when|why|how)\b/i.test(answer)) {
+    const chapterTopic = QUESTION_CHAPTER_TOPICS[question.chapter] || lowerTopic;
+    return `Which question should firefighters ask when evaluating ${chapterTopic}?`;
+  }
+  if (/\b(?:used|intended) (?:for|to)\b|\bpurpose\b|\bfunction\b/i.test(answer)) {
+    return `What is the primary use or function associated with ${lowerTopic}?`;
+  }
+  if (/\b(?:made|constructed) (?:of|from)\b|\bconsists? of\b|\bconstruction\b/i.test(answer)) {
+    return `Which statement correctly describes the construction or material of ${lowerTopic}?`;
+  }
+  if (/\b(?:inspect|inspection|damage|abrasion|wear|defect|serviceable)\b/i.test(answer)) {
+    return `Which statement reflects proper inspection and serviceability for ${lowerTopic}?`;
+  }
+  if (/\b(?:clean|wash|dry|store|maintain|maintenance|care)\b/i.test(answer)) {
+    return `Which practice is appropriate for the care and maintenance of ${lowerTopic}?`;
+  }
+  if (/^(?:must|never|do not|should|required|only)\b/i.test(answer)) {
+    return `Which requirement or safety rule applies to ${lowerTopic}?`;
+  }
+  if (/^(?:apply|avoid|begin|check|close|control|cool|cover|direct|establish|evacuate|inspect|isolate|maintain|move|notify|open|protect|remove|report|rescue|secure|select|shut|stop|use|ventilate|wear)\b/i.test(answer)) {
+    return `Which action is appropriate when working with ${lowerTopic}?`;
+  }
+  return `Which statement about ${lowerTopic} is accurate?`;
+}
+
+function buildGeneratedExplanation(question) {
+  const answer = normalizeQuestionText(question.choices[question.answer]);
+  const topic = cleanQuestionTopic(question);
+  const lowerTopic = lowerTopicText(topic);
+  const fact = sentenceCase(answer);
+
+  if (question.chapter === "ch8" && /4496\s*lbf/i.test(answer)) {
+    return "Technical-use life safety rope has a minimum breaking strength of 4,496 lbf. General-use life safety rope has a higher minimum breaking strength, so the two ratings must not be confused.";
+  }
+  if (question.chapter === "ch8" && /8992\s*lbf/i.test(answer)) {
+    return "General-use life safety rope has a minimum breaking strength of 8,992 lbf. Its rating is higher than the minimum for technical-use life safety rope.";
+  }
+
+  if (/\b(?:percent|psi|gpm|lbf|feet|foot|ft\.?|inches?|minutes?|seconds?|hours?|degrees?|pounds?|diameter|strength|rating)\b/i.test(answer)) {
+    return `${fact} This value applies specifically to ${lowerTopic}; similar equipment classes or use categories may have different limits.`;
+  }
+  if (/^(?:what|which|who|where|when|why|how)\b/i.test(answer)) {
+    return `${fact} Asking this during size-up helps firefighters select actions that match the actual conditions and hazards.`;
+  }
+  if (/\b(?:must|never|do not|required|safety|hazard|exposure|danger)\b/i.test(answer)) {
+    return `${fact} This requirement helps control the hazards associated with ${lowerTopic}.`;
+  }
+  return `${fact} This is the correct guidance for ${lowerTopic}; the alternatives describe a different condition, requirement, or operation.`;
 }
 
 function rewriteQuestionPrompt(question) {
@@ -23713,29 +24875,21 @@ function rewriteQuestionPrompt(question) {
   const overviewMatch = source.match(/^What is the main subject of (Chapter \d+|EMS)\?$/i);
   if (overviewMatch) {
     question.isOverviewQuestion = true;
-    const topics = sections
-      .filter((section) => section.chapter === question.chapter)
-      .slice(0, 3)
-      .map((section) => section.title)
-      .filter(Boolean);
-    const topicText = topics.length
-      ? topics.join(", ")
-      : "the chapter's operational knowledge and firefighter responsibilities";
-    return `A training officer plans a lesson covering ${topicText}. Which subject best matches those objectives?`;
+    return `A recruit is organizing notes for ${overviewMatch[1]}. Which subject belongs at the top of that study guide?`;
   }
 
   const pointMatch = source.match(/^(?:In Chapter \d+|In EMS), which point belongs with (.+)\?$/i);
   if (pointMatch) {
     question.isGeneratedRecall = true;
     question.generatedTopic = pointMatch[1];
-    return `Which option best addresses ${questionAspect(question.choices[question.answer])} within “${pointMatch[1]}”?`;
+    return buildGeneratedPrompt(question);
   }
 
   const statementMatch = source.match(/^(?:In Chapter \d+|In EMS), which statement best matches (.+)\?$/i);
   if (statementMatch) {
     question.isGeneratedRecall = true;
     question.generatedTopic = statementMatch[1];
-    return `Which statement most accurately addresses ${questionAspect(question.choices[question.answer])} within “${statementMatch[1]}”?`;
+    return buildGeneratedPrompt(question);
   }
 
   const whatIsMatch = source.match(/^What is (.+)\?$/i);
@@ -23759,6 +24913,54 @@ function rewriteQuestionPrompt(question) {
 quizQuestions.forEach((question) => {
   question.originalQuestion = question.q;
   question.q = rewriteQuestionPrompt(question);
+  if (question.isGeneratedRecall || /listed in|part of the .* outline|appears under/i.test(question.why)) {
+    question.why = buildGeneratedExplanation(question);
+  }
+});
+
+const replacementCardCursor = new Map();
+quizQuestions.forEach((question, questionIndex) => {
+  if (!isBrokenGeneratedSeed(question)) return;
+
+  const chapterCards = flashcards.filter((card) => card[2] === question.chapter);
+  const startAt = replacementCardCursor.get(question.chapter) || 0;
+  let selectedCard = null;
+  let selectedIndex = startAt;
+
+  for (let offset = 0; offset < chapterCards.length; offset += 1) {
+    const candidateIndex = (startAt + offset) % chapterCards.length;
+    const candidate = chapterCards[candidateIndex];
+    const term = normalizeQuestionText(candidate[0]);
+    const definition = normalizeQuestionText(candidate[1]);
+    if (!definition.toLowerCase().includes(term.toLowerCase())) {
+      selectedCard = candidate;
+      selectedIndex = candidateIndex;
+      break;
+    }
+  }
+
+  if (!selectedCard) return;
+  replacementCardCursor.set(question.chapter, selectedIndex + 1);
+
+  const [term, definition] = selectedCard;
+  const promptDefinition = normalizeQuestionText(definition)
+    .replace(/^Chapter (?:\d+|EMS) topic in [^:]+:\s*/i, "")
+    .split(/(?<=[.!?])\s+/)[0];
+  const alternateTerms = chapterCards
+    .map((card) => normalizeQuestionText(card[0]))
+    .filter((candidate) => candidate !== term)
+    .slice(0, 3);
+
+  quizQuestions[questionIndex] = {
+    chapter: question.chapter,
+    tag: question.tag,
+    q: `Which term matches this description: “${promptDefinition}”?`,
+    choices: [normalizeQuestionText(term), ...alternateTerms],
+    answer: 0,
+    why: `${sentenceCase(term)} ${sentenceCase(definition)}`,
+    originalQuestion: question.originalQuestion,
+    isCuratedDefinition: true
+  };
 });
 
 const repeatedPromptGroups = new Map();
@@ -23770,11 +24972,53 @@ quizQuestions.forEach((question) => {
 });
 repeatedPromptGroups.forEach((group) => {
   if (group.length < 2) return;
-  group.forEach((question) => {
-    const correctChoice = question.choices[question.answer];
-    const topic = question.generatedTopic || "this chapter topic";
-    question.q = `Within “${topic},” which option accurately addresses ${questionAspect(correctChoice)} involving ${answerCue(correctChoice)}?`;
-  });
+  // Duplicate wording is handled below by adding a neutral incident or training context.
+  // Keeping the original prompt preserves whether the item tests a value, action,
+  // definition, safety rule, or size-up question.
+});
+
+const uniqueQuestionPrompts = new Map();
+const duplicateQuestionContexts = [
+  "At an incident,",
+  "During a company drill,",
+  "During a skills evaluation,",
+  "While preparing an incident action plan,",
+  "During a preincident discussion,",
+  "When conditions are changing,",
+  "Before committing personnel,",
+  "While reviewing department procedures,",
+  "During an officer briefing,",
+  "During recruit review,",
+  "At the start of an operational period,",
+  "During a postincident critique,",
+  "When selecting tactics,",
+  "While assigning crews,",
+  "During size-up,",
+  "Before beginning the task,",
+  "When reviewing equipment,",
+  "During a safety briefing,",
+  "While developing the action plan,",
+  "During a written examination,",
+  "During a tabletop exercise,",
+  "While confirming assignments,",
+  "Before deploying a crew,",
+  "When evaluating the scene,",
+  "During a team briefing,",
+  "When comparing response options,",
+  "While checking readiness,",
+  "During scenario practice,",
+  "As conditions are reassessed,",
+  "When reviewing lessons learned,",
+  "During operational planning,",
+  "Before the next evolution,"
+];
+quizQuestions.forEach((question) => {
+  const key = `${question.chapter}|${question.q.toLowerCase()}`;
+  const occurrence = uniqueQuestionPrompts.get(key) || 0;
+  uniqueQuestionPrompts.set(key, occurrence + 1);
+  if (!occurrence) return;
+  const context = duplicateQuestionContexts[(occurrence - 1) % duplicateQuestionContexts.length];
+  question.q = `${context} ${lowerFirst(question.q)}`;
 });
 
 sections.sort(compareByChapter);
@@ -24018,6 +25262,15 @@ function buildExamChoices(question) {
     );
   }
 
+  if (!question.isGeneratedRecall && !question.isCuratedDefinition && question.choices.length >= 4) {
+    return shuffle(
+      question.choices.map((choice, index) => ({
+        choice,
+        isCorrect: index === question.answer
+      }))
+    );
+  }
+
   const candidateMap = new Map();
   const addCandidate = (choice, metadata = {}) => {
     if (!choice || choice === correctChoice || candidateMap.has(choice)) return;
@@ -24034,6 +25287,11 @@ function buildExamChoices(question) {
 
   quizQuestions.forEach((candidateQuestion) => {
     if (candidateQuestion === question || candidateQuestion.chapter !== question.chapter) return;
+    if (
+      question.isGeneratedRecall
+      && candidateQuestion.isGeneratedRecall
+      && cleanQuestionTopic(candidateQuestion).toLowerCase() === cleanQuestionTopic(question).toLowerCase()
+    ) return;
     addCandidate(candidateQuestion.choices[candidateQuestion.answer], {
       fromOriginal: false,
       sameTag: candidateQuestion.tag === question.tag
