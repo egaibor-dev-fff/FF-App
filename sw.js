@@ -1,10 +1,10 @@
 const CACHE_PREFIX = "ff-study-coach-";
-const CACHE_NAME = `${CACHE_PREFIX}v26`;
+const CACHE_NAME = `${CACHE_PREFIX}v27`;
 const ASSETS = [
   "index.html",
-  "styles.css?v=26",
-  "question-bank-v26.js?v=26",
-  "app.js?v=26"
+  "styles.css?v=27",
+  "question-bank-v27.js?v=27",
+  "app.js?v=27"
 ];
 
 self.addEventListener("install", (event) => {

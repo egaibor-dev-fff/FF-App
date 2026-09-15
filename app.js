@@ -24963,7 +24963,8 @@ quizQuestions.forEach((question, questionIndex) => {
   };
 });
 
-// Version 26 replaces the weak generated layer with source-traceable questions.
+// Version 27 replaces the weak generated layer with source-traceable
+// concept-description comparisons whose distractors are verified mismatches.
 // Chapters 1, 2, 5, and 6 already have at least 40 manually written questions.
 // Chapters 3, 4, and 7 retain their manual questions and receive only enough
 // source-reviewed questions to reach 40. Later chapters and EMS use the rebuilt bank.
@@ -25988,7 +25989,7 @@ function escapeHtml(value) {
 function registerServiceWorker() {
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker
-      .register("sw.js?v=26", { updateViaCache: "none" })
+      .register("sw.js?v=27", { updateViaCache: "none" })
       .then((registration) => {
         registration.update().catch(() => {});
 
