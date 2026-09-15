@@ -24913,7 +24913,7 @@ function rewriteQuestionPrompt(question) {
 quizQuestions.forEach((question) => {
   question.originalQuestion = question.q;
   question.q = rewriteQuestionPrompt(question);
-  if (question.isGeneratedRecall || /listed in|part of the .* outline|appears under/i.test(question.why)) {
+  if (question.isGeneratedRecall) {
     question.why = buildGeneratedExplanation(question);
   }
 });
@@ -24962,6 +24962,45 @@ quizQuestions.forEach((question, questionIndex) => {
     isCuratedDefinition: true
   };
 });
+
+// Version 26 replaces the weak generated layer with source-traceable questions.
+// Chapters 1, 2, 5, and 6 already have at least 40 manually written questions.
+// Chapters 3, 4, and 7 retain their manual questions and receive only enough
+// source-reviewed questions to reach 40. Later chapters and EMS use the rebuilt bank.
+if (Array.isArray(window.EXAM_QUALITY_BANK)) {
+  const keepManualChapters = new Set(["ch1", "ch2", "ch3", "ch4", "ch5", "ch6", "ch7"]);
+  const completeManualChapters = new Set(["ch1", "ch2", "ch5", "ch6"]);
+  const rebuiltByChapter = new Map();
+
+  window.EXAM_QUALITY_BANK.forEach((question) => {
+    const chapterQuestions = rebuiltByChapter.get(question.chapter) || [];
+    chapterQuestions.push(question);
+    rebuiltByChapter.set(question.chapter, chapterQuestions);
+  });
+
+  const reviewedQuestions = [];
+  [...Array.from({ length: 36 }, (_, index) => `ch${index + 1}`), "ems"].forEach((chapter) => {
+    if (keepManualChapters.has(chapter)) {
+      const manualQuestions = quizQuestions.filter(
+        (question) => question.chapter === chapter
+          && !question.isGeneratedRecall
+          && !question.isCuratedDefinition
+          && !/^In (?:Chapter|EMS)/i.test(question.originalQuestion || "")
+      );
+      reviewedQuestions.push(...manualQuestions);
+
+      if (!completeManualChapters.has(chapter) && manualQuestions.length < 40) {
+        reviewedQuestions.push(...(rebuiltByChapter.get(chapter) || []).slice(0, 40 - manualQuestions.length));
+      }
+      return;
+    }
+
+    reviewedQuestions.push(...(rebuiltByChapter.get(chapter) || []));
+  });
+
+  quizQuestions.length = 0;
+  quizQuestions.push(...reviewedQuestions);
+}
 
 const repeatedPromptGroups = new Map();
 quizQuestions.forEach((question) => {
@@ -25949,7 +25988,7 @@ function escapeHtml(value) {
 function registerServiceWorker() {
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker
-      .register("sw.js", { updateViaCache: "none" })
+      .register("sw.js?v=26", { updateViaCache: "none" })
       .then((registration) => {
         registration.update().catch(() => {});
 

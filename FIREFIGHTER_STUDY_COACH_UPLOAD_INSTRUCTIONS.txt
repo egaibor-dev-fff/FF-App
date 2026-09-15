@@ -1,0 +1,20 @@
+FIREFIGHTER STUDY COACH — VERSION 26
+
+This ZIP contains the complete website. Extract the ZIP before uploading it to GitHub.
+
+Upload all six website files to the root of the GitHub repository:
+
+1. index.html
+2. styles.css
+3. app.js
+4. question-bank-v26.js
+5. manifest.webmanifest
+6. sw.js
+
+Important:
+- Do not upload the ZIP itself as the website.
+- Do not place the six files inside another folder in GitHub.
+- index.html and question-bank-v26.js must both be present or the quiz will not load correctly.
+- After uploading, allow GitHub Pages and Cloudflare a few minutes to publish the update.
+
+Version 26 includes Chapters 1 through 36 plus EMS and 1,487 reviewed questions.
