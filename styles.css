@@ -408,6 +408,10 @@ input[type="range"] { width: 100%; accent-color: var(--tint); margin: 6px 0; }
 }
 .play-btn svg { width: 34px; height: 34px; fill: currentColor; margin-left: 4px; }
 .play-btn:active { transform: scale(0.92); }
+.play-btn .i-pause { display: none; margin-left: 0; }
+.play-btn.is-playing .i-play { display: none; }
+.play-btn.is-playing .i-pause { display: block; }
+.np-status { min-height: 44px; display: grid; place-items: center; color: var(--label-2); font-size: 15px; }
 .play-btn:disabled { opacity: 0.3; }
 
 /* ---------- Notes ---------- */

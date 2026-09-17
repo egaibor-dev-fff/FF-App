@@ -25858,6 +25858,7 @@ function speak(text, mode, onEnd) {
   speechOnEnd = onEnd;
   speechPaused = false;
   speakingMode = mode;
+  updatePlayButton();
   playNextSpeechChunk(speechRunId);
 }
 
@@ -25867,6 +25868,7 @@ function playNextSpeechChunk(runId) {
     const onEnd = speechOnEnd;
     speakingMode = null;
     speechOnEnd = null;
+    updatePlayButton();
     if (typeof onEnd === "function") onEnd();
     return;
   }
@@ -26011,7 +26013,36 @@ function getChunkPause(chunk) {
   return 380;
 }
 
+function updatePlayButton() {
+  const button = elements.playSection;
+  if (!button) return;
+  const driving = speakingMode === "drive";
+  const playing = driving && !speechPaused;
+  button.classList.toggle("is-playing", playing);
+  button.setAttribute("aria-label", playing ? "Pause" : driving ? "Resume" : "Play");
+  button.setAttribute("aria-pressed", String(playing));
+  const status = document.getElementById("playStatus");
+  if (status) status.textContent = playing ? "Playing" : driving ? "Paused" : "Tap play to listen";
+  const nowPlaying = document.querySelector(".now-playing");
+  if (nowPlaying) nowPlaying.classList.toggle("is-playing", playing);
+}
+
+let drivePendingNext = false;
+
+function toggleDrivePlayback() {
+  if (drivePendingNext) {
+    cancelSpeech(); // tapped during the gap between sections: stop cleanly
+    return;
+  }
+  if (speakingMode === "drive") {
+    pauseSpeech();
+  } else {
+    playDriveSection();
+  }
+}
+
 function cancelSpeech() {
+  drivePendingNext = false;
   speechRunId += 1;
   if (speechQueueTimer) {
     clearTimeout(speechQueueTimer);
@@ -26024,6 +26055,7 @@ function cancelSpeech() {
   if (synth) synth.cancel();
   speakingMode = null;
   elements.pauseSection.textContent = "Pause";
+  updatePlayButton();
 }
 
 function pauseSpeech() {
@@ -26045,6 +26077,7 @@ function pauseSpeech() {
     }
     elements.pauseSection.textContent = "Pause";
   }
+  updatePlayButton();
 }
 
 function getDriveText(section) {
@@ -26087,7 +26120,16 @@ function playDriveSection() {
     if (elements.autoAdvance.checked) {
       appState.driveIndex = clampIndex(appState.driveIndex + 1, currentSections.length);
       renderDrive();
-      setTimeout(playDriveSection, 650);
+      // Keep the pause icon showing during the short gap between sections.
+      speakingMode = "drive";
+      drivePendingNext = true;
+      updatePlayButton();
+      speechQueueTimer = setTimeout(() => {
+        speechQueueTimer = null;
+        drivePendingNext = false;
+        speakingMode = null;
+        playDriveSection();
+      }, 650);
     }
   });
 }
@@ -26498,7 +26540,7 @@ function bindEvents() {
     saveState();
   });
 
-  elements.playSection.addEventListener("click", playDriveSection);
+  elements.playSection.addEventListener("click", toggleDrivePlayback);
   elements.pauseSection.addEventListener("click", pauseSpeech);
   elements.previewVoice.addEventListener("click", () => {
     speak("This is the natural coach voice. Chapter 5 is fire behavior. The goal is to remember combustion, the fire triangle, heat transfer, fire classes, flashover, backdraft, and how to read smoke.", "preview");
@@ -26634,10 +26676,6 @@ function setupIosShell() {
   new MutationObserver(syncArtwork).observe(elements.plateNumber, { childList: true, characterData: true, subtree: true });
   syncArtwork();
 
-  setInterval(() => {
-    const playing = Boolean(synth && synth.speaking && !synth.paused && speakingMode === "drive");
-    nowPlaying.classList.toggle("is-playing", playing);
-  }, 400);
 
   const CHECK = '<svg class="sheet-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
   function buildList(filter = "") {

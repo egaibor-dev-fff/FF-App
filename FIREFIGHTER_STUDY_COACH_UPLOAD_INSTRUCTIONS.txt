@@ -19,7 +19,8 @@ WHAT CHANGED IN v29 (iPhone-style navigation)
   button switches modes and the app remembers your choice.
 - Large page titles that shrink into a frosted top bar as you scroll.
 - Chapter picker is now an iOS bottom sheet with search; drag it down or tap Done.
-- Listen tab looks like the Podcasts now-playing screen; settings are a grouped list
+- Listen tab looks like the Podcasts now-playing screen. The play button turns into a
+  pause button while audio plays (tap again to resume). Settings are a grouped list
   with an iOS switch.
 - Quiz answers are an iOS grouped list with radio circles and check/cross marks;
   Read / Check answer sit in a toolbar above the tab bar.

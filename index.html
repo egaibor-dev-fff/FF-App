@@ -99,10 +99,11 @@
 
           <div class="transport" aria-label="Audio controls">
             <button class="round-btn" id="previousSection" type="button" aria-label="Previous section"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 12l9-6.5v13zM2.5 12l8.5-6.5v13z"/></svg></button>
-            <button class="play-btn" id="playSection" type="button" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5l13 7.5-13 7.5z"/></svg><span class="visually-hidden">Play</span></button>
+            <button class="play-btn" id="playSection" type="button" aria-label="Play" aria-pressed="false"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5l13 7.5-13 7.5z"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4.5" width="4" height="15" rx="1.2"/><rect x="14" y="4.5" width="4" height="15" rx="1.2"/></svg></button>
             <button class="round-btn" id="nextSection" type="button" aria-label="Next section"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 12L4 5.5v13zM21.5 12L13 5.5v13z"/></svg></button>
           </div>
-          <button class="text-btn" id="pauseSection" type="button">Pause</button>
+          <button class="text-btn" id="pauseSection" type="button" hidden>Pause</button>
+          <p class="np-status" id="playStatus" aria-live="polite">Tap play to listen</p>
         </div>
 
         <p class="group-footer warn-footer">Start audio before you drive. Take quizzes only when parked.</p>
