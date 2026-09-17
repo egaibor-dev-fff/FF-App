@@ -15,6 +15,11 @@ Do not upload the ZIP itself or put the files inside an extra folder.
 Saved progress (best score, missed questions, theme, voice) carries over from v27.
 
 WHAT CHANGED IN v29 (iPhone-style navigation)
+- Review tab follows the chapter you are on: the red badge counts only that chapter's
+  missed questions, Clear clears only what is listed, and a This chapter / All chapters
+  switch appears when other chapters have saved misses.
+- An unfinished quiz round is saved. Close the app and come back and it resumes at the
+  same question with the same score; finishing a round clears it.
 - Uses the iPhone system font and colors. Opens in dark mode by default; the moon/sun
   button switches modes and the app remembers your choice.
 - Large page titles that shrink into a frosted top bar as you scroll.

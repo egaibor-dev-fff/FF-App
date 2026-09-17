@@ -25510,7 +25510,9 @@ function loadState() {
       missed: Array.isArray(saved.missed) ? saved.missed : [],
       knownCards: Array.isArray(saved.knownCards) ? saved.knownCards : [],
       needsWorkCards: Array.isArray(saved.needsWorkCards) ? saved.needsWorkCards : [],
-      quizLength: Number.isInteger(saved.quizLength) ? saved.quizLength : 25
+      quizLength: Number.isInteger(saved.quizLength) ? saved.quizLength : 25,
+      quizSession: saved.quizSession && typeof saved.quizSession === "object" ? saved.quizSession : null,
+      missedScope: saved.missedScope === "all" ? "all" : "chapter"
     };
   } catch {
     return {
@@ -25526,7 +25528,9 @@ function loadState() {
       missed: [],
       knownCards: [],
       needsWorkCards: [],
-      quizLength: 25
+      quizLength: 25,
+      quizSession: null,
+      missedScope: "chapter"
     };
   }
 }
@@ -25750,7 +25754,7 @@ function activeCards() {
 }
 
 function activeMissed() {
-  if (!appState.chapter) return appState.missed;
+  if (!appState.chapter || appState.missedScope === "all") return appState.missed;
   return appState.missed.filter((item) => appState.chapter === "all" || item.chapter === appState.chapter);
 }
 
@@ -26188,6 +26192,7 @@ function startQuiz(pool, mode = "chapter") {
     selectedChoice = null;
     selectedChoiceButton = null;
     renderQuizEmpty();
+    clearQuizSession();
     return;
   }
   quizOrder = shuffle([...quizSet.keys()]);
@@ -26195,6 +26200,67 @@ function startQuiz(pool, mode = "chapter") {
   quizScore = 0;
   answeredCurrent = false;
   renderQuizQuestion();
+  saveQuizSession();
+}
+
+/* Save and restore an in-progress round so closing the app does not lose it. */
+function saveQuizSession() {
+  if (!quizSet.length || !quizOrder.length) {
+    appState.quizSession = null;
+  } else {
+    appState.quizSession = {
+      chapter: appState.chapter,
+      mode: quizMode,
+      index: quizIndex,
+      score: quizScore,
+      keys: quizOrder.map((position) => missedKey(quizSet[position])),
+      missedKeys: roundMissed.map(missedKey)
+    };
+  }
+  saveState();
+}
+
+function clearQuizSession() {
+  appState.quizSession = null;
+  saveState();
+}
+
+let questionsByKey = null;
+function findQuestion(key) {
+  if (!questionsByKey) {
+    questionsByKey = new Map();
+    quizQuestions.forEach((question) => {
+      if (!questionsByKey.has(missedKey(question))) questionsByKey.set(missedKey(question), question);
+    });
+  }
+  return questionsByKey.get(key) || null;
+}
+
+function restoreQuizSession() {
+  const session = appState.quizSession;
+  if (!session || session.chapter !== appState.chapter || !Array.isArray(session.keys) || !session.keys.length) {
+    startQuiz();
+    return;
+  }
+  const restored = session.keys.map(findQuestion);
+  if (restored.some((question) => !question)) {
+    startQuiz();
+    return;
+  }
+  quizMode = session.mode === "missed" ? "missed" : "chapter";
+  quizSet = restored;
+  quizOrder = [...quizSet.keys()];
+  quizIndex = Math.min(Math.max(0, Number(session.index) || 0), quizSet.length - 1);
+  quizScore = Math.min(Math.max(0, Number(session.score) || 0), quizSet.length);
+  roundMissed = (session.missedKeys || []).map(findQuestion).filter(Boolean);
+  elements.quizTitle.textContent = quizMode === "missed" ? "Missed questions" : "Quiz";
+  $("#quizSetup").hidden = quizMode === "missed";
+  elements.resultActions.hidden = true;
+  renderQuizQuestion();
+  if (quizIndex > 0) {
+    elements.feedback.className = "feedback";
+    elements.feedback.innerHTML = `<strong>Picked up where you left off</strong>Question ${quizIndex + 1} of ${quizSet.length}, ${quizScore} correct so far.`;
+  }
 }
 
 function missedKey(item) {
@@ -26328,6 +26394,7 @@ function answerQuestion(choiceItem, button) {
   elements.nextQuestion.disabled = false;
   elements.nextQuestion.textContent = quizIndex === quizSet.length - 1 ? "See results" : "Next question";
   elements.feedback.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  saveQuizSession();
 }
 
 function removeMissed(question) {
@@ -26370,12 +26437,13 @@ function goNextQuestion() {
   }
   quizIndex += 1;
   renderQuizQuestion();
+  saveQuizSession();
 }
 
 function finishQuiz() {
   const percent = Math.round((quizScore / quizSet.length) * 100);
   appState.bestScore = Math.max(appState.bestScore, percent);
-  saveState();
+  clearQuizSession();
   elements.quizProgress.style.width = "100%";
   elements.quizCounter.textContent = "Round complete";
   elements.bestScore.textContent = `${appState.bestScore}%`;
@@ -26450,13 +26518,22 @@ function readCurrentCard() {
 }
 
 function renderMissedBadge() {
-  const count = appState.missed.length;
+  const count = activeMissed().length;
   elements.missedBadge.hidden = !count;
   elements.missedBadge.textContent = count > 99 ? "99+" : String(count);
 }
 
+function renderMissedScope() {
+  $$("#missedScope button").forEach((button) => {
+    button.setAttribute("aria-checked", String(button.dataset.scope === appState.missedScope));
+  });
+  const other = appState.missed.length - appState.missed.filter((item) => appState.chapter === "all" || item.chapter === appState.chapter).length;
+  $("#missedScope").hidden = !appState.chapter || appState.chapter === "all" || (!other && appState.missedScope === "chapter");
+}
+
 function renderMissed() {
   elements.missedList.innerHTML = "";
+  renderMissedScope();
   renderMissedBadge();
   const missedItems = activeMissed();
   elements.practiceMissed.hidden = !missedItems.length;
@@ -26465,7 +26542,7 @@ function renderMissed() {
     const empty = document.createElement("div");
     empty.className = "empty-state";
     empty.textContent = hasChapterSelected()
-      ? `No missed questions saved for ${CHAPTER_LABELS[appState.chapter]}. Take a quiz and anything missed will show up here.`
+      ? `No missed questions saved for ${CHAPTER_LABELS[appState.chapter]}. Take a quiz and anything missed will show up here.${appState.missed.length ? " Tap All chapters to see the rest." : ""}`
       : "Select a chapter above to review missed questions, or choose All Chapters.";
     elements.missedList.append(empty);
     return;
@@ -26571,8 +26648,14 @@ function bindEvents() {
   elements.knowCard.addEventListener("click", () => markCard("known"));
 
   elements.clearMissed.addEventListener("click", () => {
-    if (!appState.missed.length || !window.confirm("Clear every saved missed question?")) return;
-    appState.missed = [];
+    const showing = activeMissed();
+    if (!showing.length) return;
+    const scopeLabel = appState.missedScope === "all" || !appState.chapter || appState.chapter === "all"
+      ? "every saved missed question"
+      : `the ${showing.length} saved for ${CHAPTER_LABELS[appState.chapter]}`;
+    if (!window.confirm(`Clear ${scopeLabel}?`)) return;
+    const drop = new Set(showing.map(missedKey));
+    appState.missed = appState.missed.filter((item) => !drop.has(missedKey(item)));
     saveState();
     renderMissed();
   });
@@ -26583,6 +26666,13 @@ function bindEvents() {
       saveState();
       renderLengthControl();
       startQuiz();
+    });
+  });
+  $$("#missedScope button").forEach((button) => {
+    button.addEventListener("click", () => {
+      appState.missedScope = button.dataset.scope;
+      saveState();
+      renderMissed();
     });
   });
   elements.newRound.addEventListener("click", () => startQuiz());
@@ -26620,7 +26710,7 @@ function init() {
   bindEvents();
   renderDrive();
   renderStudy();
-  startQuiz();
+  restoreQuizSession();
   renderCard();
   renderMissed();
   loadVoices();

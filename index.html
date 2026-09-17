@@ -209,6 +209,12 @@
           <h2 id="missedTitle" class="large-title">Review</h2>
           <button class="text-btn destructive" id="clearMissed" type="button">Clear</button>
         </div>
+        <div class="quiz-setup">
+          <div class="segmented" role="radiogroup" aria-label="Which missed questions to show" id="missedScope">
+            <button type="button" role="radio" data-scope="chapter">This chapter</button>
+            <button type="button" role="radio" data-scope="all">All chapters</button>
+          </div>
+        </div>
         <button class="fill-btn wide" id="practiceMissed" type="button" hidden>Quiz me on these</button>
         <div id="missedList" class="missed-list"></div>
       </section>
