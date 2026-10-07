@@ -1,18 +1,28 @@
-FIREFIGHTER STUDY COACH — VERSION 29
+FIREFIGHTER STUDY COACH — VERSION 30
 
 Upload these six files to the root of your GitHub repository, replacing the old ones:
 
 1. index.html
 2. styles.css
 3. app.js
-4. question-bank-v28.js
+4. question-bank-v30.js
 5. manifest.webmanifest
 6. sw.js
 
-Delete question-bank-v27.js from the repository.
+Delete question-bank-v27.js and question-bank-v28.js from the repository.
 Do not upload the ZIP itself or put the files inside an extra folder.
 
 Saved progress (best score, missed questions, theme, voice) carries over from v27.
+
+WHAT CHANGED IN v30 (question fix)
+- Fixed questions whose wrong answers could also be true. Example, Chapter 33:
+  "Which item belongs under Positive-Pressure SCBA?" offered "Self-contained
+  breathing apparatus (SCBA)" as a wrong answer.
+- Distractors now must come from a different subject than the topic named in the
+  question, matched on word stems plus synonyms (SCBA = breathing apparatus,
+  PPE = protective clothing, and so on). 0 of 1,317 questions still overlap.
+- Distractors are also spread out so the same wrong answer repeats less often.
+- 3 questions were dropped for lack of usable distractors (1,320 -> 1,317).
 
 WHAT CHANGED IN v29 (iPhone-style navigation)
 - Review tab follows the chapter you are on: the red badge counts only that chapter's

@@ -26574,7 +26574,7 @@ function escapeHtml(value) {
 function registerServiceWorker() {
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker
-      .register("sw.js?v=29", { updateViaCache: "none" })
+      .register("sw.js?v=30", { updateViaCache: "none" })
       .then((registration) => {
         registration.update().catch(() => {});
 
