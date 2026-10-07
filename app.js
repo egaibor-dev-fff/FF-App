@@ -25412,6 +25412,9 @@ flashcards.sort(compareByChapter);
 
 
 const STORAGE_KEY = "ff-study-coach-v8";
+// Bumped whenever the question bank changes. A new value drops any round that was
+// in progress, so a fresh deploy never resumes a quiz built from the old questions.
+const BANK_VERSION = 30;
 const VOICE_TUNING_VERSION = 2;
 const synth = window.speechSynthesis;
 
@@ -25511,7 +25514,10 @@ function loadState() {
       knownCards: Array.isArray(saved.knownCards) ? saved.knownCards : [],
       needsWorkCards: Array.isArray(saved.needsWorkCards) ? saved.needsWorkCards : [],
       quizLength: Number.isInteger(saved.quizLength) ? saved.quizLength : 25,
-      quizSession: saved.quizSession && typeof saved.quizSession === "object" ? saved.quizSession : null,
+      bankVersion: BANK_VERSION,
+      quizSession: saved.bankVersion === BANK_VERSION && saved.quizSession && typeof saved.quizSession === "object"
+        ? saved.quizSession
+        : null,
       missedScope: saved.missedScope === "all" ? "all" : "chapter"
     };
   } catch {
@@ -25529,6 +25535,7 @@ function loadState() {
       knownCards: [],
       needsWorkCards: [],
       quizLength: 25,
+      bankVersion: BANK_VERSION,
       quizSession: null,
       missedScope: "chapter"
     };
@@ -26574,7 +26581,7 @@ function escapeHtml(value) {
 function registerServiceWorker() {
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker
-      .register("sw.js?v=30", { updateViaCache: "none" })
+      .register("sw.js?v=31", { updateViaCache: "none" })
       .then((registration) => {
         registration.update().catch(() => {});
 
