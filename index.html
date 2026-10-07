@@ -12,7 +12,7 @@
     <title>Firefighter Study Coach</title>
     <link rel="manifest" href="manifest.webmanifest">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff3b30'/%3E%3Cpath d='M32 10l6 12 13 2-9 9 2 13-12-6-12 6 2-13-9-9 13-2z' fill='%23fff'/%3E%3C/svg%3E">
-    <link rel="stylesheet" href="styles.css?v=31">
+    <link rel="stylesheet" href="styles.css?v=32">
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to study coach</a>
@@ -130,6 +130,14 @@
           <button class="cell cell-action" id="previewVoice" type="button">Preview voice</button>
         </div>
         <p class="group-footer">On iPhone, voices named Samantha, Ava, Siri, Enhanced, or Premium sound most natural.</p>
+
+        <div class="group">
+          <p class="group-header">App</p>
+          <div class="cell cell-row"><span>Version</span><span class="value" id="appVersion">—</span></div>
+          <button class="cell cell-action" id="forceUpdate" type="button">Check for update</button>
+          <button class="cell cell-action destructive" id="resetProgress" type="button">Reset saved progress</button>
+        </div>
+        <p class="group-footer">Reset clears your score, missed questions and any round in progress on this device.</p>
       </section>
 
       <section class="view" id="studyView" aria-labelledby="studyTitle">
@@ -243,7 +251,7 @@
       <div class="sheet-list" id="chapterList" role="listbox" aria-labelledby="sheetTitle"></div>
     </div>
 
-    <script src="question-bank-v30.js?v=31"></script>
-    <script src="app.js?v=31"></script>
+    <script src="question-bank-v30.js?v=32"></script>
+    <script src="app.js?v=32"></script>
   </body>
 </html>

@@ -1,4 +1,4 @@
-FIREFIGHTER STUDY COACH — VERSION 30.1
+FIREFIGHTER STUDY COACH — VERSION 30.2
 
 Upload these six files to the root of your GitHub repository, replacing the old ones:
 
@@ -13,6 +13,10 @@ Delete question-bank-v27.js and question-bank-v28.js from the repository.
 Do not upload the ZIP itself or put the files inside an extra folder.
 
 Saved progress (best score, missed questions, theme, voice) carries over from v27.
+
+WHAT CHANGED IN v30.2
+- Listen tab now has an "App" section showing the running version, a "Check for update"
+  button (clears the offline cache and reloads), and "Reset saved progress".
 
 WHAT CHANGED IN v30.1
 - A deploy with new questions now clears any quiz round that was in progress,

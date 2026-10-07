@@ -25415,6 +25415,7 @@ const STORAGE_KEY = "ff-study-coach-v8";
 // Bumped whenever the question bank changes. A new value drops any round that was
 // in progress, so a fresh deploy never resumes a quiz built from the old questions.
 const BANK_VERSION = 30;
+const APP_VERSION = "30.2";
 const VOICE_TUNING_VERSION = 2;
 const synth = window.speechSynthesis;
 
@@ -26581,7 +26582,7 @@ function escapeHtml(value) {
 function registerServiceWorker() {
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker
-      .register("sw.js?v=31", { updateViaCache: "none" })
+      .register("sw.js?v=32", { updateViaCache: "none" })
       .then((registration) => {
         registration.update().catch(() => {});
 
@@ -26884,6 +26885,36 @@ function setupIosShell() {
       }
     });
   });
+
+  const versionCell = document.getElementById("appVersion");
+  if (versionCell) versionCell.textContent = APP_VERSION;
+
+  const resetButton = document.getElementById("resetProgress");
+  if (resetButton) {
+    resetButton.addEventListener("click", () => {
+      if (!window.confirm("Reset saved progress on this device? Your best score, missed questions and current round will be cleared.")) return;
+      try { localStorage.removeItem(STORAGE_KEY); } catch {}
+      window.location.reload();
+    });
+  }
+
+  const updateButton = document.getElementById("forceUpdate");
+  if (updateButton) {
+    updateButton.addEventListener("click", async () => {
+      updateButton.textContent = "Checking…";
+      try {
+        if ("caches" in window) {
+          const names = await caches.keys();
+          await Promise.all(names.map((name) => caches.delete(name)));
+        }
+        if (navigator.serviceWorker) {
+          const registrations = await navigator.serviceWorker.getRegistrations();
+          await Promise.all(registrations.map((registration) => registration.unregister()));
+        }
+      } catch {}
+      window.location.reload(true);
+    });
+  }
 
   // First visit: open the chapter picker so there is something to study.
   if (!appState.chapter) setTimeout(openSheet, 400);

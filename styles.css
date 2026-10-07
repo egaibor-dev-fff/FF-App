@@ -256,6 +256,7 @@ h1, h2, h3, p { margin: 0; overflow-wrap: anywhere; }
 .cell-row-lite { display: flex; justify-content: space-between; }
 .value { color: var(--label-2); font-variant-numeric: tabular-nums; }
 .cell-action { color: var(--tint); }
+.cell-action.destructive { color: var(--bad, #ff453a); }
 .cell-action:active { background: var(--cell-press); }
 .listen-script { font-size: 17px; line-height: 1.5; color: var(--label); }
 
