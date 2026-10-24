@@ -861,3 +861,13 @@ body.sheet-open { overflow: hidden; }
   font-size: 13px;
   line-height: 1.35;
 }
+
+.pool-note {
+  margin: 6px 4px 0;
+  color: var(--label-2);
+  font-size: 13px;
+}
+.segmented button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}

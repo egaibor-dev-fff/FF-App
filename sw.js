@@ -1,11 +1,11 @@
 const CACHE_PREFIX = "ff-study-coach-";
-const CACHE_NAME = `${CACHE_PREFIX}v36`;
+const CACHE_NAME = `${CACHE_PREFIX}v46`;
 const FONT_CACHE = "ff-study-coach-fonts";
 const ASSETS = [
   "index.html",
-  "styles.css?v=36",
-  "question-bank.js?v=36",
-  "app.js?v=36",
+  "styles.css?v=38",
+  "question-bank.js?v=38",
+  "app.js?v=38",
   "manifest.webmanifest"
 ];
 

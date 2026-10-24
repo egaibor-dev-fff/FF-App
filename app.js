@@ -25414,8 +25414,11 @@ flashcards.sort(compareByChapter);
 const STORAGE_KEY = "ff-study-coach-v8";
 // Bumped whenever the question bank changes. A new value drops any round that was
 // in progress, so a fresh deploy never resumes a quiz built from the old questions.
-const BANK_VERSION = 34;
-const APP_VERSION = "34.0";
+const BANK_VERSION = 43;
+// The lengths the picker offers. A chapter holds 24 to 44 questions, so anything
+// larger than the chapter's own pool is disabled rather than silently truncated.
+const ROUND_LENGTHS = [0, 10, 20, 30];
+const APP_VERSION = "43.0";
 const VOICE_TUNING_VERSION = 2;
 const synth = window.speechSynthesis;
 
@@ -25514,7 +25517,7 @@ function loadState() {
       missed: Array.isArray(saved.missed) ? saved.missed : [],
       knownCards: Array.isArray(saved.knownCards) ? saved.knownCards : [],
       needsWorkCards: Array.isArray(saved.needsWorkCards) ? saved.needsWorkCards : [],
-      quizLength: Number.isInteger(saved.quizLength) ? saved.quizLength : 25,
+      quizLength: ROUND_LENGTHS.includes(saved.quizLength) ? saved.quizLength : 20,
       bankVersion: BANK_VERSION,
       quizSession: saved.bankVersion === BANK_VERSION && saved.quizSession && typeof saved.quizSession === "object"
         ? saved.quizSession
@@ -25535,7 +25538,7 @@ function loadState() {
       missed: [],
       knownCards: [],
       needsWorkCards: [],
-      quizLength: 25,
+      quizLength: 20,
       bankVersion: BANK_VERSION,
       quizSession: null,
       missedScope: "chapter"
@@ -25794,6 +25797,7 @@ function changeChapter(chapter) {
   cancelSpeech();
   appState.chapter = chapter;
   renderPlate();
+  renderLengthControl();
   appState.driveIndex = 0;
   appState.cardIndex = 0;
   cardFlipped = false;
@@ -26177,9 +26181,26 @@ function readFullGuide() {
 }
 
 function renderLengthControl() {
+  const available = activeQuestions().length;
   $$("#quizLength button").forEach((button) => {
-    button.setAttribute("aria-checked", String(Number(button.dataset.length) === appState.quizLength));
+    const length = Number(button.dataset.length);
+    const tooBig = length > 0 && length > available;
+    button.disabled = tooBig;
+    button.setAttribute("aria-checked", String(length === appState.quizLength && !tooBig));
   });
+  const note = $("#poolNote");
+  if (note) {
+    note.textContent = available
+      ? `${CHAPTER_LABELS[appState.chapter] || "This chapter"} has ${available} questions.`
+      : "";
+  }
+}
+
+// Asking for more questions than the chapter holds gives the whole chapter.
+function effectiveRoundLength() {
+  const available = activeQuestions().length;
+  if (!appState.quizLength || appState.quizLength > available) return 0;
+  return appState.quizLength;
 }
 
 function startQuiz(pool, mode = "chapter") {
@@ -26187,7 +26208,7 @@ function startQuiz(pool, mode = "chapter") {
   roundMissed = [];
   elements.resultActions.hidden = true;
   const source = pool || activeQuestions();
-  const limit = mode === "chapter" ? appState.quizLength : 0;
+  const limit = mode === "chapter" ? effectiveRoundLength() : 0;
   quizSet = limit ? shuffle(source).slice(0, limit) : source;
   elements.quizTitle.textContent = mode === "missed" ? "Missed questions" : "Quiz";
   $("#quizSetup").hidden = mode === "missed";
@@ -26582,7 +26603,7 @@ function escapeHtml(value) {
 function registerServiceWorker() {
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker
-      .register("sw.js?v=36", { updateViaCache: "none" })
+      .register("sw.js?v=38", { updateViaCache: "none" })
       .then((registration) => {
         registration.update().catch(() => {});
 
