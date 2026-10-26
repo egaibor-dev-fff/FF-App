@@ -1,0 +1,1685 @@
+/* ---------- chapter data loader ----------
+   The study material is split one file per chapter and fetched the first time
+   that chapter is opened, so a phone downloads the chapter being studied
+   instead of all thirty-seven. Everything below this block is the original
+   app, which still reads the three arrays synchronously. */
+const sections = [];
+const quizQuestions = [];
+const flashcards = [];
+
+const DATA_VERSION_FALLBACK = "1";
+let chapterManifest = null;
+const loadedChapters = new Set();
+const inFlight = new Map();
+
+function dataBase() {
+  return new URL("data/", document.baseURI).href;
+}
+
+async function getManifest() {
+  if (chapterManifest) return chapterManifest;
+  if (window.__INLINE_DATA) {
+    chapterManifest = window.__INLINE_DATA.manifest;
+    return chapterManifest;
+  }
+  try {
+    const response = await fetch(`${dataBase()}manifest.json`, { cache: "no-cache" });
+    chapterManifest = await response.json();
+  } catch {
+    chapterManifest = {};
+  }
+  return chapterManifest;
+}
+
+function absorbChapter(chapter, payload) {
+  if (loadedChapters.has(chapter)) return;
+  loadedChapters.add(chapter);
+  const tags = payload.t || [];
+
+  (payload.s || []).forEach((row) => {
+    sections.push({
+      chapter,
+      focus: row[0],
+      title: row[1],
+      listen: row[2],
+      mustKnow: row[3],
+      examTip: row[4]
+    });
+  });
+
+  (payload.q || []).forEach((row) => {
+    const question = {
+      chapter,
+      tag: tags[row[3]],
+      q: row[0],
+      choices: row[1],
+      answer: 0,
+      why: row[2]
+    };
+    if (row.length > 4) question.context = row[4];
+    quizQuestions.push(question);
+  });
+
+  (payload.c || []).forEach((row) => flashcards.push([row[0], row[1], chapter]));
+}
+
+async function loadChapter(chapter) {
+  if (loadedChapters.has(chapter)) return;
+  if (inFlight.has(chapter)) return inFlight.get(chapter);
+
+  const task = (async () => {
+    if (window.__INLINE_DATA) {
+      absorbChapter(chapter, window.__INLINE_DATA.chapters[chapter] || {});
+      return;
+    }
+    const manifest = await getManifest();
+    const version = (manifest[chapter] && manifest[chapter].v) || DATA_VERSION_FALLBACK;
+    try {
+      const response = await fetch(`${dataBase()}${chapter}.json?v=${version}`);
+      if (!response.ok) throw new Error(String(response.status));
+      absorbChapter(chapter, await response.json());
+    } catch {
+      // A chapter that will not load leaves the rest of the app usable.
+      loadedChapters.add(chapter);
+    }
+  })();
+
+  inFlight.set(chapter, task);
+  try {
+    await task;
+  } finally {
+    inFlight.delete(chapter);
+  }
+}
+
+function allChapterIds() {
+  return [...Array.from({ length: 36 }, (_, index) => `ch${index + 1}`), "ems"];
+}
+
+// Called before anything renders. "all" needs every chapter; a single chapter
+// needs only its own file.
+async function ensureChapter(chapter) {
+  if (!chapter) return;
+  const wanted = chapter === "all" ? allChapterIds() : [chapter];
+  const pending = wanted.filter((id) => !loadedChapters.has(id));
+  if (!pending.length) return;
+  document.documentElement.classList.add("is-loading-chapter");
+  try {
+    await Promise.all(pending.map(loadChapter));
+    sections.sort(compareChapters);
+    quizQuestions.sort(compareChapters);
+    flashcards.sort(compareChaptersCard);
+  } finally {
+    document.documentElement.classList.remove("is-loading-chapter");
+  }
+}
+
+// Retrying missed questions can span chapters the viewer has not opened yet.
+async function ensureChaptersFor(items) {
+  const wanted = [...new Set((items || []).map((item) => item && item.chapter).filter(Boolean))];
+  const pending = wanted.filter((id) => !loadedChapters.has(id));
+  if (!pending.length) return;
+  document.documentElement.classList.add("is-loading-chapter");
+  try {
+    await Promise.all(pending.map(loadChapter));
+    sections.sort(compareChapters);
+    quizQuestions.sort(compareChapters);
+    flashcards.sort(compareChaptersCard);
+  } finally {
+    document.documentElement.classList.remove("is-loading-chapter");
+  }
+}
+
+// Carried over from the build-time half, which the browser no longer loads.
+const CHAPTER_LABELS = { "": "Select a chapter", all: "All Chapters", ems: "EMS" };
+for (let n = 1; n <= 36; n += 1) CHAPTER_LABELS[`ch${n}`] = `Chapter ${n}`;
+
+// Only reached for the old generated-recall questions, none of which survive
+// into the built data. Kept so the guarded call site still resolves.
+function cleanQuestionTopic() {
+  return "";
+}
+
+const CHAPTER_SEQUENCE = allChapterIds();
+const CHAPTER_POSITION = new Map(CHAPTER_SEQUENCE.map((id, index) => [id, index]));
+const chapterRank = (id) => CHAPTER_POSITION.get(id) ?? 999;
+const compareChapters = (left, right) => chapterRank(left.chapter) - chapterRank(right.chapter);
+const compareChaptersCard = (left, right) => chapterRank(left[2]) - chapterRank(right[2]);
+
+window.__ffData = { sections, quizQuestions, flashcards, loadedChapters, getManifest };
+
+
+const STORAGE_KEY = "ff-study-coach-v8";
+// Bumped whenever the question bank changes. A new value drops any round that was
+// in progress, so a fresh deploy never resumes a quiz built from the old questions.
+const BANK_VERSION = 51;
+// The lengths the picker offers. A chapter holds 24 to 44 questions, so anything
+// larger than the chapter's own pool is disabled rather than silently truncated.
+const ROUND_LENGTHS = [0, 10, 20, 30];
+const APP_VERSION = "51.1";
+const VOICE_TUNING_VERSION = 2;
+const synth = window.speechSynthesis;
+
+let appState = loadState();
+let voices = [];
+let speakingMode = null;
+let speechRunId = 0;
+let speechQueue = [];
+let speechQueueIndex = 0;
+let speechQueueTimer = null;
+let speechOnEnd = null;
+let speechPaused = false;
+let quizSet = [];
+let quizOrder = [];
+let quizIndex = 0;
+let quizScore = 0;
+let answeredCurrent = false;
+let currentChoiceMap = [];
+let selectedChoice = null;
+let selectedChoiceButton = null;
+let cardFlipped = false;
+
+const $ = (selector) => document.querySelector(selector);
+const $$ = (selector) => Array.from(document.querySelectorAll(selector));
+
+const elements = {
+  themeToggle: $("#themeToggle"),
+  chapterSelect: $("#chapterSelect"),
+  driveCounter: $("#driveCounter"),
+  driveFocus: $("#driveFocus"),
+  driveSectionTitle: $("#driveSectionTitle"),
+  driveScript: $("#driveScript"),
+  voiceSelect: $("#voiceSelect"),
+  rateControl: $("#rateControl"),
+  rateLabel: $("#rateLabel"),
+  previewVoice: $("#previewVoice"),
+  playSection: $("#playSection"),
+  pauseSection: $("#pauseSection"),
+  previousSection: $("#previousSection"),
+  nextSection: $("#nextSection"),
+  autoAdvance: $("#autoAdvance"),
+  studyGrid: $("#studyGrid"),
+  readStudyGuide: $("#readStudyGuide"),
+  quizCounter: $("#quizCounter"),
+  quizScore: $("#quizScore"),
+  bestScore: $("#bestScore"),
+  quizProgress: $("#quizProgress"),
+  quizTag: $("#quizTag"),
+  quizTitle: $("#quizTitle"),
+  questionText: $("#questionText"),
+  answers: $("#answers"),
+  feedback: $("#feedback"),
+  readQuestion: $("#readQuestion"),
+  restartQuiz: $("#restartQuiz"),
+  nextQuestion: $("#nextQuestion"),
+  cardCounter: $("#cardCounter"),
+  flashcard: $("#flashcard"),
+  cardKicker: $("#cardKicker"),
+  cardFront: $("#cardFront"),
+  cardHint: $("#cardHint"),
+  prevCard: $("#prevCard"),
+  readCard: $("#readCard"),
+  needWork: $("#needWork"),
+  knowCard: $("#knowCard"),
+  missedList: $("#missedList"),
+  clearMissed: $("#clearMissed"),
+  plateNumber: $("#plateNumber"),
+  plateKicker: $("#plateKicker"),
+  plateTitle: $("#plateTitle"),
+  quizContext: $("#quizContext"),
+  quizLength: $("#quizLength"),
+  resultActions: $("#resultActions"),
+  newRound: $("#newRound"),
+  retryMissedRound: $("#retryMissedRound"),
+  practiceMissed: $("#practiceMissed"),
+  missedBadge: $("#missedBadge")
+};
+
+let quizMode = "chapter";
+let roundMissed = [];
+
+function loadState() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY)) || {};
+    const upgradeVoice = saved.voiceTuningVersion !== VOICE_TUNING_VERSION;
+    return {
+      theme: saved.themeChosen && saved.theme ? saved.theme : "dark",
+      themeChosen: Boolean(saved.themeChosen),
+      chapter: saved.chapter || "",
+      driveIndex: Number.isInteger(saved.driveIndex) ? saved.driveIndex : 0,
+      cardIndex: Number.isInteger(saved.cardIndex) ? saved.cardIndex : 0,
+      rate: typeof saved.rate === "number" && !upgradeVoice ? saved.rate : 0.88,
+      voiceName: saved.voiceName && !upgradeVoice ? saved.voiceName : "",
+      voiceTuningVersion: VOICE_TUNING_VERSION,
+      bestScore: typeof saved.bestScore === "number" ? saved.bestScore : 0,
+      missed: Array.isArray(saved.missed) ? saved.missed : [],
+      knownCards: Array.isArray(saved.knownCards) ? saved.knownCards : [],
+      needsWorkCards: Array.isArray(saved.needsWorkCards) ? saved.needsWorkCards : [],
+      quizLength: ROUND_LENGTHS.includes(saved.quizLength) ? saved.quizLength : 20,
+      bankVersion: BANK_VERSION,
+      quizSession: saved.bankVersion === BANK_VERSION && saved.quizSession && typeof saved.quizSession === "object"
+        ? saved.quizSession
+        : null,
+      missedScope: saved.missedScope === "all" ? "all" : "chapter"
+    };
+  } catch {
+    return {
+      theme: "dark",
+      themeChosen: false,
+      chapter: "",
+      driveIndex: 0,
+      cardIndex: 0,
+      rate: 0.88,
+      voiceName: "",
+      voiceTuningVersion: VOICE_TUNING_VERSION,
+      bestScore: 0,
+      missed: [],
+      knownCards: [],
+      needsWorkCards: [],
+      quizLength: 20,
+      bankVersion: BANK_VERSION,
+      quizSession: null,
+      missedScope: "chapter"
+    };
+  }
+}
+
+function saveState() {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+}
+
+function clampIndex(value, length) {
+  if (!length) return 0;
+  return ((value % length) + length) % length;
+}
+
+function shuffle(items) {
+  const result = [...items];
+  for (let i = result.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [result[i], result[j]] = [result[j], result[i]];
+  }
+  return result;
+}
+
+function choiceProfile(value) {
+  const text = String(value).trim();
+  return {
+    words: text.split(/\s+/).length,
+    hasNumber: /\d/.test(text),
+    isSentence: /[.!?]$/.test(text) || text.split(/\s+/).length > 10,
+    isList: /,|;|\band\b/i.test(text),
+    startsWithAction: /^(apply|avoid|begin|check|close|control|cool|cover|direct|establish|evacuate|inspect|isolate|maintain|move|notify|open|protect|remove|report|rescue|secure|select|shut|stop|use|ventilate|wear)\b/i.test(text)
+  };
+}
+
+function isGiveawayDistractor(value) {
+  return /\b(always|never|only|punish|random|unrelated|ignore|eliminates?|replaces?)\b|station assignments|traffic laws|checking hydrants|no training/i.test(value);
+}
+
+function preserveInitialCase(source, replacement) {
+  return /^[A-Z]/.test(source)
+    ? replacement.charAt(0).toUpperCase() + replacement.slice(1)
+    : replacement;
+}
+
+function buildNearMisses(correctChoice) {
+  const text = String(correctChoice);
+  const swaps = [
+    ["general use", "technical use"],
+    ["life safety", "utility"],
+    ["static", "dynamic"],
+    ["positive", "negative"],
+    ["upwind", "downwind"],
+    ["uphill", "downhill"],
+    ["clockwise", "counterclockwise"],
+    ["horizontal", "vertical"],
+    ["parallel", "perpendicular"],
+    ["interior", "exterior"],
+    ["inside", "outside"],
+    ["inward", "outward"],
+    ["before", "after"],
+    ["first", "last"],
+    ["higher", "lower"],
+    ["high", "low"],
+    ["stronger", "weaker"],
+    ["strongest", "weakest"],
+    ["increase", "decrease"],
+    ["increases", "decreases"],
+    ["more", "less"],
+    ["most", "least"],
+    ["open", "closed"],
+    ["wet", "dry"],
+    ["hot", "cold"],
+    ["full", "empty"],
+    ["single", "multiple"],
+    ["top", "bottom"]
+  ];
+  const results = [];
+  const add = (value) => {
+    if (value && value !== text && !results.includes(value)) results.push(value);
+  };
+
+  swaps.forEach(([left, right]) => {
+    const leftPattern = new RegExp(`\\b${left}\\b`, "i");
+    const rightPattern = new RegExp(`\\b${right}\\b`, "i");
+    if (leftPattern.test(text)) {
+      add(text.replace(leftPattern, (match) => preserveInitialCase(match, right)));
+    } else if (rightPattern.test(text)) {
+      add(text.replace(rightPattern, (match) => preserveInitialCase(match, left)));
+    }
+  });
+
+  const numberMatch = text.match(/\b\d+(?:\.\d+)?\b/);
+  if (numberMatch) {
+    const value = Number(numberMatch[0]);
+    const variants = value >= 100
+      ? [Math.round(value * 0.75), Math.round(value * 1.25), Math.round(value * 1.5)]
+      : [Math.max(1, Math.round(value * 0.5)), Math.max(1, Math.round(value * 1.5)), Math.max(2, Math.round(value * 2))];
+    variants.forEach((variant) => add(text.replace(numberMatch[0], String(variant))));
+  }
+
+  if (/\bmust\b/i.test(text)) add(text.replace(/\bmust\b/i, "may"));
+  if (/\bshould\b/i.test(text)) add(text.replace(/\bshould\b/i, "may"));
+  if (/\bcan\b/i.test(text)) add(text.replace(/\bcan\b/i, "cannot"));
+  if (/\bis\b/i.test(text) && !/\bis not\b/i.test(text)) add(text.replace(/\bis\b/i, "is not"));
+  if (/\bare\b/i.test(text) && !/\bare not\b/i.test(text)) add(text.replace(/\bare\b/i, "are not"));
+
+  return results;
+}
+
+function scoreDistractor(candidate, question, correctChoice) {
+  const correct = choiceProfile(correctChoice);
+  const profile = choiceProfile(candidate.choice);
+  const lengthDifference = Math.abs(profile.words - correct.words);
+  let score = Math.max(0, 28 - lengthDifference * 3);
+
+  if (candidate.sameTag) score += 42;
+  if (candidate.isNearMiss) score += 58;
+  if (candidate.fromOriginal) score += question.isGeneratedRecall ? -35 : 18;
+  if (profile.hasNumber === correct.hasNumber) score += 18;
+  if (profile.isSentence === correct.isSentence) score += 14;
+  if (profile.isList === correct.isList) score += 9;
+  if (profile.startsWithAction === correct.startsWithAction) score += 8;
+  if (isGiveawayDistractor(candidate.choice)) score -= 45;
+
+  return score;
+}
+
+function buildExamChoices(question) {
+  const correctChoice = question.choices[question.answer];
+
+  if (question.isOverviewQuestion) {
+    return shuffle(
+      question.choices.map((choice, index) => ({
+        choice,
+        isCorrect: index === question.answer
+      }))
+    );
+  }
+
+  if (!question.isGeneratedRecall && !question.isCuratedDefinition && question.choices.length >= 4) {
+    return shuffle(
+      question.choices.map((choice, index) => ({
+        choice,
+        isCorrect: index === question.answer
+      }))
+    );
+  }
+
+  const candidateMap = new Map();
+  const addCandidate = (choice, metadata = {}) => {
+    if (!choice || choice === correctChoice || candidateMap.has(choice)) return;
+    candidateMap.set(choice, { choice, ...metadata });
+  };
+
+  question.choices.forEach((choice, index) => {
+    if (index !== question.answer) addCandidate(choice, { fromOriginal: true, sameTag: false });
+  });
+
+  buildNearMisses(correctChoice).forEach((choice) => {
+    addCandidate(choice, { fromOriginal: false, sameTag: false, isNearMiss: true });
+  });
+
+  quizQuestions.forEach((candidateQuestion) => {
+    if (candidateQuestion === question || candidateQuestion.chapter !== question.chapter) return;
+    if (
+      question.isGeneratedRecall
+      && candidateQuestion.isGeneratedRecall
+      && cleanQuestionTopic(candidateQuestion).toLowerCase() === cleanQuestionTopic(question).toLowerCase()
+    ) return;
+    addCandidate(candidateQuestion.choices[candidateQuestion.answer], {
+      fromOriginal: false,
+      sameTag: candidateQuestion.tag === question.tag
+    });
+  });
+
+  const distractors = shuffle([...candidateMap.values()])
+    .map((candidate) => ({
+      ...candidate,
+      score: scoreDistractor(candidate, question, correctChoice)
+    }))
+    .sort((left, right) => right.score - left.score)
+    .slice(0, 3)
+    .map((candidate) => candidate.choice);
+
+  return shuffle([
+    { choice: correctChoice, isCorrect: true },
+    ...distractors.slice(0, 3).map((choice) => ({ choice, isCorrect: false }))
+  ]);
+}
+
+function setTheme(theme) {
+  appState.theme = theme;
+  document.documentElement.dataset.theme = theme;
+  elements.themeToggle.setAttribute("aria-checked", String(theme === "dark"));
+  const toggleLabel = elements.themeToggle.querySelector(".toggle-label");
+  if (toggleLabel) toggleLabel.textContent = theme === "dark" ? "Dark" : "Light";
+  const themeColor = document.querySelector('meta[name="theme-color"]');
+  $$('meta[name="theme-color"]').forEach((meta) => meta.setAttribute("content", theme === "dark" ? "#000000" : "#f2f2f7"));
+  elements.themeToggle.setAttribute("aria-label", theme === "dark" ? "Dark mode on" : "Dark mode off");
+  saveState();
+}
+
+function switchView(viewName) {
+  cancelSpeech();
+  $$(".tab").forEach((tab) => tab.classList.toggle("is-active", tab.dataset.view === viewName));
+  $$(".view").forEach((view) => view.classList.remove("is-active"));
+  $(`#${viewName}View`).classList.add("is-active");
+  if (viewName === "missed") renderMissed();
+  if (typeof window.onViewChange === "function") window.onViewChange(viewName);
+}
+
+function activeSections() {
+  return sections.filter((section) => appState.chapter === "all" || section.chapter === appState.chapter);
+}
+
+function activeQuestions() {
+  return quizQuestions.filter((question) => appState.chapter === "all" || question.chapter === appState.chapter);
+}
+
+function activeCards() {
+  return flashcards.filter((card) => appState.chapter === "all" || card[2] === appState.chapter);
+}
+
+function activeMissed() {
+  if (!appState.chapter || appState.missedScope === "all") return appState.missed;
+  return appState.missed.filter((item) => appState.chapter === "all" || item.chapter === appState.chapter);
+}
+
+function hasChapterSelected() {
+  return Boolean(appState.chapter);
+}
+
+function renderPlate() {
+  const option = elements.chapterSelect.selectedOptions[0];
+  const chapter = appState.chapter;
+  const set = (icon, title, sub) => {
+    elements.plateNumber.textContent = icon;
+    elements.plateTitle.textContent = title;
+    elements.plateKicker.textContent = sub;
+  };
+  if (!chapter || !option) {
+    set("", "Choose a chapter", "Tap to pick what you are studying");
+    return;
+  }
+  const text = option.textContent.trim();
+  const match = text.match(/^Chapter (\d+):\s*(.+)$/);
+  if (chapter === "all") set("All", "All chapters", "Chapters 1–36 and EMS");
+  else if (chapter === "ems") set("EMS", "Emergency Medical Care", "EMS module");
+  else if (match) set(match[1], match[2], `Chapter ${match[1]}`);
+  else set("", text, "Studying");
+}
+
+async function changeChapter(chapter) {
+  cancelSpeech();
+  await ensureChapter(chapter);
+  appState.chapter = chapter;
+  renderPlate();
+  renderLengthControl();
+  appState.driveIndex = 0;
+  appState.cardIndex = 0;
+  cardFlipped = false;
+  saveState();
+  renderDrive();
+  renderStudy();
+  startQuiz();
+  renderCard();
+  renderMissed();
+}
+
+function voiceScore(voice) {
+  const name = `${voice.name || ""} ${voice.voiceURI || ""}`.toLowerCase();
+  const lang = (voice.lang || "").toLowerCase();
+  let score = 0;
+  if (lang.startsWith("en-us")) score += 4;
+  if (lang.startsWith("en")) score += 2;
+  if (/enhanced|premium|neural|natural|siri/.test(name)) score += 10;
+  if (/samantha|ava|alex|allison|joelle|nicky|jenny|aria|davis|nancy|guy|tom/.test(name)) score += 6;
+  if (voice.localService) score += 1;
+  return score;
+}
+
+function loadVoices() {
+  voices = synth ? synth.getVoices() : [];
+  const voiceSelect = elements.voiceSelect;
+  voiceSelect.innerHTML = "";
+
+  if (!synth) {
+    const option = document.createElement("option");
+    option.textContent = "Speech not supported";
+    voiceSelect.append(option);
+    voiceSelect.disabled = true;
+    return;
+  }
+
+  const englishVoices = voices.filter((voice) => voice.lang && voice.lang.toLowerCase().startsWith("en"));
+  const displayVoices = [...(englishVoices.length ? englishVoices : voices)].sort((a, b) => {
+    const scoreDelta = voiceScore(b) - voiceScore(a);
+    return scoreDelta || a.name.localeCompare(b.name);
+  });
+
+  displayVoices.forEach((voice) => {
+    const option = document.createElement("option");
+    option.value = voice.name;
+    const naturalLabel = voiceScore(voice) >= 12 ? " - natural pick" : "";
+    option.textContent = `${voice.name} (${voice.lang})${naturalLabel}`;
+    voiceSelect.append(option);
+  });
+
+  if (!appState.voiceName) {
+    const preferred = pickVoice();
+    appState.voiceName = preferred?.name || displayVoices[0]?.name || "";
+    saveState();
+  }
+
+  voiceSelect.value = appState.voiceName;
+}
+
+function pickVoice() {
+  if (!voices.length) return null;
+  const selected = voices.find((voice) => voice.name === appState.voiceName);
+  if (selected) return selected;
+
+  return [...voices].sort((a, b) => voiceScore(b) - voiceScore(a))[0] || voices[0];
+}
+
+function speak(text, mode, onEnd) {
+  if (!synth) return;
+  cancelSpeech();
+  speechRunId += 1;
+  speechQueue = buildSpeechQueue(text);
+  speechQueueIndex = 0;
+  speechOnEnd = onEnd;
+  speechPaused = false;
+  speakingMode = mode;
+  updatePlayButton();
+  playNextSpeechChunk(speechRunId);
+}
+
+function playNextSpeechChunk(runId) {
+  if (!synth || runId !== speechRunId || speechPaused) return;
+  if (speechQueueIndex >= speechQueue.length) {
+    const onEnd = speechOnEnd;
+    speakingMode = null;
+    speechOnEnd = null;
+    updatePlayButton();
+    if (typeof onEnd === "function") onEnd();
+    return;
+  }
+
+  const chunk = speechQueue[speechQueueIndex];
+  speechQueueIndex += 1;
+  const utterance = new SpeechSynthesisUtterance(chunk);
+  const selectedVoice = pickVoice();
+  if (selectedVoice) utterance.voice = selectedVoice;
+  utterance.rate = appState.rate;
+  utterance.pitch = 0.98;
+  utterance.volume = 1;
+  utterance.onend = () => {
+    if (runId !== speechRunId || speechPaused) return;
+    speechQueueTimer = setTimeout(() => playNextSpeechChunk(runId), getChunkPause(chunk));
+  };
+  utterance.onerror = () => {
+    if (runId !== speechRunId) return;
+    speechQueueTimer = setTimeout(() => playNextSpeechChunk(runId), 180);
+  };
+  synth.speak(utterance);
+}
+
+function buildSpeechQueue(text) {
+  const normalized = normalizeSpeechText(text);
+  const sentences = normalized.match(/[^.!?]+[.!?]+|[^.!?]+$/g) || [normalized];
+  const chunks = [];
+  let current = "";
+
+  sentences.forEach((sentence) => {
+    const clean = sentence.trim();
+    if (!clean) return;
+    if ((current + " " + clean).trim().length > 190 && current) {
+      chunks.push(current.trim());
+      current = clean;
+    } else {
+      current = `${current} ${clean}`.trim();
+    }
+  });
+
+  if (current) chunks.push(current.trim());
+  return chunks.length ? chunks : [normalized];
+}
+
+function normalizeSpeechText(text) {
+  return String(text)
+    .replace(/\bSCBA\b/g, "S C B A")
+    .replace(/\bNFPA\b/g, "N F P A")
+    .replace(/\bIFSAC\b/g, "I F sack")
+    .replace(/\bICC\b/g, "I C C")
+    .replace(/\bAHJ\b/g, "A H J")
+    .replace(/\bCRR\b/g, "C R R")
+    .replace(/\bSOPs\b/g, "S O P's")
+    .replace(/\bSOGs\b/g, "S O G's")
+    .replace(/\bSOP\b/g, "S O P")
+    .replace(/\bSOG\b/g, "S O G")
+    .replace(/\bPPE\b/g, "P P E")
+    .replace(/\bBTUs\b/g, "B T U's")
+    .replace(/\bBTU\b/g, "B T U")
+    .replace(/\bHRR\b/g, "H R R")
+    .replace(/\bH2O\b/g, "H 2 O")
+    .replace(/\bCO2\b/g, "C O 2")
+    .replace(/\bO2\b/g, "O 2")
+    .replace(/\bHCl\b/g, "H C L")
+    .replace(/\bLEL\b/g, "L E L")
+    .replace(/\bLFL\b/g, "L F L")
+    .replace(/\bUEL\b/g, "U E L")
+    .replace(/\bUFL\b/g, "U F L")
+    .replace(/\bBLEVE\b/g, "blevy")
+    .replace(/\bEVs\b/g, "E V's")
+    .replace(/\bEV\b/g, "E V")
+    .replace(/\bPSAP\b/g, "P S A P")
+    .replace(/\bTTY\/TDD\b/g, "T T Y T D D")
+    .replace(/\bTYY\/TDD\b/g, "T T Y T D D")
+    .replace(/\bGIS\b/g, "G I S")
+    .replace(/\bCAD\b/g, "C A D")
+    .replace(/\bMDTs\b/g, "M D T's")
+    .replace(/\bMDT\b/g, "M D T")
+    .replace(/\bEMDs\b/g, "E M D's")
+    .replace(/\bEMD\b/g, "E M D")
+    .replace(/\bFCC\b/g, "F C C")
+    .replace(/\bANI\b/g, "A N I")
+    .replace(/\bALI\b/g, "A L I")
+    .replace(/\bVoIP\b/g, "voice over I P")
+    .replace(/\bNG911\b/g, "Next Generation 9 1 1")
+    .replace(/\bE911\b/g, "Enhanced 9 1 1")
+    .replace(/\bVHF\b/g, "V H F")
+    .replace(/\bUHF\b/g, "U H F")
+    .replace(/\bLUNAR\b/g, "LUNAR: Location, Unit, Name, Air or Assignment, Resources")
+    .replace(/\bIDLH\b/g, "I D L H")
+    .replace(/\bPAHs\b/g, "P A H's")
+    .replace(/\bPAH\b/g, "P A H")
+    .replace(/\bHCN\b/g, "H C N")
+    .replace(/\bCO\b/g, "C O")
+    .replace(/\bASRs\b/g, "A S R's")
+    .replace(/\bASR\b/g, "A S R")
+    .replace(/\bSAR\b/g, "S A R")
+    .replace(/\bAPRs\b/g, "A P R's")
+    .replace(/\bAPR\b/g, "A P R")
+    .replace(/\bPAPRs\b/g, "P A P R's")
+    .replace(/\bPAPR\b/g, "P A P R")
+    .replace(/\bDRD\b/g, "D R D")
+    .replace(/\bEOSTIs\b/g, "E O S T I's")
+    .replace(/\bEOSTI\b/g, "E O S T I")
+    .replace(/\bEBSS\b/g, "E B S S")
+    .replace(/\bFBARs\b/g, "F B A R's")
+    .replace(/\bFBAR\b/g, "F B A R")
+    .replace(/\bRIC UAC\b/g, "R I C U A C")
+    .replace(/\bRIC\b/g, "R I C")
+    .replace(/\bOSHA\b/g, "Osha")
+    .replace(/\bCFR\b/g, "C F R")
+    .replace(/\bICS\b/g, "I C S")
+    .replace(/\bIC\b/g, "I C")
+    .replace(/\bPAR\b/g, "par")
+    .replace(/\bCISM\b/g, "C I S M")
+    .replace(/\bCISD\b/g, "C I S D")
+    .replace(/\bPTSD\b/g, "P T S D")
+    .replace(/\bEAPs\b/g, "E A P's")
+    .replace(/\bEAP\b/g, "E A P")
+    .replace(/\bLPG\b/g, "L P G")
+    .replace(/\bLODD\b/g, "line of duty death")
+    .replace(/\bCPAT\b/g, "C pat")
+    .replace(/\bAEMT\b/g, "A E M T")
+    .replace(/\bEMT\b/g, "E M T")
+    .replace(/\bEMR\b/g, "E M R")
+    .replace(/\bEMS\b/g, "E M S")
+    .replace(/\bPIO\b/g, "P I O")
+    .replace(/\bISO\b/g, "I S O")
+    .replace(/\bEVT\b/g, "E V T")
+    .replace(/\bPASS\b/g, "pass")
+    .replace(/\b5 Es\b/g, "five E's")
+    .replace(/\b50-pound\b/g, "fifty pound")
+    .replace(/\b35 percent\b/g, "thirty-five percent")
+    .replace(/\b65 percent\b/g, "sixty-five percent")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function getChunkPause(chunk) {
+  if (/next section|exam tip|must know/i.test(chunk)) return 520;
+  if (chunk.length < 90) return 260;
+  return 380;
+}
+
+function updatePlayButton() {
+  const button = elements.playSection;
+  if (!button) return;
+  const driving = speakingMode === "drive";
+  const playing = driving && !speechPaused;
+  button.classList.toggle("is-playing", playing);
+  button.setAttribute("aria-label", playing ? "Pause" : driving ? "Resume" : "Play");
+  button.setAttribute("aria-pressed", String(playing));
+  const status = document.getElementById("playStatus");
+  if (status) status.textContent = playing ? "Playing" : driving ? "Paused" : "Tap play to listen";
+  const nowPlaying = document.querySelector(".now-playing");
+  if (nowPlaying) nowPlaying.classList.toggle("is-playing", playing);
+}
+
+let drivePendingNext = false;
+
+function toggleDrivePlayback() {
+  if (drivePendingNext) {
+    cancelSpeech(); // tapped during the gap between sections: stop cleanly
+    return;
+  }
+  if (speakingMode === "drive") {
+    pauseSpeech();
+  } else {
+    playDriveSection();
+  }
+}
+
+function cancelSpeech() {
+  drivePendingNext = false;
+  speechRunId += 1;
+  if (speechQueueTimer) {
+    clearTimeout(speechQueueTimer);
+    speechQueueTimer = null;
+  }
+  speechQueue = [];
+  speechQueueIndex = 0;
+  speechOnEnd = null;
+  speechPaused = false;
+  if (synth) synth.cancel();
+  speakingMode = null;
+  elements.pauseSection.textContent = "Pause";
+  updatePlayButton();
+}
+
+function pauseSpeech() {
+  if (!synth || !speakingMode) return;
+  if (!speechPaused) {
+    speechPaused = true;
+    if (speechQueueTimer) {
+      clearTimeout(speechQueueTimer);
+      speechQueueTimer = null;
+    }
+    synth.pause();
+    elements.pauseSection.textContent = "Resume";
+  } else {
+    speechPaused = false;
+    if (synth.paused) {
+      synth.resume();
+    } else {
+      playNextSpeechChunk(speechRunId);
+    }
+    elements.pauseSection.textContent = "Pause";
+  }
+  updatePlayButton();
+}
+
+function getDriveText(section) {
+  return `${section.title}. ${section.listen} Here is the must-know list. ${section.mustKnow.join(". ")}. Exam tip. ${section.examTip}`;
+}
+
+function renderDrive() {
+  const currentSections = activeSections();
+  if (!currentSections.length) {
+    appState.driveIndex = 0;
+    elements.driveCounter.textContent = "Pick a chapter";
+    elements.driveFocus.textContent = "Chapter";
+    elements.driveSectionTitle.textContent = "Select a chapter to begin";
+    elements.driveScript.textContent = "Choose a chapter from the chapter list above, then press Play to hear the driving study guide.";
+    elements.playSection.disabled = true;
+    elements.previousSection.disabled = true;
+    elements.nextSection.disabled = true;
+    saveState();
+    return;
+  }
+  const index = clampIndex(appState.driveIndex, currentSections.length);
+  const section = currentSections[index];
+  appState.driveIndex = index;
+  elements.driveCounter.textContent = `${index + 1} of ${currentSections.length}`;
+  elements.driveFocus.textContent = section.focus;
+  elements.driveSectionTitle.textContent = section.title;
+  elements.driveScript.textContent = section.listen;
+  elements.playSection.disabled = false;
+  elements.previousSection.disabled = false;
+  elements.nextSection.disabled = false;
+  saveState();
+}
+
+function playDriveSection() {
+  const currentSections = activeSections();
+  if (!currentSections.length) return;
+  const section = currentSections[appState.driveIndex];
+  elements.pauseSection.textContent = "Pause";
+  speak(getDriveText(section), "drive", () => {
+    if (elements.autoAdvance.checked) {
+      appState.driveIndex = clampIndex(appState.driveIndex + 1, currentSections.length);
+      renderDrive();
+      // Keep the pause icon showing during the short gap between sections.
+      speakingMode = "drive";
+      drivePendingNext = true;
+      updatePlayButton();
+      speechQueueTimer = setTimeout(() => {
+        speechQueueTimer = null;
+        drivePendingNext = false;
+        speakingMode = null;
+        playDriveSection();
+      }, 650);
+    }
+  });
+}
+
+function renderStudy() {
+  elements.studyGrid.innerHTML = "";
+  if (!hasChapterSelected()) {
+    const empty = document.createElement("div");
+    empty.className = "empty-state";
+    empty.textContent = "Select a chapter above to show the high-yield study notes.";
+    elements.studyGrid.append(empty);
+    return;
+  }
+  activeSections().forEach((section) => {
+    const card = document.createElement("article");
+    card.className = "study-card";
+    const list = section.mustKnow.map((item) => `<li>${escapeHtml(item)}</li>`).join("");
+    card.innerHTML = `
+      <p class="topic-label">${escapeHtml(section.focus)}</p>
+      <h3>${escapeHtml(section.title)}</h3>
+      <p>${escapeHtml(section.listen)}</p>
+      <ul>${list}</ul>
+      <p class="exam-tip">${escapeHtml(section.examTip)}</p>
+    `;
+    elements.studyGrid.append(card);
+  });
+}
+
+function readFullGuide() {
+  if (!hasChapterSelected()) return;
+  const text = activeSections().map((section) => getDriveText(section)).join(" Take a breath. Next section. ");
+  speak(text, "study");
+}
+
+function renderLengthControl() {
+  const available = activeQuestions().length;
+  $$("#quizLength button").forEach((button) => {
+    const length = Number(button.dataset.length);
+    const tooBig = length > 0 && length > available;
+    button.disabled = tooBig;
+    button.setAttribute("aria-checked", String(length === appState.quizLength && !tooBig));
+  });
+  const note = $("#poolNote");
+  if (note) {
+    note.textContent = available
+      ? `${CHAPTER_LABELS[appState.chapter] || "This chapter"} has ${available} questions.`
+      : "";
+  }
+}
+
+// Asking for more questions than the chapter holds gives the whole chapter.
+function effectiveRoundLength() {
+  const available = activeQuestions().length;
+  if (!appState.quizLength || appState.quizLength > available) return 0;
+  return appState.quizLength;
+}
+
+function startQuiz(pool, mode = "chapter") {
+  quizMode = mode;
+  roundMissed = [];
+  elements.resultActions.hidden = true;
+  const source = pool || activeQuestions();
+  const limit = mode === "chapter" ? effectiveRoundLength() : 0;
+  quizSet = limit ? shuffle(source).slice(0, limit) : source;
+  elements.quizTitle.textContent = mode === "missed" ? "Missed questions" : "Quiz";
+  $("#quizSetup").hidden = mode === "missed";
+  if (!quizSet.length) {
+    quizOrder = [];
+    quizIndex = 0;
+    quizScore = 0;
+    answeredCurrent = false;
+    currentChoiceMap = [];
+    selectedChoice = null;
+    selectedChoiceButton = null;
+    renderQuizEmpty();
+    clearQuizSession();
+    return;
+  }
+  quizOrder = shuffle([...quizSet.keys()]);
+  quizIndex = 0;
+  quizScore = 0;
+  answeredCurrent = false;
+  renderQuizQuestion();
+  saveQuizSession();
+}
+
+/* Save and restore an in-progress round so closing the app does not lose it. */
+function saveQuizSession() {
+  if (!quizSet.length || !quizOrder.length) {
+    appState.quizSession = null;
+  } else {
+    appState.quizSession = {
+      chapter: appState.chapter,
+      mode: quizMode,
+      index: quizIndex,
+      score: quizScore,
+      keys: quizOrder.map((position) => missedKey(quizSet[position])),
+      missedKeys: roundMissed.map(missedKey)
+    };
+  }
+  saveState();
+}
+
+function clearQuizSession() {
+  appState.quizSession = null;
+  saveState();
+}
+
+let questionsByKey = null;
+function findQuestion(key) {
+  if (!questionsByKey) {
+    questionsByKey = new Map();
+    quizQuestions.forEach((question) => {
+      if (!questionsByKey.has(missedKey(question))) questionsByKey.set(missedKey(question), question);
+    });
+  }
+  return questionsByKey.get(key) || null;
+}
+
+function restoreQuizSession() {
+  const session = appState.quizSession;
+  if (!session || session.chapter !== appState.chapter || !Array.isArray(session.keys) || !session.keys.length) {
+    startQuiz();
+    return;
+  }
+  const restored = session.keys.map(findQuestion);
+  if (restored.some((question) => !question)) {
+    startQuiz();
+    return;
+  }
+  quizMode = session.mode === "missed" ? "missed" : "chapter";
+  quizSet = restored;
+  quizOrder = [...quizSet.keys()];
+  quizIndex = Math.min(Math.max(0, Number(session.index) || 0), quizSet.length - 1);
+  quizScore = Math.min(Math.max(0, Number(session.score) || 0), quizSet.length);
+  roundMissed = (session.missedKeys || []).map(findQuestion).filter(Boolean);
+  elements.quizTitle.textContent = quizMode === "missed" ? "Missed questions" : "Quiz";
+  $("#quizSetup").hidden = quizMode === "missed";
+  elements.resultActions.hidden = true;
+  renderQuizQuestion();
+  if (quizIndex > 0) {
+    elements.feedback.className = "feedback";
+    elements.feedback.innerHTML = `<strong>Picked up where you left off</strong>Question ${quizIndex + 1} of ${quizSet.length}, ${quizScore} correct so far.`;
+  }
+}
+
+function missedKey(item) {
+  return `${item.q}||${item.choices ? item.choices[item.answer] : item.answer}`;
+}
+
+function startMissedPractice(items) {
+  const wanted = new Set(items.map(missedKey));
+  const pool = quizQuestions.filter((question) => wanted.has(missedKey(question)));
+  if (!pool.length) return;
+  switchView("quiz");
+  startQuiz(pool, "missed");
+}
+
+function confirmRestartQuiz() {
+  const ok = window.confirm("Restart this round? Your current score will be cleared.");
+  if (!ok) return;
+  startQuiz(quizMode === "missed" ? [...quizSet] : undefined, quizMode);
+}
+
+function renderQuizQuestion() {
+  if (!quizSet.length) {
+    renderQuizEmpty();
+    return;
+  }
+  answeredCurrent = false;
+  selectedChoice = null;
+  selectedChoiceButton = null;
+  const question = quizSet[quizOrder[quizIndex]];
+  currentChoiceMap = buildExamChoices(question);
+  elements.quizCounter.textContent = `Question ${quizIndex + 1} of ${quizSet.length}`;
+  elements.quizScore.textContent = `${quizScore} / ${quizIndex}`;
+  elements.bestScore.textContent = `${appState.bestScore}%`;
+  elements.quizProgress.style.width = `${(quizIndex / quizSet.length) * 100}%`;
+  elements.quizTag.textContent = question.tag;
+  elements.quizContext.hidden = !question.context;
+  elements.quizContext.textContent = question.context ? `Section: ${question.context}` : "";
+  elements.questionText.textContent = question.q;
+  elements.feedback.className = "feedback";
+  elements.feedback.textContent = "";
+  elements.nextQuestion.disabled = true;
+  elements.nextQuestion.textContent = "Check answer";
+  elements.readQuestion.disabled = false;
+  elements.resultActions.hidden = true;
+  elements.answers.innerHTML = "";
+
+  currentChoiceMap.forEach((choiceItem, displayIndex) => {
+    const button = document.createElement("button");
+    button.className = "answer";
+    button.type = "button";
+    button.setAttribute("aria-pressed", "false");
+    const letter = String.fromCharCode(65 + displayIndex);
+    button.setAttribute("aria-label", `${letter}. ${choiceItem.choice}`);
+    button.innerHTML = `<span class="key" aria-hidden="true">${letter}</span><span class="answer-text">${escapeHtml(choiceItem.choice)}</span><span class="mark" aria-hidden="true"></span>`;
+    button.addEventListener("click", () => selectQuizAnswer(choiceItem, button));
+    elements.answers.append(button);
+  });
+}
+
+const MARK_RIGHT = '<svg viewBox="0 0 24 24" class="mark"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+const MARK_WRONG = '<svg viewBox="0 0 24 24" class="mark"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+
+function selectQuizAnswer(choiceItem, button) {
+  if (answeredCurrent) return;
+  $$(".answer").forEach((answerButton) => {
+    answerButton.classList.remove("is-selected");
+    answerButton.setAttribute("aria-pressed", "false");
+  });
+  selectedChoice = choiceItem;
+  selectedChoiceButton = button;
+  button.classList.add("is-selected");
+  button.setAttribute("aria-pressed", "true");
+  elements.nextQuestion.disabled = false;
+}
+
+function renderQuizEmpty() {
+  elements.quizCounter.textContent = "Pick a chapter";
+  elements.quizScore.textContent = "0 / 0";
+  elements.bestScore.textContent = `${appState.bestScore}%`;
+  elements.quizProgress.style.width = "0%";
+  elements.quizTag.textContent = "Chapter";
+  elements.questionText.textContent = "Pick a chapter above to start a practice round.";
+  elements.quizContext.hidden = true;
+  elements.resultActions.hidden = true;
+  elements.readQuestion.disabled = true;
+  elements.answers.innerHTML = "";
+  elements.feedback.className = "feedback";
+  elements.feedback.textContent = "";
+  elements.nextQuestion.disabled = true;
+  elements.nextQuestion.textContent = "Check answer";
+}
+
+function answerQuestion(choiceItem, button) {
+  if (answeredCurrent) return;
+  answeredCurrent = true;
+  const question = quizSet[quizOrder[quizIndex]];
+  const isCorrect = choiceItem.isCorrect;
+
+  if (isCorrect) {
+    quizScore += 1;
+    elements.feedback.className = "feedback good";
+    elements.feedback.innerHTML = `<strong>Correct</strong>${escapeHtml(question.why)}`;
+    if (quizMode === "missed") removeMissed(question);
+  } else {
+    elements.feedback.className = "feedback bad";
+    elements.feedback.innerHTML = `<strong>Not quite</strong>${escapeHtml(question.why)}`;
+    addMissed(question);
+    roundMissed.push(question);
+  }
+
+  $$(".answer").forEach((answerButton, displayIndex) => {
+    const mapped = currentChoiceMap[displayIndex];
+    answerButton.disabled = true;
+    answerButton.classList.remove("is-selected");
+    const mark = answerButton.querySelector(".mark");
+    if (mapped.isCorrect) {
+      answerButton.classList.add("is-correct");
+      if (mark) mark.outerHTML = MARK_RIGHT;
+    } else if (answerButton !== button) {
+      answerButton.classList.add("is-dim");
+    }
+  });
+  if (!isCorrect) {
+    button.classList.add("is-wrong");
+    const mark = button.querySelector(".mark");
+    if (mark) mark.outerHTML = MARK_WRONG;
+  }
+
+  elements.quizScore.textContent = `${quizScore} / ${quizIndex + 1}`;
+  elements.quizProgress.style.width = `${((quizIndex + 1) / quizSet.length) * 100}%`;
+  elements.nextQuestion.disabled = false;
+  elements.nextQuestion.textContent = quizIndex === quizSet.length - 1 ? "See results" : "Next question";
+  elements.feedback.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  saveQuizSession();
+}
+
+function removeMissed(question) {
+  const key = missedKey(question);
+  const before = appState.missed.length;
+  appState.missed = appState.missed.filter((item) => missedKey(item) !== key);
+  if (appState.missed.length !== before) {
+    saveState();
+    renderMissedBadge();
+  }
+}
+
+function addMissed(question) {
+  const key = missedKey(question);
+  const existing = appState.missed.find((item) => missedKey(item) === key);
+  if (!existing) {
+    appState.missed.unshift({
+      q: question.q,
+      answer: question.choices[question.answer],
+      why: question.why,
+      tag: question.tag,
+      context: question.context || "",
+      chapter: question.chapter
+    });
+    appState.missed = appState.missed.slice(0, 60);
+    saveState();
+    renderMissedBadge();
+  }
+}
+
+function goNextQuestion() {
+  if (!answeredCurrent) {
+    if (!selectedChoice || !selectedChoiceButton) return;
+    answerQuestion(selectedChoice, selectedChoiceButton);
+    return;
+  }
+  if (quizIndex === quizSet.length - 1) {
+    finishQuiz();
+    return;
+  }
+  quizIndex += 1;
+  renderQuizQuestion();
+  saveQuizSession();
+}
+
+function finishQuiz() {
+  const percent = Math.round((quizScore / quizSet.length) * 100);
+  appState.bestScore = Math.max(appState.bestScore, percent);
+  clearQuizSession();
+  elements.quizProgress.style.width = "100%";
+  elements.quizCounter.textContent = "Round complete";
+  elements.bestScore.textContent = `${appState.bestScore}%`;
+  elements.quizTag.textContent = quizMode === "missed" ? "Missed-question round" : "Results";
+  elements.quizContext.hidden = true;
+  elements.questionText.textContent = `${quizScore} of ${quizSet.length} correct`;
+  elements.answers.innerHTML = `<p class="result-score">${percent}%</p>`;
+  elements.feedback.className = percent >= 80 ? "feedback good" : "feedback bad";
+  elements.feedback.innerHTML = percent >= 80
+    ? "<strong>Passing pace</strong>Clear the Review tab, then try a longer round."
+    : `<strong>Keep working</strong>Most exams require 70–80%. Retry the ${roundMissed.length} you missed while they are fresh.`;
+  elements.resultActions.hidden = false;
+  elements.retryMissedRound.hidden = !roundMissed.length;
+  elements.nextQuestion.disabled = true;
+  elements.readQuestion.disabled = true;
+}
+
+function readCurrentQuestion() {
+  if (!quizSet.length) return;
+  const question = quizSet[quizOrder[quizIndex]];
+  const answerText = currentChoiceMap
+    .map(({ choice }, index) => `${String.fromCharCode(65 + index)}. ${choice}.`)
+    .join(" ");
+  speak(`${question.q} Your choices are. ${answerText}`, "quiz");
+}
+
+function renderCard() {
+  const currentCards = activeCards();
+  if (!currentCards.length) {
+    appState.cardIndex = 0;
+    elements.cardCounter.textContent = "Pick a chapter";
+    elements.cardKicker.textContent = "Chapter";
+    elements.cardFront.textContent = "Select a chapter to review flashcards.";
+    elements.cardHint.textContent = "Use the chapter picker at the top";
+    elements.flashcard.classList.remove("is-flipped");
+    saveState();
+    return;
+  }
+  const index = clampIndex(appState.cardIndex, currentCards.length);
+  appState.cardIndex = index;
+  const [front, back] = currentCards[index];
+  elements.cardCounter.textContent = `${index + 1} of ${currentCards.length}`;
+  elements.cardKicker.textContent = cardFlipped ? "Answer" : "Term";
+  elements.cardFront.textContent = cardFlipped ? back : front;
+  elements.cardHint.textContent = cardFlipped ? "Tap to see the term" : "Tap to flip";
+  elements.flashcard.classList.toggle("is-flipped", cardFlipped);
+  saveState();
+}
+
+function moveCard(offset) {
+  if (!activeCards().length) return;
+  cardFlipped = false;
+  appState.cardIndex = clampIndex(appState.cardIndex + offset, activeCards().length);
+  renderCard();
+}
+
+function markCard(kind) {
+  if (!activeCards().length) return;
+  const term = activeCards()[appState.cardIndex][0];
+  appState.knownCards = appState.knownCards.filter((item) => item !== term);
+  appState.needsWorkCards = appState.needsWorkCards.filter((item) => item !== term);
+  if (kind === "known") appState.knownCards.push(term);
+  if (kind === "needsWork") appState.needsWorkCards.push(term);
+  saveState();
+  moveCard(1);
+}
+
+function readCurrentCard() {
+  if (!activeCards().length) return;
+  const [front, back] = activeCards()[appState.cardIndex];
+  speak(`${front}. ${back}`, "card");
+}
+
+function renderMissedBadge() {
+  const count = activeMissed().length;
+  elements.missedBadge.hidden = !count;
+  elements.missedBadge.textContent = count > 99 ? "99+" : String(count);
+}
+
+function renderMissedScope() {
+  $$("#missedScope button").forEach((button) => {
+    button.setAttribute("aria-checked", String(button.dataset.scope === appState.missedScope));
+  });
+  const other = appState.missed.length - appState.missed.filter((item) => appState.chapter === "all" || item.chapter === appState.chapter).length;
+  $("#missedScope").hidden = !appState.chapter || appState.chapter === "all" || (!other && appState.missedScope === "chapter");
+}
+
+function renderMissed() {
+  elements.missedList.innerHTML = "";
+  renderMissedScope();
+  renderMissedBadge();
+  const missedItems = activeMissed();
+  elements.practiceMissed.hidden = !missedItems.length;
+  elements.practiceMissed.textContent = `Quiz me on these ${missedItems.length}`;
+  if (!missedItems.length) {
+    const empty = document.createElement("div");
+    empty.className = "empty-state";
+    empty.textContent = hasChapterSelected()
+      ? `No missed questions saved for ${CHAPTER_LABELS[appState.chapter]}. Take a quiz and anything missed will show up here.${appState.missed.length ? " Tap All chapters to see the rest." : ""}`
+      : "Select a chapter above to review missed questions, or choose All Chapters.";
+    elements.missedList.append(empty);
+    return;
+  }
+
+  missedItems.forEach((item) => {
+    const card = document.createElement("article");
+    card.className = "missed-item";
+    card.innerHTML = `
+      <p class="topic-label">${escapeHtml(item.tag)}</p>
+      ${item.context ? `<p class="hint">Section: ${escapeHtml(item.context)}</p>` : ""}
+      <h3>${escapeHtml(item.q)}</h3>
+      <p class="answer-line">${escapeHtml(item.answer)}</p>
+      <p>${escapeHtml(item.why)}</p>
+    `;
+    elements.missedList.append(card);
+  });
+}
+
+function escapeHtml(value) {
+  return String(value)
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;")
+    .replaceAll("'", "&#039;");
+}
+
+function registerServiceWorker() {
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker
+      .register("sw.js?v=38", { updateViaCache: "none" })
+      .then((registration) => {
+        registration.update().catch(() => {});
+
+        document.addEventListener("visibilitychange", () => {
+          if (document.visibilityState === "visible") {
+            registration.update().catch(() => {});
+          }
+        });
+
+        window.setInterval(() => {
+          registration.update().catch(() => {});
+        }, 60 * 60 * 1000);
+      })
+      .catch(() => {});
+  }
+}
+
+function bindEvents() {
+  elements.themeToggle.addEventListener("click", () => {
+    appState.themeChosen = true;
+    setTheme(appState.theme === "dark" ? "light" : "dark");
+  });
+
+  elements.chapterSelect.addEventListener("change", () => {
+    changeChapter(elements.chapterSelect.value);
+  });
+
+  $$(".tab").forEach((tab) => {
+    tab.addEventListener("click", () => switchView(tab.dataset.view));
+  });
+
+  elements.voiceSelect.addEventListener("change", () => {
+    appState.voiceName = elements.voiceSelect.value;
+    saveState();
+  });
+
+  elements.rateControl.addEventListener("input", () => {
+    appState.rate = Number(elements.rateControl.value);
+    elements.rateLabel.textContent = `${appState.rate.toFixed(2)}x`;
+    saveState();
+  });
+
+  elements.playSection.addEventListener("click", toggleDrivePlayback);
+  elements.pauseSection.addEventListener("click", pauseSpeech);
+  elements.previewVoice.addEventListener("click", () => {
+    speak("This is the natural coach voice. Chapter 5 is fire behavior. The goal is to remember combustion, the fire triangle, heat transfer, fire classes, flashover, backdraft, and how to read smoke.", "preview");
+  });
+  elements.previousSection.addEventListener("click", () => {
+    cancelSpeech();
+    appState.driveIndex = clampIndex(appState.driveIndex - 1, activeSections().length);
+    renderDrive();
+  });
+  elements.nextSection.addEventListener("click", () => {
+    cancelSpeech();
+    appState.driveIndex = clampIndex(appState.driveIndex + 1, activeSections().length);
+    renderDrive();
+  });
+
+  elements.readStudyGuide.addEventListener("click", readFullGuide);
+  elements.readQuestion.addEventListener("click", readCurrentQuestion);
+  elements.restartQuiz.addEventListener("click", confirmRestartQuiz);
+  elements.nextQuestion.addEventListener("click", goNextQuestion);
+
+  elements.flashcard.addEventListener("click", () => {
+    cardFlipped = !cardFlipped;
+    renderCard();
+  });
+  elements.prevCard.addEventListener("click", () => moveCard(-1));
+  elements.readCard.addEventListener("click", readCurrentCard);
+  elements.needWork.addEventListener("click", () => markCard("needsWork"));
+  elements.knowCard.addEventListener("click", () => markCard("known"));
+
+  elements.clearMissed.addEventListener("click", () => {
+    const showing = activeMissed();
+    if (!showing.length) return;
+    const scopeLabel = appState.missedScope === "all" || !appState.chapter || appState.chapter === "all"
+      ? "every saved missed question"
+      : `the ${showing.length} saved for ${CHAPTER_LABELS[appState.chapter]}`;
+    if (!window.confirm(`Clear ${scopeLabel}?`)) return;
+    const drop = new Set(showing.map(missedKey));
+    appState.missed = appState.missed.filter((item) => !drop.has(missedKey(item)));
+    saveState();
+    renderMissed();
+  });
+
+  $$("#quizLength button").forEach((button) => {
+    button.addEventListener("click", () => {
+      appState.quizLength = Number(button.dataset.length);
+      saveState();
+      renderLengthControl();
+      startQuiz();
+    });
+  });
+  $$("#missedScope button").forEach((button) => {
+    button.addEventListener("click", () => {
+      appState.missedScope = button.dataset.scope;
+      saveState();
+      renderMissed();
+    });
+  });
+  elements.newRound.addEventListener("click", () => startQuiz());
+  elements.retryMissedRound.addEventListener("click", () => startQuiz([...roundMissed], "missed"));
+  elements.practiceMissed.addEventListener("click", () => startMissedPractice(activeMissed()));
+
+  document.addEventListener("keydown", (event) => {
+    if (!$("#quizView").classList.contains("is-active")) return;
+    if (event.target.closest("select, input, textarea") || event.metaKey || event.ctrlKey || event.altKey) return;
+    const letter = event.key.toUpperCase();
+    const index = /^[1-4]$/.test(event.key) ? Number(event.key) - 1 : "ABCD".indexOf(letter);
+    if (index >= 0 && letter.length === 1) {
+      const button = $$(".answer")[index];
+      if (button && !button.disabled) {
+        event.preventDefault();
+        button.click();
+      }
+    } else if (event.key === "Enter" && !elements.nextQuestion.disabled
+      && (!event.target.closest("button") || (event.target.closest(".answer") && (selectedChoice || answeredCurrent)))) {
+      event.preventDefault();
+      goNextQuestion();
+    }
+  });
+
+  window.addEventListener("pagehide", cancelSpeech);
+}
+
+async function init() {
+  setTheme(appState.theme);
+  await ensureChapter(appState.chapter);
+  elements.chapterSelect.value = appState.chapter;
+  renderPlate();
+  renderLengthControl();
+  elements.rateControl.value = String(appState.rate);
+  elements.rateLabel.textContent = `${appState.rate.toFixed(2)}x`;
+  bindEvents();
+  renderDrive();
+  renderStudy();
+  restoreQuizSession();
+  renderCard();
+  renderMissed();
+  loadVoices();
+  if (synth) {
+    synth.onvoiceschanged = loadVoices;
+  }
+  registerServiceWorker();
+}
+
+
+/* ---------- v29 iOS navigation shell ---------- */
+function setupIosShell() {
+  const navbar = $("#navbar");
+  const navTitle = $("#navTitle");
+  const sheet = $("#chapterSheet");
+  const backdrop = $("#sheetBackdrop");
+  const list = $("#chapterList");
+  const search = $("#chapterSearch");
+  const artworkLabel = $("#artworkLabel");
+  const nowPlaying = $(".now-playing");
+  let lastFocus = null;
+
+  const onScroll = () => navbar.classList.toggle("is-scrolled", window.scrollY > 36);
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  const chapterRow = $("#chapterRow");
+  const placeChapterRow = (viewName) => {
+    const head = $(`#${viewName}View .view-head`);
+    if (head) head.after(chapterRow);
+  };
+  placeChapterRow("drive");
+
+  window.onViewChange = (viewName) => {
+    placeChapterRow(viewName);
+    const tab = $(`.tab[data-view="${viewName}"] span`);
+    navTitle.textContent = tab ? tab.textContent : "";
+    window.scrollTo({ top: 0 });
+    onScroll();
+  };
+  $$(".tab").forEach((tab) => {
+    tab.addEventListener("click", () => {
+      if (tab.classList.contains("is-active")) window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  });
+
+  const syncArtwork = () => {
+    const text = elements.plateNumber.textContent.trim();
+    artworkLabel.textContent = text || "FF";
+    elements.plateNumber.classList.toggle("is-long", text.length > 2);
+    artworkLabel.style.fontSize = text.length > 2 ? "clamp(48px, 16vw, 72px)" : "";
+  };
+  new MutationObserver(syncArtwork).observe(elements.plateNumber, { childList: true, characterData: true, subtree: true });
+  syncArtwork();
+
+
+  const CHECK = '<svg class="sheet-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+  function buildList(filter = "") {
+    const query = filter.trim().toLowerCase();
+    const options = Array.from(elements.chapterSelect.options).filter((option) => option.value);
+    const groups = [
+      { name: "Firefighter chapters", items: options.filter((o) => /^ch\d+$/.test(o.value)) },
+      { name: "More", items: options.filter((o) => !/^ch\d+$/.test(o.value)) }
+    ];
+    list.innerHTML = "";
+    let shown = 0;
+    groups.forEach((group) => {
+      const items = group.items.filter((o) => !query || o.textContent.toLowerCase().includes(query));
+      if (!items.length) return;
+      const header = document.createElement("p");
+      header.className = "sheet-section";
+      header.textContent = group.name;
+      const wrap = document.createElement("div");
+      wrap.className = "sheet-group";
+      items.forEach((option) => {
+        const match = option.textContent.match(/^Chapter (\d+):\s*(.+)$/);
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "sheet-item";
+        button.setAttribute("role", "option");
+        button.setAttribute("aria-selected", String(option.value === appState.chapter));
+        const badge = match ? match[1] : option.value === "ems" ? "+" : "∗";
+        const badgeClass = match ? "" : option.value === "ems" ? " alt" : " all";
+        const name = match ? match[2] : option.value === "ems" ? "EMS: Emergency Medical Care" : "All chapters";
+        button.innerHTML = `<span class="sheet-num${badgeClass}" aria-hidden="true">${badge}</span><span class="sheet-name">${escapeHtml(name)}</span>${CHECK}`;
+        button.setAttribute("aria-label", option.textContent);
+        button.addEventListener("click", () => {
+          $$(".sheet-item").forEach((item) => item.setAttribute("aria-selected", "false"));
+          button.setAttribute("aria-selected", "true");
+          elements.chapterSelect.value = option.value;
+          elements.chapterSelect.dispatchEvent(new Event("change"));
+          setTimeout(closeSheet, 180);
+        });
+        wrap.append(button);
+        shown += 1;
+      });
+      list.append(header, wrap);
+    });
+    if (!shown) {
+      list.innerHTML = `<p class="sheet-empty">No chapters match “${escapeHtml(filter)}”.</p>`;
+    }
+  }
+
+  function openSheet() {
+    lastFocus = document.activeElement;
+    search.value = "";
+    buildList();
+    sheet.hidden = false;
+    backdrop.hidden = false;
+    sheet.classList.remove("is-closing");
+    backdrop.classList.remove("is-closing");
+    document.body.classList.add("sheet-open");
+    const selected = list.querySelector('[aria-selected="true"]');
+    requestAnimationFrame(() => {
+      if (selected) selected.scrollIntoView({ block: "center" });
+      sheet.focus({ preventScroll: true });
+    });
+  }
+
+  function closeSheet() {
+    if (sheet.hidden || sheet.classList.contains("is-closing")) return;
+    sheet.classList.add("is-closing");
+    backdrop.classList.add("is-closing");
+    setTimeout(() => {
+      sheet.hidden = true;
+      backdrop.hidden = true;
+      sheet.style.transform = "";
+      document.body.classList.remove("sheet-open");
+      if (lastFocus) lastFocus.focus({ preventScroll: true });
+    }, 230);
+  }
+
+  $("#openChapters").addEventListener("click", openSheet);
+  $("#chapterRow").addEventListener("click", openSheet);
+  $("#closeSheet").addEventListener("click", closeSheet);
+  backdrop.addEventListener("click", closeSheet);
+  search.addEventListener("input", () => buildList(search.value));
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && !sheet.hidden) closeSheet();
+  });
+
+  // Drag the sheet down by its top bar to dismiss, like a native sheet.
+  let startY = null;
+  const dragArea = [$(".grabber"), $(".sheet-bar")];
+  dragArea.forEach((el) => {
+    el.addEventListener("touchstart", (event) => { startY = event.touches[0].clientY; sheet.style.animation = "none"; }, { passive: true });
+    el.addEventListener("touchmove", (event) => {
+      if (startY === null) return;
+      const delta = Math.max(0, event.touches[0].clientY - startY);
+      sheet.style.transform = `translateY(${delta}px)`;
+    }, { passive: true });
+    el.addEventListener("touchend", (event) => {
+      if (startY === null) return;
+      const delta = event.changedTouches[0].clientY - startY;
+      startY = null;
+      sheet.style.animation = "";
+      if (delta > 110) {
+        sheet.style.transform = "";
+        closeSheet();
+      } else {
+        sheet.style.transition = "transform 200ms ease";
+        sheet.style.transform = "";
+        setTimeout(() => { sheet.style.transition = ""; }, 220);
+      }
+    });
+  });
+
+  const versionCell = document.getElementById("appVersion");
+  if (versionCell) versionCell.textContent = APP_VERSION;
+
+  const resetButton = document.getElementById("resetProgress");
+  if (resetButton) {
+    resetButton.addEventListener("click", () => {
+      if (!window.confirm("Reset saved progress on this device? Your best score, missed questions and current round will be cleared.")) return;
+      try { localStorage.removeItem(STORAGE_KEY); } catch {}
+      window.location.reload();
+    });
+  }
+
+  const updateButton = document.getElementById("forceUpdate");
+  if (updateButton) {
+    updateButton.addEventListener("click", async () => {
+      updateButton.textContent = "Checking…";
+      try {
+        if ("caches" in window) {
+          const names = await caches.keys();
+          await Promise.all(names.map((name) => caches.delete(name)));
+        }
+        if (navigator.serviceWorker) {
+          const registrations = await navigator.serviceWorker.getRegistrations();
+          await Promise.all(registrations.map((registration) => registration.unregister()));
+        }
+      } catch {}
+      window.location.reload(true);
+    });
+  }
+
+  // First visit: open the chapter picker so there is something to study.
+  if (!appState.chapter) setTimeout(openSheet, 400);
+}
+
+init();
+setupIosShell();
