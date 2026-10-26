@@ -1,5 +1,5 @@
 const CACHE_PREFIX = "ff-study-coach-";
-const CACHE_NAME = `${CACHE_PREFIX}v46`;
+const CACHE_NAME = `${CACHE_PREFIX}v54`;
 const FONT_CACHE = "ff-study-coach-fonts";
 const ASSETS = [
   "index.html",

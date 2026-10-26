@@ -25313,8 +25313,8 @@ quizQuestions.forEach((question, questionIndex) => {
 // Chapters 3, 4, and 7 retain their manual questions and receive only enough
 // source-reviewed questions to reach 40. Later chapters and EMS use the rebuilt bank.
 if (Array.isArray(window.EXAM_QUALITY_BANK)) {
-  const keepManualChapters = new Set(["ch1", "ch2", "ch3", "ch4", "ch5", "ch6", "ch7"]);
-  const completeManualChapters = new Set(["ch1", "ch2", "ch5", "ch6"]);
+  const keepManualChapters = new Set(["ch1", "ch2", "ch4", "ch7"]);
+  const completeManualChapters = new Set(["ch1", "ch2"]);
   const rebuiltByChapter = new Map();
 
   window.EXAM_QUALITY_BANK.forEach((question) => {
@@ -25414,11 +25414,11 @@ flashcards.sort(compareByChapter);
 const STORAGE_KEY = "ff-study-coach-v8";
 // Bumped whenever the question bank changes. A new value drops any round that was
 // in progress, so a fresh deploy never resumes a quiz built from the old questions.
-const BANK_VERSION = 43;
+const BANK_VERSION = 51;
 // The lengths the picker offers. A chapter holds 24 to 44 questions, so anything
 // larger than the chapter's own pool is disabled rather than silently truncated.
 const ROUND_LENGTHS = [0, 10, 20, 30];
-const APP_VERSION = "43.0";
+const APP_VERSION = "51.0";
 const VOICE_TUNING_VERSION = 2;
 const synth = window.speechSynthesis;
 
