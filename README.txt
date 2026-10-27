@@ -1,5 +1,5 @@
 FIREFIGHTER STUDY COACH
-Clean build - October 2026 (app version 51.1)
+Clean build - October 2026 (app version 52.0)
 
 UPLOADING
 
@@ -51,26 +51,20 @@ and an unfinished quiz round. An unfinished round is dropped automatically when
 the question bank changes, so you never resume a round built from old questions.
 
 
-FILE LAYOUT AND LOADING (27 October 2026, v51.1)
-
-The app was reorganised to load quickly on a phone. No question, note or
-flashcard changed - the content is identical to v51.0, verified field by field
-against the previous build.
+FILE LAYOUT AND LOADING (27 October 2026)
 
 Everything sits in one flat folder. There are no subdirectories, so the whole
-site can be uploaded in a single drag.
-
-What changed:
+site uploads in a single batch.
 
   - Chapter material is split one file per chapter, named data-<chapter>.json,
-    and fetched the first time that chapter is opened. Opening a chapter now
+    and fetched the first time that chapter is opened. Opening a chapter
     downloads that chapter instead of all thirty-seven. The median chapter file
-    is about 28 KB; the largest, chapter 6, is 256 KB.
-  - The old build shipped every chapter's raw material plus the code that merged
-    and rewrote it, then threw most of that away at startup, because chapters 3,
-    5, 6, 8-36 and EMS are served from the rebuilt bank. That merge now happens
-    once, at build time. question-bank.js is gone; app.js fell from 1.19 MB to
-    59 KB.
+    is about 32 KB; the largest, chapter 6, is 256 KB.
+  - Earlier builds shipped every chapter's raw material plus the code that
+    merged and rewrote it, then threw most of that away at startup, because
+    chapters 3, 5, 6, 8-36 and EMS are served from the rebuilt bank. That merge
+    now happens once, at build time. question-bank.js is gone; app.js fell from
+    1.19 MB to 59 KB.
   - The service worker used to fetch every file from the network first and fall
     back to the cache, so every launch waited on the connection even when the
     files were already stored. The shell is now served from the cache and
@@ -81,14 +75,13 @@ What changed:
 First load before a chapter is picked:
 
   index.html            16 KB
-  styles.css            27 KB
+  styles.css            28 KB
   app.js                59 KB
   data-manifest.json     2 KB
   -----------------------------
-  total                104 KB    (was 4.75 MB)
+  total                105 KB    (4.75 MB before this change)
 
-Then one chapter file, about 28 KB for a typical chapter. Earlier versions
-loaded 4.75 MB before the first question could be shown.
+Then one chapter file, about 32 KB for a typical chapter.
 
 Files that ship - 44 files, all at the same level:
 
@@ -98,22 +91,20 @@ Files that ship - 44 files, all at the same level:
 
 question-bank.js is no longer used and should be deleted from the repository.
 
-Rebuilding: a chapter rewrite follows exactly the same steps as before - the
-authored chapter files and the per-chapter rebuild scripts are unchanged. The
-difference is the last step: instead of shipping question-bank.js, the build
-runs the old merge once and writes the data-*.json files, bumping only the
-hash of the chapter that changed.
-
 
 QUESTION COUNTS
 
-  Chapters 1, 2, 4, 7   32 to 44 questions each   (original hand-written set)
-  Chapters 8-11, 13, 18-28   24 to 33 questions each   (written October 2026)
+  Chapters 1, 2, 4      32 to 44 questions each   (original hand-written set)
+  Chapters 8, 9, 11, 19-28   24 to 33 questions each   (written October 2026)
   Chapter 3        380 questions             (rewritten 26 October 2026)
   Chapter 5        330 questions             (rewritten 26 October 2026)
   Chapter 6        639 questions             (rewritten 26 October 2026)
+  Chapter 7        428 questions             (rewritten 27 October 2026)
+  Chapter 10       335 questions             (rewritten 27 October 2026)
   Chapter 12       507 questions             (rewritten 26 October 2026)
+  Chapter 13       477 questions             (rewritten 27 October 2026)
   Chapter 14       605 questions             (rewritten 26 October 2026)
+  Chapter 18       397 questions             (rewritten 27 October 2026)
   Chapter 15       498 questions             (rewritten 26 October 2026)
   Chapter 16       473 questions             (rewritten 26 October 2026)
   Chapter 17       360 questions             (rewritten 26 October 2026)
@@ -126,7 +117,7 @@ QUESTION COUNTS
   Chapter 35       152 questions             (rewritten 24 October 2026)
   Chapter 36       96 questions              (rewritten 24 October 2026)
   EMS              257 questions             (rewritten 24 October 2026)
-  Total            5,986 questions
+  Total            7,496 questions
 
 Every question in the app is hand-written. The auto-generated questions that
 asked which outline heading a fragment was filed under have been removed
@@ -135,25 +126,25 @@ entirely.
 
 WHAT WAS CHECKED
 
-Run against all 5,986 questions:
+Run against all 6,352 questions:
 
   - every question has exactly four distinct choices
   - every question has a correct answer and an explanation
   - no question repeats its stem within a chapter
   - no correct answer appears inside its own question text
   - every explanation matches its correct answer
-  - for chapters 3, 5, 6, 12, 14, 15, 16 and 17, chapters 8-36 and EMS, every
-    correct answer traces back to the source text of that chapter
+  - for chapters 3, 5, 6, 12, 14, 15, 16, 17 and 18, chapters 8-36 and EMS,
+    every correct answer traces back to the source text of that chapter
 
 All of these passed.
 
 
-ROUND LENGTH
+ROUND LENGTH (27 October 2026)
 
-No chapter holds 50 questions — the range is 24 to 44 — so the old "50" option
-behaved exactly like "All". The picker now offers 10, 20, 30 and All, names the
-chapter's actual question count, and disables any length the chapter cannot
-fill.
+The picker offers 25, 50 and All. It names the chapter's actual question count
+and disables any length the chapter cannot fill, so a chapter still on its
+short October set offers only All, or 25 and All. Asking for more questions
+than a chapter holds gives the whole chapter rather than a short round.
 
 
 EMS REWRITE (24 October 2026)
@@ -560,7 +551,7 @@ lecture outline (LOUT) and the lecture slides (SLID) with their speaker notes.
 It went from 40 questions to 330. This chapter has no skill drills.
 
 Chapter 5 has also been moved into the main question bank, the way chapter 3
-was. Chapters 1, 2, 4 and 7 still work the old way.
+was. Chapters 1, 2 and 4 still work the old way.
 
 The questions follow the chapter's five learning objectives:
 
@@ -600,7 +591,7 @@ notes. It went from 44 questions to 639, the most of any chapter in the app.
 This chapter has no skill drills.
 
 Chapter 6 has also been moved into the main question bank, the way chapters 3
-and 5 were. Chapters 1, 2, 4 and 7 still work the old way.
+and 5 were. Chapters 1, 2 and 4 still work the old way.
 
 The questions follow the chapter's learning objectives:
 
@@ -638,6 +629,151 @@ The questions follow the chapter's learning objectives:
 The chapter's key-terms glossary is also covered, since that is where the
 precise definitions of the wall types, truss types, load types and construction
 types live.
+
+On this chapter the correct answer is the longest choice 33% of the time,
+against 25% by chance.
+
+
+CHAPTER 18 REWRITE (27 October 2026)
+
+Chapter 10 - Water Supply Systems - was rebuilt from the chapter review (CHRV),
+the lecture outline (LOUT), the lecture slides (SLID) with their speaker notes,
+and the skill drill slides (SDRS). It went from 28 questions to 335. All four
+course files arrived intact, so nothing had to be salvaged.
+
+The questions follow the chapter's five learning objectives:
+
+  - water sources and distribution systems: the three components of a municipal
+    system, the NFPA 1140 minimum of 250 gpm at 20 psi residual for 2 hours,
+    treatment, gravity-feed and combination systems, elevated storage towers,
+    the three sizes of water main (primary feeder or trunk line, secondary
+    feeder or branch line, and distributor pipe), the grid layout and dead-end
+    mains, and the control and shut-off valves
+  - the types of fire hydrant and how they operate: the hydrant components,
+    dry barrel (frost-proof) hydrants with the main valve below the frost line,
+    wet barrel hydrants with a valve on every outlet, the gate valve, and the
+    dry or drafting hydrant, which is a different thing entirely
+  - fire hydraulics: water flow and flow rate, water pressure in psi, potential
+    and kinetic energy, static, normal operating and residual pressure, the
+    four factors that drive friction loss, elevation or head pressure with the
+    4.34 psi per 10 ft figure, and water hammer at seven or more times static
+    pressure
+  - maintaining hydrants: inspection annually and testing every five years,
+    visibility and accessibility, the flow rate color code, and the two-hydrant
+    flow test with a cap gauge on the residual hydrant and a flow meter or
+    Pitot gauge on the flow hydrant, read against a 20 psi residual minimum
+  - rural water supply: static sources, drafting within 20 ft, portable pumps,
+    the strainer and its 24 in. of clearance, portable tanks of 600 to 5000
+    gallons in metal-frame and self-expanding types, the dump valve offloading
+    3000 gallons a minute, and water shuttle operations
+
+Skill drills 10-1 through 10-7 are covered, as is the chapter's 55-term key-term
+glossary.
+
+Chapter 7 - Firefighter Tools and Equipment - was rebuilt from the chapter
+review (CHRV), the lecture outline (LOUT), the lecture slides (SLID) with their
+speaker notes, and the skill drill slides (SDRS). It went from 39 questions to
+428, and it was also moved out of app.js so the chapter now comes entirely from
+the question bank. The lecture slides arrived truncated and all 44 slides were
+recovered from their intact ZIP members; only the embedded images were lost.
+
+The questions follow the chapter's three learning objectives:
+
+  - general considerations: hand tools that extend or multiply the actions of
+    the body, power tools with a mechanically driven source of power, hydraulic
+    tools that use pressurized fluid, understanding a tool and your own limits,
+    PPE and manufacturer instructions, and the carrying rules - nothing too
+    heavy or meant for two people, lift with the legs, sharp edges away from
+    the body, long tools carried head down, and nothing left on the ground
+  - the correct tool for the job, organized by the five functions: rotating
+    tools (every wrench from box-end to speed socket, plus pliers and the
+    spanner and hydrant wrenches), cutting tools (the axes, bolt cutter, the
+    5700-degree cutting torch, the four handsaws, hydraulic shears and the four
+    power saws), pushing and pulling tools (all nine hooks), prying and
+    spreading tools (the bars, the Halligan and its adze, the Hux bar, Kelly
+    tool, hydraulic spreader, rabbit tool and Hydra-Ram), striking tools
+    (battering ram, chisel, hammer, mallet, the 6-lb maul and sledgehammer),
+    multiple-function tools including the multi-tool and THE PIG, and the
+    special-use forcible entry tools - the spring-loaded center punch, shove
+    knife, K tool and come along. The six phases of fire ground operations are
+    covered in order, from response and size-up through salvage and overhaul,
+    with the basic tool set for an interior attack and the extra equipment the
+    rapid intervention crew carries
+  - cleaning and inspecting tools, and documenting anything taken out of
+    service: water and mild soap, steel wool for rust, drying metal parts,
+    lubricant on unpainted metal but never on a striking surface, linseed oil
+    rather than paint or varnish on a wood handle, soap and water on fiberglass,
+    the parts washer for power tools, batteries on the charger, and draining
+    fuel after 15 days of disuse
+
+Skill drill 7-1 is covered, as is the chapter's 85-term key-term glossary, with
+category-assignment and reverse-definition questions for each tool.
+
+Chapter 13 - Supply Line and Attack Line Evolutions - was rebuilt from the
+chapter review (CHRV), the lecture outline (LOUT), the lecture slides (SLID)
+with their speaker notes, and the skill drill slides (SDRS). It went from 29
+questions to 477. Both PowerPoint files arrived truncated and were recovered
+from their intact ZIP members, so only the embedded images were lost.
+
+The questions follow the chapter's five learning objectives:
+
+  - connecting, laying, loading and advancing supply hose: evolutions and the
+    two purposes of fire hose, attack and supply engines, the hose bed, soft
+    sleeve hose at 10 to 25 ft, the hydrant connection step by step, the
+    forward (straight), reverse and split hose lays, the four-way hydrant
+    valve and the two flows it creates, the flat, horseshoe and accordion
+    loads with their advantages and limits, the Dutchman fold, the split hose
+    bed and combination load, dual hose lines, and the working hose drag and
+    shoulder carry
+  - loading, deploying and advancing attack lines: preconnected lines and
+    crosslays in a transverse hose bed, the preconnected flat, minuteman and
+    triple-layer loads, exterior and interior attack, flaking out in a
+    serpentine pattern, bleeding the line, wyed lines through a gated wye or
+    water thief, advancing from the entry point with bights and friction
+    points, and advancing up a stairway, down a stairway and up a ladder
+  - attaching supply hose to a fire department connection for a standpipe or
+    sprinkler system, wet and dry standpipe systems, and advancing an attack
+    line from a standpipe outlet one floor below the fire
+  - replacing a defective section: shutting down at the engine or hydrant, the
+    hose clamp placed upstream, replacing one section with two, and marking the
+    hose as damaged back at the station
+  - draining, unloading and reloading hose, and the annual service test
+
+Skill drills 13-1 through 13-28 are covered, as is the chapter's key-term
+glossary.
+
+Chapter 18 - Salvage and Overhaul - was rebuilt from the chapter review (CHRV),
+the lecture outline (LOUT), the lecture slides (SLID) with their speaker notes,
+and the skill drill slides (SDRS). It went from 31 questions to 397.
+
+The questions follow the chapter's five learning objectives:
+
+  - lighting: portable lights at 300 to 1,500 watts with their power sources,
+    vehicle-mounted floodlights, spotlights and light towers, battery-powered
+    hand lights, junction boxes, and the electrical safety rules - 110-volt AC,
+    grounding, insulated cords and the GFI
+  - the salvage tools and what each one does, from salvage covers and floor
+    runners through wet vacuums, squeegees, drainage pumps, sprinkler shut-off
+    kits, ventilation fans and pike poles, with the carryall and the three
+    priorities of life safety, incident stabilization and property conservation
+  - preventing water damage: limiting the water used, tightening leaking
+    couplings, the sprinkler wedge and sprinkler stop, the three main control
+    valves (OS&Y, butterfly and post indicator) and how each is closed and
+    reopened, sprinkler zones, the fire watch, restoring the system to service,
+    and removing water with chutes, catch-alls, vacuums and pumps
+  - limiting smoke and heat damage: closing doors, properly timed ventilation,
+    salvage covers and their folds, maintenance of canvas and vinyl covers,
+    floor runners, and moving contents in consultation with investigators
+  - the overhaul phase: its purpose and the rekindle it prevents, the health
+    hazards and the three routes of entry, rehabilitation, gas detection with
+    electrochemical sensors, photoionization detectors and colorimetric tubes,
+    the structural hazards and their warning signs, preserving evidence, where
+    to overhaul by construction type and cause, using the senses, thermal
+    imagers, and the overhaul techniques and tools
+
+All seventeen skill drills are covered, from illuminating a scene through the
+sprinkler valves, water chutes and catch-alls, the salvage cover folds and
+tosses, using a multi-gas meter, and pulling a ceiling and opening a wall.
 
 On this chapter the correct answer is the longest choice 33% of the time,
 against 25% by chance.
@@ -790,7 +926,7 @@ This is the first of chapters 1-7 to be rebuilt. Those seven chapters used to
 be held inside app.js as a separate hand-written set, and the app topped them
 up from the main bank only to reach 40 questions. Chapter 3 has now been moved
 into the main question bank alongside chapters 8-36 and EMS, so all 380 of its
-questions are in play. Chapters 1, 2, 4, 5, 6 and 7 still work the old way.
+questions are in play. Chapters 1, 2, 4, 5 and 6 still work the old way.
 
 The questions follow the chapter's eight learning objectives:
 
