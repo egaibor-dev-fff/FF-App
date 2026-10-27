@@ -23,7 +23,7 @@ const SHELL_ASSETS = [
   `styles.css?${VERSION.replace("v", "v=")}`,
   `app.js?${VERSION.replace("v", "v=")}`,
   "manifest.webmanifest",
-  "data/manifest.json"
+  "data-manifest.json"
 ];
 
 self.addEventListener("install", (event) => {
@@ -59,12 +59,12 @@ self.addEventListener("activate", (event) => {
 // Drop chapter files whose version is no longer the current one.
 async function pruneChapterData() {
   try {
-    const response = await fetch("data/manifest.json", { cache: "reload" });
+    const response = await fetch("data-manifest.json", { cache: "reload" });
     if (!response.ok) return;
     const manifest = await response.json();
     const current = new Set(
       Object.entries(manifest).map(([chapter, entry]) =>
-        new URL(`data/${chapter}.json?v=${entry.v}`, self.location.href).href)
+        new URL(`data-${chapter}.json?v=${entry.v}`, self.location.href).href)
     );
     const cache = await caches.open(DATA_CACHE);
     const stored = await cache.keys();
@@ -79,8 +79,7 @@ async function pruneChapterData() {
 }
 
 function isChapterData(url) {
-  return url.pathname.includes("/data/") && url.pathname.endsWith(".json")
-    && !url.pathname.endsWith("manifest.json");
+  return /\/data-(?!manifest)[^/]+\.json$/.test(url.pathname);
 }
 
 // Cache-first, with a background refresh so the next launch has the new copy.
@@ -148,16 +147,16 @@ self.addEventListener("fetch", (event) => {
 
   // The manifest decides which chapter versions to ask for, so it goes to the
   // network first and falls back to the cached copy when offline.
-  if (url.pathname.endsWith("data/manifest.json")) {
+  if (url.pathname.endsWith("data-manifest.json")) {
     event.respondWith(
       (async () => {
         const cache = await caches.open(SHELL_CACHE);
         try {
           const response = await fetch(new Request(event.request, { cache: "no-cache" }));
-          if (response.ok) await cache.put("data/manifest.json", response.clone());
+          if (response.ok) await cache.put("data-manifest.json", response.clone());
           return response;
         } catch {
-          return (await cache.match("data/manifest.json")) || Response.error();
+          return (await cache.match("data-manifest.json")) || Response.error();
         }
       })()
     );

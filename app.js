@@ -12,8 +12,11 @@ let chapterManifest = null;
 const loadedChapters = new Set();
 const inFlight = new Map();
 
-function dataBase() {
-  return new URL("data/", document.baseURI).href;
+// Chapter files sit beside index.html, named data-<chapter>.json, so the
+// whole site is one flat folder and can be uploaded without creating any
+// subdirectory.
+function dataUrl(name) {
+  return new URL(`data-${name}.json`, document.baseURI).href;
 }
 
 async function getManifest() {
@@ -23,7 +26,7 @@ async function getManifest() {
     return chapterManifest;
   }
   try {
-    const response = await fetch(`${dataBase()}manifest.json`, { cache: "no-cache" });
+    const response = await fetch(dataUrl("manifest"), { cache: "no-cache" });
     chapterManifest = await response.json();
   } catch {
     chapterManifest = {};
@@ -75,7 +78,7 @@ async function loadChapter(chapter) {
     const manifest = await getManifest();
     const version = (manifest[chapter] && manifest[chapter].v) || DATA_VERSION_FALLBACK;
     try {
-      const response = await fetch(`${dataBase()}${chapter}.json?v=${version}`);
+      const response = await fetch(`${dataUrl(chapter)}?v=${version}`);
       if (!response.ok) throw new Error(String(response.status));
       absorbChapter(chapter, await response.json());
     } catch {

@@ -51,53 +51,58 @@ and an unfinished quiz round. An unfinished round is dropped automatically when
 the question bank changes, so you never resume a round built from old questions.
 
 
-FILE LAYOUT AND LOADING (26 October 2026, v51.1)
+FILE LAYOUT AND LOADING (27 October 2026, v51.1)
 
 The app was reorganised to load quickly on a phone. No question, note or
 flashcard changed - the content is identical to v51.0, verified field by field
 against the previous build.
 
+Everything sits in one flat folder. There are no subdirectories, so the whole
+site can be uploaded in a single drag.
+
 What changed:
 
-  - Chapter material is split one file per chapter under data/, and fetched the
-    first time that chapter is opened. Opening a chapter now downloads that
-    chapter instead of all thirty-seven. The median chapter file is about 28 KB;
-    the largest, chapter 6, is 256 KB.
+  - Chapter material is split one file per chapter, named data-<chapter>.json,
+    and fetched the first time that chapter is opened. Opening a chapter now
+    downloads that chapter instead of all thirty-seven. The median chapter file
+    is about 28 KB; the largest, chapter 6, is 256 KB.
   - The old build shipped every chapter's raw material plus the code that merged
     and rewrote it, then threw most of that away at startup, because chapters 3,
     5, 6, 8-36 and EMS are served from the rebuilt bank. That merge now happens
     once, at build time. question-bank.js is gone; app.js fell from 1.19 MB to
-    58 KB.
+    59 KB.
   - The service worker used to fetch every file from the network first and fall
     back to the cache, so every launch waited on the connection even when the
     files were already stored. The shell is now served from the cache and
     refreshed in the background.
-  - Chapter files are addressed as data/<chapter>.json?v=<hash>, so rewriting
+  - Chapter files are addressed as data-<chapter>.json?v=<hash>, so rewriting
     one chapter re-downloads only that chapter rather than the whole bank.
 
 First load before a chapter is picked:
 
-  index.html          16 KB
-  styles.css          27 KB
-  app.js              58 KB
-  data/manifest.json   2 KB
-  ---------------------------
-  total              103 KB    (was 4.75 MB)
+  index.html            16 KB
+  styles.css            27 KB
+  app.js                59 KB
+  data-manifest.json     2 KB
+  -----------------------------
+  total                104 KB    (was 4.75 MB)
 
 Then one chapter file, about 28 KB for a typical chapter. Earlier versions
 loaded 4.75 MB before the first question could be shown.
 
-Files that ship:
+Files that ship - 44 files, all at the same level:
 
-  index.html, styles.css, app.js, manifest.webmanifest, sw.js
-  data/manifest.json          per-chapter counts and content hashes
-  data/ch1.json .. ch36.json, data/ems.json
+  index.html, styles.css, app.js, manifest.webmanifest, sw.js, README.txt
+  data-manifest.json          per-chapter counts and content hashes
+  data-ch1.json .. data-ch36.json, data-ems.json
+
+question-bank.js is no longer used and should be deleted from the repository.
 
 Rebuilding: a chapter rewrite follows exactly the same steps as before - the
 authored chapter files and the per-chapter rebuild scripts are unchanged. The
 difference is the last step: instead of shipping question-bank.js, the build
-runs the old merge once and writes the data/ files, bumping only the hash of
-the chapter that changed.
+runs the old merge once and writes the data-*.json files, bumping only the
+hash of the chapter that changed.
 
 
 QUESTION COUNTS
