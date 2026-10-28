@@ -94,13 +94,27 @@ question-bank.js is no longer used and should be deleted from the repository.
 
 QUESTION COUNTS
 
-  Chapters 1, 2, 4      32 to 44 questions each   (original hand-written set)
-  Chapters 8, 9, 11, 19-28   24 to 33 questions each   (written October 2026)
+  Chapter 1        286 questions             (rewritten 28 October 2026)
   Chapter 3        380 questions             (rewritten 26 October 2026)
   Chapter 5        330 questions             (rewritten 26 October 2026)
   Chapter 6        639 questions             (rewritten 26 October 2026)
   Chapter 7        428 questions             (rewritten 27 October 2026)
   Chapter 10       335 questions             (rewritten 27 October 2026)
+  Chapter 11       477 questions             (rewritten 27 October 2026)
+  Chapter 22       423 questions             (rewritten 27 October 2026)
+  Chapter 23       444 questions             (rewritten 27 October 2026)
+  Chapter 24       412 questions             (rewritten 27 October 2026)
+  Chapter 25       315 questions             (rewritten 27 October 2026)
+  Chapter 26       551 questions             (rewritten 27 October 2026)
+  Chapter 27       450 questions             (rewritten 27 October 2026)
+  Chapter 28       344 questions             (rewritten 28 October 2026)
+  Chapter 20       230 questions             (rewritten 28 October 2026)
+  Chapter 21       438 questions             (rewritten 28 October 2026)
+  Chapter 19       357 questions             (rewritten 28 October 2026)
+  Chapter 9        423 questions             (rewritten 28 October 2026)
+  Chapter 8        397 questions             (rewritten 28 October 2026)
+  Chapter 4        335 questions             (rewritten 28 October 2026)
+  Chapter 2        349 questions             (rewritten 28 October 2026)
   Chapter 12       507 questions             (rewritten 26 October 2026)
   Chapter 13       477 questions             (rewritten 27 October 2026)
   Chapter 14       605 questions             (rewritten 26 October 2026)
@@ -117,7 +131,7 @@ QUESTION COUNTS
   Chapter 35       152 questions             (rewritten 24 October 2026)
   Chapter 36       96 questions              (rewritten 24 October 2026)
   EMS              257 questions             (rewritten 24 October 2026)
-  Total            7,496 questions
+  Total            13,239 questions
 
 Every question in the app is hand-written. The auto-generated questions that
 asked which outline heading a fragment was filed under have been removed
@@ -551,7 +565,7 @@ lecture outline (LOUT) and the lecture slides (SLID) with their speaker notes.
 It went from 40 questions to 330. This chapter has no skill drills.
 
 Chapter 5 has also been moved into the main question bank, the way chapter 3
-was. Chapters 1, 2 and 4 still work the old way.
+was. Chapter 1 still works the old way.
 
 The questions follow the chapter's five learning objectives:
 
@@ -591,7 +605,7 @@ notes. It went from 44 questions to 639, the most of any chapter in the app.
 This chapter has no skill drills.
 
 Chapter 6 has also been moved into the main question bank, the way chapters 3
-and 5 were. Chapters 1, 2 and 4 still work the old way.
+and 5 were. Chapter 1 still works the old way.
 
 The questions follow the chapter's learning objectives:
 
@@ -635,6 +649,114 @@ against 25% by chance.
 
 
 CHAPTER 18 REWRITE (27 October 2026)
+
+Chapter 23 - Advanced Fire Suppression - was rebuilt from the chapter review
+(CHRV), the lecture outline (LOUT), the lecture slides (SLID) with their
+speaker notes, and the skill drill slides (SDRS). It went from 28 questions to
+444. All four files arrived intact.
+
+The questions follow the chapter's five learning objectives:
+
+  - the fireground decision processes behind an interior attack: the crew
+    leader role, risk-benefit analysis, the offensive-versus-defensive factors,
+    the collapse indicators and the collapse zone, the thermal imager with its
+    two modes, field of view, emissivity and the six-sided scan, the water
+    supply plan against a 500-to-1000-gallon tank, staffing under NFPA 1710
+    and 1720, and coordinating ventilation with the attack
+  - how tactics are implemented: hose line and stream selection, interior
+    attack at several scales, crew integrity, and the exterior attack with
+    master streams, collapse zones and the transition back to an offensive
+    attack for overhaul
+  - flammable gases: the seven common gases, methane rising and propane
+    pooling, mercaptan, the 375 psi relief valve and the 270-to-1 expansion
+    ratio, the BLEVE sequence and the ice-plug warning, and the two-team
+    approach with 1 3/4-in. lines to close a discharge valve
+  - firefighting foam: concentrate to solution to finished foam, Class A foam
+    as a wetting agent, Class B foam and its five categories, PFAS concerns,
+    compressed air foam, eductors and injectors, batch mixing and premix, the
+    roll-on, bounce-off and rain-down methods, and the expansion ratios from
+    under 20-to-1 to over 200-to-1
+  - the annual hose service test: 300 ft of hose, the 50 psi fill, coupling
+    marks for slippage, 5 minutes at the NFPA 1962 pressure, and the records
+
+Skill drills 23-1 through 23-8 are covered, as is the chapter's key-term
+glossary.
+
+Chapter 22 - Establishing and Transferring Command - was rebuilt from the
+chapter review (CHRV), the lecture outline (LOUT), the lecture slides (SLID)
+with their speaker notes, and the skill drill slides (SDRS). It went from 29
+questions to 423. This is the first Firefighter II chapter in the app. The
+lecture slides arrived truncated and all 89 slides were recovered from their
+intact ZIP members; only the embedded images were lost.
+
+The questions follow the chapter's seven learning objectives:
+
+  - the roles and responsibilities of a Firefighter II, set against those of a
+    Firefighter I, including scene analysis, coordinating an interior attack
+    line team, extinguishing ignitable liquid and flammable gas fires, scene
+    preservation, extrication, and the annual hose service test
+  - the ICS within NIMS: FIRESCOPE and the four pillars, NFPA 1561 in 1990
+    becoming NFPA 1550, NIMS in 2004 under HSPD-5, fire-ground command for
+    fewer than 25 units, command and the command staff, the general staff and
+    the four sections with the operations limits of 5 branches, 25 divisions or
+    groups and 125 single resources, branches, divisions and groups, task
+    forces and strike teams, crews and units, the 3-to-7 span of control, and
+    the incident facilities - command post, staging area, base and helispot
+  - the location designators: Side A as the address side, Bravo, Charlie and
+    Delta clockwise, tactical Side A, and exposures lettered to match the
+    adjacent side
+  - implementing the ICS: who establishes command, the unbroken line of
+    succession, the four parts of the initial radio report, the command
+    designation, and the transfer of command with its full status report
+  - size-up and the incident action plan: the initial or windshield size-up,
+    the 360 with its follow-up report, facts, probabilities and resources, the
+    strategy-tactics-tasks distinction, the three incident priorities, and both
+    RECEO-VS and S.L.I.C.E.-R.S.
+  - incident reports and NFIRS, including why reports can become admissible
+    evidence and what the USFA uses the data for
+  - crew resource management and its four goals
+
+Skill drills 22-1 through 22-3 are covered, as is the chapter's key-term
+glossary of roughly 80 entries.
+
+Chapter 11 - Fire Hose, Fire Appliances and Tools, and Nozzles - was rebuilt
+from the chapter review (CHRV), the chapter roadmap (CHRM), the lecture slides
+(SLID) with their speaker notes, and the skill drill slides (SDRS). It went
+from 30 questions to 477. This chapter shipped a roadmap rather than a lecture
+outline, so the slide notes carry the detail the outline usually would. All four
+files arrived intact.
+
+The questions follow the chapter's seven learning objectives:
+
+  - hose types and sizes: hose size as the inside diameter under pressure, the
+    3/4-in. to 6-in. range, small-diameter hose at 100-200 and 150-250 gpm,
+    medium-diameter hose with the 250 gpm and 30 lb dry / 140 lb charged
+    figures, and large-diameter hose at 350-1500 gpm in 100-ft lengths
+  - hose construction: the jacket and the liner, single, multiple and double
+    jackets, braided reinforcement, rubber-covered hose, and collapsible
+    versus non-collapsible (rigid) hose
+  - couplings: threaded couplings on hose 3 in. and under, male and female
+    threads, the swivel and swivel gasket, rocker, pin and recessed lugs, the
+    Higbee indicator, and Storz sexless couplings with their one-third turn
+    and their greater risk of accidental disconnect
+  - usage applications: supply hose and its three uses, suction hose in soft
+    sleeve and hard suction form, attack hose, 1-in. booster hose at 40-50 gpm
+    on a 150 or 200 ft reel, and forestry hose, plus the four hose rolls
+  - nozzles and master streams: the three nozzle parts, solid, straight and fog
+    streams, smooth-bore nozzles and their advantages, the three fog nozzle
+    types including the automatic at 100 psi, air-aspirating, breakaway,
+    piercing, cellar (Bresnan), chimney and water curtain nozzles, and deck
+    guns, portable monitors, elevated appliances and ladder pipes
+  - hose appliances and tools: adapters including double-male and double-female,
+    reducers, the wye, gated wye, water thief and Siamese connector, the ball,
+    clapper, gate, butterfly and hydrant valves, and the hose jacket, roller,
+    chafing block, bridge and clamp
+  - care and inspection: NFPA 1962, quarterly inspection and annual testing,
+    the six causes of hose damage, the 30-day unpack rule, why wet hose is never
+    stored, the three drying methods, and the hose record
+
+Skill drills 11-1 through 11-14 are covered, as is the chapter's key-term
+glossary of roughly 110 entries.
 
 Chapter 10 - Water Supply Systems - was rebuilt from the chapter review (CHRV),
 the lecture outline (LOUT), the lecture slides (SLID) with their speaker notes,
@@ -1039,12 +1161,804 @@ On this chapter the correct answer is the longest choice 34% of the time,
 against 25% by chance, so guessing by length does not work here.
 
 
-KNOWN LIMITATION
+CHAPTER 24 REWRITE (27 October 2026)
 
-On the questions written earlier in October 2026 (chapters 8 through 28),
-the correct answer is the longest of the four choices about half the time.
-Chapters 3, 5, 15, 16 and 17, the hazmat block (chapters 29 through 36)
-and EMS have been corrected; the rest have not. Someone who always guessed the longest option
-would score better than chance. This does not make any answer wrong, but it is
-a pattern worth knowing about if you are using practice scores to judge
-readiness.
+Chapter 24 - Systems of Fire Detection, Suppression, and Smoke Control - was
+rebuilt from the chapter review (CHRV), the lecture outline (LOUT) and the
+lecture slides (SLID) with their speaker notes. It went from 27 questions to
+412. There is no skill drill deck for this chapter and the chapter contains no
+skill drills, so only three source files were supplied.
+
+The questions follow the chapter's learning objectives:
+
+  - fire protection systems and the three components of a fire alarm system:
+    the FACU as the brain of the system, the noncoded, coded, zoned and
+    addressable control types, the annunciator and the remote annunciator, the
+    dedicated 120-volt primary supply with the required secondary source, and
+    normal ready, trouble and supervisory conditions
+  - alarm initiating devices: single- and double-action pull stations, the
+    spot-type, ionization, photoelectric and projected beam-type smoke
+    detectors with the obscuration rate, fixed-temperature, rate-of-rise and
+    line-type heat detectors, flame, gas, air sampling, duct and carbon
+    monoxide detectors, notification appliances and the temporal-3 pattern
+  - the four types of unwanted alarm - malicious, nuisance, unintentional and
+    unknown - with cross-zoned systems and the 30-to-60-second alarm
+    verification feature
+  - residential smoke and carbon monoxide alarms: single-station alarms,
+    placement on each level, outside each sleeping area and in every bedroom,
+    interconnection in new construction and the 10-year replacement rule
+  - the emergency control function interface and the three fire department
+    notification categories: protected premises (local), public emergency
+    alarm reporting, and the supervising station systems with their remote,
+    proprietary and central station service sub-types
+  - sprinkler systems: the head's frame, orifice, heat-sensitive release
+    mechanism and deflector, the three release mechanisms (fusible link,
+    frangible bulb, chemical pellet), temperature ratings and head boxes, the
+    pendant, upright and sidewall positions, branch lines through cross mains
+    to feed mains and the riser, OS&Y, butterfly and post indicator main
+    control valves, the alarm, dry pipe, preaction, deluge and zone valves,
+    the fire department connection and the water-motor gong, and the five
+    system types with accelerators, exhausters, antifreeze loops and
+    residential heads
+  - standpipes: Class I, II and III, wet and dry, automatic and manual, and
+    the flow restrictors and pressure-reducing valves that can limit the water
+    available for firefighting
+  - special hazard systems: dry chemical, wet chemical with the Class K agent
+    over cooking areas and exhaust systems, gaseous systems with the
+    30-to-60-second discharge delay, the halons phased out in the 1990s, and
+    the asphyxiation hazard of carbon dioxide
+  - smoke control: containment against management, passive against active,
+    and inspection, testing, maintenance and documentation
+
+Every answer was checked back against the three source files. Twelve drafted
+questions were removed because the material behind them belongs to other
+chapters rather than this one, and the release-mechanism questions were
+corrected to the three types this chapter names.
+
+On this chapter the correct answer is the longest choice 33% of the time,
+against 25% by chance.
+
+
+CHAPTER 25 REWRITE (27 October 2026)
+
+Chapter 25 - Fire and Life Safety Initiatives - was rebuilt from the chapter
+review (CHRV), the lecture outline (LOUT), the lecture slides (SLID) with
+their speaker notes, and the skill drill slides (SDRS). It went from 29
+questions to 315. All four files arrived intact. This chapter's source
+material is about half the size of chapter 24's, which is why the question
+count is lower than the recent rebuilds.
+
+The questions follow the chapter's four learning objectives:
+
+  - community risk reduction and the role of the fire service: the CRR
+    definition from NFPA 1452, its four goals, the six departments it draws
+    in, and the 5 Es of CRR - education with its three levels, enforcement as
+    the teeth of the 5 Es, engineering, economic incentives and emergency
+    response - plus codes, fire codes and building codes, who writes them,
+    mini-maxi codes, and the escalating penalties behind inspection and code
+    enforcement
+  - educating the public: storytelling and analogies for retention, the six
+    partner organizations, the community data sources (NFIRS, census data,
+    Vision 20/20, UL FSRI with PSEAG), EDITH in full detail, the five steps of
+    planning a presentation, fire station tours with their safety questions,
+    and catering messages to teenagers, recruits, adults, smokers and seniors
+  - residential fire and life safety hazards: the conditions on a fire safety
+    survey, the outside and room-by-room inside hazards, the non-fire hazards
+    from pools to the 120-degree water heater, smoke alarm placement and the
+    six places they do not belong, monthly testing with annual batteries and
+    the 10-year replacement, carbon monoxide alarms, exit plans, portable
+    extinguishers and residential sprinklers, and how a survey is closed out
+  - preincident surveys and plans: the NFPA 1660 definitions, target hazards
+    and the thirteen potential ones, the ten items a plan must carry, the
+    three phases (response, size-up and operations) with the full list of
+    exterior access questions, hazardous materials and safety data sheets, the
+    nine other public locations, the five occupancy types needing special
+    consideration with defend in place and horizontal evacuation, and staying
+    current through company walkthroughs
+
+The six skill drills - teaching EDITH, teaching fire safety to the public,
+conducting a fire station tour, installing and maintaining smoke alarms,
+conducting a fire safety survey, and conducting a preincident survey - are
+each covered step by step.
+
+Every answer was checked back against the four source files.
+
+On this chapter the correct answer is the longest choice 31% of the time,
+against 25% by chance.
+
+
+CHAPTER 26 REWRITE (27 October 2026)
+
+Chapter 26 - Vehicle Rescue and Extrication - was rebuilt from the chapter
+review (CHRV), the lecture outline (LOUT), the lecture slides (SLID) with
+their speaker notes, and the skill drill slides (SDRS). It went from 29
+questions to 551, the third largest chapter in the app. The lecture deck
+uploaded truncated and was recovered by salvaging its XML parts; only the
+embedded images were lost, so all slide text and all speaker notes are
+present.
+
+The questions follow the chapter's eight learning objectives:
+
+  - vehicle anatomy and composition: carbon fiber reinforced polymer and
+    advanced high-strength steel with its 65-ksi tensile strength, the three
+    compartments, the firewall or bulkhead, the upper rails and strut tower,
+    the A-, B- and C-posts with the rocker panel reinforcement and the seat
+    belt mechanism in the B-post, laminated against tempered glass,
+    body-over-frame, unibody and space frame construction, the 12-volt and
+    high-voltage electrical systems with the cable color coding, wet cell
+    battery hazards, and the supplemental restraint system down to the
+    inflator, the electronic control unit and the 10-10-20 rule
+  - the seven types of alternative-fuel vehicle - BEV, EREV, HEV, PHEV,
+    blended liquid fuel, compressed gas and fuel cell - with the five common
+    hazards and the manufacturer's Emergency Response Guide
+  - tools and equipment: PPE and the four factors that drive its selection,
+    hydraulic, electric and pneumatic power tools under NFPA 1960, the hand
+    tools including the First Responder jack, cribbing in wood and composite,
+    rescue struts, step chocks, box cribs and wedges, and low-, medium- and
+    high-pressure rescue-lift air bags
+  - responding, arrival and size-up: the dispatch words and the four response
+    factors, apparatus positioning angled away from oncoming traffic, the
+    minimum 1 1/2-in. hose line, the 360-degree walk-around, and the traffic,
+    crowd, fire, electrical, environmental, hazardous materials, electric-drive,
+    victim and sharp-object hazards
+  - site operations: the inner survey at 3 to 5 ft and the outer survey out to
+    100 ft or more, then identify, immobilize and disable, with the 45-degree
+    approach, the wheel chocks, the 16-ft proximity key distance and the
+    negative-terminal-first cable cuts
+  - the incident action plan: primary access (plan A), secondary access
+    (plan B), and the emergency escape route
+  - stabilization: primary stabilization on the low side, secondary
+    stabilization with struts and the tension buttress system, and the three
+    situations that call for it
+  - access and extrication: try before you pry, breaking tempered glass,
+    purchase points with the wheel well crush and vertical spread maneuver,
+    then the five disentangling procedures - seat, glass, steering wheel, dash
+    roll and dash lift, and roof - and terminating the incident
+
+All ten skill drills are covered step by step, including the full cut sequence
+for the dash roll and the dash lift.
+
+Every answer was checked back against the four source files.
+
+On this chapter the correct answer is the longest choice 32% of the time,
+against 25% by chance.
+
+
+CHAPTER 27 REWRITE (27 October 2026)
+
+Chapter 27 - Assisting Special Rescue Teams - was rebuilt from the chapter
+review (CHRV), the lecture outline (LOUT), the lecture slides (SLID) with
+their speaker notes, and the skill drill slides (SDRS). It went from 30
+questions to 450. The lecture deck uploaded truncated and was recovered by
+salvaging its XML parts - 75 slides and 70 sets of speaker notes - so only the
+embedded images were lost.
+
+The questions follow the chapter's three learning objectives:
+
+  - the role of the firefighter in a technical rescue operation: the
+    all-hazards agency, the three training levels (awareness with no use of
+    rescue skills, operations in the warm zone, technician), the technical
+    rescue incident and the categories NFPA 1006 and NFPA 2500 divide it into,
+    the ten steps from preparation through post-incident analysis, and the key
+    roles of providing support, ensuring scene safety, and letting trained
+    personnel conduct the operation
+  - how to safely assist: the general rescue scene procedures that apply
+    everywhere - approaching the scene, mitigating utility hazards, scene
+    security and barriers, the PPE that replaces structural gear, the ICS, the
+    personnel accountability system and the eleven points of making victim
+    contact - then every specialized category one at a time: vehicle and
+    machinery rescue with the six TIM principles, rope and tower rescue with
+    low- and high-angle operations at the 45-degree line, the primary rope and
+    belay line and the Class II and III harnesses, confined space, structural
+    collapse and trench rescue with shoring, spoil piles and secondary
+    collapse, wilderness and helicopter SAR, the six types of water rescue
+    with the 10-foot PFD rule, and animal rescue
+  - operating, cleaning and maintaining tools and equipment: generators and
+    the 120-volt AC lighting they supply, the inverter and its limits, the
+    weekly or monthly generator test, and the full after-the-fire checklist
+    from fresh fuel to cleaned and tested hose fittings
+
+All three skill drills are covered step by step, including the complete
+generator test from grounding rod to paperwork.
+
+Every answer was checked back against the four source files.
+
+On this chapter the correct answer is the longest choice 33% of the time,
+against 25% by chance.
+
+
+CHAPTER 28 REWRITE (28 October 2026)
+
+Chapter 28 - Understanding Fire Investigation - was rebuilt from the chapter
+review (CHRV), the lecture outline (LOUT) and the lecture slides (SLID) with
+their speaker notes. It went from 30 questions to 344. The lecture deck
+uploaded truncated and was recovered by salvaging its XML parts - 74 slides
+and 61 sets of speaker notes - so only the embedded images were lost. This
+chapter contains no skill drills, so only three source files were supplied.
+
+The questions follow the chapter's five learning objectives:
+
+  - why fires are investigated and the Firefighter II role: the four reasons
+    for investigating, expectation bias and the scientific method that guards
+    against it, spoliation, and then the firefighter's observations phase by
+    phase - dispatch and response, the weather against the conditions found
+    inside, arrival and size-up, the people on scene, entry and evidence of
+    prior entry, search and rescue including the circuit breakers, ventilation
+    and the smoke and odors, suppression, incendiary devices, trailers and
+    streamers, the condition of the fire protection systems, obstacles and
+    cut holes, the contents, charring in unusual places, and salvage and
+    overhaul with arc mapping
+  - the role in a fire with injuries or fatalities: treating viable victims
+    while preserving the scene, when a body must not be disturbed and what the
+    investigator documents when one is moved, the victim's clothing as
+    evidence, and the protected area beneath a body
+  - evidence and the chain of custody: the six types (physical or real,
+    demonstrative, documentary, testimonial, direct and circumstantial), how
+    evidence is preserved, and the chain of custody in which the firefighter
+    is often the first link
+  - the formal investigation and its legal basis: the fire chief, department
+    investigators, the state fire marshal, law enforcement, insurers and
+    manufacturers with their destructive analysis investigations and the arson
+    reporting immunity law; then the exigent circumstances rule against the
+    Fourth Amendment, police powers under the Tenth, the reasonable time, and
+    securing and releasing the scene
+  - the point of origin and cause: the seven-step scientific method, the
+    search from least to most damage, fire effects against fire patterns, the
+    depth of char that newer research has found unreliable as a measure of
+    exposure time, the flow of heated gases, the competent ignition source and
+    first fuel, the oxidizing agent and ignition sequence, and the 50 percent
+    line between a possible and a probable cause
+  - the four cause classifications and the crime of arson: the difference
+    between an incendiary fire and the crime itself, the six motives, the
+    serial, spree and mass arsonist, and the three ages of youth fire-setter
+
+Every answer was checked back against the three source files.
+
+On this chapter the correct answer is the longest choice 33% of the time,
+against 25% by chance.
+
+
+CHAPTER 20 REWRITE (28 October 2026)
+
+Chapter 20 - Firefighter Rehabilitation - was rebuilt from the chapter review
+(CHRV), the lecture outline (LOUT) and the lecture slides (SLID) with their
+speaker notes. It went from 26 questions to 230. The lecture deck uploaded
+truncated and was recovered by salvaging its XML parts - 42 slides and 34
+sets of speaker notes - so only the embedded images were lost. This chapter
+contains no skill drills, so only three source files were supplied.
+
+The questions follow the chapter's three learning objectives:
+
+  - the need for and function of rehabilitation: fatigue as a critical factor
+    in work-related injuries, pre-habilitation, the heat conditions from heat
+    rash to heat stroke, dehydration and the 1 quart of water per hour, the
+    2 quarts that can be lost and the 2 percent of body weight, electrolytes,
+    and the energy a working firefighter consumes
+  - the factors that necessitate a rehabilitation station: structure fires,
+    high-rise fires, wildland fires, training exercises and other incidents,
+    the 20-minute or two-cylinder trigger, and self-rehabilitation after 40
+    minutes of intense work
+  - the process of rehabilitation and each individual's role: the seven parts
+    (relief from climatic conditions, rest and recovery, passive or active
+    cooling or warming, rehydration and calorie replacement, medical
+    monitoring, member accountability, release and reassignment), the field
+    reduction of contaminants, the 68 to 72 degree F indoor range, heat stroke
+    at 105 degrees F and hypothermia below 95 degrees F, the active cooling
+    and warming methods, glucose and the insulin response to simple sugars,
+    the vital signs and the signs of illness or injury, crew integrity, and
+    the order of personal responsibility
+
+Every answer was checked back against the three source files.
+
+ONE POINT WHERE THIS CHAPTER DISAGREES WITH ITSELF
+
+The lecture outline and slide 13 say self-rehabilitation is called for "after
+40 minutes of intense work with SCBA". The chapter review and the chapter
+summary say it is called for "if intense work exceeded 40 minutes without
+SCBA". The 40-minute figure is common to both, so the questions key the
+number and do not make the with/without distinction the keyed answer. If the
+exam asks the with/without form, be aware both wordings exist in this course
+material.
+
+On this chapter the correct answer is the longest choice 33% of the time,
+against 25% by chance.
+
+
+CHAPTER 21 REWRITE (28 October 2026)
+
+Chapter 21 - Wildland and Ground Cover Fires - was rebuilt from the chapter
+review (CHRV), the lecture outline (LOUT), the lecture slides (SLID) with
+their speaker notes, and the skill drill slides (SDRS). It went from 28
+questions to 438. All four files uploaded intact: 65 lecture slides with 36
+sets of speaker notes, and 6 skill drill slides covering both drills.
+
+The questions follow the chapter's six learning objectives:
+
+  - the history of wildland fire management: the Chicago Fire of 1871 and the
+    Great Boston Fire of 1872, the Big Blowup of 1910 across Idaho, Montana,
+    Washington and Oregon, the USFS and the fire labs, and the BLM, BIA, NPS
+    and FWS
+  - the anatomy of a wildland fire: area of origin, head, heel or rear, flank,
+    fire line, finger, pocket, island, spot fire, black area, green area,
+    burning edge and anchor point
+  - fire behavior: the wildland fire triangle, flame length against flame
+    height, the four rate-of-spread categories, the chain at 66 ft, the fuel
+    classifications by location, the 4 fuel groups and 13 fuel models, fine
+    against heavy fuel, relative humidity, precipitation, air stability and
+    the inversion layer, local, general and Foehn winds, aspect, slope and
+    slope reversal
+  - strategy and tactics: direct against indirect attack, the anchor, flank,
+    tandem and pincer attack, the flanking attack, the parallel attack at 5
+    to 50 ft, backfiring and firing out, the PACE model, the three methods of
+    extinguishment, dry mopping and CAFS, and the five wildland hand tools
+  - fire apparatus: structural apparatus and their three limitations,
+    specialized wildland apparatus pumping 10 to 550 gpm, brush trucks at
+    200 to 300 gallons, water tenders, dozers and aircraft
+  - safety: safety zones at four times the flame height, the three crown
+    fires, the 10 Standard Firefighting Orders of 1957, the 18 Watch Out
+    Situations, LCES, snags, widow makers and fallers, NFPA 1977 PPE, and the
+    fire shelter
+  - the wildland/urban interface: the WUI and the intermix, defensible space
+    at 30 ft or more, the three structure triage categories, S-FACTS, the
+    three WUI tactics and the four WUI strategies
+
+Both skill drills are covered: Skill Drill 21-1 Suppressing a Wildland Fire
+and Skill Drill 21-2 Using a Fire Shelter.
+
+Every answer was checked back against the four source files.
+
+On this chapter the correct answer is the longest choice 32% of the time,
+against 25% by chance.
+
+
+CHAPTER 19 REWRITE (28 October 2026)
+
+Chapter 19 - Firefighter Survival - was rebuilt from the chapter review
+(CHRV), the lecture outline (LOUT), the lecture slides (SLID) with their
+speaker notes, and the skill drill slides (SDRS). It went from 28 questions
+to 357. Both decks uploaded truncated and were recovered by salvaging their
+XML parts - 50 lecture slides with 39 sets of speaker notes, and 21 skill
+drill slides - so only the embedded images were lost.
+
+The questions follow the chapter's four learning objectives:
+
+  - determining potential personal hazards: the hazard indicators, direct
+    against indirect hazardous conditions, building construction and weather
+    as indicators, the risk-benefit analysis and the Brunacini quotation, and
+    the 11 Rules of Engagement for Firefighter Survival from the IAFC and the
+    NVFC
+  - standard safe operating procedures: team and crew integrity, the standard
+    operating team of two to five firefighters, the personnel accountability
+    system and the passport, the personnel accountability report, the rapid
+    intervention crew and its other names, emergency traffic, the mayday, and
+    the LUNAR and LIP report formats
+  - firefighter survival techniques: maintaining orientation and the male
+    coupling that leads out, safe locations or safe havens, air management
+    and the team member who sets the working time, self-rescue by normal
+    egress or wall breach, the backhanded and forward swim techniques,
+    disentanglement, and the unconventional use of tools
+  - rescuing a downed firefighter: assessment, the SCBA straps as a rescue
+    harness and the drag rescue device, the rapid intervention pack and the
+    RIC UAC, the emergency breathing safety system, and the ten-step
+    firefighter down CPR process
+
+All eleven skill drills are covered, 19-1 through 19-11.
+
+Every answer was checked back against the four source files.
+
+ONE POINT WHERE THIS CHAPTER DISAGREES WITH ITSELF
+
+The chapter glossary, citing NFPA 1550, defines a rapid intervention crew as
+"a minimum of two fully equipped personnel on site, in a ready state." The
+lecture outline and slide 16 describe the RIC as "a crew of three
+firefighters and an officer." Both figures are keyed, each to its own source,
+and each explanation names its source and points at the other. The glossary
+states a minimum; the lecture states a typical staffing. The same
+discrepancy appears between chapters 3 and 14 of this course and is
+documented in the FULL ANSWER AUDIT section below.
+
+On this chapter the correct answer is the longest choice 32% of the time,
+against 25% by chance.
+
+
+CHAPTER 9 REWRITE (28 October 2026)
+
+Chapter 9 - Portable Fire Extinguishers - was rebuilt from the chapter review
+(CHRV), the lecture outline (LOUT), the lecture slides (SLID) with their
+speaker notes, and the skill drill slides (SDRS). It went from 27 questions
+to 423. All four files uploaded intact: 73 lecture slides with 50 sets of
+speaker notes, and 16 skill drill slides covering all nine drills.
+
+The questions follow the chapter's six learning objectives:
+
+  - purpose, classification and rating: the two primary purposes, the
+    incipient stage fire, the five classes of fire, the one-shot limitation,
+    the "can" person, and the four methods of suppression
+  - the classes of fire and the extinguisher for each: Class A through Class
+    K and the agents recommended for each
+  - classification, rating and labeling: the Class A number at 1.25 gallons
+    of water, the Class B number as square feet of pan fire, the letter-only
+    ratings for C, D and K, the five pictograms, the red slash, and a worked
+    2-A:10-B:C rating
+  - placement, fire load and the three hazard classifications: the NFPA 10
+    mounting heights (5 ft, 3.5 ft, 4 in.), the 40-lb threshold, and the
+    light, ordinary and extra hazard occupancies
+  - design and components: the six basic parts, the cylinder, handle, nozzle
+    or horn, trigger, locking mechanism and pressure indicator, and the
+    150-350 lb wheeled models
+  - agents, operating systems and operation: all seven extinguisher types
+    from water through dry powder, the four operating systems, transporting,
+    and the PASS acronym
+  - care: monthly inspection, maintenance by a qualified person, recharging
+    after every use, and hydrostatic testing at 5 to 12 years
+
+All nine skill drills are covered, 9-1 through 9-9, including each drill's
+effective working distance.
+
+Every answer was checked back against the four source files.
+
+On this chapter the correct answer is the longest choice 32% of the time,
+against 25% by chance.
+
+
+CHAPTER 8 REWRITE (28 October 2026)
+
+Chapter 8 - Ropes and Knots - was rebuilt from the chapter review (CHRV), the
+lecture outline (LOUT), the lecture slides (SLID) with their speaker notes,
+and the skill drill slides (SDRS). It went from 28 questions to 397. The
+skill drill deck uploaded truncated and was recovered by salvaging its XML
+parts - 44 slides covering all twenty-one drills - so only the embedded
+images were lost.
+
+The questions follow the chapter's six learning objectives:
+
+  - the four primary rope types: life safety rope (general use at 7/16 to
+    5/8 in. and 8992 lbf, technical use at 3/8 to 1/2 in. and 4496 lbf),
+    escape and fire escape rope at 3034 lbf, the throwline at 2923 lbf, and
+    utility rope, plus webbing
+  - rope materials: natural fiber and its drawbacks, the four synthetic
+    fibers, and the properties of nylon
+  - the three types of rope construction: twisted or laid, braided and
+    double-braided, and kernmantle with its kern and mantle, plus static
+    against dynamic rope and the 40 percent elongation figure
+  - the four parts of rope maintenance: care, clean, inspect and store, with
+    the rope record and rope bags
+  - rope terminology and the ten common knots: the working end, running end
+    and standing part; the bight, loop and round turn; and the safety knot,
+    figure eight, half hitch, clove hitch, figure eight on a bight, figure
+    eight follow-through, bowline, sheet bend, figure eight bend and water
+    knot
+  - hoisting: the tag line, and the axe, pike pole, ladder, charged and
+    uncharged hose lines, exhaust fans and power tools
+
+All twenty-one skill drills are covered, 8-1 through 8-21.
+
+Every answer was checked back against the four source files.
+
+TWO POINTS WHERE THIS CHAPTER DISAGREES WITH ITSELF
+
+The glossary entry for general use life safety rope reads "a diameter that is
+at least 5/8 in. (16 mm) but not larger than 7/16 in. (11 mm)", which is
+impossible as written - 5/8 in. is larger than 7/16 in. The key points, the
+lecture outline and slide 8 all give the correct range, at least 7/16 in. and
+not larger than 5/8 in. The questions key the correct range and the
+explanation notes the glossary typographical error.
+
+The chapter text and slides give the throwline length as 50 to 100 ft (15 to
+30 m). The glossary definition of a throw bag, citing NFPA 1006, gives 50 ft
+to 75 ft (15.24 m to 22.86 m). Both figures are keyed, each to its own
+source, and each explanation points at the other.
+
+On this chapter the correct answer is the longest choice 31% of the time,
+against 25% by chance.
+
+
+CHAPTER 4 REWRITE (28 October 2026)
+
+Chapter 4 - Fire Service Communications - was rebuilt from the chapter review
+(CHRV), the lecture outline (LOUT), the lecture slides (SLID) with their
+speaker notes, and the skill drill slides (SDRS). It went from 32 questions
+to 335. The lecture deck uploaded truncated and was recovered by salvaging
+its XML parts - 69 slides with 63 sets of speaker notes - so only the
+embedded images were lost.
+
+This chapter also MOVED OUT OF app.js INTO THE BANK. Chapters 1, 2 and 4 were
+the last chapters whose quiz questions were hard-coded in app.js rather than
+coming from question-bank.js. Chapter 4 has now been moved the same way
+chapter 7 was on 27 October: it was removed from the keepManualChapters set
+near the end of app.js, so its questions now come entirely from the bank. The
+chapter 4 Listen, Notes and Cards content in app.js is unchanged and still
+comes from chapter4Sections; only the quiz questions moved. Chapters 1 and 2
+were at that point the only manual chapters left; both were moved later the
+same day.
+
+The questions follow the chapter's six learning objectives:
+
+  - the communications center, the dispatcher and the equipment: the stand-
+    alone, regional, co-located and integrated center, the PSAP, the
+    telecommunicator, facility and backup requirements, GIS, TTY/TDD, and the
+    voice recording and activity logging systems
+  - processing a reported emergency and CAD: call receipt, location
+    validation, classification and prioritization, unit selection, dispatch
+    and operational support; Enhanced 911 with ANI and ALI, VoIP, NG911, run
+    cards, the two required ways of reaching stations, and time marks at 10
+    to 20 minutes
+  - handling calls at a fire station: walk-ins and door bangers, the seven
+    pieces of information to obtain, and being prompt, polite, professional
+    and concise
+  - the modes of communication and the three radio types: portable, mobile
+    and base station
+  - how radios work: the FCC, the VHF band at 30 to 300 MHz and the UHF band
+    at 300 to 3000 MHz, interoperability, simplex or talk-around, conventional
+    and trunked repeaters, mobile and cross-band repeaters, voting receivers,
+    digital radios, multiplex channels and FirstNet
+  - using a radio and the ICS: the Hey you, it's me method, ten-codes, unity
+    of command, size-up and progress reports, emergency traffic, mayday with
+    LUNAR, and the evacuation signal of three horn blasts and high-lo sirens
+    for 15 seconds
+
+Both skill drills are covered: Skill Drill 4-1 Receiving a Call at a Fire
+Station and Skill Drill 4-2 Using a Radio.
+
+Every answer was checked back against the four source files.
+
+On this chapter the correct answer is the longest choice 33% of the time,
+against 25% by chance. Before this rewrite it was 75 percent, the worst
+answer-length bias of any chapter in the app.
+
+
+CHAPTER 2 REWRITE (28 October 2026)
+
+Chapter 2 - Firefighter Health and Safety - was rebuilt from the chapter
+review (CHRV), the lecture outline (LOUT), the lecture slides (SLID) with
+their speaker notes, and the skill drill slides (SDRS). It went from 44
+questions to 349. Both decks uploaded truncated and were recovered by
+salvaging their XML parts - 65 lecture slides with 56 sets of speaker notes,
+and 3 skill drill slides - so only the embedded images were lost.
+
+This chapter also MOVED OUT OF app.js INTO THE BANK, the same way chapters 7
+and 4 were. It was removed from the keepManualChapters and
+completeManualChapters sets near the end of app.js. Chapter 1 was at that point
+the only chapter whose quiz questions were still hard-coded in app.js; it was
+moved later the same day, and the manual sets are now empty.
+
+The questions follow the chapter's six learning objectives:
+
+  - fire and life safety initiatives: the 2020 line-of-duty death figure, the
+    leading causes, the Near Miss Reporting System, Everyone Goes Home and
+    all 16 Firefighter Life Safety Initiatives, NFPA 1500, OSHA and the CFR
+  - physical fitness and a healthy lifestyle: the hour a day of fitness, the
+    7 to 9 hours of sleep, 8 to 10 oz of water per 5 to 10 minutes of
+    activity, the 8-hour alcohol rule, heart disease, and the eleven FCSN
+    cancer-protection actions
+  - behavioral and emotional distress: the nine symptoms, PTSD, CISM and
+    CISD, burnout, compassion fatigue and its symptoms, suicide awareness
+    with the Fire/EMS Helpline and the 988 Lifeline, and employee or member
+    assistance programs
+  - procedures to increase safety at emergency scenes: preparing PPE and
+    SCBA, alarm receipt, riding and dismounting the apparatus, and the eight
+    relevant factors to consider en route
+  - hazards on emergency scenes: roadway operations, the four principles
+    governing emergency vehicle operation, collision prevention, teamwork and
+    the buddy system, personnel accountability and the PAR, scene hazards,
+    controlling electrical, gas and water utilities, lifting and moving,
+    adverse weather, rehabilitation, and violence
+  - a culture of safety: fire station hazards and off-duty safe practices
+
+Both skill drills are covered: Skill Drill 2-1 Mounting Apparatus and Skill
+Drill 2-2 Dismounting a Stopped Apparatus.
+
+Every answer was checked back against the four source files.
+
+A NOTE ON THE EXTRACTION
+
+The first extraction run for this chapter silently pulled chapter 8's lecture
+deck instead of chapter 2's, because the script it was derived from still
+named the chapter 8 file. It was caught before any questions were written,
+and the corpus was rebuilt from the correct deck. Nothing from chapter 8
+reached the chapter 2 question set.
+
+On this chapter the correct answer is the longest choice 32% of the time,
+against 25% by chance.
+
+
+FULL ANSWER AUDIT (28 October 2026)
+
+Every one of the 10,680 shipped questions was put through a mechanical audit,
+and each item the audit flagged was then read by hand against the chapter's own
+course files.
+
+What was checked:
+
+  - structural integrity: four distinct choices, no empty text, the correct
+    answer never embedded in the question stem, no duplicate question stems
+    within a chapter
+  - numeric consistency: every number in a keyed answer had to agree with that
+    question's own explanation, and had to actually occur in the chapter source
+  - unsourced claims: the distinctive content words of every keyed answer were
+    checked against the chapter source, to find answers asserting facts that
+    are not in the course material
+  - cross-question contradictions: every question stem that appears in more
+    than one chapter was compared to see whether the keyed answers disagree
+  - distractor safety: distractors were checked for verbatim runs lifted from
+    the source, which would make a wrong choice arguably true
+
+Before any of this was trusted, the source corpora themselves were rebuilt
+from every available course file. The original extractions were incomplete -
+chapter 3 was missing both of its skill drill decks and both slide decks, and
+the EMS set was missing its appendix - so the first audit pass produced false
+alarms. Chapter 3's corpus nearly tripled, from 47 KB to 182 KB, and EMS went
+from 62 KB to 178 KB. The audit was then run against the union of the old and
+rebuilt corpora so that no answer was called unsourced merely because one
+extraction had missed it.
+
+Results:
+
+  - structural defects: none. Zero answer leaks, zero duplicate stems, zero
+    duplicate choices across all 10,680 questions.
+  - numeric contradictions: none. Every flagged item proved to be a notation
+    difference, such as the app writing 2.5-in. where the book writes 2 1/2-in.
+    Those have been normalised to the book's notation.
+  - unsourced answer claims: 23 candidates out of 10,680, of which 7 were
+    confirmed and corrected. The rest were false positives from word stemming
+    or from abbreviations such as AHJ.
+  - cross-question contradictions: 80 question stems appear in more than one
+    chapter with different keyed answers. Every one proved to be the textbook's
+    own glossary defining a term at a different grain in a different chapter,
+    citing a different NFPA standard. Quizzes run one chapter at a time, so
+    these never appear side by side.
+
+The seven corrections:
+
+  Chapter 5   The question "What does the thermal balance of a room refer to?"
+              was faithful to a lecture outline bullet reading "thermal balance
+              in the room or building (AC or heat)", but the stem framed that
+              parenthetical as a definition of the term. In standard fire
+              behaviour terminology thermal balance means the thermal layering
+              of a compartment, which was sitting among the distractors. The
+              question now asks what the influence list means by the phrase,
+              and the explanation states both meanings.
+  Chapter 14  The R and S of SLICE-RS were described as "actions of
+              opportunity". That is correct fire service doctrine but is not in
+              the course material, so the question now simply asks what the
+              final two letters stand for.
+  Chapter 24  Five answers named occupancies that the chapter never mentions:
+              museums and libraries for preaction systems, aircraft hangars for
+              deluge systems, telephone exchanges and museums for gaseous agent
+              systems, and a reason for not relying on occupant-use hose. All
+              five now carry the chapter's own wording: preaction protects
+              expensive equipment, archived documents or artifacts; deluge is
+              designed to flow large volumes where rapid suppression is
+              critical; gaseous systems go where computers or sensitive
+              electronics are used or valuable documents stored; standpipes are
+              required in all new high-rise buildings; and responding personnel
+              use only the 2 1/2-in. outlets on a Class III standpipe.
+
+One discrepancy in the course material itself is now labelled rather than
+silently reproduced. Chapter 3 defines a rapid intervention crew as a minimum
+of two fully equipped personnel, citing NFPA 1550. Chapter 14 defines it as a
+dedicated crew of at least one officer and three members, citing NFPA 1700.
+Both are verbatim from their own chapter glossaries. Each explanation now names
+its standard and points at the other.
+
+Also corrected: 46 non-ASCII characters across 54 authored files, including the
+minus sign and degree symbol in the cryogenic liquid questions in chapters 30
+and 32, which could render unpredictably.
+
+An eighth correction was made on re-verification. Chapter 14 asked "Where do
+the two firefighters of the rapid intervention crew stand ready?" That is
+faithful to the chapter's own lecture line, "Rapid intervention crew (RIC):
+two-in/two-out rule. Two firefighters standing ready outside of the danger
+area" - but the same chapter's glossary defines a RIC as at least one officer
+and three members. The chapter conflates the OSHA two-in/two-out minimum with
+an NFPA 1407 dedicated crew. The question now names the two-in/two-out rule
+explicitly and the explanation separates the two ideas.
+
+That defect was found by reading, not by the audit scripts. A stronger
+contradiction check was then written, comparing every pair of questions that
+share three or more subject words and assert different numbers. It produced 81
+flags and no genuine contradictions - all 81 were different attributes of the
+same topic, such as a water system's minimum flow, its residual pressure and
+its duration. The RIC conflict escaped it because the disagreement lay between
+one question's stem and another question's answer. Contradictions of that shape
+need a reader, not a script.
+
+Confirmed error rate on keyed answers: 8 in 10,680, or 0.07 percent.
+
+LIMITS OF THIS AUDIT
+
+Two limits are worth stating plainly.
+
+First, 180 questions in eight chapters could not be checked against source at
+all when this audit ran, because no course files had been supplied for them:
+chapters 1, 2, 4, 8, 9, 19, 20 and 21. Those questions were not audited for
+correctness. All eight of those chapters have since been rewritten from their
+course files, on 28 October 2026, so none of those 180 questions is still in
+the app.
+
+Second, a mechanical audit finds contradictions, fabricated specifics and
+structural faults. It cannot find a distractor that happens to also be true, or
+a stem whose wording quietly misleads. The chapter 5 thermal balance question
+is exactly that kind of defect, and it was caught only because its answer
+wording also happened to be unsourced. Finding the rest of that class requires
+reading each question against its source, which is a separate and much larger
+job than this audit.
+
+
+KNOWN LIMITATION  -  RESOLVED 28 OCTOBER 2026
+
+This section used to warn that five chapters were still on their original
+October 2026 question sets - 8, 9, 19, 20 and 21, with 26 to 28 questions each
+- and that on those five the correct answer was the longest of the four choices
+about half the time, so someone who always guessed the longest option would
+score better than chance. Chapter 1 was named here too, with its original
+hand-written set of 43 questions.
+
+All six of those chapters have now been rewritten from their course materials,
+and every chapter in the app has been corrected to about 33 percent
+strictly-longest-is-correct, against 25 percent by chance. No chapter is still
+on an un-rewritten set.
+
+
+CHAPTER 1 REWRITE (28 October 2026)
+
+Chapter 1, The Fire Service, was rebuilt from its chapter review (CHRV), its
+lecture outline (LOUT) and its lecture slides and their speaker notes (SLID).
+It went from 43 questions to 286. Chapter 1 has no skill drill deck, so no
+SDRS file was involved. The lecture deck uploaded truncated and was recovered
+by salvaging its XML parts - 41 slides with 32 sets of speaker notes - so only
+the embedded images were lost.
+
+This chapter also MOVED OUT OF app.js INTO THE BANK, the same way chapters 7,
+4 and 2 were. The keepManualChapters and completeManualChapters sets near the
+end of app.js are now both empty, and EVERY chapter and EMS comes entirely
+from question-bank.js. The chapter 1 Listen, Notes and Cards content in app.js
+is unchanged and still comes from chapter1Sections; only the quiz questions
+moved.
+
+The questions follow the chapter's six learning objectives:
+
+  - the mission of the fire service: saving lives while protecting property
+    and the environment, through prevention, education, suppression, rescue
+    and salvage
+  - the history of the fire service and the evolution of codes: the eight
+    attributes of the Firefighter's (Maltese) Cross, the fireplug and the
+    chief's trumpet, England from 1066 to the Great Fire of London, Jamestown
+    1608, Boston 1630 and 1678, New Amsterdam 1648, Philadelphia's volunteer
+    department, buckets through hand, steam and motorized pumpers, the
+    telegraph alarm, fire marks and the Philadelphia Contributionship, codes
+    against standards against regulations, the AHJ, and the tragedies that
+    drove code change - Chicago and Peshtigo 1871, the Iroquois Theatre 1903,
+    Triangle Shirtwaist 1911 and NFPA 101, Our Lady of the Angels 1958,
+    Beverly Hills Supper Club 1977 and the Station Nightclub 2003
+  - the modern fire service: career, volunteer and combination departments,
+    the one million firefighters split 35 to 65 percent, SCBA and thermal
+    imaging, and certification through the Pro Board and IFSAC
+  - culture and community risk reduction: duty, honor, service, safety and
+    excellence, and the 5 Es of CRR
+  - governance, policies, and SOPs against SOGs
+  - apparatus, companies, roles and the command structure: engine, truck, the
+    quint's five components, initial attack, mobile water supply, rescue,
+    ambulance and wildland apparatus; the company, crew and unit; the full
+    role list with the four EMS levels; and the chain of command from
+    firefighter to fire chief, with incident command against unified command
+  - qualifications: candidate against recruit, the eight scenarios of the
+    Candidate Physical Ability Test in a 50-pound vest, Firefighter I against
+    Firefighter II, and support personnel
+
+THREE SOURCE DISAGREEMENTS IN CHAPTER 1
+
+The chapter's own parts contradict each other in three places. Each question
+keyed to one of them says so in its explanation.
+
+  1. The first volunteer fire department in Philadelphia. The lecture outline
+     and the slide notes give 1736; the chapter review gives 1737. The
+     questions key 1736 and name the conflict, so either date is recognizable
+     on an exam.
+  2. The Great Fire of London. The chapter review prints "1966", which is a
+     typographical error. The lecture outline and the slide notes both give
+     1666, which is correct and is what the questions key.
+  3. NFPA. The chapter review summary writes "National Fire Protection
+     Agency" in one place. The glossary and the rest of the chapter give
+     "National Fire Protection Association", which is correct and is what the
+     questions key.
