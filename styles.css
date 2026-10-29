@@ -836,6 +836,8 @@ input[type="range"] { width: 100%; accent-color: var(--tint); margin: 6px 0; }
 }
 .sheet-num.alt { background: linear-gradient(180deg, #5ac8fa, #007aff); }
 .sheet-num.all { background: linear-gradient(180deg, #8e8e93, #636366); }
+/* FF Exam 1 is a graded practice exam, not a chapter, so it gets its own colour. */
+.sheet-num.exam { background: linear-gradient(180deg, #ffd60a, #ff9500); color: #1c1c1e; font-size: 11px; letter-spacing: -0.3px; }
 .sheet-name { line-height: 1.25; }
 .sheet-check { width: 18px; height: 18px; visibility: hidden; }
 .sheet-check path { fill: none; stroke: var(--tint); stroke-width: 2.8; stroke-linecap: round; stroke-linejoin: round; }

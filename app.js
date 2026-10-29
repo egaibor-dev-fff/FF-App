@@ -39,6 +39,12 @@ function absorbChapter(chapter, payload) {
   loadedChapters.add(chapter);
   const tags = payload.t || [];
 
+  // An exam ships its allocation plan alongside its question pool.
+  if (payload.x) {
+    window.__examPlans = window.__examPlans || {};
+    window.__examPlans[chapter] = payload.x;
+  }
+
   (payload.s || []).forEach((row) => {
     sections.push({
       chapter,
@@ -134,7 +140,8 @@ async function ensureChaptersFor(items) {
 }
 
 // Carried over from the build-time half, which the browser no longer loads.
-const CHAPTER_LABELS = { "": "Select a chapter", all: "All Chapters", ems: "EMS" };
+const CHAPTER_LABELS = { "": "Select a chapter", all: "All Chapters", ems: "EMS",
+  exam1: "FF Exam 1", exam2: "FF Exam 2" };
 for (let n = 1; n <= 36; n += 1) CHAPTER_LABELS[`ch${n}`] = `Chapter ${n}`;
 
 // Only reached for the old generated-recall questions, none of which survive
@@ -143,7 +150,10 @@ function cleanQuestionTopic() {
   return "";
 }
 
-const CHAPTER_SEQUENCE = allChapterIds();
+// The exams are selectable but are deliberately NOT part of allChapterIds(),
+// so "All chapters" does not load an exam pool and count its questions twice.
+const EXAM_IDS = ["exam1", "exam2"];
+const CHAPTER_SEQUENCE = [...allChapterIds(), ...EXAM_IDS];
 const CHAPTER_POSITION = new Map(CHAPTER_SEQUENCE.map((id, index) => [id, index]));
 const chapterRank = (id) => CHAPTER_POSITION.get(id) ?? 999;
 const compareChapters = (left, right) => chapterRank(left.chapter) - chapterRank(right.chapter);
@@ -154,12 +164,12 @@ window.__ffData = { sections, quizQuestions, flashcards, loadedChapters, getMani
 const STORAGE_KEY = "ff-study-coach-v8";
 // Bumped whenever the question bank changes. A new value drops any round that was
 // in progress, so a fresh deploy never resumes a quiz built from the old questions.
-const BANK_VERSION = 73;
+const BANK_VERSION = 75;
 // The lengths the picker offers. Anything larger than the chapter's own pool is
 // disabled rather than silently truncated, so a chapter with fewer than 25
 // questions left offers only All until it has been rewritten.
 const ROUND_LENGTHS = [0, 25, 50];
-const APP_VERSION = "73.0";
+const APP_VERSION = "75.0";
 const VOICE_TUNING_VERSION = 2;
 const synth = window.speechSynthesis;
 
@@ -528,7 +538,9 @@ function renderPlate() {
   }
   const text = option.textContent.trim();
   const match = text.match(/^Chapter (\d+):\s*(.+)$/);
+  const examMatch = text.match(/^(FF Exam \d+):\s*(.+)$/i);
   if (chapter === "all") set("All", "All chapters", "Chapters 1–36 and EMS");
+  else if (isExamChapter(chapter) && examMatch) set("FF", examMatch[1], examMatch[2]);
   else if (chapter === "ems") set("EMS", "Emergency Medical Care", "EMS module");
   else if (match) set(match[1], match[2], `Chapter ${match[1]}`);
   else set("", text, "Studying");
@@ -846,10 +858,15 @@ function renderDrive() {
   const currentSections = activeSections();
   if (!currentSections.length) {
     appState.driveIndex = 0;
-    elements.driveCounter.textContent = "Pick a chapter";
-    elements.driveFocus.textContent = "Chapter";
-    elements.driveSectionTitle.textContent = "Select a chapter to begin";
-    elements.driveScript.textContent = "Choose a chapter from the chapter list above, then press Play to hear the driving study guide.";
+    const exam = isExamMode();
+    elements.driveCounter.textContent = exam ? "Exam" : "Pick a chapter";
+    elements.driveFocus.textContent = exam ? examTitle() : "Chapter";
+    elements.driveSectionTitle.textContent = exam
+      ? "No audio for the exam"
+      : "Select a chapter to begin";
+    elements.driveScript.textContent = exam
+      ? `${examTitle()} is a graded practice exam, so it has no listening guide of its own. Open the Quiz tab to sit the exam, or pick a chapter here to study its material.`
+      : "Choose a chapter from the chapter list above, then press Play to hear the driving study guide.";
     elements.playSection.disabled = true;
     elements.previousSection.disabled = true;
     elements.nextSection.disabled = true;
@@ -894,10 +911,12 @@ function playDriveSection() {
 
 function renderStudy() {
   elements.studyGrid.innerHTML = "";
-  if (!hasChapterSelected()) {
+  if (!hasChapterSelected() || !activeSections().length) {
     const empty = document.createElement("div");
     empty.className = "empty-state";
-    empty.textContent = "Select a chapter above to show the high-yield study notes.";
+    empty.textContent = isExamMode()
+      ? `${examTitle()} has no notes of its own. Its questions come from the chapters, so study the notes there and use the Quiz tab to sit the exam.`
+      : "Select a chapter above to show the high-yield study notes.";
     elements.studyGrid.append(empty);
     return;
   }
@@ -922,7 +941,91 @@ function readFullGuide() {
   speak(text, "study");
 }
 
+/* ---------- FF Exam 1 and FF Exam 2 ----------
+   Fixed-length practice exams rather than chapters. FF Exam 1 follows the
+   Firefighter I exam question allocations and FF Exam 2 the Firefighter II
+   allocations; each assigns a quota to every NFPA 1010 job performance
+   requirement section it covers, and each totals 100 questions. The plan and
+   the pool each section draws from ship in data-exam1.json and
+   data-exam2.json; the draw happens here, fresh on every attempt, so no two
+   sittings are the same exam. */
+
+function isExamChapter(chapter) {
+  return /^exam\d+$/.test(String(chapter || ""));
+}
+
+function isExamMode() {
+  return isExamChapter(appState.chapter);
+}
+
+function examPlan() {
+  const plan = (window.__examPlans || {})[appState.chapter];
+  return plan && Array.isArray(plan.sections) && plan.sections.length ? plan : null;
+}
+
+function examTitle() {
+  const plan = examPlan();
+  return (plan && plan.title) || CHAPTER_LABELS[appState.chapter] || "Exam";
+}
+
+function examTotal() {
+  const plan = examPlan();
+  return plan ? plan.total || plan.sections.reduce((n, s) => n + s.count, 0) : 0;
+}
+
+// Draw each section's quota from its own pool, never repeating a question
+// within one sitting, then shuffle so the sections are not in blocks.
+function buildExamRound() {
+  const plan = examPlan();
+  const pool = activeQuestions();
+  if (!plan || !pool.length) return [];
+  const used = new Set();
+  // A handful of glossary questions appear in more than one chapter, so the
+  // same wording can sit in two sections' pools under different indices.
+  // Tracking the wording as well as the index keeps any one sitting from
+  // asking the same question twice.
+  const usedStems = new Set();
+  const picked = [];
+  const take = (index, section) => {
+    const question = pool[index];
+    if (!question || used.has(index) || usedStems.has(question.q)) return false;
+    used.add(index);
+    usedStems.add(question.q);
+    picked.push({ ...question, examSection: `${section.id} ${section.label}` });
+    return true;
+  };
+  plan.sections.forEach((section) => {
+    let taken = 0;
+    for (const index of shuffle([...section.qi])) {
+      if (taken >= section.count) break;
+      if (take(index, section)) taken += 1;
+    }
+  });
+  return shuffle(picked);
+}
+
+// Exposed so the build's smoke test can draw exams and check the allocation.
+window.__buildExamRound = buildExamRound;
+
 function renderLengthControl() {
+  const note = $("#poolNote");
+  const lengths = $("#quizLength");
+  // The exam has one fixed length, so the round-length picker has nothing to
+  // offer and is hidden rather than shown greyed out.
+  if (lengths) lengths.hidden = isExamMode();
+  if (elements.restartQuiz) {
+    elements.restartQuiz.textContent = isExamMode() ? "New exam" : "Restart round";
+  }
+  if (isExamMode()) {
+    const total = examTotal();
+    const pool = activeQuestions().length;
+    if (note) {
+      note.textContent = total
+        ? `${examTitle()} draws ${total} questions, allocated by exam section, from a pool of ${pool}. Every attempt is a new draw.`
+        : "";
+    }
+    return;
+  }
   const available = activeQuestions().length;
   $$("#quizLength button").forEach((button) => {
     const length = Number(button.dataset.length);
@@ -930,7 +1033,6 @@ function renderLengthControl() {
     button.disabled = tooBig;
     button.setAttribute("aria-checked", String(length === appState.quizLength && !tooBig));
   });
-  const note = $("#poolNote");
   if (note) {
     note.textContent = available
       ? `${CHAPTER_LABELS[appState.chapter] || "This chapter"} has ${available} questions.`
@@ -949,10 +1051,13 @@ function startQuiz(pool, mode = "chapter") {
   quizMode = mode;
   roundMissed = [];
   elements.resultActions.hidden = true;
-  const source = pool || activeQuestions();
-  const limit = mode === "chapter" ? effectiveRoundLength() : 0;
+  const examRound = !pool && mode === "chapter" && isExamMode();
+  const source = pool || (examRound ? buildExamRound() : activeQuestions());
+  const limit = mode === "chapter" && !examRound ? effectiveRoundLength() : 0;
   quizSet = limit ? shuffle(source).slice(0, limit) : source;
-  elements.quizTitle.textContent = mode === "missed" ? "Missed questions" : "Quiz";
+  elements.quizTitle.textContent = mode === "missed"
+    ? "Missed questions"
+    : examRound ? examTitle() : "Quiz";
   $("#quizSetup").hidden = mode === "missed";
   if (!quizSet.length) {
     quizOrder = [];
@@ -1024,7 +1129,9 @@ function restoreQuizSession() {
   quizIndex = Math.min(Math.max(0, Number(session.index) || 0), quizSet.length - 1);
   quizScore = Math.min(Math.max(0, Number(session.score) || 0), quizSet.length);
   roundMissed = (session.missedKeys || []).map(findQuestion).filter(Boolean);
-  elements.quizTitle.textContent = quizMode === "missed" ? "Missed questions" : "Quiz";
+  elements.quizTitle.textContent = quizMode === "missed"
+    ? "Missed questions"
+    : isExamMode() ? examTitle() : "Quiz";
   $("#quizSetup").hidden = quizMode === "missed";
   elements.resultActions.hidden = true;
   renderQuizQuestion();
@@ -1047,7 +1154,9 @@ function startMissedPractice(items) {
 }
 
 function confirmRestartQuiz() {
-  const ok = window.confirm("Restart this round? Your current score will be cleared.");
+  const ok = window.confirm(isExamMode() && quizMode === "chapter"
+    ? "Start a new exam? A fresh set of 100 questions will be drawn and your current score cleared."
+    : "Restart this round? Your current score will be cleared.");
   if (!ok) return;
   startQuiz(quizMode === "missed" ? [...quizSet] : undefined, quizMode);
 }
@@ -1067,8 +1176,13 @@ function renderQuizQuestion() {
   elements.bestScore.textContent = `${appState.bestScore}%`;
   elements.quizProgress.style.width = `${(quizIndex / quizSet.length) * 100}%`;
   elements.quizTag.textContent = question.tag;
-  elements.quizContext.hidden = !question.context;
-  elements.quizContext.textContent = question.context ? `Section: ${question.context}` : "";
+  // In the exam the useful label is the exam section the question counts
+  // toward; inside a chapter it is the chapter section it came from.
+  const contextLine = question.examSection
+    ? `Exam section ${question.examSection}`
+    : question.context ? `Section: ${question.context}` : "";
+  elements.quizContext.hidden = !contextLine;
+  elements.quizContext.textContent = contextLine;
   elements.questionText.textContent = question.q;
   elements.feedback.className = "feedback";
   elements.feedback.textContent = "";
@@ -1245,10 +1359,15 @@ function renderCard() {
   const currentCards = activeCards();
   if (!currentCards.length) {
     appState.cardIndex = 0;
-    elements.cardCounter.textContent = "Pick a chapter";
-    elements.cardKicker.textContent = "Chapter";
-    elements.cardFront.textContent = "Select a chapter to review flashcards.";
-    elements.cardHint.textContent = "Use the chapter picker at the top";
+    const exam = isExamMode();
+    elements.cardCounter.textContent = exam ? "Exam" : "Pick a chapter";
+    elements.cardKicker.textContent = exam ? examTitle() : "Chapter";
+    elements.cardFront.textContent = exam
+      ? `${examTitle()} has no flashcards. Its questions are drawn from the chapters, so review their cards instead.`
+      : "Select a chapter to review flashcards.";
+    elements.cardHint.textContent = exam
+      ? "Open the Quiz tab to sit the exam"
+      : "Use the chapter picker at the top";
     elements.flashcard.classList.remove("is-flipped");
     saveState();
     return;
@@ -1564,9 +1683,13 @@ function setupIosShell() {
         button.className = "sheet-item";
         button.setAttribute("role", "option");
         button.setAttribute("aria-selected", String(option.value === appState.chapter));
-        const badge = match ? match[1] : option.value === "ems" ? "+" : "∗";
-        const badgeClass = match ? "" : option.value === "ems" ? " alt" : " all";
-        const name = match ? match[2] : option.value === "ems" ? "EMS: Emergency Medical Care" : "All chapters";
+        const extra = /^exam\d+$/.test(option.value)
+          ? ["FF" + option.value.replace("exam", ""), " exam", option.textContent.trim()]
+          : { ems: ["+", " alt", "EMS: Emergency Medical Care"],
+              all: ["∗", " all", "All chapters"] }[option.value] || ["∗", " all", "All chapters"];
+        const badge = match ? match[1] : extra[0];
+        const badgeClass = match ? "" : extra[1];
+        const name = match ? match[2] : extra[2];
         button.innerHTML = `<span class="sheet-num${badgeClass}" aria-hidden="true">${badge}</span><span class="sheet-name">${escapeHtml(name)}</span>${CHECK}`;
         button.setAttribute("aria-label", option.textContent);
         button.addEventListener("click", () => {

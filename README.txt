@@ -138,6 +138,124 @@ asked which outline heading a fragment was filed under have been removed
 entirely.
 
 
+FF EXAM 1 AND FF EXAM 2  (added 29 October 2026)
+
+Two 100-question practice exams. They sit in the chapter picker under "More",
+below All Chapters, with orange FF1 and FF2 badges.
+
+  FF Exam 1   Firefighter I    25 sections
+  FF Exam 2   Firefighter II   11 sections
+
+Neither is a chapter and neither adds any new questions. Both draw from the
+same 13,239 questions as the chapters, in the proportions the real exams use.
+Those proportions come from the Fundamentals of Firefighter Skills,
+Evidence-Based Practices 5th Edition Train-the-Trainer sheets dated February
+2026, pages 9 and 10.
+
+FF EXAM 1  -  Firefighter I Exam Question Allocations
+
+  6.1.1  Fire service                                  2
+  6.2.1  Initiate response to reported emergency       2
+  6.2.2  Transmit/receive communications               2
+  6.3.1  PPE/SCBA                                      6
+  6.3.2  Firefighter safety                            4
+  6.3.3  Health and safety                             2
+  6.3.4  Forcible entry                                8
+  6.3.5  Firefighter survival                          2
+  6.3.6  Ladders                                       6
+  6.3.7  Fire suppression (fire attack)                4
+  6.3.8  Attack line deployment                        5
+  6.3.9  Search and rescue                             7
+  6.3.10 Fire attack methods                           8
+  6.3.11 Fire behavior/types of ventilation            6
+  6.3.12 Building construction/ventilation practices   5
+  6.3.13 Overhaul                                      3
+  6.3.14 Salvage                                       3
+  6.3.15 Water supply                                  5
+  6.3.16 Fire extinguishers                            3
+  6.3.17 Scene lighting                                2
+  6.3.18 Utility hazards                               4
+  6.3.19 Wildland/ground cover fires                   2
+  6.3.20 Ropes and knots                               3
+  6.5.1  PPE maintenance                               1
+  6.5.2  Equipment maintenance                         5
+                                             Total   100
+
+FF EXAM 2  -  Firefighter II Exam Question Allocations
+
+  7.1.1       General requirements/ICS implementation         16
+  7.2.1/7.2.2 Establishing/transferring command, incident
+              reports                                          3
+  7.3.1       Flammable liquid fires/foam                      11
+  7.3.2/7.3.3 Advanced fire suppression/thermal imaging
+              camera                                           8
+  7.3.4       Flammable gas characteristics/extinguishment      7
+  7.3.5       Fire investigations                               9
+  7.4.1       Vehicle extrication                              12
+  7.4.2       Assist special rescue teams                       6
+  7.5.1/7.5.2 Public education                                 10
+  7.5.3       Fire detection/suppression systems               16
+  7.5.4/7.5.5 Equipment maintenance/hose testing procedures     2
+                                                     Total   100
+
+EVERY ATTEMPT IS A NEW EXAM. The 100 questions are drawn fresh each time an
+exam is opened or "New exam" is tapped. Nothing is pre-generated and no two
+sittings are the same paper.
+
+Each section has its own pool, held in data-exam1.json (2,904 questions,
+1.0 MB) and data-exam2.json (1,811 questions, 0.6 MB) - roughly thirty times
+each section's quota, capped at 220. The draw takes that section's quota at
+random from its pool, never repeats a question inside one sitting, and
+shuffles the result so the sections do not arrive in blocks.
+
+Two consecutive sittings typically share about 6 of their hundred questions on
+FF Exam 1 and about 10 on FF Exam 2. FF Exam 2 repeats a little more because
+it packs the same hundred questions into eleven sections rather than
+twenty-five, so single sections draw as many as sixteen at a time.
+
+WHICH CHAPTERS FEED WHICH SECTION
+
+The allocation sheets name exam sections, not chapters, and some sections span
+part of a chapter rather than all of one. Chapter 18 holds overhaul, salvage
+AND scene lighting, which are three separate sections of FF Exam 1; chapter 23
+holds foam, thermal imaging, flammable gas AND hose testing, which are four
+separate sections of FF Exam 2. So each section's pool is defined as one or
+more chapters, narrowed where needed by the question's own section label. The
+mapping lives in exam-spec.js and is re-derived from the bank on every build,
+so rewriting a chapter refreshes both exams automatically.
+
+FF Exam 1:
+  6.1.1 ch1 | 6.2.1 and 6.2.2 ch4, split between dispatch and radio work
+  6.3.1 and 6.5.1 ch3, split between use and maintenance
+  6.3.2 ch2 (safety) and ch25 | 6.3.3 ch2 (health) and ch20
+  6.3.4 ch15 | 6.3.5 ch19 | 6.3.6 ch12 | 6.3.7 ch14 | 6.3.8 ch13 | 6.3.9 ch17
+  6.3.10 ch14 and ch23 | 6.3.11 ch5 and ch16 | 6.3.12 ch6 and ch16
+  6.3.13 and 6.3.14 ch18, split between overhaul and salvage
+  6.3.15 ch10 | 6.3.16 ch9 | 6.3.17 ch18 and ch27 (lighting)
+  6.3.18 ch2, ch14 and ch27 (utilities) | 6.3.19 ch21 | 6.3.20 ch8
+  6.5.2 ch7, ch11, ch12 and ch16 (maintenance)
+
+FF Exam 2:
+  7.1.1 ch22 (everything but establishing/transferring command and reports)
+        and ch27 (ICS, accountability, training levels)
+  7.2.1/7.2.2 ch22 (establishing and transferring command, NFIRS, reports)
+  7.3.1 ch23 (foam and liquid-fuel fires)
+  7.3.2/7.3.3 ch23 (thermal imager, attack strategy and tactics)
+  7.3.4 ch23 (flammable gases, propane, natural gas, BLEVE)
+  7.3.5 ch28 | 7.4.1 ch26 | 7.4.2 ch27 (rescue disciplines)
+  7.5.1/7.5.2 ch25 | 7.5.3 ch24
+  7.5.4/7.5.5 ch23 (hose testing), ch11, ch27 and ch7 (maintenance)
+
+Neither exam has Listen, Notes or Cards material of its own, and each of those
+tabs says so and points back to the chapters. Both are excluded from All
+Chapters, so selecting All does not load an exam pool or count its questions
+twice.
+
+One caution worth knowing: these are practice exams built to the published
+allocations, not the real certification exams, and the questions are written
+from the course materials rather than taken from any exam bank.
+
+
 WHAT WAS CHECKED
 
 Run against all 6,352 questions:
