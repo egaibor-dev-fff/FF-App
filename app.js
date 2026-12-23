@@ -164,12 +164,12 @@ window.__ffData = { sections, quizQuestions, flashcards, loadedChapters, getMani
 const STORAGE_KEY = "ff-study-coach-v8";
 // Bumped whenever the question bank changes. A new value drops any round that was
 // in progress, so a fresh deploy never resumes a quiz built from the old questions.
-const BANK_VERSION = 75;
+const BANK_VERSION = 78;
 // The lengths the picker offers. Anything larger than the chapter's own pool is
 // disabled rather than silently truncated, so a chapter with fewer than 25
 // questions left offers only All until it has been rewritten.
 const ROUND_LENGTHS = [0, 25, 50];
-const APP_VERSION = "75.0";
+const APP_VERSION = "78.0";
 const VOICE_TUNING_VERSION = 2;
 const synth = window.speechSynthesis;
 
@@ -265,7 +265,15 @@ function loadState() {
       voiceName: saved.voiceName && !upgradeVoice ? saved.voiceName : "",
       voiceTuningVersion: VOICE_TUNING_VERSION,
       bestScore: typeof saved.bestScore === "number" ? saved.bestScore : 0,
-      missed: Array.isArray(saved.missed) ? saved.missed : [],
+      missed: Array.isArray(saved.missed) ? saved.missed.map((item) => {
+        if (item && item.q === "In what time should you be able to don and activate an SCBA?" && item.answer === "1 minute") {
+          return { ...item, q: "While already wearing structural firefighting turnout gear, how long should it take to don and activate an SCBA?", why: "The 1-minute (60-second) target is for donning and activating the SCBA when turnout gear is already on. A 1-minute turnout-gear-only drill and a 2-minute combined PPE-and-SCBA drill are separate practical benchmarks, not the same SCBA-only task. Follow your academy's JPR time limit and ensure correct, safe donning." };
+        }
+        if (item && item.q === "Which two types of respirator are atmosphere-supplying respirators?" && item.answer === "SCBA and supplied-air respirators") {
+          return { ...item, q: "Which two basic types of respirators provide breathing air from a source independent of the surrounding atmosphere?", answer: "SCBA and supplied-air respirators (SAR)", why: "SCBA (self-contained breathing apparatus) carries its own breathing air supply. SAR (supplied-air respirator) receives breathing air from an external source through a hose. Both are atmosphere-supplying respirators. APR and PAPR filter the surrounding air instead of supplying independent breathing air. NIOSH also recognizes combination SAR/SCBA units. Remember: atmosphere-supplying brings you air; air-purifying filters existing air." };
+        }
+        return item;
+      }) : [],
       knownCards: Array.isArray(saved.knownCards) ? saved.knownCards : [],
       needsWorkCards: Array.isArray(saved.needsWorkCards) ? saved.needsWorkCards : [],
       quizLength: ROUND_LENGTHS.includes(saved.quizLength) ? saved.quizLength : 25,
@@ -973,35 +981,131 @@ function examTotal() {
   return plan ? plan.total || plan.sections.reduce((n, s) => n + s.count, 0) : 0;
 }
 
-// Draw each section's quota from its own pool, never repeating a question
-// within one sitting, then shuffle so the sections are not in blocks.
+// Independent copy of the supplied February 2026 FF I exam allocation.
+// These are exam sections, not chapter numbers; several sections span chapters.
+const FF1_REQUIRED_COUNTS = Object.freeze({
+  "6.1.1": 2, "6.2.1": 2, "6.2.2": 2, "6.3.1": 6,
+  "6.3.2": 4, "6.3.3": 2, "6.3.4": 8, "6.3.5": 2,
+  "6.3.6": 6, "6.3.7": 4, "6.3.8": 5, "6.3.9": 7,
+  "6.3.10": 8, "6.3.11": 6, "6.3.12": 5, "6.3.13": 3,
+  "6.3.14": 3, "6.3.15": 5, "6.3.16": 3, "6.3.17": 2,
+  "6.3.18": 4, "6.3.19": 2, "6.3.20": 3, "6.5.1": 1, "6.5.2": 5
+});
+
+function validExamPlan(plan, pool, chapter = appState.chapter) {
+  if (!plan || plan.key !== chapter || plan.total !== 100 ||
+      !Array.isArray(plan.sections) || !plan.sections.length) return false;
+  const seen = new Set();
+  let total = 0;
+  for (const section of plan.sections) {
+    if (!section || typeof section.id !== "string" || seen.has(section.id) ||
+        !Number.isInteger(section.count) || section.count < 1 ||
+        !Array.isArray(section.qi) || new Set(section.qi).size !== section.qi.length ||
+        section.qi.length < section.count ||
+        section.qi.some(i => !Number.isInteger(i) || i < 0 || i >= pool.length)) return false;
+    if (chapter === "exam1" && FF1_REQUIRED_COUNTS[section.id] !== section.count) return false;
+    seen.add(section.id);
+    total += section.count;
+  }
+  return total === plan.total &&
+    (chapter !== "exam1" || seen.size === Object.keys(FF1_REQUIRED_COUNTS).length);
+}
+
+function examQuestion(question, section, poolIndex) {
+  return { ...question, examSection: `${section.id} ${section.label}`,
+    examSectionId: section.id, examPoolIndex: poolIndex };
+}
+
+// Verify the actual 100 questions, their pool membership, and every quota.
+function verifiedExamCounts(round, plan = examPlan(), pool = activeQuestions()) {
+  if (!validExamPlan(plan, pool) || !Array.isArray(round) || round.length !== plan.total) return null;
+  const sectionsById = new Map(plan.sections.map(s => [s.id, s]));
+  const counts = new Map(plan.sections.map(s => [s.id, 0]));
+  const usedIndices = new Set();
+  const usedStems = new Set();
+  for (const q of round) {
+    const section = q && sectionsById.get(q.examSectionId);
+    const index = q && q.examPoolIndex;
+    if (!section || !Number.isInteger(index) || !pool[index] || !section.qi.includes(index) ||
+        usedIndices.has(index) || usedStems.has(q.q) || missedKey(pool[index]) !== missedKey(q)) return null;
+    counts.set(section.id, counts.get(section.id) + 1);
+    usedIndices.add(index);
+    usedStems.add(q.q);
+  }
+  return plan.sections.every(s => counts.get(s.id) === s.count) ? counts : null;
+}
+
+// Draw exactly each section's quota. If duplicate stems ever block a quota,
+// redraw; never pass a partial test or borrow questions from another section.
 function buildExamRound() {
   const plan = examPlan();
   const pool = activeQuestions();
-  if (!plan || !pool.length) return [];
-  const used = new Set();
-  // A handful of glossary questions appear in more than one chapter, so the
-  // same wording can sit in two sections' pools under different indices.
-  // Tracking the wording as well as the index keeps any one sitting from
-  // asking the same question twice.
-  const usedStems = new Set();
-  const picked = [];
-  const take = (index, section) => {
-    const question = pool[index];
-    if (!question || used.has(index) || usedStems.has(question.q)) return false;
-    used.add(index);
-    usedStems.add(question.q);
-    picked.push({ ...question, examSection: `${section.id} ${section.label}` });
-    return true;
-  };
-  plan.sections.forEach((section) => {
-    let taken = 0;
-    for (const index of shuffle([...section.qi])) {
-      if (taken >= section.count) break;
-      if (take(index, section)) taken += 1;
+  if (!validExamPlan(plan, pool)) return [];
+  for (let attempt = 0; attempt < 8; attempt += 1) {
+    const usedIndices = new Set();
+    const usedStems = new Set();
+    const picked = [];
+    for (const section of plan.sections) {
+      let taken = 0;
+      for (const index of shuffle(section.qi)) {
+        if (taken === section.count) break;
+        const question = pool[index];
+        if (usedIndices.has(index) || usedStems.has(question.q)) continue;
+        usedIndices.add(index);
+        usedStems.add(question.q);
+        picked.push(examQuestion(question, section, index));
+        taken += 1;
+      }
     }
+    if (verifiedExamCounts(picked, plan, pool)) return shuffle(picked);
+  }
+  return [];
+}
+
+function restoreExamRound(session) {
+  const plan = examPlan();
+  const pool = activeQuestions();
+  if (!validExamPlan(plan, pool) || !Array.isArray(session.examRows) ||
+      !Array.isArray(session.keys) || session.examRows.length !== plan.total ||
+      session.keys.length !== plan.total) return null;
+  const sectionsById = new Map(plan.sections.map(s => [s.id, s]));
+  const round = session.examRows.map((row, position) => {
+    if (!Array.isArray(row) || row.length !== 2) return null;
+    const [index, sectionId] = row;
+    const section = sectionsById.get(sectionId);
+    const question = pool[index];
+    return section && question && missedKey(question) === session.keys[position]
+      ? examQuestion(question, section, index) : null;
   });
-  return shuffle(picked);
+  return verifiedExamCounts(round, plan, pool) ? round : null;
+}
+
+function renderExamAllocation(round) {
+  const details = $("#examAllocation");
+  if (!details) return;
+  const plan = examPlan();
+  const counts = quizMode === "chapter" && isExamMode() ? verifiedExamCounts(round) : null;
+  details.hidden = !counts;
+  if (!counts) {
+    details.open = false;
+    return;
+  }
+  $("#examAllocationSummary").textContent = `Allocation verified: ${round.length}/${plan.total} questions · ${plan.sections.length} sections`;
+  const rows = $("#examAllocationRows");
+  rows.replaceChildren();
+  // Largest quotas first, so the most heavily tested topics are easy to find.
+  [...plan.sections].sort((a, b) => b.count - a.count).forEach(section => {
+    const item = document.createElement("li");
+    const label = document.createElement("span");
+    label.textContent = `${section.id} · ${section.label}`;
+    const tally = document.createElement("strong");
+    tally.textContent = `${counts.get(section.id)}/${section.count}`;
+    item.append(label, tally);
+    rows.append(item);
+  });
+  $("#examAllocationPriority").textContent = appState.chapter === "exam1"
+    ? "The 10 sections with 5+ questions account for 61 of 100 questions. Allocations follow the February 2026 Firefighter I training sheet; chapter totals can vary where sections span chapters."
+    : "Each exam section receives its full planned allocation.";
 }
 
 // Exposed so the build's smoke test can draw exams and check the allocation.
@@ -1010,6 +1114,8 @@ window.__buildExamRound = buildExamRound;
 function renderLengthControl() {
   const note = $("#poolNote");
   const lengths = $("#quizLength");
+  const details = $("#examAllocation");
+  if (details) { details.hidden = true; details.open = false; }
   // The exam has one fixed length, so the round-length picker has nothing to
   // offer and is hidden rather than shown greyed out.
   if (lengths) lengths.hidden = isExamMode();
@@ -1021,7 +1127,7 @@ function renderLengthControl() {
     const pool = activeQuestions().length;
     if (note) {
       note.textContent = total
-        ? `${examTitle()} draws ${total} questions, allocated by exam section, from a pool of ${pool}. Every attempt is a new draw.`
+        ? `${examTitle()} draws ${total} questions by exact exam-section quotas from a pool of ${pool}. Every attempt is a new draw.`
         : "";
     }
     return;
@@ -1059,6 +1165,7 @@ function startQuiz(pool, mode = "chapter") {
     ? "Missed questions"
     : examRound ? examTitle() : "Quiz";
   $("#quizSetup").hidden = mode === "missed";
+  renderExamAllocation(quizSet);
   if (!quizSet.length) {
     quizOrder = [];
     quizIndex = 0;
@@ -1068,6 +1175,13 @@ function startQuiz(pool, mode = "chapter") {
     selectedChoice = null;
     selectedChoiceButton = null;
     renderQuizEmpty();
+    if (examRound) {
+      elements.quizCounter.textContent = "Exam not started";
+      elements.quizTag.textContent = "Allocation check";
+      elements.questionText.textContent = "A complete 100-question exam could not be verified.";
+      elements.feedback.textContent = "Check for update, then try New exam again. No partial exam will be presented.";
+      elements.feedback.className = "feedback bad";
+    }
     clearQuizSession();
     return;
   }
@@ -1090,6 +1204,9 @@ function saveQuizSession() {
       index: quizIndex,
       score: quizScore,
       keys: quizOrder.map((position) => missedKey(quizSet[position])),
+      examRows: quizMode === "chapter" && isExamMode()
+        ? quizOrder.map(position => [quizSet[position].examPoolIndex, quizSet[position].examSectionId])
+        : undefined,
       missedKeys: roundMissed.map(missedKey)
     };
   }
@@ -1118,8 +1235,9 @@ function restoreQuizSession() {
     startQuiz();
     return;
   }
-  const restored = session.keys.map(findQuestion);
-  if (restored.some((question) => !question)) {
+  const standardExam = isExamMode() && session.mode === "chapter";
+  const restored = standardExam ? restoreExamRound(session) : session.keys.map(findQuestion);
+  if (!restored || restored.some((question) => !question)) {
     startQuiz();
     return;
   }
@@ -1128,12 +1246,14 @@ function restoreQuizSession() {
   quizOrder = [...quizSet.keys()];
   quizIndex = Math.min(Math.max(0, Number(session.index) || 0), quizSet.length - 1);
   quizScore = Math.min(Math.max(0, Number(session.score) || 0), quizSet.length);
-  roundMissed = (session.missedKeys || []).map(findQuestion).filter(Boolean);
+  const restoredByKey = new Map(restored.map(question => [missedKey(question), question]));
+  roundMissed = (session.missedKeys || []).map(key => restoredByKey.get(key) || (!standardExam && findQuestion(key))).filter(Boolean);
   elements.quizTitle.textContent = quizMode === "missed"
     ? "Missed questions"
     : isExamMode() ? examTitle() : "Quiz";
   $("#quizSetup").hidden = quizMode === "missed";
   elements.resultActions.hidden = true;
+  renderExamAllocation(quizSet);
   renderQuizQuestion();
   if (quizIndex > 0) {
     elements.feedback.className = "feedback";
@@ -1464,7 +1584,7 @@ function escapeHtml(value) {
 function registerServiceWorker() {
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker
-      .register("sw.js?v=38", { updateViaCache: "none" })
+      .register("sw.js?v=39", { updateViaCache: "none" })
       .then((registration) => {
         registration.update().catch(() => {});
 

@@ -900,3 +900,34 @@ html.is-loading-chapter::after {
 @media (prefers-reduced-motion: reduce) {
   html.is-loading-chapter::after { animation: none; background: var(--tint); opacity: 0.5; }
 }
+
+/* On-demand audit of the actual exam draw. */
+.exam-allocation {
+  margin: 9px 4px 0;
+  border-radius: 10px;
+  background: var(--cell);
+  font-size: 13px;
+}
+.exam-allocation summary {
+  padding: 10px 12px;
+  font-weight: 600;
+  color: var(--label);
+  cursor: pointer;
+}
+.exam-allocation p {
+  margin: 0;
+  padding: 0 12px 10px;
+  color: var(--label-2);
+  line-height: 1.4;
+}
+.exam-allocation ul { margin: 0; padding: 0 12px 6px; list-style: none; }
+.exam-allocation li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  padding: 8px 0;
+  border-top: 1px solid var(--sep);
+  line-height: 1.3;
+}
+.exam-allocation li strong { flex-shrink: 0; font-variant-numeric: tabular-nums; color: var(--label); }

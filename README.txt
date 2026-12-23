@@ -1,3 +1,52 @@
+FIREFIGHTER STUDY COACH - EXACT EXAM ALLOCATION VERIFIED (23 December 2026)
+App version 78.0
+
+FF Exam 1 already matched all 25 sections of the February 2026 allocation
+sheet. This release independently checks the blueprint and verifies the
+actual draw before EVERY new or resumed normal exam. Incomplete or
+misallocated draws cannot start. No questions are borrowed from another
+section. Reopening a saved exam preserves its selected pool indices and
+exam section labels. Tap the "Allocation verified" summary to see the
+actual/required counts sorted from highest to lowest. Ten sections with
+five or more questions account for 61 of 100 questions.
+
+The 2,904-question FF1 bank, FF2 bank, and all previous content changes
+remain intact. Actual chapter totals can vary where one exam section
+draws from multiple chapters. The bank version is incremented so unfinished
+rounds from older builds restart; preferences, review history and best
+scores are kept. Upload all extracted files at the repository root.
+After deployment, use Listen > App > Check for update if old content appears.
+
+Previous release notes:
+FIREFIGHTER STUDY COACH - RESPIRATOR QUESTION CLARIFICATION (23 December 2026)
+App version 77.0
+
+Upload all extracted files to the repository root (no enclosing folder).
+Chapter 3 and FF Exam 1 now distinguish atmosphere-supplying respirators
+(SCBA and SAR) from APR and PAPR, with a revised question, answer choices,
+explanation, and related study notes. The correct concept and question
+counts are unchanged. The previous SCBA donning update is retained.
+Data/cache versions have been refreshed; saved missed copies of the question
+are migrated, and unfinished rounds restart with the updated question bank.
+Best scores and other saved progress remain intact.
+References: OSHA 29 CFR 1910.134(b); CDC/NIOSH atmosphere-supplying respirators.
+After deployment, use Listen > App > Check for update if old content appears.
+
+Previous release notes:
+FIREFIGHTER STUDY COACH - SCBA DONNING CLARIFICATION (23 December 2026)
+App version 76.0
+
+Upload all extracted files at the repository root (no enclosing folder).
+Chapter 3 and FF Exam 1 now clarify that the 60-second SCBA target assumes
+turnout gear is already on; a combined PPE/SCBA practical is a separate task.
+The study notes and flashcard have been clarified as well. The correct answer
+and question counts are unchanged. Data/cache versions have been refreshed.
+Saved missed copies are updated, and unfinished rounds restart with the new
+question bank. Best scores and other saved progress are retained.
+After deployment, use Listen > App > Check for update if you see old content.
+
+The following historical README sections describe earlier builds.
+
 FIREFIGHTER STUDY COACH
 Clean build - October 2026 (app version 52.0)
 
