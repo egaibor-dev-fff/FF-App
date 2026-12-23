@@ -1,3 +1,27 @@
+FIREFIGHTER STUDY COACH - HOSE AND OVERHAUL QUESTION CLARIFICATIONS (23 December 2026)
+App version 79.0
+
+Chapter 8 distinguishes preparation of an uncharged line on the ground
+from vertical rope hoisting. Chapter 13 distinguishes the nozzle placement
+in a Minuteman shoulder-carried bundle from the textbook flat-stacked
+triple-layer hose-bed load. The related FF Exam 1 questions, notes, and
+saved review entries are updated. Chapters 3, 7, 9, 14 and 18 distinguish
+remaining active/hidden fire from fire-cause evidence: extinguish the
+remaining fire, preserve evidence, and protect structural integrity.
+No question counts, pool indices,
+exam quotas or allocation methods have changed. Unfinished rounds restart
+with the current bank; other saved progress is retained.
+
+Reference: City of Nanaimo Skill Drill 9-20 (Canadian Fourth Edition),
+https://www.nanaimo.ca/docs/services/emergency-services/1001-chapter-9-ropes-knots.pdf
+New Hampshire Fire Academy Minuteman Load:
+https://nhfa-ems.com/skill/hose-minuteman-load/
+Overhaul reference: California Office of the State Fire Marshal, Fire
+Fighter 1 Certification Training Standards Guide (May 2025), JPR 3-14,
+NFPA 1010 paragraph 6.3.13.
+Follow the academy or department JPR and SOP for actual practical skills.
+
+Previous release notes:
 FIREFIGHTER STUDY COACH - EXACT EXAM ALLOCATION VERIFIED (23 December 2026)
 App version 78.0
 

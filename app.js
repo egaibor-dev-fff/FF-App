@@ -164,12 +164,12 @@ window.__ffData = { sections, quizQuestions, flashcards, loadedChapters, getMani
 const STORAGE_KEY = "ff-study-coach-v8";
 // Bumped whenever the question bank changes. A new value drops any round that was
 // in progress, so a fresh deploy never resumes a quiz built from the old questions.
-const BANK_VERSION = 78;
+const BANK_VERSION = 79;
 // The lengths the picker offers. Anything larger than the chapter's own pool is
 // disabled rather than silently truncated, so a chapter with fewer than 25
 // questions left offers only All until it has been rewritten.
 const ROUND_LENGTHS = [0, 25, 50];
-const APP_VERSION = "78.0";
+const APP_VERSION = "79.0";
 const VOICE_TUNING_VERSION = 2;
 const synth = window.speechSynthesis;
 
@@ -271,6 +271,45 @@ function loadState() {
         }
         if (item && item.q === "Which two types of respirator are atmosphere-supplying respirators?" && item.answer === "SCBA and supplied-air respirators") {
           return { ...item, q: "Which two basic types of respirators provide breathing air from a source independent of the surrounding atmosphere?", answer: "SCBA and supplied-air respirators (SAR)", why: "SCBA (self-contained breathing apparatus) carries its own breathing air supply. SAR (supplied-air respirator) receives breathing air from an external source through a hose. Both are atmosphere-supplying respirators. APR and PAPR filter the surrounding air instead of supplying independent breathing air. NIOSH also recognizes combination SAR/SCBA units. Remember: atmosphere-supplying brings you air; air-purifying filters existing air." };
+        }
+        if (item && item.q === "How much hose is folded back on itself before hoisting an uncharged line?" && item.answer === "About 3 ft") {
+          return { ...item, q: "During ground preparation for rope hoisting an uncharged hose line, approximately how much hose is folded back on itself?", answer: "About 3 ft (1 m)", why: "Skill Drill 8-20 describes doubling back approximately 3 ft of dry hose and resting the nozzle on the folded hose during preparation; the nozzle points down when the line is hoisted." };
+        }
+        if (item && item.q === "Where is the nozzle placed after the hose is folded?" && item.answer === "On top of the hose") {
+          return { ...item, q: "When preparing an uncharged hose line on the ground for hoisting with a rope, where should the nozzle rest after folding the hose back on itself?", answer: "On top of the folded hose", why: "For Skill Drill 8-20, prepare the uncharged line on the ground with the nozzle resting on the folded hose. When the line is lifted vertically, the fold is uppermost and the nozzle points downward. This is a rope-hoisting setup, not a Minuteman attack hose load." };
+        }
+        if (item && item.q === "In what orientation is the hose hoisted?" && item.answer === "With the fold at the top and the nozzle pointing down") {
+          return { ...item, q: "After preparing an uncharged hose line for rope hoisting, what is its orientation while suspended vertically?", answer: "Fold at the top, nozzle pointing downward", why: "The folded end is uppermost when the uncharged line is lifted; the nozzle points downward. This is different from its position on the folded hose while being prepared on the ground." };
+        }
+        if (item && item.q === "Where is the connected nozzle placed in a minuteman load?" && item.answer === "On top of the second section previously loaded") {
+          return { ...item, q: "When assembling the textbook two-part Minuteman load, where does the nozzle sit before the shoulder-carried portion is stacked?", answer: "On the previously loaded hose, beneath the portion to be shoulder-carried", why: "The nozzle rests on the first two previously loaded lengths; the remaining hose is then stacked above it. In the completed shoulder-carried bundle, the nozzle is at the bottom of that bundle near the accessible deployment end, not on top of the completed stack. The nozzle and grab loops should remain accessible. Follow your department or academy loading configuration." };
+        }
+        if (item && item.q === "How is the triple-folded hose laid in the bed?" && item.answer === "Just like a flat load, with the nozzle on top") {
+          return { ...item, q: "In the textbook flat-stacked triple-layer hose load, how is the folded bundle placed in the apparatus hose bed?", answer: "Flat-stacked with the nozzle on top", why: "This question refers to the textbook flat-stacked triple-layer configuration in the apparatus bed, not the position of a nozzle during other hose-folding evolutions. The nozzle remains accessible at the deployment end. Apparatus configurations and department procedures can vary." };
+        }
+        if (item && item.q === "Where is the nozzle placed in a finished triple-layer load?" && item.answer === "On top, as close as possible to the rear of the bed") {
+          return { ...item, q: "In the textbook rear-deploying flat-stacked triple-layer hose load, where is the nozzle positioned once the load is in the apparatus bed?", answer: "On top near the rear deployment end, within reach", why: "In this specific flat-stacked rear-deploying load, the nozzle is on top and reachable at the rear of the apparatus. This is not a universal rule for all hose loads; follow your department or academy configuration." };
+        }
+        if (item && item.q === "What is overhaul?" && item.answer === "The process of final extinguishment after the main body of fire has been knocked down" && /all traces of fire/i.test(item.why || "")) {
+          return { ...item, q: "What is overhaul?", answer: "The process of final extinguishment after the main body of fire has been knocked down", why: "Overhaul locates and extinguishes remaining burning or smoldering material, including concealed fire, to prevent rekindle. Protect structural integrity and preserve evidence of the origin and cause; do not mistake fire damage or evidence for active fire. Coordinate with incident command and the fire investigator." };
+        }
+        if (item && item.q === "What is overhaul?" && item.answer === "The process of final extinguishment after the main body of the fire has been knocked down" && /all traces of fire/i.test(item.why || "")) {
+          return { ...item, q: "What is overhaul?", answer: "The process of final extinguishment after the main body of the fire has been knocked down", why: "Overhaul locates and extinguishes remaining burning or smoldering material, including concealed fire, to prevent rekindle. Protect structural integrity and preserve evidence of the origin and cause; do not mistake fire damage or evidence for active fire. Coordinate with incident command and the fire investigator." };
+        }
+        if (item && item.q === "What must be done during overhaul?" && item.answer === "All traces of fire must be extinguished") {
+          return { ...item, q: "Which action achieves the final extinguishment objective of overhaul?", answer: "Locate and extinguish concealed or remaining fire", why: "Overhaul locates and extinguishes remaining burning or smoldering material, including concealed fire, to prevent rekindle. Protect structural integrity and preserve evidence of the origin and cause; do not mistake fire damage or evidence for active fire. Coordinate with incident command and the fire investigator." };
+        }
+        if (item && item.q === "What must happen to all traces of fire during overhaul?" && item.answer === "They must be extinguished" && (item.context === "Salvage and overhaul" || item.tag === "Salvage and overhaul")) {
+          return { ...item, q: "During overhaul, what must firefighters do with remaining hidden fire and smoldering material?", answer: "Locate and extinguish it while preserving fire-cause evidence", why: "Overhaul locates and extinguishes remaining burning or smoldering material, including concealed fire, to prevent rekindle. Protect structural integrity and preserve evidence of the origin and cause; do not mistake fire damage or evidence for active fire. Coordinate with incident command and the fire investigator." };
+        }
+        if (item && item.q === "What must happen to all traces of fire during overhaul?" && item.answer === "They must be extinguished" && (item.context === "Fire attack strategies" || item.tag === "Fire attack strategies")) {
+          return { ...item, q: "After the main body of fire is knocked down, how does overhaul help prevent rekindle?", answer: "Find and extinguish remaining burning or smoldering material", why: "Overhaul locates and extinguishes remaining burning or smoldering material, including concealed fire, to prevent rekindle. Protect structural integrity and preserve evidence of the origin and cause; do not mistake fire damage or evidence for active fire. Coordinate with incident command and the fire investigator." };
+        }
+        if (item && item.q === "What must be extinguished during overhaul?" && item.answer === "All traces of fire") {
+          return { ...item, q: "Which remaining fire must be extinguished during overhaul?", answer: "All remaining burning or smoldering material, including hidden fire", why: "Overhaul locates and extinguishes remaining burning or smoldering material, including concealed fire, to prevent rekindle. Protect structural integrity and preserve evidence of the origin and cause; do not mistake fire damage or evidence for active fire. Coordinate with incident command and the fire investigator." };
+        }
+        if (item && item.q === "What must happen to all traces of fire during overhaul?" && item.answer === "They must be extinguished") {
+          return { ...item, q: "During overhaul, what must firefighters do with remaining hidden fire and smoldering material?", answer: "Locate and extinguish it while preserving fire-cause evidence", why: "Overhaul locates and extinguishes remaining burning or smoldering material, including concealed fire, to prevent rekindle. Protect structural integrity and preserve evidence of the origin and cause; do not mistake fire damage or evidence for active fire. Coordinate with incident command and the fire investigator." };
         }
         return item;
       }) : [],
