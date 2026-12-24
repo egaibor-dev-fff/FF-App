@@ -12,7 +12,7 @@
     <title>Firefighter Study Coach</title>
     <link rel="manifest" href="manifest.webmanifest">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff3b30'/%3E%3Cpath d='M32 10l6 12 13 2-9 9 2 13-12-6-12 6 2-13-9-9 13-2z' fill='%23fff'/%3E%3C/svg%3E">
-    <link rel="stylesheet" href="styles.css?v=82">
+    <link rel="stylesheet" href="styles.css?v=83">
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to study coach</a>
@@ -176,7 +176,6 @@
         </div>
 
         <div class="question-block" id="questionCard">
-          <p class="q-tag"><span id="quizTag">Chapter</span> <span class="q-context" id="quizContext" hidden></span></p>
           <h3 id="questionText"></h3>
         </div>
         <div class="answers" id="answers" role="group" aria-labelledby="questionText"></div>
@@ -186,6 +185,10 @@
         </div>
 
         <div class="feedback" id="feedback" role="status" aria-live="polite"></div>
+        <details class="study-reference" id="quizReference" hidden>
+          <summary>Study reference</summary>
+          <p class="q-tag"><span id="quizTag"></span> <span class="q-context" id="quizContext" hidden></span></p>
+        </details>
 
         <div class="quiz-foot">
           <button class="text-btn" id="restartQuiz" type="button">Restart round</button>
@@ -257,6 +260,6 @@
       </div>
       <div class="sheet-list" id="chapterList" role="listbox" aria-labelledby="sheetTitle"></div>
     </div>
-    <script src="app.js?v=82"></script>
+    <script src="app.js?v=83"></script>
   </body>
 </html>

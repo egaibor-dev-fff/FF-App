@@ -169,7 +169,7 @@ const BANK_VERSION = 79;
 // disabled rather than silently truncated, so a chapter with fewer than 25
 // questions left offers only All until it has been rewritten.
 const ROUND_LENGTHS = [0, 25, 50];
-const APP_VERSION = "79.0";
+const APP_VERSION = "80.0";
 const VOICE_TUNING_VERSION = 2;
 const synth = window.speechSynthesis;
 
@@ -218,6 +218,7 @@ const elements = {
   bestScore: $("#bestScore"),
   quizProgress: $("#quizProgress"),
   quizTag: $("#quizTag"),
+  quizReference: $("#quizReference"),
   quizTitle: $("#quizTitle"),
   questionText: $("#questionText"),
   answers: $("#answers"),
@@ -1304,6 +1305,254 @@ function missedKey(item) {
   return `${item.q}||${item.choices ? item.choices[item.answer] : item.answer}`;
 }
 
+/* Standalone prompts. Keep the original stem/answer as the stable review and
+   session key; this presentation-only wording applies to every bank and to
+   old saved missed questions. No answer or exam pool is changed. */
+const QUESTION_DOMAIN = {
+  1:"fire service operations",2:"firefighter safety",3:"firefighter protective equipment",4:"emergency communications",
+  5:"fire behavior",6:"building construction",7:"firefighter tools",8:"fire service ropes and knots",9:"portable fire extinguishers",
+  10:"fire service water supply",11:"fire hose and nozzles",12:"fire service ground ladders",13:"fire hose deployment",
+  14:"fire suppression operations",15:"forcible entry",16:"fireground ventilation",17:"firefighter search and rescue",
+  18:"salvage and overhaul operations",19:"firefighter survival",20:"firefighter rehabilitation",21:"wildland firefighting",
+  22:"incident command",23:"fire suppression operations",24:"fire protection systems",25:"fire and life safety education",
+  26:"vehicle extrication",27:"technical rescue",28:"fire investigation",29:"hazardous materials response",
+  30:"hazardous materials scene size-up",31:"hazardous materials properties",32:"hazardous materials identification",
+  33:"hazardous materials response planning",34:"hazardous materials incident operations",35:"hazardous materials protective equipment",
+  36:"hazardous materials product control"
+};
+const QUESTION_TOPIC_LEAD = {
+  "fire extinguisher design":"On a portable fire extinguisher",
+  "purpose of a fire extinguisher":"For portable fire extinguishers",
+  "labeling":"On a portable fire extinguisher label",
+  "mounting heights":"When mounting a portable fire extinguisher",
+  "types of pressure":"In a fire service water supply system",
+  "fire load":"In building fire safety",
+  "scba components":"On an SCBA",
+  "the structural ensemble":"For structural firefighting protective clothing",
+  "respiratory hazards":"At a fire or emergency scene",
+  "respiratory hazards and smoke":"When assessing respiratory hazards at a fire",
+  "limitations of scba":"When using SCBA",
+  "donning the scba":"When donning an SCBA",
+  "scba inspection and maintenance":"When inspecting or maintaining an SCBA",
+  "the firefighter's cross":"In the fire service",
+  "unit selection":"When dispatching emergency units",
+  "status tracking":"When tracking the status of responding units",
+  "call receipt":"During emergency call receipt",
+  "three phases":"During an emergency incident",
+  "fire department roles":"Within a fire department",
+  "chain of command":"Within a fire department's chain of command",
+  "skill drill detail":"During vehicle extrication operations",
+  "key terms":"",
+  "agencies and key terms":"",
+  "general considerations":"",
+  "general tool safety":"When handling firefighter tools",
+  "firefighter survival":"During fireground operations",
+  "types of loads":"In building construction",
+  "fire behavior":"During firefighting operations",
+  "the modern fire service":"Within the modern fire service",
+  "energy":"In fire science and water movement",
+  "companies":"In fire department organization",
+  "protecting exposures":"During fireground operations",
+  "ladder construction":"For a fire service ladder",
+  "extension ladder parts":"On an extension ladder",
+  "cleaning and maintenance":"During equipment cleaning and maintenance",
+  "thermal imager":"When using a thermal imaging camera",
+  "participants":"During a fire investigation",
+  "why fires are investigated":"During a fire investigation",
+  "donning and doffing ppe":"When donning or removing firefighting PPE",
+  "initial radio report":"During an initial incident radio report",
+  "skill drills: donning and doffing":"When donning or removing PPE",
+  "ordinary hazard areas":"When evaluating fire extinguisher requirements for ordinary-hazard areas",
+  "types of glass":"In building construction",
+  "fire attack strategies":"During fire suppression operations",
+  "hoisting":"When hoisting equipment with a rope",
+  "minuteman hose load":"When loading or deploying a Minuteman hose load",
+  "triple-layer hose load":"When loading or deploying a triple-layer hose load",
+  "one-firefighter method":"When a single firefighter operates an attack hose line",
+  "salvage and overhaul":"During salvage and overhaul operations",
+  "overhaul overview":"During overhaul operations",
+  "fire suppression and fire attack":"During fire suppression operations",
+  "closing a survey":"During a residential fire safety survey",
+  "preincident plans":"When developing a preincident plan",
+  "water sources":"For a fire service water supply",
+  "fuel":"In wildland firefighting",
+  "weather":"When assessing wildland fire conditions",
+  "gas service":"When dealing with a building's gas service",
+  "water service":"When dealing with a building's water service",
+  "skill drills":"During technical rescue operations",
+  "skill drill 3-1 and 3-2":"When donning structural firefighting protective clothing",
+  "skill drill 33-1":"During hazardous materials response planning",
+  "skill drill 12-1: clean, inspect, maintain, store":"When cleaning, inspecting, or maintaining a ground ladder",
+  "skill drill 3-3 seat mount":"When donning SCBA from a seat mount",
+  "skill drill 3-4 compartment mount":"When donning SCBA from a compartment mount",
+  "skill drill 3-5 over-the-head":"When donning SCBA using the over-the-head method",
+  "skill drill 3-6 coat method":"When donning SCBA using the coat method",
+  "skill drill 3-7 face piece":"When donning or checking an SCBA facepiece",
+  "skill drill 3-9 visual inspection":"During an SCBA visual inspection",
+  "skill drill 3-10 operational inspection":"During an SCBA operational inspection",
+  "skill drill 3-11 cylinder change":"When changing an SCBA cylinder",
+  "skill drill 3-12 changing for another":"When changing an SCBA cylinder for another firefighter",
+  "skill drill 3-13 refilling":"When refilling an SCBA cylinder",
+  "skill drill 3-14 cleaning":"When cleaning an SCBA",
+  "skill drill 8-20 hoisting an uncharged hose line":"When preparing or hoisting an uncharged hose line with a rope",
+  "skill drill 8-19 hoisting a charged hose line":"When hoisting a charged hose line",
+  "skill drill 12-14: using a leg lock":"When using a leg lock on a ground ladder",
+  "skill drill 12-7: tying the halyard":"When tying an extension ladder halyard",
+  "skill drill 16-6 power saw":"When operating a power saw for ventilation",
+  "skill drill 18-15: multi-gas meter":"When using a multi-gas meter",
+  "skill drill 18-10: two-firefighter fold":"When two firefighters fold a salvage cover",
+  "skill drill 18-9: one-firefighter fold":"When one firefighter folds a salvage cover",
+  "skill drill 23-1 using a tic":"When using a thermal imaging camera (TIC)",
+  "skill drill 23-4 in-line foam eductor":"When setting up an in-line foam eductor",
+  "skill drill 23-8 annual hose service test":"During the annual fire hose service test",
+};
+const QUESTION_OVERRIDES = {
+  "What is a pressure indicator?":"What is the purpose of the pressure indicator on a pressurized portable fire extinguisher?",
+  "What should you do first in Skill Drill 30-1, using the ERG?":"When using the Emergency Response Guidebook (ERG) to identify a hazardous material, what should you do first?",
+  "After identifying the chemical in Skill Drill 30-1, what comes next?":"After identifying the chemical in the Emergency Response Guidebook (ERG), what comes next?",
+  "What is the first step of Skill Drill 33-1, performing emergency decontamination?":"What is the first step for a responder performing emergency decontamination?",
+  "Which respirator is donned in Skill Drill 35-5, the Level C ensemble?":"Which respirator is donned with a Level C hazardous materials protective ensemble?",
+  "Which items are donned in Skill Drill 35-7, the Level D ensemble?":"Which protective items are donned with a Level D hazardous materials ensemble?",
+
+  "What does the pressure indicator show?":"On a pressurized portable fire extinguisher, what does the pressure indicator show?",
+  "Which three forms can the pressure indicator take?":"What three types of pressure indicators may be found on portable fire extinguishers?",
+  "What is the cylinder also called?":"What is another name for the cylinder of a portable fire extinguisher?",
+  "How do these laws vary?":"How do laws governing emergency vehicle operation vary in the United States?",
+  "Where does that foot end up?":"When using a ladder leg lock, where does the foot pushed back through the two lower rungs end up?",
+  "What do construction workers use that often causes these fires?":"Which equipment used during construction, renovation, or demolition can cause a fire?",
+  "What instrument is used to detect the presence of these gases?":"When assessing gases released by a lithium-ion traction battery, which instrument is used to detect the gases?",
+  "What is the first step in Skill Drill 13-26?":"What is the first step when replacing a defective section of fire hose?",
+  "Where must the firefighter avoid standing in Skill Drill 13-5?":"When operating a four-way hydrant valve, where must the firefighter avoid standing?",
+  "When does a second firefighter start climbing in Skill Drill 13-22?":"When advancing a hose line up an extension ladder, when should the second firefighter start climbing?",
+  "What is done first in Skill Drill 23-5?":"When applying foam using the roll-on method, what should the firefighter do first?",
+  "Which valve is located and closed in Skill Drill 14-10?":"When shutting off a building's gas utilities, which valve is located and closed?",
+  "What is located in Skill Drill 14-11?":"When shutting off electrical utilities at a building, what control must firefighters locate?",
+  "What is the final step of Skill Drill 12-1?":"After cleaning, inspecting, and maintaining a ground ladder, what is the final step?",
+  "What is the first step?||Skill Drill 8-9 Clove Hitch Around an Object":"What is the first step when tying a clove hitch around an object?",
+  "What is a chain?||Fire behavior":"In wildland firefighting, what is a chain as a unit of distance?",
+  "What is a swivel?||Fire hydrants":"In a fire hydrant connection, what is a swivel?",
+  "What is a bight?":"In fire service rope work, what is a bight?",
+  "What is a loop?||Bends in the rope":"When working with fire service rope, what is a loop?",
+  "What is the mantle?||Kernmantle rope":"What part of a kernmantle rope is called the mantle?",
+  "What is a wetting agent?":"What is a wetting agent used in firefighting?",
+  "What is a run?":"In fire department dispatching, what is a run?",
+  "What is a flag down?":"In emergency response communications, what is a flag down?",
+  "What is a stud?":"In building wall construction, what is a stud?",
+  "What is a cascade system?":"For refilling SCBA cylinders, what is a cascade system?",
+  "What are pawls described as in the chapter summary?":"What are pawls on an extension ladder?",
+  "How is the LEL described in the chapter review?":"For a gas-fuel fire, what does the lower explosive limit (LEL) mean?",
+  "What is done with the fog streams as the teams reach the tank?":"During the flammable-gas cylinder fire procedure, what is done with the fog streams as the teams reach the tank?",
+  "What is a pressure indicator?||Fire extinguisher design":"What is the purpose of the pressure indicator on a pressurized portable fire extinguisher?",
+  "What does the regulator do?||SCBA components":"What is the function of the regulator on an SCBA?",
+  "What do protection plates prevent?||Protection plates":"On a fire service ground ladder, what do protection plates prevent?",
+  "What is a beam?||Ladder construction":"Which part of a fire service ladder is called a beam?",
+  "What is a collapse zone?":"What is a collapse zone at a fire scene?",
+  "What is a flow path?":"What is a flow path in a burning structure?",
+  "What is a junction box?":"In portable fireground lighting, what is a junction box?",
+  "What is a spot fire?||Anatomy of a wildland fire":"In wildland firefighting, what is a spot fire?",
+  "What is the operating stem?||Dry barrel hydrants":"What is the operating stem of a dry-barrel fire hydrant?",
+  "What is the stem nut?||Dry barrel hydrants":"What is the stem nut on a dry-barrel fire hydrant?",
+  "How are target hazards described in the chapter summary?":"In preincident planning, which properties are considered target hazards?",
+  "What are preincident plans, in the chapter's own summary?":"What information does a fire department preincident plan contain?",
+  "In what is the fire load measured in the chapter summary?":"How is fire load measured in a building?",
+  "In which direction is the sweep made according to the chapter summary?":"When using the PASS technique with a portable fire extinguisher, in which direction should the nozzle be swept?",
+  "Which three ordinary hazard examples does the chapter review give?":"Which three locations are examples of ordinary-hazard occupancies for portable extinguisher placement?",
+  "Which four suppression methods does the chapter summary list?":"Which four methods can portable fire extinguishers use to suppress a fire?",
+  "How is an anchor point described in the chapter summary?":"What is an anchor point when fighting a wildland fire?",
+  "Which mechanical damage is named in the chapter review?":"What are examples of mechanical damage to fire hose?",
+  "What is hoisted with the fold at the top?":"During rope hoisting, what equipment is lifted with the fold at the top?",
+  "What is done with the nozzle?||Skill Drill 8-20 Hoisting an Uncharged Hose Line":"When preparing an uncharged hose for rope hoisting, what is done with the nozzle?"
+
+};
+const QUESTION_STOP_WORDS = new Set("a an the and or in on of for to at by from with as is are was were be being been what which when how why where who that this these those not after before during while should must can do does did will would may many much first second third last next step method process use using used fire firefighter firefighters service operations equipment system systems types type general safety".split(" "));
+function promptWords(value) {
+  return (String(value || "").toLowerCase().match(/[a-z0-9]+/g) || []).filter(w => !QUESTION_STOP_WORDS.has(w)).map(w => w.length > 4 ? w.replace(/s$/, "") : w);
+}
+function promptDomain(item) {
+  const match = /chapter\s*(\d+)/i.exec(item.tag || "") || /^ch(\d+)/i.exec(item.chapter || "");
+  return match ? QUESTION_DOMAIN[Number(match[1])] || "firefighter training" :
+    /ems/i.test(item.chapter || item.tag || "") ? "emergency medical care" : "firefighter training";
+}
+function lowerFirstTopic(t) {
+  return /^[A-Z]{2,}(?:\b|[-/])/.test(t) ? t : t.charAt(0).toLowerCase() + t.slice(1);
+}
+function promptTopic(item) {
+  const raw = String(item.context || "").trim();
+  const key = raw.toLowerCase();
+  const domain = promptDomain(item);
+  if (Object.prototype.hasOwnProperty.call(QUESTION_TOPIC_LEAD, key)) {
+    const lead = QUESTION_TOPIC_LEAD[key];
+    // Context name can be reused by unrelated chapters; use the specific domain there.
+    if ((key === "fuel" || key === "weather" || key === "fire behavior") && domain !== "wildland firefighting") return "In " + domain;
+    if (key === "energy") return "In " + domain;
+    if (key === "skill drill detail" && domain !== "vehicle extrication") return "During " + domain;
+    return lead || "In " + domain;
+  }
+  let topic = raw.replace(/^skill\s*drills?\s*(?:\d+\s*-\s*\d+(?:\s+and\s+\d+\s*-\s*\d+)?)?\s*[:–-]?\s*/i,"").replace(/\s*\(.*?\)\s*$/,"").trim();
+  if (!topic || /^(?:other|general|basic|technical|special|additional)\s+(?:considerations|equipment|hazards|incidents|information|terms|principles)$/i.test(topic)
+      || /^(?:key terms|overview|introduction|summary|three phases|skill drills?)$/i.test(topic)) return "In " + domain;
+  const wasDrill = /^skill\s*drill/i.test(raw);
+  topic = lowerFirstTopic(topic).replace(/^j tool\b/i,"J tool").replace(/^a tool\b/i,"A tool").replace(/^co2\b/i,"CO2");
+  if (/^what (?:fire|ventilation) is$/i.test(topic)) return "In " + domain;
+  // These are actions rather than objects.
+  if (/^(?:donning|doffing|cleaning|inspecting|maintaining|using|operating|raising|lowering|climbing|hoisting|tying|receiving|replacing|opening|closing|shutting|deploying|loading|unloading|advancing|carrying|supplying|escaping|initiating|locating|breaking|performing|constructing|preparing|transferring|establishing|setting|testing|stopping|handling|selecting|connecting|approaching|applying|working|managing|controlling|reporting|estimating|identifying|transporting|refilling|mounting|dismounting|caring|placing|suppressing|extinguishing)\b/i.test(topic)) return "When " + topic;
+  if (wasDrill) {
+    if (/^(?:assisting|cleaning|inspecting|opening|shutting|operating|using|tying|deploying|maintaining)\b/i.test(topic)) return "When " + topic;
+    return "During the " + topic + " procedure";
+  }
+  // Prefer a grammatical setting rather than reprinting a heading.
+  if (/^(?:advantages|disadvantages|benefits|limitations|purpose|history|types|functions|causes|effects|factors|role|parts) of\b/i.test(topic)) return "In " + domain;
+  if (/^(?:who|why|what|how|when|where)\b/i.test(topic)) return "In " + domain;
+  return "For " + topic;
+}
+function questionPrompt(item) {
+  const original = String(item.q || "").trim();
+  if (!original) return original;
+  const context = String(item.context || "").trim();
+  const override = QUESTION_OVERRIDES[original + "||" + context] || QUESTION_OVERRIDES[original];
+  if (override) return override;
+  // Preserve questions that have already been explicitly contextualized.
+  if (/^(?:When preparing an uncharged hose line|After preparing an uncharged hose line|During ground preparation for rope hoisting|When assembling the textbook|In the textbook|While already wearing structural firefighting|During overhaul, what must firefighters|After the main body of fire is knocked down)/i.test(original)) return original;
+  let stem = original
+    .replace(/,?\s+(?:according to|in) the chapter(?:'s own)?(?: summary| review)?\s*\?/i,"?")
+    .replace(/\b(?:does|did) the chapter (?:review|summary) (?:give|list|name|describe)\b/i,"are applicable")
+    .replace(/^(?:In|During|According to)\s+Skill\s*Drill\s+\d+\s*-\s*\d+\s*[,;:]\s*/i,"")
+    .replace(/\s+(at the (?:start|end)) of\s+Skill\s*Drill\s+\d+\s*-\s*\d+(?=\s*\?)/i," $1")
+    .replace(/\s+(?:in|during|for|of|according to)\s+Skill\s*Drill\s+\d+\s*-\s*\d+(?=\s*\?)/i,"")
+    .replace(/^(What|Which) is (?:listed|named) as\b/i,"$1 is")
+    .trim();
+  // Avoid changing case of an acronym at the beginning of a question.
+  const questionTokens = new Set(promptWords(stem));
+  const topicTokens = promptWords(context.replace(/^skill\s*drills?\s*[\d\s-]*:?\s*/i,""));
+  const overlaps = topicTokens.filter(w=>questionTokens.has(w)).length;
+  const generic = /\b(?:this|that|these|those|it|they|the (?:first|second|third|next|last) step|the procedure|the method|the system|the device|the component|the tool|the equipment|the pump|the valve|the line|the hose|the nozzle|the cylinder|the rope|the ladder|the firefighter)\b/i.test(stem);
+  const changed = stem !== original;
+  const short = stem.split(/\s+/).length <= 10;
+  const drill = /skill\s*drill/i.test(context) || /skill\s*drill/i.test(original);
+  // Already specific enough: no redundant topic prefix.
+  const definition = /^(?:what is|what are|what does)\s+/i.test(stem) && stem.split(/\s+/).length <= 8;
+  if (!changed && !drill && overlaps >= Math.min(2,Math.max(1,topicTokens.length)) && !generic && !definition) return stem;
+  if (!changed && !drill && overlaps >= 1 && stem.split(/\s+/).length >= 9 && !/\b(?:this|that|these|those|it|they|the (?:first|second|third|next|last) step|the procedure|the method)\b/i.test(stem)) return stem;
+  if (!changed && !drill && !generic && !short && (overlaps || stem.split(/\s+/).length >= 17)) return stem;
+  let lead = definition && topicTokens.length && topicTokens.every(w=>questionTokens.has(w)) && !drill ? "In " + promptDomain(item) : promptTopic(item);
+  // Do not use a topic that states the correct answer. Use field context
+  // instead, or the original question if even the broad field gives it away.
+  const answer = item.choices ? item.choices[item.answer ?? 0] : item.answer;
+  const leadGivesAnswer = l => {
+    const a = String(answer || "").toLowerCase().trim().replace(/^[an]+\s+|^the\s+/,"");
+    const lv = l.toLowerCase();
+    if (a.length > 2 && lv.includes(a)) return true;
+    const aw = promptWords(a); const lw = new Set(promptWords(l));
+    return aw.length > 0 && aw.length <= 3 && aw.every(w=>lw.has(w)) && !aw.every(w=>questionTokens.has(w));
+  };
+  if (leadGivesAnswer(lead)) lead = "In " + promptDomain(item);
+  if (leadGivesAnswer(lead)) return stem;
+  if (!lead || stem.toLowerCase().startsWith(lead.toLowerCase())) return stem;
+  if (/^(?:when|while|during|in the context of|in a |in an |on a |on an |on the |for a |for an |for the )/i.test(stem) && !changed) return stem;
+  return lead + ", " + lowerFirstTopic(stem);
+}
+
+
 function startMissedPractice(items) {
   const wanted = new Set(items.map(missedKey));
   const pool = quizQuestions.filter((question) => wanted.has(missedKey(question)));
@@ -1334,15 +1583,13 @@ function renderQuizQuestion() {
   elements.quizScore.textContent = `${quizScore} / ${quizIndex}`;
   elements.bestScore.textContent = `${appState.bestScore}%`;
   elements.quizProgress.style.width = `${(quizIndex / quizSet.length) * 100}%`;
+  elements.quizReference.hidden = true;
+  elements.quizReference.open = false;
   elements.quizTag.textContent = question.tag;
-  // In the exam the useful label is the exam section the question counts
-  // toward; inside a chapter it is the chapter section it came from.
-  const contextLine = question.examSection
-    ? `Exam section ${question.examSection}`
-    : question.context ? `Section: ${question.context}` : "";
+  const contextLine = [question.context ? `Section: ${question.context}` : "", question.examSection ? `Exam section: ${question.examSection}` : ""].filter(Boolean).join(" · ");
   elements.quizContext.hidden = !contextLine;
   elements.quizContext.textContent = contextLine;
-  elements.questionText.textContent = question.q;
+  elements.questionText.textContent = questionPrompt(question);
   elements.feedback.className = "feedback";
   elements.feedback.textContent = "";
   elements.nextQuestion.disabled = true;
@@ -1386,6 +1633,8 @@ function renderQuizEmpty() {
   elements.bestScore.textContent = `${appState.bestScore}%`;
   elements.quizProgress.style.width = "0%";
   elements.quizTag.textContent = "Chapter";
+  elements.quizReference.hidden = true;
+  elements.quizReference.open = false;
   elements.questionText.textContent = "Pick a chapter above to start a practice round.";
   elements.quizContext.hidden = true;
   elements.resultActions.hidden = true;
@@ -1402,6 +1651,7 @@ function answerQuestion(choiceItem, button) {
   answeredCurrent = true;
   const question = quizSet[quizOrder[quizIndex]];
   const isCorrect = choiceItem.isCorrect;
+  elements.quizReference.hidden = false;
 
   if (isCorrect) {
     quizScore += 1;
@@ -1492,6 +1742,8 @@ function finishQuiz() {
   elements.quizCounter.textContent = "Round complete";
   elements.bestScore.textContent = `${appState.bestScore}%`;
   elements.quizTag.textContent = quizMode === "missed" ? "Missed-question round" : "Results";
+  elements.quizReference.hidden = true;
+  elements.quizReference.open = false;
   elements.quizContext.hidden = true;
   elements.questionText.textContent = `${quizScore} of ${quizSet.length} correct`;
   elements.answers.innerHTML = `<p class="result-score">${percent}%</p>`;
@@ -1511,7 +1763,7 @@ function readCurrentQuestion() {
   const answerText = currentChoiceMap
     .map(({ choice }, index) => `${String.fromCharCode(65 + index)}. ${choice}.`)
     .join(" ");
-  speak(`${question.q} Your choices are. ${answerText}`, "quiz");
+  speak(`${questionPrompt(question)} Your choices are. ${answerText}`, "quiz");
 }
 
 function renderCard() {
@@ -1601,11 +1853,13 @@ function renderMissed() {
     const card = document.createElement("article");
     card.className = "missed-item";
     card.innerHTML = `
-      <p class="topic-label">${escapeHtml(item.tag)}</p>
-      ${item.context ? `<p class="hint">Section: ${escapeHtml(item.context)}</p>` : ""}
-      <h3>${escapeHtml(item.q)}</h3>
+      <h3>${escapeHtml(questionPrompt(item))}</h3>
       <p class="answer-line">${escapeHtml(item.answer)}</p>
-      <p>${escapeHtml(item.why)}</p>
+      <p class="review-explanation">${escapeHtml(item.why)}</p>
+      <details class="study-reference">
+        <summary>Study reference</summary>
+        <p class="q-tag"><span class="reference-chapter">${escapeHtml(item.tag || "")}</span>${item.context ? ` · Section: ${escapeHtml(item.context)}` : ""}</p>
+      </details>
     `;
     elements.missedList.append(card);
   });

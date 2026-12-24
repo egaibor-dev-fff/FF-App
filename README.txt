@@ -1,3 +1,22 @@
+FIREFIGHTER STUDY COACH - SELF-CONTAINED EXAM PROMPTS (24 December 2026)
+App version 80.0
+
+The quiz, audio question reading, missed-question practice, and Review use
+context-aware question wording instead of displaying chapter or section
+headings as clues. Short and context-dependent questions receive the
+relevant equipment, operation, or scenario in the question itself. The
+pressure indicator example and common drill-reference questions have
+explicit wording overrides. Questions that are already clear remain
+unchanged. Study references are collapsed and appear only after answering,
+or at the bottom of completed Review cards.
+
+The original bank keys, answer choices, explanations, pool indices and
+exam allocation plans are unchanged. Saved progress and review history
+remain compatible, and no exam needs to restart because of this wording
+change. This is a systematic context pass, not a manual factual review
+of every question in the bank.
+
+Previous release notes:
 FIREFIGHTER STUDY COACH - HOSE AND OVERHAUL QUESTION CLARIFICATIONS (23 December 2026)
 App version 79.0
 
