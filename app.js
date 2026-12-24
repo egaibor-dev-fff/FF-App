@@ -169,7 +169,7 @@ const BANK_VERSION = 79;
 // disabled rather than silently truncated, so a chapter with fewer than 25
 // questions left offers only All until it has been rewritten.
 const ROUND_LENGTHS = [0, 25, 50];
-const APP_VERSION = "82.0";
+const APP_VERSION = "83.0";
 const VOICE_TUNING_VERSION = 2;
 const synth = window.speechSynthesis;
 
@@ -3650,6 +3650,173 @@ const QUESTION_EDITS = {
   },
   "[\"In which direction does the working end follow the original knot?\",\"Skill Drill 8-11 Figure Eight Follow-Through\",\"The opposite direction\"]": {
     "prompt": "When tying a figure-eight follow-through knot with fire-service rope, in which direction does the working end follow the original knot?"
+  },
+  "[\"When does the supply engine driver and operator charge the supply line?\",\"Reverse hose lay\",\"Upon the signal from the attack engine driver and operator\"]": {
+    "prompt": "During a reverse hose lay, one engine is positioned at the fire and a second engine is at the hydrant. The supply hose is connected between both engines. When should the pump operator at the hydrant charge the supply line?",
+    "why": "The supply engine at the hydrant provides water to the attack engine at the fire. Wait for confirmation from the attack engine pump operator that the receiving end is connected and ready before charging the line according to department procedure. Connecting to the hydrant alone does not establish readiness.",
+    "choices": {
+      "Upon the signal from the attack engine driver and operator": "When the attack engine pump operator signals they are ready to receive water",
+      "As soon as the hydrant connection is made": "Immediately after the hydrant connection is made, regardless of the receiving engine",
+      "After the first attack line has been bled at the nozzle": "After the location of the fire is reported, regardless of hose readiness",
+      "Once the fire has been located": "When an attack nozzle is bled, regardless of the receiving engine’s signal"
+    }
+  },
+  "[\"What does the firefighter at the hydrant wait for before charging the line?\",\"Forward hose lay\",\"A signal from the attack engine driver and operator that they are ready\"]": {
+    "prompt": "During a forward hose lay from a hydrant to an attack engine at the fire, what must the firefighter at the hydrant receive before opening the hydrant to charge the supply hose?",
+    "why": "The attack engine pump operator confirms the receiving end is connected and ready. Use the department’s agreed signal or radio procedure.",
+    "choices": {
+      "A signal from the attack engine driver and operator that they are ready": "Confirmation from the attack engine pump operator that the supply connection is ready",
+      "The sound of the pump being engaged": "The sound of the apparatus pump being engaged",
+      "A radio report that the fire has been located": "A radio report locating the fire",
+      "Confirmation that the nozzle has been bled": "Confirmation that the attack nozzle has been bled"
+    }
+  },
+  "[\"How far is the hydrant valve opened in a forward hose lay?\",\"Forward hose lay\",\"Fully\"]": {
+    "prompt": "When charging a supply hose through a conventional fire hydrant during a forward hose lay, after receiving the readiness signal, how far should the hydrant valve be opened?",
+    "why": "Conventional hydrants are opened slowly and fully in normal operation, in accordance with local procedures and hydrant design. Avoid rapid valve movement and water hammer."
+  },
+  "[\"What shape is the hose line formed into when it is advanced from a standpipe outlet?\",\"Standpipe outlets\",\"A U-shape\"]": {
+    "prompt": "In the described standpipe deployment drill, which shape is used to arrange the attack hose when advancing it from an interior standpipe outlet?",
+    "why": "This question refers to a specified standpipe hose arrangement. The layout may differ with stairwell geometry, available space, department procedure, and equipment."
+  },
+  "[\"Dropping an attack line at the fire and driving to the hydrant is similar to which supply evolution?\",\"Attack line evolutions\",\"A reverse hose lay\"]": {
+    "prompt": "An engine drops a hose to serve the attack crew at the fire, then lays hose while driving toward a water source. Which supply-hose lay has the same direction of deployment?"
+  },
+  "[\"Where does the firefighter stand at the start of a shoulder carry?\",\"Supply hose carries\",\"On the ground at the tailboard of the apparatus\"]": {
+    "prompt": "When beginning a shoulder carry of supply hose from the apparatus hose bed, where does the firefighter stand in the described ground-level carry?"
+  },
+  "[\"How does NFPA define supply line evolutions?\",\"Supply line evolutions\",\"The process of laying supply hose to deliver water from a water supply source to an attack engine\"]": {
+    "prompt": "What is the purpose of a fire-service supply line evolution?"
+  },
+  "[\"What does a second firefighter do as the next coupling comes off the bed?\",\"Supply hose carries\",\"Grasps that coupling and places the hose over their shoulder\"]": {
+    "prompt": "During a multi-firefighter shoulder carry of supply hose from an apparatus hose bed, how does the second firefighter take the next portion of hose for the carry?"
+  },
+  "[\"What is the working hose drag used for?\",\"Supply hose carries\",\"To deploy hose from a hose bed and advance the line over a short distance\"]": {
+    "prompt": "What is the purpose of a working hose drag when a firefighter needs to move hose from the apparatus a short distance?"
+  },
+  "[\"What signal does the firefighter at the hydrant give once the hose is secured?\",\"Forward hose lay\",\"A signal for the engine driver and operator to proceed to the fire\"]": {
+    "prompt": "At the hydrant during a forward hose lay, the firefighter has secured the dry supply hose and moved to a safe position. What signal is given to the driver before the engine lays hose toward the fire?"
+  },
+  "[\"Where does the second of the two flows created by a four-way valve go?\",\"Four-way hydrant valve\",\"Through the valve to the supply hose connected to the attack engine\"]": {
+    "prompt": "A four-way hydrant valve is installed and a supply engine is connected to boost pressure. Which hose carries the water delivered from the valve toward the engine at the fire?",
+    "why": "In this arrangement the hydrant valve permits an engine at the water source to boost pressure in the hose supplying the attack engine, using the valve according to its design.",
+    "choices": {
+      "Through the valve to the supply hose connected to the attack engine": "The supply hose running to the attack engine",
+      "Through the valve back to the hydrant barrel": "A hose returning water to the hydrant barrel",
+      "To the booster tank on the supply engine": "A hose filling the supply engine booster tank",
+      "To a gated wye that divides it into two smaller attack lines": "Two attack handlines connected directly to a gated wye"
+    }
+  },
+  "[\"Where must the firefighter avoid standing in Skill Drill 13-5?\",\"Four-way hydrant valve\",\"Between the fire hydrant and hose\"]": {
+    "prompt": "When a firefighter attaches or operates a four-way hydrant valve during hose deployment, which position exposes them to being trapped by a moving or tightening hose?"
+  },
+  "[\"Which of these is part of supply line evolutions?\",\"Supply line evolutions\",\"Deploying and laying supply hose between a water source and an engine\"]": {
+    "prompt": "Which task establishes the water supply between a source and the engine supplying attack lines?"
+  },
+  "[\"What happens after the rear firefighter has laid out all of their hose?\",\"Supply hose carries\",\"The next firefighter starts laying out hose from their shoulder\"]": {
+    "prompt": "During a multiple-firefighter shoulder carry of supply hose, after the rear firefighter finishes laying out their portion, what happens next?"
+  },
+  "[\"Where must the firefighter avoid standing while the apparatus pulls away?\",\"Forward hose lay\",\"Between the hose and the fire hydrant\"]": {
+    "prompt": "During a forward hose lay, while the apparatus is moving away from the hydrant to deploy dry supply hose, which position must the hydrant firefighter avoid?"
+  },
+  "[\"What does the firefighter grasp after stepping off the apparatus in a forward hose lay?\",\"Forward hose lay\",\"The coupling on the hose in the hose bed\"]": {
+    "prompt": "At the beginning of a forward hose lay, when taking dry supply hose from the apparatus to the hydrant, which part of the hose does the firefighter grasp in the described procedure?"
+  },
+  "[\"Where does the first of the two flows created by a four-way valve go?\",\"Four-way hydrant valve\",\"From the hydrant through the valve to the intake side of the pump on the supply engine\"]": {
+    "prompt": "A second engine is connected to a four-way hydrant valve to boost water pressure for the attack engine. Where does the water from the hydrant flow to enter the supply engine pump?",
+    "why": "The pump at the hydrant takes water through its intake and boosts pressure as needed. Follow the specific valve design and approved pumping procedure.",
+    "choices": {
+      "From the hydrant through the valve to the intake side of the pump on the supply engine": "Through the four-way valve to the supply engine pump intake",
+      "From the hydrant directly to the nozzle on the attack line": "Directly to the attack handline nozzle",
+      "From the supply engine back into the water main": "Back into the municipal water main",
+      "From the attack engine to the fire department connection": "To the building fire department connection"
+    }
+  },
+  "[\"What may be needed to attach the four-way hydrant valve to the hydrant outlet?\",\"Four-way hydrant valve\",\"An adaptor\"]": {
+    "prompt": "When a four-way hydrant valve inlet does not match the hydrant outlet connection, which fitting may be needed?"
+  },
+  "[\"When might an adaptor be needed to connect supply hose to the hydrant outlet?\",\"Forward hose lay\",\"When large-diameter hose with a Storz-type coupling is used\"]": {
+    "prompt": "When connecting a supply hose directly to a threaded hydrant outlet, which hose coupling design commonly requires a compatible adapter?"
+  },
+  "[\"Where does the engine stop at the start of a forward hose lay?\",\"Forward hose lay\",\"Near the fire hydrant\"]": {
+    "prompt": "At the start of a forward supply-hose lay from a hydrant toward the fire, where does the engine initially stop?"
+  },
+  "[\"What does an attack engine sometimes do after dropping an attack line at the fire?\",\"Attack line evolutions\",\"Drives from the fire to a fire hydrant\"]": {
+    "prompt": "In the described reverse-direction attack-line evolution, an engine drops an attack hose at the fire and then deploys hose in the opposite direction. Where does the engine drive?",
+    "why": "This is a specific deployment evolution, not a universal action for attack engines. The actual hose lay and apparatus positioning depend on department procedure and incident command."
+  },
+  "[\"What is the most common way of laying hose?\",\"Forward hose lay\",\"The forward hose lay\"]": {
+    "prompt": "Which type of supply hose lay begins at the water source and ends at the engine positioned at the fire?",
+    "why": "In a forward lay the apparatus deploys hose from the water source toward the attack position; the reverse direction is a reverse lay.",
+    "choices": {
+      "The forward hose lay": "Forward hose lay",
+      "The reverse hose lay": "Reverse hose lay",
+      "The split hose lay": "Split hose lay",
+      "A combination load pulled from both sides of a split hose bed": "Combination hose load"
+    }
+  },
+  "[\"What is done after the cap is removed from the standpipe outlet?\",\"Standpipe outlets\",\"The standpipe valve is opened to flush the standpipe\"]": {
+    "prompt": "After removing the cap from a standpipe outlet and before connecting the attack hose, what step may be specified to clear debris and verify water availability?",
+    "why": "Flush or inspect the standpipe outlet as specified by the local high-rise procedure, controlling discharge safely and checking for obstructions. Exact procedures vary by department."
+  },
+  "[\"How does NFPA define the reverse hose lay?\",\"Reverse hose lay\",\"A supply line that starts at the attack engine and ends at the water source\"]": {
+    "prompt": "During a reverse hose lay using two engines, in which direction is the supply hose deployed?",
+    "why": "The supply engine lays hose from the attack engine toward the water source. Water subsequently flows in the opposite direction, from the water source toward the attack engine.",
+    "choices": {
+      "A supply line that starts at the attack engine and ends at the water source": "From the attack engine at the fire toward the water source",
+      "A supply line that starts at the water source and ends at the attack engine": "From the water source toward the attack engine at the fire",
+      "A supply line laid in two directions from an intersection": "In two directions from a meeting point",
+      "A supply line stretched from the discharge side of the pump to a fire department connection": "From a pump discharge to a building fire department connection"
+    }
+  },
+  "[\"What does a split hose lay require between the two companies?\",\"Split hose lay\",\"Communication, such as by two-way radio\"]": {
+    "prompt": "Two engine companies are completing a split hose lay from opposite directions toward a connection point. What is essential to coordinate their actions?"
+  },
+  "[\"How many firefighters may be required for a working hose drag?\",\"Supply hose carries\",\"Several\"]": {
+    "prompt": "When a long or heavy section of supply hose is being deployed using a working hose drag, what staffing may be needed to move it safely?",
+    "why": "Hose length, diameter, weight, obstacles and crew ability determine staffing; there is no universal number."
+  },
+  "[\"What does a four-way hydrant valve allow?\",\"Four-way hydrant valve\",\"The attack engine to connect to the water supply and a second engine to connect to provide additional pressure\"]": {
+    "prompt": "Why might firefighters use a four-way hydrant valve when an attack engine is supplied from a hydrant and a second engine will boost water pressure?"
+  },
+  "[\"Where does the firefighter who dropped the supply line go afterward?\",\"Split hose lay\",\"They walk to the fire\"]": {
+    "prompt": "After a firefighter drops the supply hose at the designated meeting point during the described split hose lay, where are they directed to proceed in that specific evolution?",
+    "why": "The training sequence describes proceeding to the fire; actual personnel assignments, connection responsibilities and accountability depend on the incident plan."
+  },
+  "[\"What are attack hose used for?\",\"Attack line evolutions\",\"To discharge water from an engine onto a fire\"]": {
+    "prompt": "What is the main purpose of an attack hose, as distinct from a supply hose?"
+  },
+  "[\"Why is a hose line positioned before it is charged?\",\"Supply hose carries\",\"A charged hose line is much heavier and more difficult to maneuver\"]": {
+    "prompt": "Why should an attack or supply hose line be arranged along the intended route and the crew be ready before it is charged, when the procedure permits?"
+  },
+  "[\"How is the full length of hose laid out in a shoulder carry?\",\"Supply hose carries\",\"Each firefighter lays out their supply of hose in turn\"]": {
+    "prompt": "When deploying supply hose by a multi-firefighter shoulder carry, how do the firefighters lay out adjacent portions of the hose?"
+  },
+  "[\"What is checked after the hydrant cap is removed in a forward hose lay?\",\"Forward hose lay\",\"The operating condition of the hydrant\"]": {
+    "prompt": "During a forward hose lay, after safely removing the hydrant outlet cap and before making the supply connection, what should the hydrant firefighter verify?"
+  },
+  "[\"Which situation could call for a split hose lay?\",\"Split hose lay\",\"The attack engine must approach along a dead-end street with no hydrant\"]": {
+    "prompt": "Which water-supply scenario may favor a split hose lay, in which two engines deploy hose from a designated meeting point in different directions?"
+  },
+  "[\"Which way does the firefighter walk in a working hose drag?\",\"Supply hose carries\",\"In the direction they want to advance the hose\"]": {
+    "prompt": "When a firefighter uses a working hose drag to move uncharged hose from the apparatus, in what direction should they walk?"
+  },
+  "[\"What does using a standpipe outlet eliminate the need for?\",\"Standpipe outlets\",\"Advancing hose lines from the attack engine to an upper floor\"]": {
+    "prompt": "In a building equipped with a functioning standpipe system, a crew connects its attack hose to an appropriate upper-floor outlet. What labor-intensive hose deployment may this avoid?",
+    "why": "A suitable standpipe provides an interior connection point; crews still need to establish a reliable water supply and deploy the attack hose from that outlet according to department procedures."
+  },
+  "[\"What connects the supply engine to the hydrant in a reverse hose lay?\",\"Reverse hose lay\",\"Another line, run from the intake side of the pump to the hydrant\"]": {
+    "prompt": "During a two-engine reverse hose lay, the long supply hose connects the supply engine discharge to the attack engine intake. What separate hose connection supplies water from the hydrant to the supply engine pump?",
+    "why": "The hydrant supplies the intake of the engine at the water source; its discharge supplies the engine at the incident.",
+    "choices": {
+      "Another line, run from the intake side of the pump to the hydrant": "A separate intake hose between the hydrant and the supply engine pump",
+      "The same line that was laid out from the hose bed": "The long supply hose that runs to the attack engine",
+      "A four-way hydrant valve in every case": "An attack handline with a nozzle",
+      "A short section of attack hose taken from one of the crosslays": "A hose connecting two pump discharge outlets"
+    }
+  },
+  "[\"In a forward hose lay, where is the supply hose anchored?\",\"Forward hose lay\",\"Near the water source, usually the hydrant\"]": {
+    "prompt": "At the beginning of a forward supply hose lay, where is the hose secured before the engine moves toward the fire?"
   }
 };
 function questionOriginalAnswer(item) {

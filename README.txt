@@ -1,5 +1,5 @@
 FIREFIGHTER STUDY COACH — VEHICLE-FIRE CONTEXT (24 December 2026)
-App version 82.0
+App version 83.0
 
 The reported passenger-compartment question now explicitly describes a
 conventional passenger vehicle with multiple compartment fires, immediate
@@ -2223,3 +2223,7 @@ https://www.ems.gov/assets/EMR_Instructional_Guidelines.pdf
 https://melsafetyinstitute.org/wp-content/uploads/2023/10/MSI-Fire-EMS-Bulletin-Patient-Lifting-Moving-Best-Practices-Oct-2023.pdf
 https://www.cdc.gov/niosh/heat-stress/about/illnesses.html
 https://www.osha.gov/training/library/respiratory-protection/major-requirements
+
+Release v83.0: clarify forward, reverse and split hose lays, the separate supply and attack engine roles, readiness signals before charging water, hydrant valves and hose deployment. Original question keys and all exam allocation quotas remain unchanged.
+Reference: Illinois State Fire Marshal Basic Operations Firefighter NFPA 1010, 6.3.15-7 (two-engine reverse lay), step 8.
+https://sfm.illinois.gov/content/dam/soi/en/web/sfm/sfmdocuments/documents/pse/practical-task-books/basicoperationsfirefighter-NFPA1010-24.pdf
