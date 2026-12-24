@@ -1,3 +1,55 @@
+FIREFIGHTER STUDY COACH — FIRE AND COMBUSTION DEFINITIONS (24 December 2026)
+App version 89.0
+
+The reported fire-definition question had two scientifically defensible options.
+Fire is a rapid heat-releasing oxidation reaction; combustion is the chemical
+process of burning, usually involving heat and light. Seven related Chapter 5
+question keys are clarified, including the four that appear in FF Exam 1,
+and the Chapter 5 Listen, Notes and Cards content is corrected rather than
+instructing students to choose the visible-result-only definition. Question
+bank identities, quotas, and progress are retained. This release also includes
+the complete pending v88.0 clarity review.
+
+References:
+https://www.nist.gov/glossary-term/23781
+https://www.nist.gov/glossary-term/20551
+https://www.nist.gov/glossary-term/18666
+https://www.nist.gov/el/fire-research-division-73300/firegov-fire-service/fire-dynamics
+
+Previous release notes:
+FIREFIGHTER STUDY COACH — FF I QUESTION CLARITY AND WILDLAND TACTICS SCREEN (24 December 2026)
+App version 88.0
+
+Screened all 2,904 rendered FF Exam 1 prompts for ambiguity, undefined context,
+hidden textbook/drill references, and absolute or misleading phrasing. This
+release contains 148 additional targeted question-key revisions (133 in the
+FF Exam 1 pool and 15 additional Chapter 21 entries). Revisions include
+wildland pincer vs single-flank attack, terminology (fireline, crown fire,
+conduction), fuel models, the former NFPA 1977 designation, PPE, SCBA,
+communications, forcible entry, ladders, hose, search, ventilation, salvage,
+water supply, utility hazards and equipment maintenance. The original question
+bank identities, four-choice structure, saved review and all 25 exam quotas
+remain unchanged. This is a systematic wording screen and targeted technical
+review, not a claim that every question was independently checked against
+every edition of the course manual.
+
+Technical references:
+NWCG PMS 205 pincer action, active crown fire and indirect attack;
+NWCG PMS 437 Surface Fuel Model Selection and S-190/S-290 fire behavior;
+NWCG S-130 Unit 7 Fireline Construction; NWCG PMS 411 fire-shelter deployment;
+NFPA 1950 and NFPA 1977 standard development pages;
+OSHA 1910.134 Appendix B-2, respirator cleaning procedures;
+OSHA 1910.333 verification of deenergized condition.
+https://www.nwcg.gov/publications/pms205/nwcg-glossary-of-wildland-fire-pms-205/pincer-action-82
+https://www.nwcg.gov/publications/pms205/nwcg-glossary-of-wildland-fire-pms-205/active-crown-fire-89
+https://www.nwcg.gov/publications/pms437/fuels/surface-fuel-model-selection
+https://training.nwcg.gov/dl/s130/s-130-ig07.pdf
+https://training.nwcg.gov/dl/s290/s-290-instructor-guide-all.pdf
+https://www.nwcg.gov/publications/pms411/nwcg-standards-for-m-2002-fire-shelters-deployment
+https://www.nfpa.org/codes-and-standards/nfpa-1950-standard-development/1950
+https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.134AppB2
+
+Previous release notes:
 FIREFIGHTER STUDY COACH — ELECTRICAL SERVICE DISCONNECT CONTEXT (24 December 2026)
 App version 87.0
 

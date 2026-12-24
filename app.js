@@ -169,7 +169,7 @@ const BANK_VERSION = 79;
 // disabled rather than silently truncated, so a chapter with fewer than 25
 // questions left offers only All until it has been rewritten.
 const ROUND_LENGTHS = [0, 25, 50];
-const APP_VERSION = "87.0";
+const APP_VERSION = "89.0";
 const VOICE_TUNING_VERSION = 2;
 const synth = window.speechSynthesis;
 
@@ -1311,6 +1311,844 @@ function missedKey(item) {
 // Targeted clarity and technical corrections keyed by original stem, topic and answer.
 // Stable underlying identity keeps saved attempts and Review compatible.
 const QUESTION_EDITS = {
+  "[\"What is fire?\",\"What fire is\",\"The visible result of combustion\"]": {
+    "prompt": "Which statement best describes fire as a chemical and physical phenomenon?",
+    "choices": {
+      "The visible result of combustion": "Rapid oxidation that releases heat and can produce light",
+      "A rapid chemical chain reaction between a substance and oxygen that produces heat": "Slow oxidation such as rusting without significant heat release",
+      "The process by which a solid fuel is decomposed into simpler compounds by heat": "Thermal decomposition of a material without burning",
+      "The exchange of heat energy between two materials at different temperatures": "Transfer of heat between materials at different temperatures"
+    },
+    "why": "Fire is a rapid heat-releasing oxidation reaction, often accompanied by light or flame. Combustion is the chemical process of burning. Fire is not limited to visible flames; smoldering combustion can also release heat. The NIST and NFPA 921 definitions overlap, so these must not be offered as competing correct answers."
+  },
+  "[\"What is combustion?\",\"What fire is\",\"A chemical process of oxidation fast enough to produce heat and usually light, as a glow or a flame\"]": {
+    "prompt": "Which term describes the chemical oxidation process during burning that releases heat and usually light?",
+    "choices": {
+      "A chemical process of oxidation fast enough to produce heat and usually light, as a glow or a flame": "Combustion",
+      "The visible result of a fuel being consumed in the presence of sufficient oxygen": "Pyrolysis",
+      "The decomposition of a material into simpler molecular compounds by the effects of heat alone": "Conduction",
+      "The reaction of oxygen with another substance to create an entirely new compound": "Evaporation"
+    },
+    "why": "Combustion is heat-releasing oxidation that usually produces light as a glow or flame. Pyrolysis is decomposition by heat; conduction is heat transfer through matter; evaporation is a change of state."
+  },
+  "[\"How is combustion described in the lecture outline?\",\"What fire is\",\"A rapid chemical chain reaction between a material or substance and oxygen that produces heat and light\"]": {
+    "prompt": "What happens to energy during combustion of a fuel with an oxidizer?",
+    "choices": {
+      "A rapid chemical chain reaction between a material or substance and oxygen that produces heat and light": "Chemical energy is released as heat and often light",
+      "A slow chemical reaction between a fuel and an oxidizer that releases its heat over a very long period": "Thermal energy is absorbed without an oxidation reaction",
+      "The physical change of a solid fuel into a flammable vapor without any chemical change": "Only a physical change of state occurs without chemical reaction",
+      "The transfer of thermal energy from a hotter material to a cooler one nearby": "Heat moves between materials without any chemical reaction"
+    },
+    "why": "Combustion converts chemical energy into heat and often light. The oxidizer is commonly oxygen, but other oxidizing agents are possible."
+  },
+  "[\"What does combustible mean?\",\"What fire is\",\"Capable of undergoing combustion\"]": {
+    "prompt": "Which property is meant when a material is described as combustible?",
+    "choices": {
+      "Capable of undergoing combustion": "It is capable of burning",
+      "Capable of producing a flammable vapor when heated sufficiently": "It must supply oxygen to another burning material",
+      "Capable of supporting combustion by supplying oxygen to a fire": "It cannot undergo chemical change",
+      "Capable of being decomposed into simpler compounds by heat": "It is incapable of releasing heat"
+    },
+    "why": "A combustible material can undergo combustion. It is not necessarily an oxidizer."
+  },
+  "[\"What is the area of origin?\",\"What fire is\",\"The room or general area where a fire started\"]": {
+    "prompt": "In fire investigation, what is the area of origin?",
+    "choices": {
+      "The room or general area where a fire started": "The general location in which the fire is believed to have started",
+      "The point at which a fire breaks through to the exterior of a building": "The location where the fire broke through to the exterior",
+      "The part of a compartment where the temperature is highest during a fire": "The hottest spot found during suppression",
+      "The location at which the first attack line is placed into operation": "The location where the first attack line was placed"
+    },
+    "why": "The area of origin is the general location believed to contain the specific point of origin. Investigators determine it from evidence, not simply the hottest or most damaged spot."
+  },
+  "[\"What are the other names for the area of origin?\",\"What fire is\",\"Fire compartment, fire seat, or seat of the fire\"]": {
+    "prompt": "How does the area of origin differ from the point of origin in a fire investigation?",
+    "choices": {
+      "Fire compartment, fire seat, or seat of the fire": "The area is a broader location that contains the specific point where the fire began",
+      "Fire plume, thermal column, or convection column": "The area is the specific ignition point and the point is the wider room",
+      "Flow path, neutral plane, or exhaust vent": "They both refer only to the location where smoke left the building",
+      "Incipient zone, growth zone, or decay zone": "They are determined solely by the highest temperature"
+    },
+    "why": "An area of origin can be a room, part of a structure or other general location. The point of origin is the more specific location where ignition occurred."
+  },
+  "[\"What is a fire compartment?\",\"What fire is\",\"The area of origin when the fire is in a structure\"]": {
+    "prompt": "When discussing structural fire behavior, what is a fire compartment?",
+    "choices": {
+      "The area of origin when the fire is in a structure": "A room or enclosed space within a building where a fire can develop",
+      "Any room in a building that has been closed off to limit fire spread": "The exterior surface of an apparatus",
+      "The space between the ceiling and the roof assembly above it": "The specific ignition point regardless of its surroundings",
+      "A room that has been rated to resist fire for a specified period": "The gap between the ceiling and roof in every building"
+    },
+    "why": "A compartment is an enclosed space, such as a room. A compartment can contain a fire or its area of origin, but the terms are not interchangeable."
+  },
+  "[\"What else do engines carry besides pump, hose, and water?\",\"Fire apparatus\",\"Ladders and hand tools\"]": {
+    "prompt": "Besides its pump, water tank and fire hose, which additional equipment is typically carried on a fire engine?"
+  },
+  "[\"What else do fire service communications encompass?\",\"Fire service communications\",\"Post-incident reporting\"]": {
+    "prompt": "Which communication activity documents the incident after emergency response operations have ended?"
+  },
+  "[\"What must the dispatcher confirm about the location information?\",\"Location validation\",\"That it is adequate and there is no confusion about the address\"]": {
+    "prompt": "What must a dispatcher verify about the address before sending emergency responders?"
+  },
+  "[\"How does the unit contact the communications center in a flag down?\",\"Radio calls from units\",\"Via radio\"]": {
+    "prompt": "A fire apparatus crew is flagged down by a person reporting a new incident. How does the crew normally notify dispatch?"
+  },
+  "[\"What must be true for codes to be effective?\",\"Ten-codes\",\"They must be understood by all parties and mean the same thing to all users\"]": {
+    "prompt": "For radio ten-codes to communicate reliably during an emergency, what must be true of their meanings?"
+  },
+  "[\"Of what is the First Responder Network Authority a part?\",\"FirstNet\",\"The Department of Commerce\"]": {
+    "prompt": "The First Responder Network Authority (FirstNet) is part of which federal department?"
+  },
+  "[\"What else may prompt a radio call from a unit?\",\"Radio calls from units\",\"The status of a situation changes and additional or specialty units are needed\"]": {
+    "prompt": "While assigned to an incident, what change in conditions should a unit report to the communications center to obtain additional resources?"
+  },
+  "[\"Why is it important to understand the protections and design of different PPE?\",\"PPE and SCBA\",\"So you can select the appropriate PPE for the situation\"]": {
+    "prompt": "Why must firefighters understand what different types of PPE are designed to protect against?"
+  },
+  "[\"Which of these is a component of the helmet?\",\"The structural ensemble\",\"An adjustable inner suspension system\"]": {
+    "prompt": "Which part of a structural firefighting helmet helps support the shell and maintain its fit on the firefighter’s head?"
+  },
+  "[\"How is the hood positioned when it is first donned?\",\"Donning and doffing PPE\",\"Pulled around the neck, not covering the head\"]": {
+    "prompt": "When beginning the turnout-gear donning sequence taught in the structural PPE drill, how is the protective hood initially positioned before the SCBA facepiece is put on?"
+  },
+  "[\"Which of these produces an oxygen-deficient or toxic atmosphere besides a fire?\",\"Respiratory hazards\",\"The normal decay of organic materials\"]": {
+    "prompt": "In addition to combustion, which natural process can create an oxygen-deficient or toxic atmosphere in a confined or poorly ventilated space?"
+  },
+  "[\"Which of these appears on the list of additional personal equipment?\",\"PPE and SCBA\",\"A headset with a boom mic and an intercom system\"]": {
+    "prompt": "Which optional firefighter PPE accessory supports hands-free voice communication with other crew members?"
+  },
+  "[\"What is the first item donned?\",\"Donning and doffing PPE\",\"The hood, pulled around the neck and not covering the head\"]": {
+    "prompt": "In the structural PPE donning sequence that begins by preparing the protective hood, how is that hood worn before the rest of the gear and SCBA facepiece are donned?"
+  },
+  "[\"What else is checked before donning an SCBA?\",\"Donning the SCBA\",\"The PASS device, all harness and face piece straps, and all valves\"]": {
+    "prompt": "Before donning an SCBA, which group of emergency-alert, restraint and valve components should be checked?"
+  },
+  "[\"Which of these causes a face piece leak?\",\"SCBA components\",\"Facial hair around the edge of the seal\"]": {
+    "prompt": "Which condition around the facepiece sealing surface can cause a tight-fitting SCBA facepiece to leak?"
+  },
+  "[\"What should be explained to occupants about their alarms?\",\"Carbon monoxide alarms\",\"The function of the alarms\"]": {
+    "prompt": "During a residential fire safety survey, what should firefighters explain to occupants about carbon monoxide alarms?"
+  },
+  "[\"What are the three levels education is divided into?\",\"The 5 Es: education\",\"Public relations, public information, and public education\"]": {
+    "prompt": "Which three outreach categories make up the education component of the fire service’s community risk reduction program?"
+  },
+  "[\"What is the second phase of an emergency incident?\",\"Three phases\",\"The size-up\"]": {
+    "prompt": "In the three-phase incident sequence of response, initial assessment and operations, what is the initial assessment phase called?"
+  },
+  "[\"What is easy for firefighters to do at a major structure fire?\",\"Structure fires\",\"Work beyond their limits\"]": {
+    "prompt": "At a prolonged structure fire, what does rehabilitation help prevent firefighters from doing?"
+  },
+  "[\"What is fatigue described as, in relation to work-related injuries?\",\"Fatigue\",\"A critical factor\"]": {
+    "prompt": "How significant is fatigue as a contributing factor to firefighter work-related injuries?"
+  },
+  "[\"What do high-rise fires do to crew members' energy resources?\",\"High-rise fires\",\"They drain them\"]": {
+    "prompt": "Why is rehabilitation especially important for crews working in high-rise buildings?"
+  },
+  "[\"Why can it be difficult to apply lock-pullers to a mortise lockset?\",\"Through-the-lock entry\",\"The cylinder is protected by a large metal collar or by a pull-handle on the door\"]": {
+    "prompt": "What feature of a mortise lockset can make it difficult for a firefighter to grip its cylinder with a lock-pulling tool?"
+  },
+  "[\"What is the third rule of forcible entry?\",\"Rules of forcible entry\",\"Consider the ventilation flow path and how it will be affected\"]": {
+    "prompt": "Before forcing a door at a structure fire, what must firefighters consider about the movement of air and smoke through the opening?"
+  },
+  "[\"What else must be determined about the downed firefighter?\",\"Rescuing a downed firefighter\",\"Whether they are trapped or injured\"]": {
+    "prompt": "When assessing a downed firefighter for rescue, what additional information helps determine how to remove and treat them?"
+  },
+  "[\"How is teamwork described in firefighting?\",\"Team integrity\",\"An essential requirement\"]": {
+    "prompt": "How important is working together as a crew during structural firefighting operations?"
+  },
+  "[\"How is using tools and equipment in unconventional ways described?\",\"Unconventional use of tools\",\"A last resort\"]": {
+    "prompt": "If standard firefighter self-rescue and escape options are unavailable, how should improvised uses of tools be regarded?"
+  },
+  "[\"How is rescuing another firefighter described?\",\"Rescuing a downed firefighter\",\"One of the most critical and demanding situations in the fire service\"]": {
+    "prompt": "How should firefighters regard the task of rescuing a fellow firefighter who is trapped or incapacitated?"
+  },
+  "[\"What else must be considered when placing a ladder for venting?\",\"Ladder placement for venting\",\"Wind direction\"]": {
+    "prompt": "When positioning a ground ladder for ventilation, which weather condition may affect the firefighter’s location relative to smoke and heat?"
+  },
+  "[\"What does it mean to raise a ladder fly out?\",\"Raising extension ladders\",\"The fly section faces away from the building\"]": {
+    "prompt": "When firefighters raise an extension ladder in the fly-out configuration, which direction does the fly section face relative to the building?"
+  },
+  "[\"How are hose rolls stored until they are reloaded?\",\"Unloading the hose bed\",\"Off the floor on a rack in a cool dry area\"]": {
+    "prompt": "How should rolled fire hose be stored before it is reloaded onto an apparatus?"
+  },
+  "[\"In which pattern is the attack line laid so it can be advanced easily?\",\"Exterior and interior attack\",\"A serpentine pattern\"]": {
+    "prompt": "When staging an attack hose line on the ground for advancement, which back-and-forth layout is commonly used in the hose deployment drill?"
+  },
+  "[\"Why is hose rolled before it is loaded?\",\"Loading supply hose\",\"To release air\"]": {
+    "prompt": "Why is drained supply hose rolled before it is loaded into the apparatus hose bed?"
+  },
+  "[\"A supply line or an attack line is best described as which of these?\",\"Fire hose purposes\",\"The system with all of the included appliances\"]": {
+    "prompt": "When firefighters refer to a complete supply line or attack line, what does the term include beyond a single hose section?"
+  },
+  "[\"Which of these is a reason to unload the hose bed?\",\"Unloading the hose bed\",\"To transfer hose to another apparatus\"]": {
+    "prompt": "Which task would require firefighters to unload hose from the existing apparatus hose bed?"
+  },
+  "[\"To what height is one end of the hose lifted when draining it?\",\"Draining hose\",\"Shoulder level\"]": {
+    "prompt": "In the manual draining technique for a manageable section of fire hose, to approximately what height is one end lifted to help empty the water?"
+  },
+  "[\"What happens in a building with a heated interior when it is colder outside?\",\"Search priorities\",\"Smoke rises quickly through stairways, elevator shafts, and other vertical openings\"]": {
+    "prompt": "During a fire in a heated building when the outside air is colder, how can the stack effect move smoke through vertical openings?"
+  },
+  "[\"How is the secondary search described in terms of organization?\",\"Secondary search\",\"Orderly and systematic\"]": {
+    "prompt": "How should a secondary search of a fire building be organized to check systematically for missed occupants?"
+  },
+  "[\"What is the second search priority?\",\"Search priorities\",\"The area directly above the fire and the rest of that floor\"]": {
+    "prompt": "If conditions permit and immediate rescue information does not change the search order, which area receives priority after the fire floor has been searched?"
+  },
+  "[\"What is the first incident priority?\",\"Search priorities\",\"Life safety\"]": {
+    "prompt": "Which primary incident-management priority comes before stabilizing the incident or conserving property?"
+  },
+  "[\"What is the third incident priority?\",\"Search priorities\",\"Property conservation\"]": {
+    "prompt": "After life safety and incident stabilization, what is the third primary incident priority?"
+  },
+  "[\"What else may the water in an indirect attack hit and cool?\",\"Indirect attack\",\"Some solid fuel\"]": {
+    "prompt": "During an indirect compartment-fire attack, what material may also be cooled in addition to hot gases and interior surfaces?"
+  },
+  "[\"What happens to the boiling point of propane when it is stored under pressure?\",\"Propane\",\"It is raised\"]": {
+    "prompt": "As the pressure over liquid propane increases in a closed container, what happens to its boiling temperature?"
+  },
+  "[\"What does natural gas do because it is lighter than air?\",\"Natural gas\",\"It rises and dissipates\"]": {
+    "prompt": "In open air, how does released natural gas generally move because it is less dense than air?"
+  },
+  "[\"What else must the crew leader or IC plan for?\",\"Water supply plan\",\"A secondary water supply\"]": {
+    "prompt": "When incident command establishes the primary water supply for a fire attack, what backup supply arrangement should also be planned?"
+  },
+  "[\"How is fuel described in the lecture outline?\",\"Fuel and the fire triangle\",\"Matter in any state that stores energy and is combustible\"]": {
+    "prompt": "Which definition best describes the fuel component of the fire triangle?"
+  },
+  "[\"What is sometimes the most effective act in ventilation?\",\"Factors influencing ventilation\",\"To limit it until a coordinated attack can be made\"]": {
+    "prompt": "When an interior fire attack is not yet coordinated with ventilation, what is the safest approach to creating additional openings?"
+  },
+  "[\"What is it important to know about a structure?\",\"Modern structures\",\"Whether it is built with new or legacy materials\"]": {
+    "prompt": "During structure-fire size-up, which characteristic of the building materials helps firefighters anticipate fire behavior and potential structural failure?"
+  },
+  "[\"Besides protecting from weather, what else can a roof provide?\",\"Roofs\",\"Stability\"]": {
+    "prompt": "Besides protecting the interior from weather, what structural function can a roof assembly provide?"
+  },
+  "[\"Which of these is one of the engineered wood products given?\",\"Engineered wood\",\"Fiberboard\"]": {
+    "prompt": "Which material is manufactured from wood fibers and is an example of an engineered wood product?"
+  },
+  "[\"Which of these affects the rate at which wood combusts?\",\"Wood\",\"Its moisture content\"]": {
+    "prompt": "Which physical property of a piece of wood affects how readily it ignites and burns?"
+  },
+  "[\"Which of these is another of the six most common home types?\",\"Single-family dwelling types\",\"Colonial\"]": {
+    "prompt": "Which of the following is a common architectural style of single-family home, rather than a building construction classification?"
+  },
+  "[\"Which of these is also listed as a connection point?\",\"Connection points\",\"A nut and bolt\"]": {
+    "prompt": "Which of the following is a mechanical fastener used to join structural building components at a connection point?"
+  },
+  "[\"Which of these is a use of plastics in a building?\",\"Plastics\",\"Vinyl siding\"]": {
+    "prompt": "Which building exterior material is a common example of a plastic-based product?"
+  },
+  "[\"What else determines how quickly a piece of wood will combust?\",\"Wood\",\"Its surface-to-mass ratio\"]": {
+    "prompt": "Besides moisture content, what geometric property of a piece of wood affects how quickly it burns?"
+  },
+  "[\"Which of these do electrochemical sensors test for?\",\"Gas detection\",\"Hydrogen cyanide\"]": {
+    "prompt": "Which toxic combustion gas can an electrochemical sensor specifically designed for that gas detect during overhaul?"
+  },
+  "[\"With what else should sprinkler control valves be equipped?\",\"Sprinkler valves\",\"A tamper alarm\"]": {
+    "prompt": "Which monitoring device can alert personnel when a supervised sprinkler control valve is moved out of its normal position?"
+  },
+  "[\"How many people does it take to store a salvage cover in a roll?\",\"Salvage covers\",\"Two\"]": {
+    "prompt": "In the two-firefighter salvage-cover rolling technique taught for storage, how many firefighters work together?"
+  },
+  "[\"What is done with a metal-frame tank before it is filled?\",\"Portable tanks\",\"It is set up\"]": {
+    "prompt": "Before filling a collapsible, metal-frame portable water tank at a fireground water-supply site, what must be done to the tank?"
+  },
+  "[\"What is the last step in shutting down a wet barrel hydrant?\",\"Skill drill 10-4 shutting down a wet barrel hydrant\",\"Replace the hydrant cap\"]": {
+    "prompt": "After an individually valved wet-barrel fire hydrant outlet has been shut off, the hose removed and the outlet checked, what final action restores the outlet to its normal condition?"
+  },
+  "[\"What does water enter after it has been treated?\",\"Water distribution\",\"The distribution system\"]": {
+    "prompt": "After drinking water has been treated at a water treatment facility, into what municipal system does it flow for delivery to users and hydrants?"
+  },
+  "[\"What else can supply power at a scene?\",\"Generators and lighting\",\"The building's electrical system, if power is not interrupted\"]": {
+    "prompt": "Besides portable or apparatus-mounted generators, which existing power source may be available for incident lighting if the incident commander confirms that using it is safe?"
+  },
+  "[\"What do large commercial and residential structures often have?\",\"Electrical service in large structures\",\"High-voltage electrical service connections and interior rooms containing transformers and distribution equipment\"]": {
+    "prompt": "Which electrical distribution equipment may be located in designated electrical rooms inside large commercial or residential buildings?"
+  },
+  "[\"Why should electrical service be turned off quickly after arrival?\",\"Shutting off electrical service\",\"Electricity can cause injury or death to firefighters even if electrical equipment is not involved in the fire\"]": {
+    "prompt": "Why is electrical energy an important hazard for incident command to assess and control during structural fire suppression, even if electrical equipment is not burning?"
+  },
+  "[\"What is the second method of controlling and extinguishing wildland and ground cover fires?\",\"Methods of extinguishment\",\"Removing the fuel from the fire\"]": {
+    "prompt": "Which extinguishment method involves building a control line by removing vegetation instead of cooling the burning fuel?"
+  },
+  "[\"How is the fire control line constructed in step 2?\",\"Skill Drill 21-1 Suppressing a Wildland Fire\",\"By removing fuel with hand tools\"]": {
+    "prompt": "In a supervised wildland fire suppression drill using hand tools, how do firefighters form a control line through combustible vegetation?"
+  },
+  "[\"What is 5 to 50 ft in meters?\",\"Indirect attack tactics\",\"1.5 to 15 m\"]": {
+    "prompt": "In a training illustration of a wildland parallel attack, the control line is shown 5–50 ft from the fire edge. What is that distance approximately in meters?"
+  },
+  "[\"Through which device might a rope pass?\",\"Figure eight knot\",\"A pulley\"]": {
+    "prompt": "Which device has a grooved rotating wheel that guides a rope and changes the direction of a pull?"
+  },
+  "[\"For what should life safety rope only be used?\",\"Life safety rope\",\"Life-saving purposes\"]": {
+    "prompt": "For which type of task is fire-service life safety rope specifically intended, rather than utility rope?"
+  },
+  "[\"In Skill Drill 3-13, what is the last step?\",\"Skill Drill 3-13 refilling\",\"Secure the system after use according to system procedures\"]": {
+    "prompt": "After an authorized SCBA cylinder filling operation is complete, what is the final responsibility for the filling equipment?"
+  },
+  "[\"Which starting component is checked during maintenance?\",\"Equipment maintenance\",\"The starter cord, to ensure it retracts properly\"]": {
+    "prompt": "When inspecting a portable gasoline-powered tool with a recoil starter, which part should be checked to ensure it retracts properly?"
+  },
+  "[\"How is the hose positioned to clean it?\",\"Skill drill 11-13 cleaning and drying hose\",\"Laid out flat\"]": {
+    "prompt": "Before cleaning a section of fire hose by hand, how should it be positioned to expose its surface?"
+  },
+  "[\"What is true of the procedures for testing hose?\",\"Hose care and inspection\",\"They are complicated and require special equipment\"]": {
+    "prompt": "Why is formal fire hose service testing carried out using designated procedures and appropriate test equipment?"
+  },
+  "[\"What else is checked on a roof ladder?\",\"Roof ladder inspection\",\"Sufficient lubrication\"]": {
+    "prompt": "In addition to checking the hooks, rungs and beams of a roof ladder, what maintenance condition should be checked according to its manufacturer?"
+  },
+  "[\"Which four qualities should be shown on any call?\",\"Taking calls at the fire station\",\"Prompt, polite, professional, and concise\"]": {
+    "prompt": "When answering a non-emergency call at a fire station, which four communication qualities should a firefighter demonstrate?",
+    "choices": {
+      "Prompt, polite, professional, and concise": "Prompt, polite, professional and concise",
+      "Prompt, polite, patient, and concise": "Hurried, dismissive, informal and vague",
+      "Polite, professional, concise, and accurate": "Delayed, argumentative, informal and lengthy",
+      "Prompt, professional, concise, and thorough": "Abrupt, impatient, informal and unclear"
+    },
+    "why": "Fire station callers deserve timely, respectful, professional communication that gets the necessary information across clearly."
+  },
+  "[\"What should be used after the mayday is called?\",\"Mayday\",\"LUNAR\"]": {
+    "prompt": "After transmitting a Mayday, which radio report format uses Location, Unit, Name, Assignment and Resources needed?",
+    "choices": {
+      "LUNAR": "LUNAR",
+      "LIP": "LCES",
+      "LCES": "PASS",
+      "PASSAR": "PAR"
+    },
+    "why": "LUNAR is one commonly taught Mayday report format. Other departments may use LIP or another approved format; follow your department’s Mayday procedure."
+  },
+  "[\"How is effective communication described within the ICS?\",\"ICS and communications\",\"Essential\"]": {
+    "prompt": "Why is effective radio communication important within the Incident Command System (ICS)?",
+    "choices": {
+      "Essential": "It is essential for coordinating assignments and maintaining safety",
+      "Desirable": "It is optional if everyone arrives on the same apparatus",
+      "A departmental requirement": "It is only needed for administrative matters",
+      "The responsibility of the IC alone": "Only the incident commander needs to communicate"
+    },
+    "why": "Clear, coordinated communication supports command, accountability and scene safety."
+  },
+  "[\"What is the last item donned?\",\"Donning and doffing PPE\",\"The gloves\"]": {
+    "prompt": "In the structural turnout-gear-only donning drill (before the separate SCBA task), which item is put on last in the taught sequence?",
+    "why": "The taught turnout-gear sequence finishes with gloves. Your academy or department’s practical skill sheet specifies the exact order, and SCBA is a separate task when evaluated separately."
+  },
+  "[\"When should full PPE be donned?\",\"Respiratory hazards and smoke\",\"Upon arrival at a fire, and worn through overhaul\"]": {
+    "prompt": "At a working structure fire, when should firefighters use the required structural PPE and respiratory protection?",
+    "choices": {
+      "Upon arrival at a fire, and worn through overhaul": "Before entering the hazard area and during overhaul while hazards remain",
+      "Once the interior attack has been ordered": "Only once an interior attack is ordered",
+      "Only when entering a structure that is still burning": "Only while visible flames are present",
+      "Once smoke has been seen coming from the structure": "Only after smoke becomes visible"
+    },
+    "why": "Required PPE and SCBA are selected according to hazards, assignment and department procedures; overhaul can still involve respiratory and other hazards."
+  },
+  "[\"Which donning method is the fastest and most efficient?\",\"Donning the SCBA\",\"From an apparatus seat mount\"]": {
+    "prompt": "Which SCBA mounting arrangement allows the firefighter to don the harness from a designated apparatus seat, rather than retrieving a pack from the ground or a compartment?",
+    "why": "A seat mount allows the firefighter to don the harness while seated as permitted by the apparatus, SCBA and department procedures. Maintain required seat-belt use while the apparatus is moving."
+  },
+  "[\"Why open the valve only two or three turns at first?\",\"Donning the SCBA\",\"To listen for the low-air alarm\"]": {
+    "prompt": "In an SCBA operational check that includes briefly opening the cylinder valve to verify alarm operation, what is the purpose of that alarm check?",
+    "choices": {
+      "To listen for the low-air alarm": "To verify that the low-air warning functions as specified",
+      "To avoid damaging the regulator with a surge of pressure": "To reduce the full-cylinder pressure for entry",
+      "To let the cylinder pressure equalize gradually": "To bypass the regulator",
+      "To keep the PASS device from activating too early": "To disable the PASS device"
+    },
+    "why": "Alarm checks and cylinder-valve operation vary by SCBA model. Use the specific manufacturer’s inspection and donning procedure; do not rely on a universal number of turns."
+  },
+  "[\"What is the first item doffed?\",\"Donning and doffing PPE\",\"The gloves\"]": {
+    "prompt": "During the academy’s structural turnout-gear doffing sequence, after leaving the hazard area and completing required contamination-control steps, which listed item is removed first?",
+    "why": "The drill calls for removing gloves first in its particular sequence. Follow decontamination and doffing procedures for the actual ensemble and conditions; avoid contaminating skin or respiratory protection."
+  },
+  "[\"What is the last item doffed?\",\"Donning and doffing PPE\",\"The hood\"]": {
+    "prompt": "In the structural turnout-gear doffing sequence taught in this drill, after other protective clothing is removed, which protective item is removed last?",
+    "why": "The taught sequence ends with removal of the protective hood. Actual contamination-control and doffing order depends on departmental procedure and the equipment used."
+  },
+  "[\"What is the second leading cause of firefighter death?\",\"Causes of death and injury\",\"Vehicle crashes\"]": {
+    "prompt": "Which preventable travel-related hazard is a significant contributor to firefighter line-of-duty deaths and injuries?",
+    "choices": {
+      "Vehicle crashes": "Vehicle crashes",
+      "Burns": "Failure of a smoke alarm inside a building",
+      "Smoke inhalation": "Loss of a nozzle fog pattern",
+      "Falls": "Incorrect storage of a salvage cover"
+    },
+    "why": "Vehicle crashes are a serious firefighter safety concern. Annual cause-of-death rankings vary, so focus on safe apparatus operation, restraint use and department procedures."
+  },
+  "[\"What else is recommended against heart disease?\",\"Heart disease\",\"Regular physical exams\"]": {
+    "prompt": "In addition to fitness and other prevention measures, which routine health practice helps identify cardiovascular risk factors early?",
+    "choices": {
+      "Regular physical exams": "Regular medical examinations",
+      "Annual fitness testing": "Waiting until chest pain occurs",
+      "Cardiac screening after age 40": "Ignoring changes in blood pressure",
+      "A reduced-sodium diet": "Relying only on annual equipment checks"
+    },
+    "why": "Regular medical evaluations can identify risk factors. Individual screening and prevention should follow medical guidance."
+  },
+  "[\"Which EMS call allows for less aggressive forcible entry?\",\"Size-up and priority of entry\",\"One with a minor complaint, or a lift-assist only\"]": {
+    "prompt": "During an EMS response requiring forcible entry, which situation may permit a less destructive entry method after scene assessment?",
+    "choices": {
+      "One with a minor complaint, or a lift-assist only": "A confirmed stable patient requesting only lift assistance",
+      "One where the patient is not answering the door": "An unresponsive patient behind a locked door",
+      "One where the patient has fallen and is injured": "An immediate life-threatening medical emergency",
+      "One where the patient needs immediate attention": "A patient in imminent danger from a fire"
+    },
+    "why": "Urgency, patient condition and access hazards guide the choice of forcible entry. Use the least destructive effective method when doing so does not delay necessary care."
+  },
+  "[\"How can you tell a load-bearing brick wall?\",\"Walls\",\"It has at least two layers of brick with a header row\"]": {
+    "prompt": "Which visible construction feature may suggest an older, multi-wythe load-bearing brick wall rather than brick veneer?",
+    "why": "Header bricks can indicate bonded multiple brick wythes, but visual appearance alone cannot establish load-bearing capacity. Verify construction through preplans and size-up."
+  },
+  "[\"How is entry forced through a revolving door if it must be done?\",\"Door systems\",\"Through the locking mechanism, or by breaking the glass\"]": {
+    "prompt": "When assessing a locked revolving door for emergency access, which option describes possible access points rather than dismantling the central structure?",
+    "why": "Depending on construction and conditions, an authorized through-the-lock method or appropriate glass-entry method may be considered. Use department procedures and protect occupants and crews from glass and other hazards."
+  },
+  "[\"How many firefighters does it take to advance a large handline?\",\"Large handlines\",\"At least two\"]": {
+    "prompt": "For advancing a large-diameter attack handline, which staffing statement best reflects the minimum crew in the taught two-firefighter evolution?",
+    "why": "The evolution uses at least two firefighters. Actual staffing depends on hose size, flow, nozzle reaction, movement, conditions and department procedures; a supervised stationary exterior pressure-loop drill is different."
+  },
+  "[\"Where must master streams never be directed?\",\"Master stream appliances\",\"Toward a structure occupied by firefighters\"]": {
+    "prompt": "Why must crews coordinate master-stream use with incident command before directing it into a fire building?",
+    "choices": {
+      "Toward a structure occupied by firefighters": "To prevent interior firefighters from being exposed to high-flow streams or rapidly changing conditions",
+      "Toward an exposure building across the street": "To keep every master stream aimed exclusively at the roof",
+      "Toward the roof of the building that is on fire": "To ensure streams are never used for exposure protection",
+      "Toward the ground in front of the apparatus": "To avoid notifying the interior attack crew"
+    },
+    "why": "Coordinate high-flow exterior operations with command and interior crews. Do not direct streams where they would endanger firefighters; use department procedures."
+  },
+  "[\"What must not be done to a foam blanket once it is applied?\",\"Foam fundamentals\",\"Disturb it, because the fuel can reignite\"]": {
+    "prompt": "After applying a foam blanket to a flammable-liquid fire, what action can break the blanket and allow vapors to escape?",
+    "choices": {
+      "Disturb it, because the fuel can reignite": "Disrupting the foam blanket",
+      "Cool it with a water stream": "Maintaining an intact foam blanket",
+      "Add a second layer on top of it": "Monitoring the foam blanket from a safe location",
+      "Allow it to drain back into the fuel": "Following the manufacturer’s application instructions"
+    },
+    "why": "An intact foam blanket can help suppress vapors. Avoid disturbing it in a way that compromises coverage."
+  },
+  "[\"What is the most important part of an attic ventilation system?\",\"Vertical ventilation\",\"The intake\"]": {
+    "prompt": "In a passive attic ventilation system, which opening admits replacement air to support airflow toward the exhaust opening?",
+    "choices": {
+      "The intake": "The intake",
+      "The exhaust": "The exhaust outlet",
+      "The ridge vent": "A sealed attic hatch",
+      "The soffit": "An impermeable roof membrane"
+    },
+    "why": "Intake and exhaust both matter to ventilation. This question concerns the normal attic ventilation intake, not a rule that the intake is always more important for fireground ventilation."
+  },
+  "[\"Who should always be present during overhaul?\",\"Overhaul safety\",\"A safety officer\"]": {
+    "prompt": "During overhaul, which incident-management role is responsible for monitoring hazards and advising command on firefighter safety?",
+    "choices": {
+      "A safety officer": "The incident safety officer",
+      "The fire investigator": "The building owner",
+      "The building owner": "The insurance adjuster",
+      "The utility company": "The utility billing representative"
+    },
+    "why": "Safety oversight is essential during overhaul. Incident command assigns safety functions according to incident needs and department procedures."
+  },
+  "[\"How should sprinkler control valves always be secured?\",\"Sprinkler valves\",\"Locked in the open position with a chain and padlock\"]": {
+    "prompt": "If a sprinkler system’s manual water-supply control valve is secured with a chain and padlock during normal service, in which position should it be secured?",
+    "choices": {
+      "Locked in the open position with a chain and padlock": "Open",
+      "Locked in the closed position until needed": "Closed",
+      "Left unlocked for fire department access": "Half open",
+      "Sealed with a tamper-evident plastic tie fitted at the stem": "Alternating between open and closed"
+    },
+    "why": "A normally open control valve must be maintained in its proper operating position; approved locking or supervision methods depend on the system and applicable requirements."
+  },
+  "[\"What tactics are used once electrical service has been disconnected?\",\"Electrical fire suppression\",\"The same tactics as a Class A fire\"]": {
+    "prompt": "Once qualified personnel confirm electrical equipment is de-energized and the remaining burning material is ordinary solid Class A fuel, which extinguishment approach applies?",
+    "choices": {
+      "The same tactics as a Class A fire": "Class A fire suppression tactics",
+      "The same tactics as a compressed gas fire": "Class D combustible-metal tactics",
+      "The same tactics as a confined space fire": "Class K cooking-oil tactics",
+      "The same tactics as a transformer fire": "Electrical isolation alone, without addressing remaining fire"
+    },
+    "why": "Select extinguishment tactics according to the actual remaining fuel and hazards. A disconnected switch alone does not establish that every source is de-energized."
+  },
+  "[\"When should firefighters enter a marked electrical equipment room?\",\"Electrical service in large structures\",\"Only if there is a rescue to be made\"]": {
+    "prompt": "A marked room in a large building contains potentially energized high-voltage equipment. What should firefighters recognize before any entry, including for a rescue?",
+    "choices": {
+      "Only if there is a rescue to be made": "Serious electrical hazards require incident-command risk assessment and coordination with qualified personnel",
+      "Whenever the fire has extended into that area": "A charged hose line makes entry electrically safe",
+      "Whenever the building has been ventilated first": "Ventilating the building eliminates the electrical hazard",
+      "Whenever a charged line is available at the door": "A rescue automatically makes energized electrical equipment safe"
+    },
+    "why": "A rescue need does not remove the high-voltage hazard. Treat equipment as energized until qualified personnel verify otherwise and follow department procedures."
+  },
+  "[\"What should never be applied to a burning transformer?\",\"Transformer fires\",\"Water\"]": {
+    "prompt": "At a transformer fire where the utility has not confirmed electrical isolation, which commonly used extinguishing agent creates a serious electrical-contact concern if applied directly to energized equipment?",
+    "choices": {
+      "Water": "Water",
+      "A dry-chemical extinguishing agent": "A dry-chemical agent",
+      "A carbon dioxide extinguishing agent": "A carbon dioxide agent",
+      "A halogenated extinguishing agent": "A suitable nonconductive extinguishing agent"
+    },
+    "why": "Do not approach or direct streams at potentially energized utility equipment. Incident command coordinates with the utility; use tactics approved for the actual hazards and verified electrical status."
+  },
+  "[\"What is an active crown fire?\",\"Crown fires\",\"A crown fire that starts on the ground and then progresses to aerial fuels\"]": {
+    "prompt": "Which description distinguishes an active crown fire from isolated torching or an independent crown fire?",
+    "choices": {
+      "A crown fire that starts on the ground and then progresses to aerial fuels": "Continuous burning in the tree crowns with the surface fire and crown fire spreading together",
+      "A crown fire that runs up a single tree like a torch without spreading": "A single tree or small group briefly torching above a surface fire",
+      "A crown fire that moves from tree to tree independent of the ground fire": "A crown fire spreading independently of the surface fire",
+      "A crown fire that drops burning embers to the ground, igniting a ground fire": "A new spot fire starting on the ground outside the main perimeter"
+    },
+    "why": "NWCG distinguishes active crowning, where the surface fire and burning canopy advance together, from passive torching and independent crown fire."
+  },
+  "[\"How is fire behavior in a wildland setting described compared with structures?\",\"Fire behavior\",\"Simple\"]": {
+    "prompt": "Which three environmental factors are used together to assess expected wildland fire behavior?",
+    "choices": {
+      "Simple": "Fuel, weather and topography",
+      "More complex": "Building occupancy, ceiling height and floor plan",
+      "Equally complex": "Nozzle size, hose length and hydrant color",
+      "Less predictable": "Apparatus paint, road surface and station location"
+    },
+    "why": "Wildland fire behavior depends on fuel, weather and topography. It is not inherently simple or predictable; monitor changing conditions."
+  },
+  "[\"Into how many fuel models are live surface fuels divided?\",\"Fuel groups\",\"13\"]": {
+    "prompt": "How many original Anderson (1982) surface-fire fuel models are commonly taught in introductory wildland fire behavior?",
+    "why": "There are 13 original Anderson fuel models. A later set of 40 standard models also exists; 13 is not the total number of modern fuel models."
+  },
+  "[\"What limits smoke inhalation protection for wildland firefighters?\",\"Wildland PPE\",\"SCBA limitations\"]": {
+    "prompt": "Why should firefighters not assume that ordinary wildland protective clothing provides the same breathing protection as structural SCBA?",
+    "choices": {
+      "SCBA limitations": "Wildland protective clothing does not supply breathable air; SCBA use has operational and duration limitations",
+      "The design of the filter mask": "Wildland clothing filters all toxic gases",
+      "The weight of the PPE": "A protective shroud makes any smoke atmosphere safe",
+      "The absence of a protective shroud": "A helmet provides the same breathing protection as SCBA"
+    },
+    "why": "Wildland PPE is designed for its intended hazards but is not an atmosphere-supplying respirator. Follow respiratory-protection and incident safety requirements."
+  },
+  "[\"Who established the tactical guidelines for fire attacks at given flame lengths?\",\"Direct attack tactics\",\"The federal fire labs\"]": {
+    "prompt": "Why are published flame-length guidelines useful when evaluating a wildland fire attack?",
+    "choices": {
+      "The federal fire labs": "They help assess whether direct attack may be feasible or conditions require another tactic",
+      "The National Wildfire Coordinating Group": "They specify a guaranteed safe attack regardless of wind and fuel",
+      "The Bureau of Land Management": "They replace size-up and changing-condition monitoring",
+      "The state forestry agencies": "They eliminate the need for escape routes and safety zones"
+    },
+    "why": "Flame-length guides help anticipate suppression difficulty. Evaluate rate of spread, fuel, weather, terrain, staffing and escape routes rather than relying on a single threshold."
+  },
+  "[\"How are structural and wildland firefighters organized in local communities?\",\"History of wildland fire management\",\"They are separate and independent\"]": {
+    "prompt": "Which statement about structural and wildland firefighting organizations is appropriate when developing mutual-aid plans?",
+    "choices": {
+      "They are separate and independent": "They may be separate organizations with different training and capabilities",
+      "They are combined into one division": "Every community uses one combined division",
+      "They are cross-staffed from the same roster": "They always use the same staffing roster",
+      "They are coordinated by the state forestry agency": "A single state agency commands every local incident"
+    },
+    "why": "Organization varies by community. Coordinate roles, qualifications and mutual aid rather than assuming structural and wildland resources are interchangeable."
+  },
+  "[\"What should the change in fire behavior be considered in determining?\",\"Fuel groups\",\"Strategy, tactics, and safety zone\"]": {
+    "prompt": "When a crew observes a change in wildland fire behavior caused by changing fuels or conditions, which operational decisions should be reassessed?",
+    "choices": {
+      "Strategy, tactics, and safety zone": "Attack strategy, tactics and adequate safety zones",
+      "Strategy, tactics, and apparatus": "Only the color of the apparatus and equipment labels",
+      "Tactics, safety zone, and escape routes": "Only the crew roster after the incident",
+      "Strategy, staffing, and water supply": "Only the initial dispatch information"
+    },
+    "why": "Changing fire behavior may require reevaluation of the strategy, tactics, lookouts, communications, escape routes and safety zones."
+  },
+  "[\"How is the anchor, flank, tandem, and pincer attack described?\",\"Direct attack tactics\",\"Safest, most reliable, and most widely used\"]": {
+    "prompt": "When conditions permit a direct wildland pincer attack, what resource arrangement distinguishes it from a single-flank attack?",
+    "choices": {
+      "Safest, most reliable, and most widely used": "Two or more coordinated resources working opposite sides from secure anchor points",
+      "Safest but least widely used": "A single crew working one flank without coordination",
+      "Most reliable but the most personnel-intensive": "Resources positioned ahead of the fire with no anchor point",
+      "Fastest but the least reliable": "An unstaffed line with no monitoring or escape route"
+    },
+    "why": "A pincer attack involves coordinated units working from secure anchor points around opposite sides of the fire. No attack tactic is universally safest; use current conditions and incident command direction."
+  },
+  "[\"What flame length do crown fires often have?\",\"Crown fires\",\"80 to 100 ft\"]": {
+    "prompt": "Why must firefighters assess actual flame length and fire behavior when evaluating conditions near an intense crown fire?",
+    "choices": {
+      "80 to 100 ft": "Crown fires may produce extremely long flames, making control and safety-zone selection difficult",
+      "40 to 60 ft": "Crown fires always have the same flame length",
+      "60 to 80 ft": "Crown fires have no radiant heat hazard",
+      "100 to 120 ft": "Crown fires always spread more slowly than surface fires"
+    },
+    "why": "Crown-fire flame lengths vary widely. Estimate actual fire behavior and choose safety measures based on incident conditions, not a single memorized value."
+  },
+  "[\"What is the anchor, flank, tandem, and pincer attack?\",\"Direct attack tactics\",\"A direct method in which two teams establish anchor points on each side of the fire and work toward the head until the fire is pinched between them\"]": {
+    "prompt": "In wildland firefighting, which description best distinguishes a two-sided pincer attack from a single-flank direct attack?",
+    "choices": {
+      "A direct method in which two teams establish anchor points on each side of the fire and work toward the head until the fire is pinched between them": "Two or more coordinated crews attack opposite flanks from secure anchor points, working toward the head when conditions permit",
+      "A direct method in which one team works along a single flank of the fire": "One crew attacks along only one flank",
+      "An indirect method in which two control lines are built ahead of the fire": "Crews construct an indirect control line away from the active fire edge",
+      "A method in which the head of the fire is attacked from the front": "Crews approach the head of the fire from the front"
+    },
+    "why": "A pincer attack is a coordinated direct attack around opposite sides of a wildland fire, typically from the rear toward the head. A single-flank attack works one side. Conditions, qualified supervision and safety procedures determine whether a direct attack is appropriate."
+  },
+  "[\"Under which two conditions should knots be practiced?\",\"Knots\",\"With gloves on, or in darkness\"]": {
+    "prompt": "Which two training conditions help firefighters practice tying knots when visibility or dexterity is reduced?",
+    "choices": {
+      "With gloves on, or in darkness": "Wearing gloves or practicing in darkness",
+      "With gloves on, or while wearing SCBA": "Working at height without fall protection",
+      "In darkness, or in the rain": "Practice only with bare hands in full daylight",
+      "With gloves on, or at height": "Tying knots while operating a moving apparatus"
+    },
+    "why": "Controlled practice with gloves or reduced visibility helps develop knot proficiency. Use safe training conditions and verify every life-safety knot."
+  },
+  "[\"Which three hitches are among the ten common knots?\",\"The ten common knots\",\"The half hitch and the clove hitch\"]": {
+    "prompt": "Which pair consists of the two hitches in the basic ten-knot set taught in this firefighter course?",
+    "choices": {
+      "The half hitch and the clove hitch": "Half hitch and clove hitch",
+      "The half hitch, the clove hitch, and the round turn": "Figure eight and bowline",
+      "The clove hitch and the timber hitch": "Water knot and sheet bend",
+      "The half hitch and the girth hitch": "Figure-eight bend and figure-eight follow-through"
+    },
+    "why": "The keyed pair is the half hitch and clove hitch. The original question incorrectly asked for three."
+  },
+  "[\"In Skill Drill 3-10, what is the first thing checked?\",\"Skill Drill 3-10 operational inspection\",\"That the regulator purge/bypass valve is closed\"]": {
+    "prompt": "At the beginning of the specified SCBA operational inspection, before charging the breathing system, which regulator valve position is checked?",
+    "why": "The described training sequence starts with checking that the purge/bypass valve is closed. Follow your SCBA manufacturer’s model-specific inspection checklist."
+  },
+  "[\"What must NOT be submerged when cleaning an SCBA?\",\"SCBA inspection and maintenance\",\"The regulator\"]": {
+    "prompt": "When cleaning an SCBA, which assembly that controls breathing-air delivery must be protected from immersion unless the manufacturer explicitly permits it?",
+    "why": "Cleaning and immersion procedures depend on the SCBA model. Follow the manufacturer’s approved cleaning and disinfection instructions to prevent damage."
+  },
+  "[\"What is the purpose of hydrostatic testing an SCBA cylinder?\",\"SCBA inspection and maintenance\",\"To identify any defects or damage\"]": {
+    "prompt": "What is the purpose of periodically hydrostatically testing an SCBA cylinder?",
+    "choices": {
+      "To identify any defects or damage": "To evaluate pressure-vessel integrity and detect defects or permanent deformation",
+      "To increase the cylinder's rated capacity": "To increase the cylinder's rated capacity",
+      "To remove moisture from inside the cylinder": "To remove moisture from inside the cylinder",
+      "To reset the cylinder's service life clock": "To reset the cylinder's service life clock"
+    },
+    "why": "Hydrostatic testing assesses pressure-vessel integrity using prescribed testing methods. Follow the cylinder markings and applicable requalification requirements."
+  },
+  "[\"When should fuel be drained from a power tool?\",\"Cleaning power tools\",\"If the tool will not be used for more than 15 days\"]": {
+    "prompt": "If the manufacturer’s storage directions require gasoline to be drained before a portable power tool is stored for more than 15 days, when should that storage preparation be performed?",
+    "why": "The course gives 15 days for the example storage procedure. Manufacturer-specific storage instructions, fuel type and equipment design determine actual practice."
+  },
+  "[\"What is the anchor, flank, tandem, and pincer attack also called?\",\"Direct attack tactics\",\"A pincer attack\"]": {
+    "prompt": "In wildland firefighting, what is the common name for the coordinated direct tactic in which crews work around opposite sides of the fire toward each other?",
+    "choices": {
+      "A pincer attack": "Pincer attack",
+      "A tandem attack": "Single-flank attack",
+      "A flanking attack": "Indirect attack",
+      "A two-pronged attack": "Frontal attack"
+    },
+    "why": "Pincer action involves two or more units attacking in opposite directions around the perimeter when conditions permit."
+  },
+  "[\"What does the anchor, flank, tandem, and pincer attack require?\",\"Direct attack tactics\",\"Sufficient personnel for a two-pronged attack\"]": {
+    "prompt": "What staffing arrangement is needed to conduct a coordinated two-sided pincer attack on a wildland fire?",
+    "why": "A pincer attack requires adequate qualified personnel and coordinated resources on both sides; actual staffing depends on incident conditions."
+  },
+  "[\"What is a flanking attack?\",\"Direct attack tactics\",\"A direct method that involves placing a suppression crew on one flank of a fire\"]": {
+    "prompt": "Which description identifies a single-flank direct attack on a wildland fire?",
+    "choices": {
+      "A direct method that involves placing a suppression crew on one flank of a fire": "One suppression crew works along a single flank from a secure anchor point",
+      "A direct method that involves two crews working both flanks at once": "Two or more coordinated crews work opposite flanks",
+      "An indirect method in which the line is built parallel to one flank": "A control line is established well away from the active edge",
+      "A method in which the flanks are burned out ahead of the fire": "Crews directly approach the head without an anchor point"
+    },
+    "why": "A single-flank attack works one side of the fire; a pincer attack coordinates resources on opposite sides. Conditions and incident command determine the tactic."
+  },
+  "[\"How many teams does a flanking attack require?\",\"Direct attack tactics\",\"One\"]": {
+    "prompt": "In the single-flank direct attack illustrated in the wildland training drill, how many suppression teams work that one flank?",
+    "why": "The illustration uses one team on one flank. Actual staffing and resources depend on conditions and incident command."
+  },
+  "[\"Where does a flanking attack start?\",\"Direct attack tactics\",\"At the anchor point\"]": {
+    "prompt": "From what secure starting location does the single-flank wildland direct-attack training example begin?",
+    "why": "A secure anchor point reduces the possibility of the fire burning around the starting end of the control line."
+  },
+  "[\"What is a direct attack?\",\"Strategy for wildland fires\",\"A method in which firefighters focus on containing and extinguishing the fire at its burning edge\"]": {
+    "prompt": "Which statement describes direct attack on a wildland fire?",
+    "why": "Direct attack works at or close to the active burning edge where conditions permit; it differs from an indirect control line located away from the edge."
+  },
+  "[\"Where does a direct attack start?\",\"Strategy for wildland fires\",\"At an anchor point\"]": {
+    "prompt": "At which type of secure starting location does construction of a wildland direct-attack control line begin?",
+    "why": "A secure anchor point helps prevent fire from burning around the starting end of the line."
+  },
+  "[\"What is an indirect attack?\",\"Strategy for wildland fires\",\"A method in which the control line is located along natural fuel breaks, at favorable breaks in topography, or at a considerable distance from the fire\"]": {
+    "prompt": "Which control-line location distinguishes indirect attack from direct attack in wildland firefighting?",
+    "why": "Indirect attack uses a line set away from the active edge, often taking advantage of natural or constructed fuel breaks and terrain. Conditions determine how intervening fuel is managed."
+  },
+  "[\"What happens to the intervening fuel in an indirect attack?\",\"Strategy for wildland fires\",\"It is burned out\"]": {
+    "prompt": "In a planned indirect wildland attack that calls for burning out the fuel between the control line and the fire, what happens to that intervening fuel?",
+    "why": "Qualified and authorized personnel may burn intervening fuel under the incident plan. In other circumstances, the main fire may be allowed to reach the line."
+  },
+  "[\"For which fires is direct attack less effective?\",\"Strategy for wildland fires\",\"High-intensity fires\"]": {
+    "prompt": "Which type of wildland fire may make direct attack at the active burning edge ineffective or unsafe?",
+    "why": "High-intensity fire may make direct attack unsafe. Assess current fire behavior, resources and safety conditions."
+  },
+  "[\"When is indirect attack used?\",\"Strategy for wildland fires\",\"When direct attack is ineffective or unsafe\"]": {
+    "prompt": "When might incident command consider an indirect wildland fire attack instead of direct suppression at the active edge?",
+    "why": "Indirect attack is an option when direct attack is unsafe or ineffective; fire behavior, fuel breaks, terrain and incident plans govern tactical selection."
+  },
+  "[\"What is a parallel attack?\",\"Indirect attack tactics\",\"A method in which the control line is located parallel to the fire edge, at a distance of about 5 to 50 ft\"]": {
+    "prompt": "Which control-line placement describes a parallel attack on a wildland fire in the course illustration?",
+    "why": "The course illustrates a line roughly 5–50 feet from and parallel to the edge. Actual distance is chosen for conditions, not as a universal rule."
+  },
+  "[\"At what distance from the fire edge is the parallel attack control line built?\",\"Indirect attack tactics\",\"5 to 50 ft\"]": {
+    "prompt": "What approximate offset does the course’s parallel wildland attack illustration show between the control line and active edge?",
+    "why": "The training example uses 5–50 feet; actual distance varies with fire behavior, terrain and available resources."
+  },
+  "[\"When is a parallel attack used?\",\"Indirect attack tactics\",\"When the fire edge is too hot to approach\"]": {
+    "prompt": "Which condition may lead incident command to select a parallel wildland attack rather than direct attack at the burning edge?",
+    "why": "If the edge is too hot to approach, a parallel attack may be considered where conditions permit."
+  },
+  "[\"What happens to the fuel between the line and the fire in a parallel attack?\",\"Indirect attack tactics\",\"It usually burns out as the fire control line moves alongside the fire\"]": {
+    "prompt": "In a planned parallel wildland attack, how may the fuel between the line and the fire be consumed?",
+    "why": "Intervening fuel may be burned under an authorized coordinated firing plan or consumed by the advancing fire as conditions warrant."
+  },
+  "[\"What do escape routes provide?\",\"LCES\",\"A path from a dangerous location to an area away from it\"]": {
+    "prompt": "In the wildland LCES safety system (lookouts, communications, escape routes and safety zones), what is the purpose of an escape route?",
+    "choices": {
+      "A path from a dangerous location to an area away from it": "A planned path to a safer location or safety zone",
+      "A route for apparatus to leave the fire area": "A route used only to bring more tools to the fire",
+      "A path back to the anchor point": "The path of the active fire front",
+      "A way to reach the temporary refuge area": "An unplanned shortcut through unburned fuel"
+    },
+    "why": "Escape routes must be planned and communicated as part of LCES; continually reassess their availability as conditions change."
+  },
+  "[\"What are surface fuels?\",\"Fuel\",\"Fuels that are close to the surface of the ground, such as grass, leaves, twigs, needles, small trees, logging slash, and low brush\"]": {
+    "prompt": "In wildland firefighting, which description identifies surface fuels rather than subsurface or aerial fuels?",
+    "choices": {
+      "Fuels that are close to the surface of the ground, such as grass, leaves, twigs, needles, small trees, logging slash, and low brush": "Combustible vegetation and litter on or just above the ground, such as grass, leaves and low brush",
+      "Fuels lying beneath the surface of the ground in a partially decomposed state": "Partially decomposed organic fuel beneath the ground surface",
+      "Fuels attached to standing trees above the ground": "Fuel in the crowns of standing trees",
+      "Fuels that have fallen from trees onto the forest floor": "Noncombustible soil and rock"
+    },
+    "why": "Surface fuels are on or near the ground. Fallen twigs and leaves can be surface fuels; the original choices overlapped."
+  },
+  "[\"When are electrical wires difficult to see?\",\"Hazards of wildland firefighting\",\"At night and in smoky conditions\"]": {
+    "prompt": "At a wildland or ground-cover fire, which combination of poor visibility conditions makes overhead or fallen electrical wires particularly difficult to see?",
+    "why": "Darkness and smoke can conceal electric utility hazards. Treat wires as energized and maintain safe clearance."
+  },
+  "[\"What is a fire line?\",\"Anatomy of a wildland fire\",\"The crew of firefighters conducting a fire attack\"]": {
+    "prompt": "In standard wildland fire terminology, what is a fireline constructed as part of the control line?",
+    "choices": {
+      "The crew of firefighters conducting a fire attack": "A strip cleared of combustible material, often down to mineral soil",
+      "The constructed or natural barrier used to control the fire": "A team of firefighters standing shoulder to shoulder",
+      "The active burning perimeter of the fire": "The active flame front",
+      "The boundary between the black and green areas": "A line of unburned vegetation"
+    },
+    "why": "NWCG defines a fireline as a portion of a containment or control line cleared to mineral soil. The original question incorrectly identified it as a crew; a fireline is not a team."
+  },
+  "[\"What causes conduction as a hazard at a wildland fire?\",\"Hazards of wildland firefighting\",\"Smoke and heat\"]": {
+    "prompt": "At a wildland fire, which example illustrates heat transfer by conduction?",
+    "choices": {
+      "Smoke and heat": "A firefighter touches a hot metal tool and heat transfers through direct contact",
+      "Direct flame contact": "Hot smoke rises and carries heat upward",
+      "Radiant energy from the flame front": "Heat reaches a firefighter from a flame without contact",
+      "Contact with hot tools": "Embers are carried downwind and ignite vegetation"
+    },
+    "why": "Conduction transfers thermal energy through direct contact or a material. Hot moving smoke and air transfer heat primarily by convection, while radiant energy travels without contact."
+  },
+  "[\"To what is the design of specialized wildland apparatus suited?\",\"Wildland fire apparatus\",\"Local topography\"]": {
+    "prompt": "Which site characteristic should the design and mobility of a specialized wildland fire apparatus suit?",
+    "why": "The local terrain or topography affects vehicle suitability. Apparatus selection also depends on access, vegetation and other incident conditions."
+  },
+  "[\"In what position does the firefighter lie?\",\"Fire shelters\",\"Face down on the shelter\"]": {
+    "prompt": "In the NWCG fire-shelter deployment procedure, what body position is used once the firefighter is inside the shelter?",
+    "choices": {
+      "Face down on the shelter": "Face down inside the shelter",
+      "Face up under the shelter": "Face up inside the shelter",
+      "On their side under the shelter": "Standing inside the shelter",
+      "Curled on their knees under the shelter": "Kneeling upright with the shelter raised"
+    },
+    "why": "NWCG teaches remaining face down under the shelter, with feet toward approaching flames. A shelter is an emergency last resort; maintain escape routes and safety zones."
+  },
+  "[\"What is fine fuel?\",\"Fuel\",\"Fuel that ignites and burns easily, such as dried twigs, leaves, needles, grass, moss, and light brush\"]": {
+    "prompt": "Which description distinguishes fine wildland fuels from larger, heavier fuels?",
+    "choices": {
+      "Fuel that ignites and burns easily, such as dried twigs, leaves, needles, grass, moss, and light brush": "Small-diameter fuels that respond rapidly to moisture changes and can ignite readily",
+      "Fuel of a large diameter that ignites and is consumed slowly": "Large logs that heat and dry slowly",
+      "Fuel that lies close to the surface of the ground": "Only underground roots and duff",
+      "Fuel that has fallen from trees onto the ground": "All fuel located above the forest canopy"
+    },
+    "why": "Fine fuels such as dry grass, needles and small twigs respond rapidly to weather and moisture. Surface location alone does not define fine fuel."
+  },
+  "[\"What are specialized wildland fire apparatus designed for?\",\"Wildland fire apparatus\",\"Wildland firefighting conditions\"]": {
+    "prompt": "Why is a specialized wildland fire apparatus designed differently from a typical structural engine?",
+    "choices": {
+      "Wildland firefighting conditions": "To operate on terrain and access routes common to wildland fires",
+      "Transporting water over long distances": "Only to transport water along paved highways",
+      "Carrying wildland crews to the fire line": "To replace all wildland crews on foot",
+      "Building fire control lines": "Only to perform aerial ladder rescues"
+    },
+    "why": "Wildland apparatus designs support access and firefighting in local terrain and vegetation; capabilities vary by vehicle."
+  },
+  "[\"For which three things is PACE used?\",\"The PACE model\",\"Considering attack strategies, determining priorities, and allocating resources\"]": {
+    "prompt": "In wildland structure protection, what does developing Primary, Alternate, Contingency and Emergency (PACE) plans help crews do?",
+    "choices": {
+      "Considering attack strategies, determining priorities, and allocating resources": "Evaluate tactics, establish priorities and plan resource use and alternatives",
+      "Considering attack strategies, assigning crews, and tracking accountability": "Eliminate the need for contingency planning",
+      "Determining priorities, allocating resources, and documenting the incident": "Assign the same tactic regardless of changing conditions",
+      "Considering attack strategies, determining priorities, and establishing safety zones": "Replace communications with a single predetermined route"
+    },
+    "why": "PACE planning develops options for changing conditions and supports resource and priority decisions."
+  },
+  "[\"Which of the three major influences on wildland fire behavior is the most powerful and dangerous?\",\"Weather\",\"Weather\"]": {
+    "prompt": "Which major environmental influence on wildland fire behavior includes wind and relative humidity and can change rapidly during an incident?",
+    "why": "Weather can change rapidly and alter wildfire behavior; fuel and topography are also critical. No one factor is universally dominant in every situation."
+  },
+  "[\"Which standard does wildland PPE meet?\",\"Wildland PPE\",\"NFPA 1977\"]": {
+    "prompt": "Which former stand-alone NFPA standard covered protective clothing for wildland and urban-interface firefighting before consolidation into NFPA 1950?",
+    "why": "NFPA 1977 (2022) was the stand-alone standard. Its requirements were consolidated into NFPA 1950 (2025). The question asks about the former designation used in the course."
+  },
+  "[\"What is a slow rate of spread?\",\"Fire behavior\",\"Slower than a person walks\"]": {
+    "prompt": "In introductory wildland fire-behavior terminology, which example best represents a slow rate of spread?",
+    "choices": {
+      "Slower than a person walks": "The fire advances more slowly than a person walking at an ordinary pace",
+      "Slower than a person walking with a purpose": "The fire advances faster than a running person",
+      "About as fast as a person walks": "The fire overtakes moving vehicles",
+      "Slower than a crew can build line": "The fire spreads rapidly through continuous crowns"
+    },
+    "why": "The walking-pace example is a descriptive training comparison, not a safe operational threshold. Actual rate of spread is measured and assessed for conditions."
+  },
+  "[\"When is the crew intended to discuss the four PACE plans?\",\"The PACE model\",\"When staying and defending infrastructure\"]": {
+    "prompt": "When crews are assigned to stay and defend structures during a wildland-urban interface incident, when should they discuss their Primary, Alternate, Contingency and Emergency plans?",
+    "choices": {
+      "When staying and defending infrastructure": "Before committing to the assignment, and again as conditions change",
+      "When arriving at the staging area": "Only after the fire has passed the structure",
+      "After the fire has passed the structure": "Only after an escape route becomes unusable",
+      "During the post-incident analysis meeting afterward": "Only during the post-incident review"
+    },
+    "why": "Discuss PACE options before committing and reassess them as conditions change. Never wait until a contingency is needed to plan it."
+  },
+  "[\"What does aspect affect?\",\"Topography\",\"Fuel moisture and flammability\"]": {
+    "prompt": "The aspect of a slope is the direction it faces. How can differences in sun exposure from aspect directly affect wildland fuels?",
+    "choices": {
+      "Fuel moisture and flammability": "By changing fuel moisture and how readily fuels ignite",
+      "Flame length and rate of spread": "By changing the chemical class of every fuel",
+      "Wind direction and speed": "By eliminating the influence of wind",
+      "The size of the safety zone needed": "By keeping all slopes at the same temperature"
+    },
+    "why": "Aspect influences solar exposure and drying, which can affect fuel moisture and ignition potential."
+  },
+  "[\"What is the heel of the fire also called?\",\"Anatomy of a wildland fire\",\"The rear of the fire\"]": {
+    "prompt": "What is the rear portion of a wildland fire, opposite its advancing head, commonly called?",
+    "choices": {
+      "The rear of the fire": "The heel",
+      "The tail of the fire": "The flank",
+      "The base of the fire": "The head",
+      "The origin of the fire": "A spot fire"
+    },
+    "why": "The heel is the rear (also called the tail in some fire-service references); these are synonyms, not separate possible answers."
+  },
+  "[\"Which way should your feet point in the shelter?\",\"Skill Drill 21-2 Using a Fire Shelter\",\"Toward the oncoming fire\"]": {
+    "prompt": "Under NWCG fire-shelter deployment guidance, which direction should the firefighter’s feet face while lying face down inside the shelter?",
+    "why": "Feet face the oncoming flames to keep the head and airway farther from the hottest end of the shelter. Follow formal shelter training; deployment is a last resort."
+  },
+  "[\"What does the S in S-FACTS stand for?\",\"Structure triage\",\"Safety or survival\"]": {
+    "prompt": "In the S-FACTS wildland-urban interface structure-triage mnemonic taught in the course, what does S represent?"
+  },
+  "[\"Which four-part order concerns the firefighter's state of mind?\",\"The 10 Standard Firefighting Orders\",\"Be alert, keep calm, think clearly, act decisively\"]": {
+    "prompt": "Which wording is the Standard Firefighting Order about maintaining a firefighter’s state of mind during wildland operations?"
+  },
+  "[\"What does the C in S-FACTS stand for?\",\"Structure triage\",\"Construction or clearance\"]": {
+    "prompt": "In the S-FACTS wildland-urban interface structure-triage mnemonic taught in the course, what does C represent?"
+  },
+  "[\"Which fuel type has the fastest rate of spread?\",\"Fuel groups\",\"Grass\"]": {
+    "prompt": "With comparable dry conditions, which of these fine, continuous fuel types often supports particularly rapid surface fire spread?",
+    "why": "Dry grass is a fine fuel that can support rapid spread when continuous. Actual spread depends on wind, slope, fuel moisture and arrangement."
+  },
   "[\"What do some buildings have on their exterior?\",\"Shutting off electrical service\",\"A main disconnect switch\"]": {
     "prompt": "Which device, when installed on the exterior of a building, is designed to disconnect the building’s normal electrical service?",
     "choices": {
@@ -1552,9 +2390,6 @@ const QUESTION_EDITS = {
   },
   "[\"What is a ceiling jet?\",\"Heat transfer\",\"A strong, turbulent convection current that rose to the ceiling and traveled along it\"]": {
     "prompt": "What is a ceiling jet in a compartment fire?"
-  },
-  "[\"What is the area of origin?\",\"What fire is\",\"The room or general area where a fire started\"]": {
-    "prompt": "In fire investigation, what is the area of origin?"
   },
   "[\"What does smoke give that flames do not?\",\"Reading smoke\",\"A more complete picture of the fire characteristics and where it is going\"]": {
     "prompt": "Why is smoke observation useful when assessing a structure fire?"
