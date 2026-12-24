@@ -169,7 +169,7 @@ const BANK_VERSION = 79;
 // disabled rather than silently truncated, so a chapter with fewer than 25
 // questions left offers only All until it has been rewritten.
 const ROUND_LENGTHS = [0, 25, 50];
-const APP_VERSION = "83.0";
+const APP_VERSION = "84.0";
 const VOICE_TUNING_VERSION = 2;
 const synth = window.speechSynthesis;
 
@@ -2626,13 +2626,13 @@ const QUESTION_EDITS = {
     "why": "Close the door between occupants and the fire, communicate location and follow emergency instructions. Shelter-in-place is not a substitute for safe evacuation when available."
   },
   "[\"Which pair of observations is listed together for occupant information?\",\"Search and rescue size-up\",\"An overflowing mailbox and locked doors\"]": {
-    "prompt": "During search and rescue size-up, which observation can suggest a building’s occupancy status but cannot prove whether anyone is inside?",
-    "why": "External clues can inform size-up but cannot establish that a structure is unoccupied. Continue the assigned search and accountability process.",
+    "prompt": "During search-and-rescue size-up, firefighters notice an overflowing mailbox and locked doors at a house. What is the appropriate interpretation of these clues?",
+    "why": "Physical clues may suggest that residents are away, but cannot establish whether anyone is inside. Report observations and follow command’s search and accountability plan.",
     "choices": {
-      "An overflowing mailbox and locked doors": "An overflowing mailbox and locked doors",
-      "An open garage door and an unlocked gate": "Confirmation from command that every occupant is accounted for",
-      "A lit porch light and an open front window": "A completed primary and secondary search",
-      "A parked bicycle and an unattended stroller": "A verified evacuation roster"
+      "An overflowing mailbox and locked doors": "They are possible occupancy clues, not proof the building is empty",
+      "An open garage door and an unlocked gate": "They confirm that every resident has evacuated",
+      "A lit porch light and an open front window": "They establish how many people are inside",
+      "A parked bicycle and an unattended stroller": "They allow crews to cancel an assigned search without command approval"
     }
   },
   "[\"In Skill Drill 17-6, what is the first step?\",\"Skill Drill 17-6 extremity carry\",\"Two firefighters help the victim to sit up\"]": {
@@ -3817,6 +3817,168 @@ const QUESTION_EDITS = {
   },
   "[\"In a forward hose lay, where is the supply hose anchored?\",\"Forward hose lay\",\"Near the water source, usually the hydrant\"]": {
     "prompt": "At the beginning of a forward supply hose lay, where is the hose secured before the engine moves toward the fire?"
+  },
+  "[\"Why is it often difficult to get accurate information from escaping occupants?\",\"Search and rescue size-up\",\"They have just escaped from a burning building, especially if they believe family, friends, or a pet may still be inside\"]": {
+    "prompt": "During search-and-rescue size-up at a house fire, a resident who knows the layout has just escaped and fears that a family member is still inside. The resident is having difficulty recalling where they last saw that person. What human factor may explain this difficulty?",
+    "why": "Acute stress after escaping a dangerous event can affect concentration, recall and communication. Listen calmly, obtain specific information, relay it to command and verify reports through the assigned search and accountability procedures. Do not assume that a distressed occupant is unreliable or that the building is empty.",
+    "choices": {
+      "They have just escaped from a burning building, especially if they believe family, friends, or a pet may still be inside": "Fear and emotional distress may interfere with the resident’s memory and communication",
+      "They are usually unfamiliar with the layout of the building they have escaped from, and with the names of its rooms": "The resident’s lack of familiarity with the building layout",
+      "They are normally moved away from the scene before firefighters can speak to them": "Limited visibility of the flames from outside the house",
+      "They are rarely able to see the fire from the position in which they escaped": "A lack of information about which apparatus arrived first"
+    }
+  },
+  "[\"Which three factors help determine possible occupants when information is not available?\",\"Search and rescue size-up\",\"Type of occupancy; size, construction, and arrangement of the building; and time of day and day of the week\"]": {
+    "prompt": "When firefighters have no reliable reports of who is inside a burning building, which group of size-up factors can help estimate likely occupancy?",
+    "why": "Use the occupancy type, layout, building characteristics and time or day to estimate likely occupants. These are clues, not confirmation of occupancy or evacuation. Search assignments depend on command and actual conditions.",
+    "choices": {
+      "Type of occupancy; size, construction, and arrangement of the building; and time of day and day of the week": "Building use, building layout and characteristics, and the time and day",
+      "Type of occupancy; the number of vehicles present; and the condition of the exterior": "The color of the hydrants, length of supply hose, and apparatus model",
+      "Size of the building; the number of exits; and the presence of a sprinkler system": "The age of the apparatus fleet, pump rating, and crew uniform",
+      "Construction type; the age of the building; and the number of stories above grade": "The location of the fire department connection, nozzle type, and radio model"
+    }
+  },
+  "[\"Who usually conducts the initial size-up?\",\"Search and rescue size-up\",\"The first-arriving company officer\"]": {
+    "prompt": "At a typical structure fire, who begins the incident size-up on arrival before command is transferred to a later-arriving officer?",
+    "why": "The first-arriving officer normally begins the initial size-up and establishes incident command as required by department policy. Size-up continues throughout the incident."
+  },
+  "[\"Which occupants need more assistance to evacuate?\",\"Search and rescue size-up\",\"Young children and elderly people\"]": {
+    "prompt": "Which age groups may be more likely to need physical help during evacuation from a house fire, compared with healthy independent adults?",
+    "why": "Young children and some older adults may require assistance; mobility, awareness, disability, smoke exposure and other circumstances also affect evacuation. Assess individual needs."
+  },
+  "[\"Which occupants are specifically noted as being at greater risk?\",\"Search and rescue size-up\",\"Individuals confined to a bed or a wheelchair\"]": {
+    "prompt": "During search-and-rescue size-up, which group is especially likely to need help evacuating because of limited mobility?",
+    "why": "People who are unable to walk unaided, including some people who use wheelchairs or are confined to bed, may need assistance. Individual abilities and the situation matter."
+  },
+  "[\"Which flame-related observations are made during size-up?\",\"Search and rescue size-up\",\"The amount of visible flames and the number of openings where flames are visible\"]": {
+    "prompt": "Which observations of visible flames during the exterior size-up help firefighters estimate the extent and location of a structure fire?",
+    "why": "Visible flame amount and the number/location of involved openings provide clues, but are not a substitute for assessing smoke, flow path, construction, interior fire extension and other conditions.",
+    "choices": {
+      "The amount of visible flames and the number of openings where flames are visible": "How much fire is visible and which openings show flames",
+      "The color of the flames and the height they reach above the roof line": "The exact fire temperature measured visually from outside",
+      "The temperature of the flames and the rate at which they are spreading": "The chemical composition of every burning material",
+      "The distance of the flames from the nearest exposure building": "The exact time each room reached its peak temperature"
+    }
+  },
+  "[\"Who is at greater risk than adolescents and adults?\",\"Search and rescue size-up\",\"Young children and elderly people\"]": {
+    "prompt": "When comparing people with similar exposure to fire and smoke, which age groups are generally more vulnerable and may have difficulty escaping without help?",
+    "why": "Young children and older adults are generally more vulnerable, but risk also depends on location, smoke exposure, mobility, sleep and other individual circumstances.",
+    "choices": {
+      "Young children and elderly people": "Young children and older adults",
+      "Occupants who are asleep when the fire starts": "Healthy working-age adults with no mobility limitations",
+      "Occupants who are unfamiliar with the building": "Adults trained to evacuate independently",
+      "Occupants on the upper floors of the structure": "Healthy adults who are awake and already at a safe exit"
+    }
+  },
+  "[\"Which resident information does a preincident plan include?\",\"Search and rescue size-up\",\"The location of handicapped residents' apartments\"]": {
+    "prompt": "When available and appropriately maintained, which information in a residential preincident plan can help crews identify where occupants may need evacuation assistance?",
+    "why": "A preincident plan may include locations of occupants requiring evacuation assistance, subject to privacy and local procedures. Such information is not guaranteed to be current; verify on scene.",
+    "choices": {
+      "The location of handicapped residents' apartments": "Locations of apartments where residents may need mobility or evacuation assistance",
+      "The telephone numbers of all of the residents": "Vehicle ownership information unrelated to rescue",
+      "The names of the residents on each floor level": "Decorating preferences of the occupants",
+      "The vehicles owned by each of the residents": "Names of visitors who previously entered the building"
+    }
+  },
+  "[\"What must be remembered about occupants at windows or on balconies?\",\"Search and rescue size-up\",\"They realize the danger and want to be rescued, but there may be others inside\"]": {
+    "prompt": "During a building fire, occupants are visible at windows or on balconies requesting rescue. What must firefighters remember about other possible occupants?",
+    "why": "Visible victims require assessment and appropriate rescue, but other people could remain inside. Follow incident command and search assignments rather than assuming that all occupants are visible."
+  },
+  "[\"Which of these is a size-up factor concerning the occupants?\",\"Search and rescue size-up\",\"Their ability to evacuate themselves\"]": {
+    "prompt": "During a residential fire size-up, which factor directly helps determine whether occupants may need rescue assistance?"
+  },
+  "[\"Which smoke characteristics should be observed?\",\"Search and rescue size-up\",\"Volume, density, and velocity\"]": {
+    "prompt": "During exterior fire size-up, which observable smoke characteristics help estimate changing fire conditions?",
+    "why": "Smoke volume, density, velocity and color can provide clues to fire conditions. Assess them together with the structure, ventilation and fire location rather than relying on one characteristic.",
+    "choices": {
+      "Volume, density, and velocity": "Volume, density, velocity and color",
+      "Temperature, toxicity, and flammability": "Exact toxic gas concentrations without a meter",
+      "Height, weight, and direction of travel": "The molecular composition of the smoke from appearance alone",
+      "Opacity, moisture content, and odor": "The exact interior air temperature from color alone"
+    }
+  },
+  "[\"Which occupants are in greater danger?\",\"Search and rescue size-up\",\"Those close to the fire, above the fire, or in the flow path\"]": {
+    "prompt": "During search-and-rescue size-up, which locations may place occupants at especially high risk from direct fire exposure or flow of hot gases and smoke?",
+    "why": "Areas near the fire, above it and within a hazardous flow path may pose substantial risk. Actual priorities depend on tenability, occupant location, barriers, fire conditions, resources and incident command."
+  },
+  "[\"Which fire characteristics are evaluated to determine the level of risk?\",\"Search and rescue size-up\",\"The volume and intensity of the fire\"]": {
+    "prompt": "Which two observable fire characteristics can help firefighters estimate the extent and severity of the fire during an initial exterior size-up?",
+    "why": "Visible fire extent and intensity are useful size-up observations; risk assessment also considers construction, occupants, access, smoke and fire development.",
+    "choices": {
+      "The volume and intensity of the fire": "The amount of visible fire and its apparent intensity",
+      "The temperature and the duration of the fire": "The exact ignition temperature of every fuel",
+      "The fuel load and the compartment dimensions": "The exact duration of burning before arrival",
+      "The color and the density of the flames themselves": "The precise fuel chemistry determined from a visual inspection"
+    }
+  },
+  "[\"What is a preincident plan?\",\"Search and rescue size-up\",\"A document of general and detailed data used by responding personnel to manage emergencies effectively\"]": {
+    "prompt": "Which planning document, prepared before an emergency, provides information about the building, access, hazards and systems to help responding firefighters manage an incident?"
+  },
+  "[\"What do more volume, darker color, and greater speed of smoke indicate?\",\"Search and rescue size-up\",\"More severe conditions\"]": {
+    "prompt": "During structure-fire size-up, increasing smoke volume and velocity, together with dense or dark smoke, may warn firefighters of what possibility?",
+    "why": "Increasing smoke volume, velocity and density can be warnings of deteriorating conditions or increased fire involvement; smoke color alone cannot establish intensity or predict a specific event. Consider the full set of conditions."
+  },
+  "[\"On what are search assignments based within a building?\",\"Search and rescue size-up\",\"Stairway locations, corridor arrangements, and the apartment or room numbering system\"]": {
+    "prompt": "When assigning search areas in a large building such as an apartment complex, what layout information helps command define and communicate each crew’s search area?",
+    "why": "Floor plans, stairs, corridors, and room or apartment identifiers help define assignments and avoid missed or duplicated areas. Life safety and fire conditions determine search priorities."
+  },
+  "[\"Which factor helps determine the level of risk?\",\"Search and rescue size-up\",\"The location of the fire within the structure\"]": {
+    "prompt": "During search-and-rescue size-up, which factor directly affects where occupants may be exposed to the most heat and smoke inside the building?",
+    "why": "Fire location can affect exposure, access and the flow of heat and smoke. Time, resources, building construction and other conditions also affect overall risk.",
+    "choices": {
+      "The location of the fire within the structure": "The location of the fire within the structure",
+      "The number of companies that have been dispatched to the scene": "The manufacturer of the fire engine",
+      "The distance from the nearest hydrant to the fire department connection": "The distance from the station to the incident",
+      "The time that has elapsed since the alarm was first received at dispatch": "The make of the department’s portable radios"
+    }
+  },
+  "[\"Which observation on the front lawn may indicate occupants?\",\"Search and rescue size-up\",\"Toys\"]": {
+    "prompt": "During size-up of a house fire, which observation in the yard may suggest that children live at or visit the residence?",
+    "why": "Children’s toys can suggest possible child occupants but cannot establish that children are present. Pass information to command and follow assigned search procedures."
+  },
+  "[\"What is an initial size-up?\",\"Search and rescue size-up\",\"A rapid evaluation of an incident on arrival, before the 360-degree walk-around\"]": {
+    "prompt": "Which description best defines the initial size-up made by the first-arriving company officer at a structure fire?",
+    "why": "Initial size-up is a rapid assessment that starts on approach and arrival; a walk-around if safe and feasible and continuing updates expand it. Do not assume the first observation is complete.",
+    "choices": {
+      "A rapid evaluation of an incident on arrival, before the 360-degree walk-around": "A rapid initial assessment of the incident on approach and arrival",
+      "An evaluation conducted by the incident commander after the walk-around is complete": "A report prepared after all suppression operations end",
+      "A detailed assessment made once all of the responding companies are on scene": "A detailed preincident survey completed months before the fire",
+      "A survey of the building carried out in advance as part of preincident planning": "A final equipment inventory prepared after return to quarters"
+    }
+  },
+  "[\"On what basis are search teams assigned?\",\"Search and rescue size-up\",\"Occupants in the most immediate danger, occupants in less danger, and the location of occupants\"]": {
+    "prompt": "During a structure fire, which life-safety considerations should guide incident command when prioritizing search assignments?",
+    "why": "Occupants facing the most immediate danger, their likely locations, and the feasibility and risk of rescue shape priorities. Incident command coordinates crews, suppression, ventilation and changing conditions.",
+    "choices": {
+      "Occupants in the most immediate danger, occupants in less danger, and the location of occupants": "The degree of danger to occupants and their known or likely locations",
+      "The order in which the companies arrived and the equipment that each one carries": "The companies’ order of arrival alone",
+      "The size of each crew and the amount of air remaining in their cylinders": "The number of hose sections on each engine alone",
+      "The number of floors in the building and the number of rooms on each floor": "The floor number alone, without considering conditions"
+    }
+  },
+  "[\"When is the risk greatest in a residential occupancy?\",\"Search and rescue size-up\",\"Late at night, when the occupants are probably asleep\"]": {
+    "prompt": "Why may a residential fire late at night present an increased life-safety concern compared with the same fire while occupants are awake and alert?",
+    "why": "Sleeping occupants may not immediately recognize smoke, heat or alarms and may need more time or assistance to escape. Risk depends on actual occupants, conditions and detection.",
+    "choices": {
+      "Late at night, when the occupants are probably asleep": "Occupants may be asleep and slower to recognize danger",
+      "Early in the morning, as the occupants are preparing to leave": "Residential fire alarms operate only during daylight",
+      "In the middle of the afternoon, when children return home": "Firefighters are unable to search residential buildings at night",
+      "During the evening, when cooking is being carried out": "Smoke cannot travel through rooms while residents are awake"
+    }
+  },
+  "[\"What is a 360-degree walk-around?\",\"Search and rescue size-up\",\"An evaluation and analysis of an incident conducted after the initial size-up is completed\"]": {
+    "prompt": "During initial size-up of a structure fire, what is meant by a 360-degree walk-around when it can be conducted safely?",
+    "why": "An exterior assessment of all accessible sides identifies conditions, exposures, access, possible victims and hazards. Report inaccessible sides and observations; size-up continues.",
+    "choices": {
+      "An evaluation and analysis of an incident conducted after the initial size-up is completed": "An exterior assessment of the accessible sides of the building and surrounding hazards",
+      "A rapid evaluation of the incident made on arrival, before anything else is done": "An interior primary search of all rooms",
+      "A systematic search of the exterior of the building for victims who have escaped": "A postincident inspection of damaged equipment",
+      "A survey of the building and its surroundings carried out during preincident planning": "An evaluation of the building during routine preincident planning only"
+    }
+  },
+  "[\"When is the life risk at a nightclub heightened?\",\"Search and rescue size-up\",\"On a Friday or Saturday night\"]": {
+    "prompt": "When may a nightclub present particularly high life-safety risk during a fire, assuming its normal peak business hours?",
+    "why": "Crowded operating hours, often weekend nights, can involve many occupants, limited or congested exits, and unfamiliarity with the building. Actual occupancy matters more than the day of the week."
   }
 };
 function questionOriginalAnswer(item) {

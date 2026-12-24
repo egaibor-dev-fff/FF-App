@@ -1,5 +1,5 @@
 FIREFIGHTER STUDY COACH — VEHICLE-FIRE CONTEXT (24 December 2026)
-App version 83.0
+App version 84.0
 
 The reported passenger-compartment question now explicitly describes a
 conventional passenger vehicle with multiple compartment fires, immediate
@@ -2227,3 +2227,7 @@ https://www.osha.gov/training/library/respiratory-protection/major-requirements
 Release v83.0: clarify forward, reverse and split hose lays, the separate supply and attack engine roles, readiness signals before charging water, hydrant valves and hose deployment. Original question keys and all exam allocation quotas remain unchanged.
 Reference: Illinois State Fire Marshal Basic Operations Firefighter NFPA 1010, 6.3.15-7 (two-engine reverse lay), step 8.
 https://sfm.illinois.gov/content/dam/soi/en/web/sfm/sfmdocuments/documents/pse/practical-task-books/basicoperationsfirefighter-NFPA1010-24.pdf
+
+Release v84.0: revise 24 FF I search-and-rescue size-up questions, especially distress and recall of escaped occupants, occupant clues, risk assessment and initial size-up. Original IDs, existing exam progress keys, and section allocations remain unchanged. References: SAMHSA disaster survivor stress reactions and San Diego Fire-Rescue search-and-rescue drill manual.
+https://www.samhsa.gov/technical-assistance/dtac/disaster-survivors
+https://exams.sdfdtraining.com/firefighter/res/manuals/Drill_Manual/Chapter_18--Search_and_Rescue.pdf
