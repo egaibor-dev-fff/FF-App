@@ -169,7 +169,7 @@ const BANK_VERSION = 79;
 // disabled rather than silently truncated, so a chapter with fewer than 25
 // questions left offers only All until it has been rewritten.
 const ROUND_LENGTHS = [0, 25, 50];
-const APP_VERSION = "85.0";
+const APP_VERSION = "86.0";
 const VOICE_TUNING_VERSION = 2;
 const synth = window.speechSynthesis;
 
@@ -1311,6 +1311,43 @@ function missedKey(item) {
 // Targeted clarity and technical corrections keyed by original stem, topic and answer.
 // Stable underlying identity keeps saved attempts and Review compatible.
 const QUESTION_EDITS = {
+  "[\"Where must the nozzle be in relation to the hose coming from the apparatus?\",\"Skill Drill 14-6: one-firefighter large handline\",\"Under it\"]": {
+    "prompt": "In the one-firefighter exterior pressure-loop drill, where does the nozzle end of the hose pass relative to the incoming hose at the crossover?",
+    "choices": {
+      "Under it": "Under the hose coming from the apparatus",
+      "Over it, so it can be reached easily": "Over the incoming hose",
+      "Beside it, running parallel to it": "Parallel to the incoming hose without crossing it",
+      "Behind it, away from the crossing": "Behind the crossover without passing beneath the hose"
+    },
+    "why": "The skill sheet calls for the nozzle end to pass beneath the incoming hose at the crossover of the pressure loop. This question is about that particular stationary drill, not every large-handline technique."
+  },
+  "[\"What is made with the hose in Skill Drill 14-6?\",\"Skill Drill 14-6: one-firefighter large handline\",\"A loop\"]": {
+    "prompt": "During a supervised one-firefighter drill for a stationary exterior attack, what shape is formed in the large handline to help stabilize it against nozzle reaction?",
+    "choices": {
+      "A loop": "A pressure loop"
+    },
+    "why": "The drill uses a pressure loop formed in a single hose line to help stabilize the stationary handline. This is a specific supervised training technique; actual operations require appropriate staffing and department procedures."
+  },
+  "[\"What can be used with pump tank extinguishers?\",\"Pump tank extinguishers\",\"Antifreeze agents\"]": {
+    "prompt": "Which manufacturer-approved additive can be used in a pump-tank water extinguisher to prevent the water from freezing?",
+    "choices": {
+      "Antifreeze agents": "Antifreeze agent",
+      "Class A foam concentrate": "Class A foam concentrate",
+      "Wetting agents only": "Wetting agent",
+      "Alkali metal salts only": "Dry chemical powder"
+    },
+    "why": "Use only an antifreeze solution recommended by the extinguisher manufacturer for freeze protection. Some unapproved additives can corrode the tank or damage the pump. Class A foam and wetting agents are intended to aid fire suppression, not to serve as a substitute for manufacturer-approved antifreeze."
+  },
+  "[\"What runs around the ankles of the protective trousers?\",\"The structural ensemble\",\"Fluorescent or reflective stripes\"]": {
+    "prompt": "Why are fluorescent or reflective bands placed near the cuffs of structural firefighting turnout pants?",
+    "choices": {
+      "Fluorescent or reflective stripes": "To improve firefighter visibility",
+      "A set of thumb wristlets": "To hold the trouser cuffs in place",
+      "A set of overlapping moisture flaps": "To form a moisture seal around the boots",
+      "A row of metal fasteners": "To reinforce the trouser hems against abrasion"
+    },
+    "why": "The bands are high-visibility trim on the exterior of the turnout pants. They help other people see the firefighter, including when light shines on reflective material in low-light conditions. Their purpose is visibility, not moisture sealing, cuff fastening, or abrasion protection."
+  },
   "[\"When is thermal radiation felt?\",\"Heat transfer\",\"Not until it strikes an object and heats the surface of the object\"]": {
     "prompt": "When does a person near a fire feel the warming effect of thermal radiation?",
     "choices": {
@@ -3325,13 +3362,24 @@ const QUESTION_EDITS = {
     "prompt": "During suppression of fire in a concealed building space, which sign of a hidden fire should firefighters look for?"
   },
   "[\"Why is extra hose allowed to extend past the crossing point?\",\"Skill Drill 14-6: one-firefighter large handline\",\"For maneuverability\"]": {
-    "prompt": "When one firefighter operates a large attack handline in the specified drill, why is extra hose allowed to extend past the crossing point?"
+    "prompt": "In the stationary one-firefighter exterior pressure-loop drill, why is enough hose left between the crossover and the nozzle?",
+    "choices": {
+      "For maneuverability": "To allow the nozzle operator to aim and maneuver the nozzle"
+    },
+    "why": "The extra hose permits nozzle movement without having to shift the stabilized pressure loop. It does not increase flow or substitute for adequate staffing."
   },
   "[\"Where should the apparatus be positioned at an outside Class A fire?\",\"Skill Drill 14-13: outside Class A fire\",\"Uphill and upwind of the fire, protecting the scene from traffic\"]": {
     "prompt": "During suppression of an exterior Class A fire, where should the apparatus be positioned at an outside Class A fire?"
   },
   "[\"How are the hose sections secured where they cross?\",\"Skill Drill 14-6: one-firefighter large handline\",\"Using rope or a strap, or the firefighter's body weight\"]": {
-    "prompt": "When one firefighter operates a large attack handline in the specified drill, how are the hose sections secured where they cross?"
+    "prompt": "In a supervised one-firefighter exterior handline drill, the hose is formed into a pressure loop so it crosses itself. How can the crossover be stabilized to help manage nozzle reaction?",
+    "choices": {
+      "Using rope or a strap, or the firefighter's body weight": "With a hose strap or rope, or by kneeling or sitting on the crossover",
+      "Using a wheel chock placed on the crossing": "With a wheel chock placed on the crossing",
+      "Using a hose clamp carried on the apparatus": "With a hose clamp that pinches off the line",
+      "Using the coupling spanner from the kit": "With a coupling spanner wrench"
+    },
+    "why": "A pressure loop creates a crossover in one continuous hose, not two independent hoselines. In this supervised stationary exterior drill, a strap or rope can secure the crossover, or body weight can stabilize it. Follow academy and departmental procedures and use appropriate staffing; this is not a method for conducting an interior fire attack alone."
   },
   "[\"What size attack line is deployed at an outside Class A fire?\",\"Skill Drill 14-13: outside Class A fire\",\"At least 1 1/2 in. in diameter\"]": {
     "prompt": "During suppression of an exterior Class A fire, what size attack line is deployed at an outside Class A fire?"

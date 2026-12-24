@@ -1,3 +1,25 @@
+FIREFIGHTER STUDY COACH — TURNOUT PANTS, PUMP-TANK EXTINGUISHERS AND PRESSURE-LOOP DRILL (24 December 2026)
+App version 86.0
+
+The Chapter 3 and FF Exam 1 turnout-pants question now tests the purpose of
+the fluorescent or reflective bands near the cuffs: improved firefighter
+visibility, rather than an ambiguous question about what runs around the
+ankles. All answer choices and the explanation are aligned with the new
+prompt. The Chapter 9 and FF Exam 1 pump-tank question now explicitly tests
+freeze protection with a manufacturer-approved antifreeze agent. The choices
+and explanation distinguish it from agents designed for extinguishment.
+The four Chapter 14 one-firefighter large-handline skill questions now
+identify the pressure-loop configuration, the crossover, and its purpose
+in a supervised stationary exterior drill. They do not imply solo interior attack.
+Original bank keys, saved review and exam quotas are preserved.
+
+Pump-tank reference: Connecticut Fire Academy, Portable Fire Extinguishers,
+Unit 8.1.1, slide 58 (recruit firefighter instructor notes).
+Pressure-loop reference: Illinois State Fire Marshal, Basic Operations
+Firefighter practical task book, NFPA 1010 (2024) JPR 6.3.8-1;
+West Virginia Public Service Training, FF1-34B exterior attack.
+
+Previous release notes:
 FIREFIGHTER STUDY COACH — VEHICLE-FIRE CONTEXT (24 December 2026)
 App version 85.0
 
