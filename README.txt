@@ -1,3 +1,21 @@
+FIREFIGHTER STUDY COACH — ELECTRICAL SERVICE DISCONNECT CONTEXT (24 December 2026)
+App version 87.0
+
+Three Chapter 14 and FF Exam 1 electrical-service questions now distinguish
+the main circuit breaker panel, an exterior main electrical disconnect switch,
+and a lockout/tagout warning tag. Explanations distinguish electrical isolation
+from a warning tag and clarify that equipment may remain energized until a
+qualified person verifies otherwise. Department procedures and authorized
+electrical isolation apply. Original bank keys, exam quotas and saved review
+and progress remain unchanged.
+
+References: OSHA 29 CFR 1910.147(c)(7)(ii) and 1910.333(b)(2)(iv)
+(general tagout limitations and verification of deenergized condition);
+San Diego Fire-Rescue drill manual, Chapter 22: Utilities;
+Pennsylvania Office of the State Fire Commissioner, PV Firefighter Safety
+Final Report, section 6: Potential Shock Hazard From Water for Fire Suppression.
+
+Previous release notes:
 FIREFIGHTER STUDY COACH — TURNOUT PANTS, PUMP-TANK EXTINGUISHERS AND PRESSURE-LOOP DRILL (24 December 2026)
 App version 86.0
 

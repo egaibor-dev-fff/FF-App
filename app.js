@@ -169,7 +169,7 @@ const BANK_VERSION = 79;
 // disabled rather than silently truncated, so a chapter with fewer than 25
 // questions left offers only All until it has been rewritten.
 const ROUND_LENGTHS = [0, 25, 50];
-const APP_VERSION = "86.0";
+const APP_VERSION = "87.0";
 const VOICE_TUNING_VERSION = 2;
 const synth = window.speechSynthesis;
 
@@ -1311,6 +1311,36 @@ function missedKey(item) {
 // Targeted clarity and technical corrections keyed by original stem, topic and answer.
 // Stable underlying identity keeps saved attempts and Review compatible.
 const QUESTION_EDITS = {
+  "[\"What do some buildings have on their exterior?\",\"Shutting off electrical service\",\"A main disconnect switch\"]": {
+    "prompt": "Which device, when installed on the exterior of a building, is designed to disconnect the building’s normal electrical service?",
+    "choices": {
+      "A main disconnect switch": "An exterior main electrical disconnect switch",
+      "A quarter-turn valve for the electrical service": "A natural gas shutoff valve",
+      "A lockout tag issued by the utility company": "A utility lockout/tagout warning tag",
+      "An underground vault for the main breaker box": "An underground electrical vault"
+    },
+    "why": "A main electrical disconnect switch is designed to interrupt the normal electrical supply downstream of the disconnect. A lockout/tagout warning tag identifies equipment that must not be operated; the tag itself does not interrupt power. Utility-side equipment or alternate power sources may still be energized. Follow department procedures and treat electrical equipment as energized until a qualified person verifies otherwise."
+  },
+  "[\"What should be attached to the main circuit breaker box?\",\"Shutting off electrical service\",\"A lockout tag\"]": {
+    "prompt": "After electrical service has been safely isolated at the main breaker, what is used to warn others not to re-energize the equipment?",
+    "choices": {
+      "A lockout tag": "A lockout/tagout warning tag",
+      "A pressure gauge to record the residual voltage": "A pressure gauge",
+      "A length of rope so it can be reached from outside": "A length of rope",
+      "A shut-off valve to prevent the service returning": "A utility shutoff valve"
+    },
+    "why": "A lockout/tagout warning tag communicates that equipment must not be operated. A tag does not isolate electricity or physically prevent operation; follow the applicable lockout/tagout and department procedures."
+  },
+  "[\"Where should the electrical shut-off take place?\",\"Shutting off electrical service\",\"At the main circuit breaker box\"]": {
+    "prompt": "When incident command determines that a building’s normal electrical service must be isolated, which electrical equipment typically contains the main breaker?",
+    "choices": {
+      "At the main circuit breaker box": "The main electrical circuit breaker panel",
+      "At the gas meter on the exterior of the structure": "The exterior natural gas meter",
+      "At the underground vault beneath the street": "An underground utility vault",
+      "At the fire department connection of the building": "The fire department connection (FDC)"
+    },
+    "why": "The main electrical breaker panel typically contains a main breaker for normal electrical service. Some buildings instead have a separate exterior disconnect. If electrical service cannot be safely isolated by authorized personnel under department procedures, incident command should request the electrical utility."
+  },
   "[\"Where must the nozzle be in relation to the hose coming from the apparatus?\",\"Skill Drill 14-6: one-firefighter large handline\",\"Under it\"]": {
     "prompt": "In the one-firefighter exterior pressure-loop drill, where does the nozzle end of the hose pass relative to the incoming hose at the crossover?",
     "choices": {
