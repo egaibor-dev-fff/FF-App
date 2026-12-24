@@ -169,7 +169,7 @@ const BANK_VERSION = 79;
 // disabled rather than silently truncated, so a chapter with fewer than 25
 // questions left offers only All until it has been rewritten.
 const ROUND_LENGTHS = [0, 25, 50];
-const APP_VERSION = "80.0";
+const APP_VERSION = "81.0";
 const VOICE_TUNING_VERSION = 2;
 const synth = window.speechSynthesis;
 
@@ -1308,6 +1308,457 @@ function missedKey(item) {
 /* Standalone prompts. Keep the original stem/answer as the stable review and
    session key; this presentation-only wording applies to every bank and to
    old saved missed questions. No answer or exam pool is changed. */
+// Targeted clarity and technical corrections keyed by original stem, topic and answer.
+// Stable underlying identity keeps saved attempts and Review compatible.
+const QUESTION_EDITS = {
+  "[\"When is thermal radiation felt?\",\"Heat transfer\",\"Not until it strikes an object and heats the surface of the object\"]": {
+    "prompt": "When does a person near a fire feel the warming effect of thermal radiation?",
+    "choices": {
+      "Not until it strikes an object and heats the surface of the object": "When radiant energy is absorbed by the skin and warms it",
+      "Immediately as it leaves the surface of the burning fuel package": "As soon as the fire emits radiation, before it reaches the person",
+      "Only once the surrounding air has been heated by it": "Only after the surrounding air becomes hot",
+      "Only when the object it strikes begins to burn": "Only after the exposed material starts to burn"
+    },
+    "why": "A fire emits electromagnetic radiation that can travel through air or empty space. A person feels warmth when the skin absorbs radiant energy. Radiation does not require hot air or contact with the flame. PPE can absorb energy and transfer heat toward the skin."
+  },
+  "[\"What is thermal radiation?\",\"Heat transfer\",\"The transfer of heat through the emission of energy in the form of invisible electromagnetic waves\"]": {
+    "prompt": "What is thermal radiation as a mechanism of heat transfer?",
+    "choices": {
+      "The transfer of heat through the emission of energy in the form of invisible electromagnetic waves": "Transfer of energy by electromagnetic waves, often infrared radiation"
+    },
+    "why": "Hot objects emit electromagnetic radiation. Absorbed radiation transfers energy to a receiving surface without direct contact or moving air. Much of the radiant heat from fire is infrared; thermal radiation is not exclusively invisible."
+  },
+  "[\"What can thermal radiation do to a firefighter?\",\"Heat transfer\",\"Overwhelm PPE and transfer to the firefighter's body\"]": {
+    "prompt": "How can intense radiant heat from a fire injure a firefighter wearing structural PPE?",
+    "choices": {
+      "Overwhelm PPE and transfer to the firefighter's body": "Radiant heat can exceed the protection provided by the PPE and heat the firefighter’s body"
+    },
+    "why": "Protective clothing reduces the rate of heat transfer, but it does not eliminate it. Absorbed radiant energy can heat the clothing and eventually the skin. PPE does not make firefighters immune to intense or prolonged heat exposure."
+  },
+  "[\"How much water should be flowing when the static pressure is recorded?\",\"Skill drill 10-5 flow test with a Pitot gauge\",\"None\"]": {
+    "prompt": "During a two-hydrant fire-flow test, what is the test discharge when the initial static pressure is measured at the residual (test) hydrant?",
+    "choices": {
+      "None": "No water is discharged from the test flow hydrant",
+      "A steady stream from one outlet": "A steady stream from one hydrant outlet",
+      "Enough to run clear": "Enough water to flush the flow hydrant clear",
+      "Whatever flow the flow hydrant is discharging at the time": "The full test flow from the flow hydrant"
+    },
+    "why": "Static pressure is the pressure before intentional test flow begins. The capped gauge at the residual hydrant measures the initial static pressure; the residual reading is taken at that gauge while the separate flow hydrant discharges. The Pitot gauge measures pressure in the flowing stream, not the initial static pressure."
+  },
+  "[\"What does a flow test line plotted from the two readings show?\",\"Chapter summary\",\"The gallons per minute available at residual pressure\"]": {
+    "prompt": "What does a fire-hydrant flow-test graph indicate about the available water supply?",
+    "why": "Plotting the static and flowing measurements helps estimate available fire flow in gallons per minute at a specified residual pressure, commonly 20 psi in fire-flow calculations."
+  },
+  "[\"Where does a Pitot gauge measure the water pressure?\",\"Flow meters and Pitot gauges\",\"At the center of the water stream as it passes through an orifice\"]": {
+    "prompt": "Where in the discharge stream from a fire hydrant or nozzle does a Pitot gauge measure pressure?"
+  },
+  "[\"What generally creates static pressure?\",\"Types of pressure\",\"Elevation pressure, pump pressure, or both\"]": {
+    "prompt": "What creates static pressure in a fire-service water distribution system?"
+  },
+  "[\"Why is the hydrant valve opened again at the residual hydrant?\",\"Skill drill 10-5 flow test with a Pitot gauge\",\"To fill the hydrant barrel\"]": {
+    "prompt": "During the two-hydrant flow test, why is the valve at the residual hydrant opened after the cap gauge is attached?"
+  },
+  "[\"What extra step does a Pitot gauge require?\",\"Testing hydrants\",\"The internal diameter is needed\"]": {
+    "prompt": "What additional outlet measurement is required to calculate flow using a Pitot gauge during a fire-hydrant flow test?",
+    "choices": {
+      "The internal diameter is needed": "The inside diameter of the discharge opening"
+    },
+    "why": "Pitot pressure alone does not determine volume flow. The discharge opening diameter and appropriate discharge coefficient are needed for the calculation."
+  },
+  "[\"What is residual pressure?\",\"Types of pressure\",\"The amount of pressure that remains in a system when water is flowing out of it\"]": {
+    "prompt": "In a water distribution system, what does residual pressure mean during a fire-hydrant flow test?"
+  },
+  "[\"What is the last step of a hydrant flow test?\",\"Skill drill 10-5 flow test with a Pitot gauge\",\"Document your findings\"]": {
+    "prompt": "After taking the required pressure and flow measurements during a fire-hydrant flow test, what is the final reporting step?"
+  },
+  "[\"What do firefighters at the residual hydrant record while the Pitot reading is taken?\",\"Skill drill 10-5 flow test with a Pitot gauge\",\"A second pressure reading, recorded as the residual pressure\"]": {
+    "prompt": "In a two-hydrant fire-flow test, what pressure is recorded at the residual hydrant while the separate flow hydrant discharges and its Pitot pressure is measured?",
+    "choices": {
+      "A second pressure reading, recorded as the residual pressure": "Residual pressure"
+    },
+    "why": "Static pressure is measured before intentional test discharge. The pressure at the test hydrant while the flow hydrant is discharging is residual pressure. Pitot pressure is measured in the discharge stream."
+  },
+  "[\"What is done at the flow hydrant before it is opened?\",\"Skill drill 10-5 flow test with a Pitot gauge\",\"A discharge cap is removed and the inside diameter of the orifice is measured\"]": {
+    "prompt": "In the specified two-hydrant flow-test procedure, what outlet preparation is performed at the flow hydrant before it is opened?"
+  },
+  "[\"What are the recorded pressure readings used for?\",\"Skill drill 10-5 flow test with a Pitot gauge\",\"To calculate or look up the flow rates at 20 psi residual pressure\"]": {
+    "prompt": "During a fire-hydrant flow test, what is the purpose of recording static, residual and Pitot pressure readings?"
+  },
+  "[\"What is a Pitot gauge used to determine?\",\"Flow meters and Pitot gauges\",\"The flow of water from a hydrant or nozzle\"]": {
+    "prompt": "When measuring water discharged from a fire hydrant or nozzle, what is the purpose of a Pitot gauge?"
+  },
+  "[\"How does NFPA 24 define residual pressure?\",\"Types of pressure\",\"The pressure in the distribution system measured at the residual hydrant while flow readings are taken at the flow hydrants\"]": {
+    "prompt": "During a two-hydrant flow test, which measurement represents residual pressure?"
+  },
+  "[\"What three things does a hydrant flow test require?\",\"Testing hydrants\",\"Two adjacent hydrants on the same main and elevation, a flow meter, and a cap gauge\"]": {
+    "prompt": "For the textbook two-hydrant water-supply flow-test setup, which hydrants and measuring devices are used?"
+  },
+  "[\"Which four activity areas does this chapter cover for safety and health measures?\",\"Firefighter health and safety\",\"Training, response, fire ground operations, and fire station duties\"]": {
+    "prompt": "Which four areas of firefighter activity require health and safety measures?"
+  },
+  "[\"What should be asked about gates that require keys or codes?\",\"Three phases\",\"Whether any gates require keys or a code to gain entry\"]": {
+    "prompt": "When gathering information for an emergency response, what should a telecommunicator establish about gates at the incident location?"
+  },
+  "[\"What percentage loss in body weight does that water loss represent?\",\"Dehydration\",\"2 percent\"]": {
+    "prompt": "A 200-pound firefighter loses approximately two US liquid quarts of water. Approximately what percentage of starting body weight is lost?",
+    "why": "Two US liquid quarts of water weigh approximately 4.2 lb. For a 200 lb starting weight, 4.2 divided by 200 is about 2%. The percentage is different for firefighters of different starting weights."
+  },
+  "[\"In Skill Drill 15-6, what shape is the gap that is exposed?\",\"Skill Drill 15-6 adze inward\",\"Triangular\"]": {
+    "prompt": "When using a Halligan tool with the adze inward to force a door, what shape is the exposed gap?"
+  },
+  "[\"By whom should these methods be taught?\",\"Unconventional use of tools\",\"Experienced and qualified instructors\"]": {
+    "prompt": "Who should teach unconventional firefighter tool-use methods?"
+  },
+  "[\"Where are the four firefighters positioned on each side in that carry?\",\"Carrying ladders\",\"One at the tip and the other at the butt end\"]": {
+    "prompt": "In a four-firefighter ground-ladder carry with two firefighters on each side, where are the two firefighters on each side positioned?"
+  },
+  "[\"Where is the butt of the ladder placed to begin this raise?\",\"Skill Drill 12-8: one-firefighter flat raise\",\"On the ground directly against the structure so both spurs contact the ground and the structure\"]": {
+    "prompt": "At the start of the one-firefighter flat raise of a ground ladder, where is the ladder butt placed?"
+  },
+  "[\"How do the butt firefighters grip the ladder in this drill?\",\"Skill Drill 12-12: four-firefighter flat raise\",\"The same higher rung with the inside hand, and the beam with the outside hand\"]": {
+    "prompt": "During a four-firefighter flat raise of an extension ladder, how do the firefighters at the butt grip the ladder?"
+  },
+  "[\"How do the firefighters at the tip rotate the ladder in this drill?\",\"Skill Drill 12-11: three-firefighter flat raise\",\"So the fly section is on the bottom and the butts of both beams contact the ground\"]": {
+    "prompt": "During a three-firefighter flat raise of an extension ladder, how do the firefighters at the tip rotate the ladder before raising it?"
+  },
+  "[\"Who ties the halyard at the end of this drill?\",\"Skill Drill 12-9: two-firefighter flat raise\",\"The firefighter on the inside of the ladder\"]": {
+    "prompt": "During the specified two-firefighter flat raise of an extension ladder, which firefighter ties the halyard?"
+  },
+  "[\"How do the firefighters pivot the ladder once it is vertical?\",\"Skill Drill 12-9: two-firefighter flat raise\",\"So the fly side is out and the firefighter on the fly side faces the structure\"]": {
+    "prompt": "After the extension ladder is raised vertically during a two-firefighter flat raise, how is the ladder pivoted?"
+  },
+  "[\"What does a ladder belt have attached to it?\",\"Working from a ladder\",\"A carabiner clip\"]": {
+    "prompt": "What attachment is found on a firefighter’s ladder belt?"
+  },
+  "[\"Which of these is another reason the hose bed is unloaded?\",\"Unloading the hose bed\",\"Annual testing\"]": {
+    "prompt": "Why might a fire department unload hose from an apparatus hose bed for scheduled maintenance?"
+  },
+  "[\"What are the two options for the hose as it is drained along its length?\",\"Draining hose\",\"Laying it on the ground, or folding it back and forth over the shoulder\"]": {
+    "prompt": "When draining fire hose along its length, what are two ways the drained hose can be positioned?"
+  },
+  "[\"Why should firefighters stay clear of the front of an entry point as it is opened?\",\"Charging the hose line\",\"Fire and superheated gases can exit violently\"]": {
+    "prompt": "Before opening an entry point to a fire compartment while preparing an attack line, why should firefighters avoid standing directly in front of it?"
+  },
+  "[\"How high is the ladder climbed when a line will be operated from it?\",\"Operating a line from a ladder\",\"To the height at which the line will be operated\"]": {
+    "prompt": "When an attack hose line will be operated from a ground ladder, how high should the firefighter climb?"
+  },
+  "[\"Which of these describes the ideal hose load?\",\"Loading supply hose\",\"Easy to load\"]": {
+    "prompt": "Which characteristic makes a fire hose load practical to assemble?"
+  },
+  "[\"What is difficult about advancing charged hose lines in a building that is involved in fire?\",\"Advancing from the entry point\",\"It is difficult to advance them at all\"]": {
+    "prompt": "What is a common physical challenge when advancing an already charged attack hose line through a fire-involved building?",
+    "choices": {
+      "It is difficult to advance them at all": "The charged line can be heavy and difficult to advance around obstacles"
+    },
+    "why": "A charged hose contains water, adding weight and making it less maneuverable. Corners, stairs and obstacles can complicate advancement. The original question and answer merely repeated that advancement was difficult."
+  },
+  "[\"Where is the hose that feeds a fire department connection connected on the engine?\",\"Standpipes\",\"To the discharge side of the pump\"]": {
+    "prompt": "To which side of the fire engine pump is the hose feeding a fire department connection attached?"
+  },
+  "[\"What is done to the hose bed itself while it is empty?\",\"Unloading the hose bed\",\"It is cleaned\"]": {
+    "prompt": "What maintenance should be performed on an apparatus hose bed while the hose has been removed?"
+  },
+  "[\"In Skill Drill 17-16, what keeps the victim from falling if they slip?\",\"Skill Drill 17-16 conscious victim\",\"The firefighter's legs\"]": {
+    "prompt": "During a ladder rescue of a conscious victim using the specified firefighter-assisted descent technique, what part of the firefighter’s body helps support the victim if the victim slips?"
+  },
+  "[\"In Skill Drill 17-11, why is the material bunched that way?\",\"Skill Drill 17-11 blanket drag\",\"So the victim will lie approximately in the middle of the material\"]": {
+    "prompt": "When preparing a blanket drag, why is a portion of the blanket bunched against the victim before rolling them onto it?"
+  },
+  "[\"What should firefighters do if, while assigned another task, they encounter a victim?\",\"Search priorities\",\"Notify the IC immediately\"]": {
+    "prompt": "What should a firefighter do if they discover a victim while assigned to another fireground task?"
+  },
+  "[\"What is done with the nozzle after it is purged?\",\"Skill Drill 14-1: preparing for an interior attack\",\"It is shut down until the crew is in a position to apply water\"]": {
+    "prompt": "When preparing an attack hose line for interior firefighting, what is done with the nozzle after purging air from the line?"
+  },
+  "[\"Which of these is a common sign of arson?\",\"Signs of arson\",\"Significant damage\"]": {
+    "prompt": "Which observation may warrant further investigation for possible intentional fire-setting?",
+    "why": "Significant damage alone does not establish arson. It may warrant closer examination alongside other observations; origin and cause require a qualified investigation."
+  },
+  "[\"What does the TIC go through when it is turned on?\",\"Skill drill 23-1 using a TIC\",\"A warm-up cycle\"]": {
+    "prompt": "What does a thermal imaging camera typically perform after being switched on?"
+  },
+  "[\"What is kinetic energy?\",\"Energy\",\"Energy possessed by an object because of its motion\"]": {
+    "prompt": "What is kinetic energy in physical science?"
+  },
+  "[\"What is pyrolysis?\",\"Heat transfer\",\"A process in which material is decomposed into simpler molecular compounds by the effects of heat alone\"]": {
+    "prompt": "What does pyrolysis mean in fire science?"
+  },
+  "[\"What is a ceiling jet?\",\"Heat transfer\",\"A strong, turbulent convection current that rose to the ceiling and traveled along it\"]": {
+    "prompt": "What is a ceiling jet in a compartment fire?"
+  },
+  "[\"What is the area of origin?\",\"What fire is\",\"The room or general area where a fire started\"]": {
+    "prompt": "In fire investigation, what is the area of origin?"
+  },
+  "[\"What does smoke give that flames do not?\",\"Reading smoke\",\"A more complete picture of the fire characteristics and where it is going\"]": {
+    "prompt": "Why is smoke observation useful when assessing a structure fire?"
+  },
+  "[\"What is conduction?\",\"Heat transfer\",\"Heat transfer to another body or within a body by direct contact\"]": {
+    "prompt": "How is heat transferred by conduction?"
+  },
+  "[\"What is convection?\",\"Heat transfer\",\"Heat transfer by circulation within a medium such as a gas or a liquid\"]": {
+    "prompt": "How is heat transferred by convection?"
+  },
+  "[\"How do smoke and gas produced by a fire move?\",\"Heat transfer\",\"By convection\"]": {
+    "prompt": "What heat-transfer mechanism moves hot smoke and gases in a fire?"
+  },
+  "[\"What is the relationship between resistance and heat produced?\",\"Energy\",\"The greater the resistance of the material, the greater the amount of heat produced\"]": {
+    "prompt": "With electric current and time held constant, what happens to resistive heating when a conductor’s resistance increases?",
+    "why": "Joule heating is proportional to current squared times resistance for a fixed duration (Q = I²Rt). This conclusion assumes current is held constant; at fixed voltage the relationship differs."
+  },
+  "[\"What can happen to vehicles and structures next to a house fire?\",\"Heat transfer\",\"They can become exposed and ignite if not protected\"]": {
+    "prompt": "How can radiant heat from a house fire affect nearby vehicles or buildings?"
+  },
+  "[\"In Skill Drill 16-10, what is the advantage of cutting from that location?\",\"Skill Drill 16-10 triangular cut\",\"It allows firefighters the full support of the member directly below them\"]": {
+    "prompt": "During the specified triangular roof-ventilation cut, what is the structural advantage of the firefighter’s cutting position?"
+  },
+  "[\"What does water that quickly evaporates indicate?\",\"Using your senses\",\"A persistent hot spot\"]": {
+    "prompt": "When checking for hidden heat during overhaul, what can water that evaporates rapidly indicate?"
+  },
+  "[\"What is pulled out from behind the wall once it is opened?\",\"Skill Drill 18-17: opening an interior wall\",\"Any insulation, such as fiberglass\"]": {
+    "prompt": "During overhaul, what material may need to be removed from an opened interior wall cavity to check it for remaining fire?"
+  },
+  "[\"Which direction is the PIV valve stem turned to close it?\",\"Skill Drill 18-6: main post indicator valve\",\"The direction indicated on top of the valve\"]": {
+    "prompt": "When closing a main post indicator valve (PIV), how is the correct direction of rotation identified?"
+  },
+  "[\"Which treatment methods are named in this chapter?\",\"Water treatment\",\"Chemicals and ultraviolet light\"]": {
+    "prompt": "What methods may be used by a municipal water treatment system to disinfect water?"
+  },
+  "[\"Which three sizes of water main does the distribution system have?\",\"Chapter summary\",\"Primary feeders, secondary feeders, and distributor pipes\"]": {
+    "prompt": "What three categories of water mains make up a municipal water distribution system?"
+  },
+  "[\"Which hydrant type has its control valve below the frost line?\",\"Chapter summary\",\"The dry barrel hydrant\"]": {
+    "prompt": "Which type of fire hydrant has its main control valve below the frost line?"
+  },
+  "[\"Which half of water's journey does this chapter cover?\",\"Securing a water supply\",\"From the water source to the fire pumper or fire engine\"]": {
+    "prompt": "What part of the water delivery path is covered by securing a fire-service water supply?"
+  },
+  "[\"Which security product is named in this chapter?\",\"New hydrant developments\",\"The Hydra Shield Security Cap\"]": {
+    "prompt": "Which listed product is a security cap designed for fire hydrants?"
+  },
+  "[\"Which static sources are listed in this chapter?\",\"Rural water supplies\",\"Rivers, streams, lakes, ponds, oceans, canals, reservoirs, swimming tanks, and cisterns\"]": {
+    "prompt": "Which of the following lists identifies static water sources that may be used for rural firefighting?"
+  },
+  "[\"How is a coupling defined in this chapter?\",\"Fire hydrants\",\"A connection device that connects lengths of hose, or a hose to a hydrant, pump, nozzle, or appliance\"]": {
+    "prompt": "What is a fire hose coupling?"
+  },
+  "[\"How is a gate valve defined in this chapter?\",\"Dry barrel hydrants\",\"A valve firefighters attach to an outlet on a dry hydrant that can turn off the flow at that outlet\"]": {
+    "prompt": "What is the function of a gate valve fitted to a fire hydrant outlet?"
+  },
+  "[\"On which chapter does the selection of the proper fire extinguisher build?\",\"Purpose of a fire extinguisher\",\"Chapter 5, Fire Behavior\"]": {
+    "prompt": "Which area of firefighting knowledge helps a firefighter identify the appropriate class of portable extinguisher for the burning fuel?",
+    "choices": {
+      "Chapter 5, Fire Behavior": "Fire behavior and fuel classification",
+      "Chapter 4, Building Construction": "Building construction",
+      "Chapter 8, Fire Suppression": "Rope and knot selection",
+      "Chapter 10, Fire Hose": "Fire hose loading"
+    },
+    "why": "Extinguisher selection depends on the fuel and hazards involved, not on remembering a textbook chapter number."
+  },
+  "[\"What does smoke consist of that lighting cannot penetrate?\",\"Portable lighting\",\"Particulates\"]": {
+    "prompt": "Why can smoke limit the visibility provided by portable fireground lighting?"
+  },
+  "[\"Where is the single valve that controls natural gas?\",\"Gas service\",\"Outside or in the basement\"]": {
+    "prompt": "Where might a building’s main natural gas shutoff valve be located?"
+  },
+  "[\"What becomes the working end of the rope in this knot?\",\"Skill Drill 8-10 Figure Eight on a Bight\",\"The closed end of the bight\"]": {
+    "prompt": "When tying a figure-eight on a bight, which portion of the rope serves as the working end?"
+  },
+  "[\"What is the final step before hoisting?\",\"Skill Drill 8-21 Hoisting an Exhaust Fan or Power Tool\",\"Communicate with the firefighter above that the fan is ready to hoist\"]": {
+    "prompt": "When preparing to hoist an exhaust fan or power tool by rope, what should the firefighter do immediately before the equipment is lifted?"
+  },
+  "[\"What must happen to an SCBA that needs repair?\",\"SCBA inspection and maintenance\",\"It must be removed from service\"]": {
+    "prompt": "What should be done with an SCBA that is found to require repair during inspection?"
+  },
+  "[\"What must happen to a repaired ladder before it returns to service?\",\"Service testing\",\"It must undergo a service test\"]": {
+    "prompt": "What is required before returning a repaired ground ladder to service?"
+  },
+  "[\"What should be done with hose that has not been used in 30 days?\",\"Hose care and inspection\",\"It should be unpacked, inspected, cleaned, and reloaded\"]": {
+    "prompt": "Under the specified hose maintenance schedule, what should be done with fire hose that has not been used for 30 days?"
+  },
+  "[\"What is done with a ladder that passes inspection or is repaired at the station?\",\"Skill Drill 12-1: clean, inspect, maintain, store\",\"Return it to the apparatus or to the storage area\"]": {
+    "prompt": "After a ground ladder has passed inspection or been properly repaired and cleared for service, where is it returned?"
+  },
+  "[\"What is done with fiberglass handles after they are cleaned?\",\"Cleaning hand tools\",\"They are inspected for damage\"]": {
+    "prompt": "After cleaning a fiberglass handle on a firefighter hand tool, what should be done next?"
+  },
+  "[\"What is done with a defective hose after it is removed from service?\",\"Hose care and inspection\",\"It is tagged with a description of the problem and the appropriate people are notified\"]": {
+    "prompt": "After defective fire hose is removed from service, how should the defect be reported and the hose identified?"
+  },
+  "[\"How is an anchor point described in the chapter summary?\",\"Anatomy of a wildland fire\",\"An area close to the area of origin and from which the vegetation has already burned\"]": {
+    "prompt": "Which location can serve as an anchor point for constructing a wildland fireline?",
+    "choices": {
+      "An area close to the area of origin and from which the vegetation has already burned": "A favorable starting point with a barrier to fire spread, such as a cold burned area",
+      "An area of green fuel just outside the fire perimeter": "A patch of unburned fuel with no barrier",
+      "An area four times the flame length from the fire": "A fixed distance from the fire equal to four flame lengths",
+      "An area along a natural fuel break": "An arbitrary point on the active fire head"
+    },
+    "why": "An anchor point is a favorable location, often a natural or constructed barrier or already burned cold area, where fireline construction can begin with reduced risk of being flanked. It is not limited to the point of origin."
+  },
+  "[\"How does the chapter review describe the fire tetrahedron?\",\"Fuel and the fire triangle\",\"The fire triangle plus combustion\"]": {
+    "prompt": "What fourth component is added to the fire triangle to form the fire tetrahedron?",
+    "choices": {
+      "The fire triangle plus combustion": "An uninhibited chemical chain reaction",
+      "The fire triangle plus pressure": "Pressure",
+      "The fire triangle plus ventilation": "Ventilation",
+      "The fire triangle plus smoke": "Smoke"
+    },
+    "why": "The fire triangle consists of heat, fuel and oxygen. Sustained flaming combustion also needs an uninhibited chemical chain reaction, the fourth element of the fire tetrahedron."
+  },
+  "[\"How is flash point described in the chapter review?\",\"Liquid-fuel fires\",\"The lowest temperature that a liquid or solid produces a flammable gas\"]": {
+    "prompt": "For a flammable liquid, what does its flash point represent?",
+    "choices": {
+      "The lowest temperature that a liquid or solid produces a flammable gas": "The lowest temperature at which it gives off enough vapor to form an ignitable mixture with air"
+    },
+    "why": "Flash point describes the minimum liquid temperature at which sufficient vapor is present near its surface to ignite with an ignition source under the test conditions. It does not require sustained burning or autoignition."
+  },
+  "[\"What is flash point?\",\"Liquid-fuel fires\",\"The minimum temperature at which a liquid or solid emits vapor sufficient to form an ignitable mixture with air near its surface\"]": {
+    "prompt": "What does the flash point of a flammable liquid measure?",
+    "choices": {
+      "The minimum temperature at which a liquid or solid emits vapor sufficient to form an ignitable mixture with air near its surface": "The minimum temperature at which a liquid gives off enough vapor to form an ignitable mixture with air near its surface"
+    },
+    "why": "Flash point is measured under defined test conditions. It is not the same as the fire point (sustained burning) or autoignition temperature."
+  },
+  "[\"How large must a safety zone be?\",\"Safety zones\",\"A minimum of four times the flame height\"]": {
+    "prompt": "In a wildland-fire safety zone, what is the minimum firefighter-to-flame separation for radiant heat alone, without added effects of wind or slope?",
+    "choices": {
+      "A minimum of four times the flame height": "At least four times the maximum flame height"
+    },
+    "why": "NWCG describes this as a minimum separation from flames for radiant heat only. Wind, slope and convective heat may require much larger distances. It is not the total diameter of the zone."
+  },
+  "[\"How is the safety zone described in the chapter review?\",\"Safety zones\",\"An area four times the flame length from the nearest firefighter that provides refuge from the fire\"]": {
+    "prompt": "For radiant heat alone in wildland firefighting, how is the minimum separation between personnel and flames described?",
+    "choices": {
+      "An area four times the flame length from the nearest firefighter that provides refuge from the fire": "At least four times the maximum flame height between each firefighter and the flames",
+      "An area twice the flame length from the nearest firefighter": "Twice the maximum flame height between each firefighter and the flames",
+      "An area four times the flame length from the fire's burning edge": "Four times the flame height as the total zone diameter",
+      "An area of any size that lies within the black": "Any size if the area is already burned"
+    },
+    "why": "NWCG uses four times the maximum flame height for minimum radiant-heat separation; additional distance may be required due to wind, terrain or convective heat. If fire can burn around the zone, separation is needed in every direction."
+  },
+  "[\"In the example, how large must the safety zone in front of the fire be?\",\"Fuel groups\",\"48 ft all the way around\"]": {
+    "prompt": "For a wildland fire with a maximum flame height of 12 ft, what is the minimum firefighter-to-flame separation for radiant heat alone?",
+    "choices": {
+      "48 ft all the way around": "48 ft of separation from flames"
+    },
+    "why": "Four times 12 ft is 48 ft. This is only a minimum separation distance for radiant heat alone, not a universal safety zone size. Wind and terrain can require greater separation."
+  },
+  "[\"In the chapter's example, how long are the flames moving rapidly in grass?\",\"Fuel groups\",\"6 ft\"]": {
+    "prompt": "Which listed flame length equals 72 inches?",
+    "choices": {
+      "6 ft": "6 ft"
+    },
+    "why": "72 inches divided by 12 inches per foot equals 6 ft. The former textbook-example question lacked the necessary scenario."
+  },
+  "[\"In the example, what does the flame length change to in brush?\",\"Fuel groups\",\"12 ft\"]": {
+    "prompt": "A wildland fire has 6-ft flames in grass; the flame length doubles in brush. What is the new flame length?",
+    "why": "Doubling a 6-ft flame length yields 12 ft. Actual flame length varies with fuel, weather and terrain."
+  },
+  "[\"In the example, what happens when the fire moves from grass into brush?\",\"Fuel groups\",\"The ROS slows down because grass burns faster\"]": {
+    "prompt": "In a scenario where grass fuels support a faster rate of spread than adjacent brush fuels, what happens to the rate of spread when the fire enters the brush?",
+    "why": "In this specified scenario the rate of spread decreases. Different fuel, moisture, wind and terrain conditions may change actual fire behavior."
+  },
+  "[\"What is the third use of supply hose listed in the chapter?\",\"Supply hose applications\",\"To draft water from a static water source\"]": {
+    "prompt": "What is a use of suitable suction supply hose when obtaining water from a pond or other static water source?"
+  },
+  "[\"Which diameters does the chapter give for forestry fire hose?\",\"Forestry hose\",\"Three quarter inch, 1 inch, or 1.5 inch\"]": {
+    "prompt": "Which listed hose diameters are commonly associated with lightweight forestry fire hose?"
+  },
+  "[\"Which diameter does the chapter review give for forestry hose?\",\"Forestry hose\",\"Three quarters of an inch\"]": {
+    "prompt": "Which listed small hose diameter is an example of lightweight forestry fire hose?"
+  },
+  "[\"Which five checks does the chapter review list for inspection?\",\"Inspection\",\"Checking the pressure gauge, verifying the tamper seal, checking for damage or leaks, confirming agent volume or weight, and inspecting hoses and nozzles\"]": {
+    "prompt": "Which five checks are part of a portable fire extinguisher inspection?"
+  },
+  "[\"Which five foams does the chapter list?\",\"Types of foams\",\"AFFF, alcohol-resistant, fluoroprotein, protein, and high-expansion\"]": {
+    "prompt": "Which listed group consists of five types of firefighting foam?"
+  },
+  "[\"What does the chapter say about product control situations?\",\"Product control situations\",\"Every situation is unique and must be responded to uniquely\"]": {
+    "prompt": "Why must hazardous materials product-control decisions be based on an ongoing incident size-up?"
+  },
+  "[\"Why does the chapter compare product control to chess?\",\"Challenge of product control\",\"Each decision and action is connected to the others\"]": {
+    "prompt": "Why must responders assess how one hazardous materials product-control decision may affect subsequent actions?"
+  },
+  "[\"Which three light hazard examples does the chapter review give?\",\"Light hazard areas\",\"Offices, churches, and classrooms\"]": {
+    "prompt": "Which list contains examples of light-hazard occupancies for portable fire extinguisher placement?"
+  },
+  "[\"Which three extra hazard examples does the chapter review give?\",\"Extra hazard areas\",\"Repair shops, manufacturing areas, and facilities storing or handling flammable liquids\"]": {
+    "prompt": "Which list contains examples of potentially extra-hazard occupancies for portable fire extinguisher placement?"
+  },
+  "[\"How is fire load described in the chapter summary?\",\"Fire load\",\"The total potential combustible material in that area\"]": {
+    "prompt": "In building fire safety, what is the fire load of an area?"
+  },
+  "[\"How should the lever be squeezed according to the chapter summary?\",\"PASS\",\"Slowly\"]": {
+    "prompt": "When operating a portable fire extinguisher using the PASS technique, how is the operating lever squeezed?"
+  },
+  "[\"How is a portable radio described in the chapter review?\",\"Portable radios\",\"A hand-held two-way radio that a firefighter can carry\"]": {
+    "prompt": "What is a portable two-way radio used by a firefighter?"
+  },
+  "[\"How is lay defined in this chapter?\",\"Laying supply hose\",\"To arrange hose on the ground\"]": {
+    "prompt": "In fire hose operations, what does it mean to lay hose?"
+  },
+  "[\"According to the chapter summary, what condition calls for a split hose lay?\",\"Chapter summary\",\"The water source is too far from the fire for a single supply hose\"]": {
+    "prompt": "Which water-supply situation may require a split hose lay?"
+  },
+  "[\"What is the chapter's example of a failure caused by thermal stress?\",\"Container breach and release\",\"A boiling liquid/expanding vapor explosion\"]": {
+    "prompt": "Which listed event can result from thermal stress on a pressurized container?"
+  },
+  "[\"What is the chapter's example of a failure caused by chemical stress?\",\"Container breach and release\",\"Polymerization\"]": {
+    "prompt": "Which listed reaction is an example of chemical stress on a hazardous materials container?"
+  },
+  "[\"Which four exposure thresholds does the chapter name?\",\"Estimating potential harm\",\"TLVs, PEL, REL, and IDLH\"]": {
+    "prompt": "Which listed occupational exposure and immediate-danger limits help assess hazards of a chemical substance?"
+  },
+  "[\"Which four types of decontamination does the chapter list?\",\"Decontamination\",\"Mass, technical, gross, and emergency or field-expedient\"]": {
+    "prompt": "Which list identifies four types of hazardous materials decontamination?"
+  },
+  "[\"Which two types of live load are identified in the chapter?\",\"Live loads\",\"Impact loads and concentrated loads\"]": {
+    "prompt": "Which two categories of live load can act on a building structure?"
+  },
+  "[\"What are the three roof shapes identified in the chapter?\",\"Roofs\",\"Pitched, curved, or flat\"]": {
+    "prompt": "Which three basic roof shapes are found in building construction?"
+  },
+  "[\"Which example of in-use damage is given in the chapter?\",\"Inspection and maintenance\",\"A ladder being overloaded or used at a low angle during a rescue\"]": {
+    "prompt": "Which example describes how a ground ladder can be damaged during use?"
+  },
+  "[\"In the example report, what was Engine 4 showing from Side A?\",\"Initial radio report\",\"Smoke\"]": {
+    "prompt": "An engine company arrives and reports visible combustion products but no visible flames from Side A. What condition is it reporting?",
+    "why": "Smoke may be visible even if fire is not visible from that side. The previous item relied on an omitted example radio report."
+  },
+  "[\"How is the ladder raised in this drill?\",\"Skill Drill 12-8: one-firefighter flat raise\",\"Using a hand-over-hand motion while walking toward the structure\"]": {
+    "prompt": "In the one-firefighter flat raise of a ground ladder, how does the firefighter raise the ladder toward vertical?"
+  },
+  "[\"How is the fly section extended in this drill?\",\"Skill Drill 12-8: one-firefighter flat raise\",\"By pulling the halyard smoothly with a hand-over-hand motion\"]": {
+    "prompt": "In a one-firefighter flat raise of an extension ladder, how is the fly section extended?"
+  },
+  "[\"What two angles may the ladder be set to in this drill?\",\"Skill Drill 12-8: one-firefighter flat raise\",\"A 75-degree climbing angle or a 60-degree rescue angle\"]": {
+    "prompt": "In the specified one-firefighter ladder raise, which two approximate angles are described for climbing or rescue, depending on the evolution?"
+  },
+  "[\"What are the last two steps for an extension ladder in this drill?\",\"Skill Drill 12-8: one-firefighter flat raise\",\"Tie the halyard, then check that the tip and butt are positioned securely\"]": {
+    "prompt": "After extending the fly section during a one-firefighter flat raise, which final two checks or securing steps are performed?"
+  },
+  "[\"How does the firefighter at the butt heel the ladder in this drill?\",\"Skill Drill 12-9: two-firefighter flat raise\",\"Stands on the bottom rung, crouches, grasps a higher rung with both hands, and leans backward\"]": {
+    "prompt": "During a two-firefighter flat raise of a ground ladder, how does the firefighter at the butt heel it?"
+  },
+  "[\"How do the two outside firefighters heel the ladder in this drill?\",\"Skill Drill 12-11: three-firefighter flat raise\",\"By placing the toe or instep of their inside leg against the closest beam\"]": {
+    "prompt": "During the specified three-firefighter flat raise of a ground ladder, how do the two outside firefighters heel it?"
+  },
+  "[\"How do the two firefighters at the butt stand in this drill?\",\"Skill Drill 12-12: four-firefighter flat raise\",\"Side by side, facing the ladder\"]": {
+    "prompt": "During a four-firefighter flat raise of a ground ladder, where do the two firefighters at the butt stand?"
+  }
+};
+function questionOriginalAnswer(item) {
+  return item.choices ? item.choices[item.answer ?? 0] : item.answer;
+}
+function questionEdit(item) {
+  return QUESTION_EDITS[JSON.stringify([String(item.q || "").trim(), String(item.context || "").trim(), questionOriginalAnswer(item)])];
+}
+function questionDisplayChoice(item, choice) {
+  return questionEdit(item)?.choices?.[choice] ?? choice;
+}
+function questionDisplayExplanation(item) {
+  return questionEdit(item)?.why ?? item.why;
+}
+
 const QUESTION_DOMAIN = {
   1:"fire service operations",2:"firefighter safety",3:"firefighter protective equipment",4:"emergency communications",
   5:"fire behavior",6:"building construction",7:"firefighter tools",8:"fire service ropes and knots",9:"portable fire extinguishers",
@@ -1321,6 +1772,10 @@ const QUESTION_DOMAIN = {
   36:"hazardous materials product control"
 };
 const QUESTION_TOPIC_LEAD = {
+  "skill drill 10-5 flow test with a pitot gauge":"During a fire-hydrant flow test using a Pitot gauge",
+  "heat transfer":"In fire science",
+  "chapter summary":"",
+  "chapter review":"",
   "fire extinguisher design":"On a portable fire extinguisher",
   "purpose of a fire extinguisher":"For portable fire extinguishers",
   "labeling":"On a portable fire extinguisher label",
@@ -1508,12 +1963,16 @@ function promptTopic(item) {
 function questionPrompt(item) {
   const original = String(item.q || "").trim();
   if (!original) return original;
+  const targeted = questionEdit(item);
+  if (targeted) return targeted.prompt;
   const context = String(item.context || "").trim();
   const override = QUESTION_OVERRIDES[original + "||" + context] || QUESTION_OVERRIDES[original];
   if (override) return override;
   // Preserve questions that have already been explicitly contextualized.
   if (/^(?:When preparing an uncharged hose line|After preparing an uncharged hose line|During ground preparation for rope hoisting|When assembling the textbook|In the textbook|While already wearing structural firefighting|During overhaul, what must firefighters|After the main body of fire is knocked down)/i.test(original)) return original;
   let stem = original
+    .replace(/\s+(?:as defined|as listed|as described|as identified|as named|as given) (?:in|by) (?:this|the) chapter(?: review| summary)?(?=\?)/i,"")
+    .replace(/\s+(?:in this chapter|in the chapter|in this drill)(?=\?)/i,"")
     .replace(/,?\s+(?:according to|in) the chapter(?:'s own)?(?: summary| review)?\s*\?/i,"?")
     .replace(/\b(?:does|did) the chapter (?:review|summary) (?:give|list|name|describe)\b/i,"are applicable")
     .replace(/^(?:In|During|According to)\s+Skill\s*Drill\s+\d+\s*-\s*\d+\s*[,;:]\s*/i,"")
@@ -1578,7 +2037,7 @@ function renderQuizQuestion() {
   selectedChoice = null;
   selectedChoiceButton = null;
   const question = quizSet[quizOrder[quizIndex]];
-  currentChoiceMap = buildExamChoices(question);
+  currentChoiceMap = buildExamChoices(question).map(item => ({ ...item, choice: questionDisplayChoice(question, item.choice) }));
   elements.quizCounter.textContent = `Question ${quizIndex + 1} of ${quizSet.length}`;
   elements.quizScore.textContent = `${quizScore} / ${quizIndex}`;
   elements.bestScore.textContent = `${appState.bestScore}%`;
@@ -1656,11 +2115,11 @@ function answerQuestion(choiceItem, button) {
   if (isCorrect) {
     quizScore += 1;
     elements.feedback.className = "feedback good";
-    elements.feedback.innerHTML = `<strong>Correct</strong>${escapeHtml(question.why)}`;
+    elements.feedback.innerHTML = `<strong>Correct</strong>${escapeHtml(questionDisplayExplanation(question))}`;
     if (quizMode === "missed") removeMissed(question);
   } else {
     elements.feedback.className = "feedback bad";
-    elements.feedback.innerHTML = `<strong>Not quite</strong>${escapeHtml(question.why)}`;
+    elements.feedback.innerHTML = `<strong>Not quite</strong>${escapeHtml(questionDisplayExplanation(question))}`;
     addMissed(question);
     roundMissed.push(question);
   }
@@ -1854,8 +2313,8 @@ function renderMissed() {
     card.className = "missed-item";
     card.innerHTML = `
       <h3>${escapeHtml(questionPrompt(item))}</h3>
-      <p class="answer-line">${escapeHtml(item.answer)}</p>
-      <p class="review-explanation">${escapeHtml(item.why)}</p>
+      <p class="answer-line">${escapeHtml(questionDisplayChoice(item, item.answer))}</p>
+      <p class="review-explanation">${escapeHtml(questionDisplayExplanation(item))}</p>
       <details class="study-reference">
         <summary>Study reference</summary>
         <p class="q-tag"><span class="reference-chapter">${escapeHtml(item.tag || "")}</span>${item.context ? ` · Section: ${escapeHtml(item.context)}` : ""}</p>

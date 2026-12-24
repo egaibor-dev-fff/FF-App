@@ -1,3 +1,18 @@
+FIREFIGHTER STUDY COACH — CLARITY REVIEW (24 December 2026)
+App version 81.0
+
+This release adds individually targeted revisions to ambiguous prompts, including thermal radiation and the two-hydrant flow test, as well as other fire behavior, ladder, hose, water supply, rescue and textbook-example questions. Corrected wording, answer choices and explanations are consistently presented in quizzes, read-aloud and Review, including saved missed items. The original bank and keys stay intact, with no changes to the 100-question section quotas. Not a comprehensive factual validation of every item.
+
+Technical references for revised concepts:
+https://openstax.org/books/college-physics-2e/pages/14-7-radiation
+https://www.nist.gov/glossary-term/30361
+https://www.mtas.tennessee.edu/reference/flow-test-fire-hydrant
+https://www.nwcg.gov/6mfs/operational-engagement/safety-zones-1-lces
+https://www.nwcg.gov/publications/pms205/nwcg-glossary-of-wildland-fire-pms-205/anchor-point
+https://apps.usfa.fema.gov/ax/sm/sm_r0204.pdf
+https://www.osha.gov/sites/default/files/appendix_b.pdf
+
+Previous release notes:
 FIREFIGHTER STUDY COACH - SELF-CONTAINED EXAM PROMPTS (24 December 2026)
 App version 80.0
 
