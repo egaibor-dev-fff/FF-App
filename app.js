@@ -169,7 +169,7 @@ const BANK_VERSION = 79;
 // disabled rather than silently truncated, so a chapter with fewer than 25
 // questions left offers only All until it has been rewritten.
 const ROUND_LENGTHS = [0, 25, 50];
-const APP_VERSION = "84.0";
+const APP_VERSION = "85.0";
 const VOICE_TUNING_VERSION = 2;
 const synth = window.speechSynthesis;
 
@@ -3979,6 +3979,360 @@ const QUESTION_EDITS = {
   "[\"When is the life risk at a nightclub heightened?\",\"Search and rescue size-up\",\"On a Friday or Saturday night\"]": {
     "prompt": "When may a nightclub present particularly high life-safety risk during a fire, assuming its normal peak business hours?",
     "why": "Crowded operating hours, often weekend nights, can involve many occupants, limited or congested exits, and unfamiliarity with the building. Actual occupancy matters more than the day of the week."
+  },
+  "[\"What is hardware, in a door or window system?\",\"Door systems\",\"The parts that enable it to be locked or opened\"]": {
+    "prompt": "During forcible-entry size-up, firefighters examine the components that allow a door or window to open, close, or be secured. Which group consists of operating and locking hardware?",
+    "why": "Operating and locking hardware includes hinges, handles, latches and locks. Hinges allow movement, handles operate the opening, and latches and locks hold or secure it closed. Frame members, glazing and structural supports are different parts of the door or window assembly.",
+    "choices": {
+      "The parts that enable it to be locked or opened": "Hinges, handles, latches and locks",
+      "The fasteners that hold the frame to the wall": "Door panels, glass panes and window glazing",
+      "The hinges and pins alone, without the lockset": "Wall studs, headers and structural lintels",
+      "The metal reinforcement inside a hollow frame": "Door jambs, window sills and frame members"
+    }
+  },
+  "[\"Which elements are common to all locksets?\",\"Locksets\",\"The strike plate, latch, operating spindle, knob or lever, and cylinder\"]": {
+    "prompt": "Which group contains typical components of a keyed door lockset and its associated strike, rather than parts of a door hinge or padlock?",
+    "why": "A typical keyed lockset may include a latch or bolt, a cylinder, a handle or knob and an operating spindle, with a strike on the frame. Not every lockset has every component.",
+    "choices": {
+      "The strike plate, latch, operating spindle, knob or lever, and cylinder": "Strike plate, latch, operating spindle, knob or lever, and cylinder",
+      "The strike plate, the deadbolt, the security collar, and the back plate": "Hinge leaves, hinge pin, door stop and closer arm",
+      "The latch, shackle, lock body, and set screw": "Padlock shackle, padlock body and separate hasp",
+      "The cylinder, hinge plate, pin, and door stop": "Door jamb, header, threshold and glazing"
+    }
+  },
+  "[\"How does a swinging door operate?\",\"Door systems\",\"It has hinges on one side and swings from that side, opening in only one direction\"]": {
+    "prompt": "Which description identifies a conventional single-action swinging pedestrian door?",
+    "why": "A conventional side-hinged single-action door swings in one direction. Other doors may have double-action hinges or different pivot arrangements."
+  },
+  "[\"What is mounted on the inside of a door fitted with a tubular deadbolt?\",\"Locksets\",\"A thumb-turn on the back plate\"]": {
+    "prompt": "On a conventional single-cylinder tubular deadbolt, which part on the interior side lets an occupant extend or retract the bolt without a key?",
+    "why": "A thumbturn is common on the inside of a single-cylinder deadbolt; double-cylinder deadbolts use a key on both sides."
+  },
+  "[\"What kind of door stop does a glass storefront door frame have?\",\"Door systems\",\"An aluminum door stop bolted or snapped into place\"]": {
+    "prompt": "Which type of door stop is common in the frame of an aluminum-framed glass storefront door?",
+    "why": "Storefront frame construction varies. An aluminum stop may be attached or integrated according to the frame design."
+  },
+  "[\"What is the most common type of pedestrian door?\",\"Door systems\",\"The swinging door\"]": {
+    "prompt": "Which common pedestrian door type opens by pivoting on hinges rather than sliding or rolling along a track?"
+  },
+  "[\"Where are rim locksets commonly found?\",\"Locksets\",\"On doors with panic hardware in commercial buildings that require the door to swing out\"]": {
+    "prompt": "Which commercial door installation may use a surface-mounted rim exit device with panic hardware?",
+    "why": "Rim exit devices can be found on outward-swinging egress doors. They are not the only type of exit hardware, and rim locks have other uses."
+  },
+  "[\"What are the three types of overhead door?\",\"Door systems\",\"Tilt-up, sectional, and rolling steel\"]": {
+    "prompt": "Which group describes three common overhead door construction types, distinguished by how the door opens?"
+  },
+  "[\"How far does the dead latch of a locked tubular deadbolt extend into the strike plate?\",\"Locksets\",\"At least 1 inch\"]": {
+    "prompt": "What part of a conventional extended tubular deadbolt projects into the strike in the door frame to secure the closed door?",
+    "why": "The deadbolt projects into the strike. Deadbolt throw varies by listing and design; a one-inch throw is common but should not be assumed for every device.",
+    "choices": {
+      "At least 1 inch": "The deadbolt",
+      "At least 2 inches": "The door hinge pin",
+      "About half an inch": "The outside door handle",
+      "About a quarter of an inch": "The door closer arm"
+    }
+  },
+  "[\"What is a rolling steel overhead door?\",\"Door systems\",\"Interlocking steel slats that hinge and roll up into a cylindrical barrel\"]": {
+    "prompt": "Which description identifies a rolling steel overhead door rather than a sectional door that travels on tracks?"
+  },
+  "[\"What is true of the cylinder on a rim lockset?\",\"Locksets\",\"It may or may not include a cylinder that can be opened with a key from the exterior\"]": {
+    "prompt": "Can a commercial door fitted with a rim lock or rim exit device also have an exterior keyed cylinder?",
+    "why": "Exterior key access depends on the hardware function and design; a rim device does not always have an outside keyed cylinder."
+  },
+  "[\"What kinds of latch may a mortise lockset have?\",\"Locksets\",\"A slam latch, a dead latch, or both\"]": {
+    "prompt": "Which closing and locking components may be found in a typical mortise lock case?",
+    "why": "Mortise locksets may contain a latchbolt, a deadbolt or both; some models incorporate an auxiliary deadlocking latch. The exact arrangement depends on lock function.",
+    "choices": {
+      "A slam latch, a dead latch, or both": "A latchbolt, a deadbolt, or both",
+      "A slam latch only": "Only a hinge pin",
+      "A dead latch only": "Only a door closer",
+      "Neither, since it uses a bolt instead": "Neither a latch nor a bolt"
+    }
+  },
+  "[\"What is a strike plate?\",\"Locksets\",\"A metal plate with a hole in it that is mounted on the door frame\"]": {
+    "prompt": "On a conventional latched door, which frame-mounted metal fitting receives the latch or bolt when the door closes?",
+    "why": "The strike (strike plate) accepts the latchbolt or deadbolt in the frame. Its design and mounting depend on the lock type.",
+    "choices": {
+      "A metal plate with a hole in it that is mounted on the door frame": "The strike plate",
+      "A metal plate that is fixed to the edge of the door itself": "The hinge leaf",
+      "A plate that reinforces the lockset against prying": "The lock cylinder",
+      "A plate that covers the cylinder on the exterior": "The door closer"
+    }
+  },
+  "[\"How is a rim lockset mounted?\",\"Locksets\",\"On the interior surface of the door with three to eight screws\"]": {
+    "prompt": "Where is the body of a surface-mounted rim lock installed, as opposed to a recessed mortise lock?",
+    "why": "Rim locks and rim exit devices are surface-mounted on the door. Fastener quantity and size vary by model.",
+    "choices": {
+      "On the interior surface of the door with three to eight screws": "On the surface of the door, usually on the interior side",
+      "Into a rectangular cavity cut within the door": "In a rectangular pocket cut into the edge of the door",
+      "Through two separate holes bored into the face of the door": "Through round bored openings in the door face and edge",
+      "Onto the door frame beside the strike plate": "Inside the door frame with no lock body on the door"
+    }
+  },
+  "[\"Which locking mechanisms are available on padlocks?\",\"Locksets\",\"Keyways, combination wheels, and combination dials\"]": {
+    "prompt": "Which group lists common padlock locking mechanisms?"
+  },
+  "[\"How are awning and jalousie windows operated?\",\"Types of windows\",\"By a small wheel or crank\"]": {
+    "prompt": "Which operating device is commonly used on crank-operated awning and jalousie windows?",
+    "why": "Many awning and jalousie windows use a hand crank or similar control; operating devices vary by design."
+  },
+  "[\"Where are electrically activated locksets used?\",\"Locksets\",\"Where many people require access but security is a concern, and in private residences where a key is not desirable\"]": {
+    "prompt": "Which situation is a typical application for an electrically controlled door lock or access-control system?",
+    "why": "Electronic access control may be used in commercial or residential settings; egress and fire protection requirements still apply."
+  },
+  "[\"What are the two most common types of latch?\",\"Locksets\",\"The slam latch and the dead latch\"]": {
+    "prompt": "Which two devices are commonly used to keep a door closed or lock it into its strike?",
+    "why": "A spring latchbolt engages when a door closes; a deadbolt is extended or retracted by an authorized control. A deadlocking latch is a different device that helps prevent unintended retraction of a latchbolt.",
+    "choices": {
+      "The slam latch and the dead latch": "A spring latchbolt and a deadbolt",
+      "The slam latch and the tubular latch": "A door closer and a threshold",
+      "The dead latch and the mortise latch": "A hinge and a hinge pin",
+      "The spring latch and the gravity latch": "A door stop and a glazing bead"
+    }
+  },
+  "[\"What is the advantage of a metal-clad door?\",\"Door systems\",\"Increased fire resistance\"]": {
+    "prompt": "For a metal-clad door assembly that is listed and labeled as fire rated, what performance characteristic does its rating describe?",
+    "why": "Fire resistance is determined by the tested and listed assembly, not merely the presence of a metal skin. Inspect labels and construction rather than assuming every metal-clad door is fire rated.",
+    "choices": {
+      "Increased fire resistance": "Its tested ability to resist fire for the specified rating period",
+      "A lighter weight for the same strength": "Its resistance to every type of forcible entry",
+      "A lower cost than a hollow-core door": "Its ability to remain cool during a fire",
+      "Easier removal of the hinge pins": "Its ability to prevent all smoke passage"
+    }
+  },
+  "[\"What are sash frames?\",\"Window systems\",\"The part of the window system that moves to open or close the window by sliding or swinging out\"]": {
+    "prompt": "On a window, what is the sash, as distinct from the outer frame attached to the building?",
+    "why": "The sash is the framework that supports the glazing. An operable sash moves; a fixed sash does not.",
+    "choices": {
+      "The part of the window system that moves to open or close the window by sliding or swinging out": "The frame that holds the glass or glazing, which may be fixed or movable",
+      "The component that attaches the whole of the window system to the structure of the building": "The rough opening in the building wall",
+      "The glass or thermoplastic sheet that admits light to the interior": "The glass pane by itself",
+      "The component that prevents the window being opened from outside": "The exterior wall header"
+    }
+  },
+  "[\"What does it mean for an electric lockset to fail safe?\",\"Locksets\",\"It fails in the unlocked position\"]": {
+    "prompt": "An electrically controlled door lock is specified as fail-safe. What happens to access from its secured side if electrical power to the lock is removed?",
+    "why": "Fail-safe hardware unlocks the secured side when power is lost. Fail-secure hardware remains locked on that side; this distinction does not by itself determine whether free egress is available.",
+    "choices": {
+      "It fails in the unlocked position": "The secured side unlocks",
+      "It fails in the locked position": "The secured side remains locked",
+      "It sounds an alarm at the panel": "An alarm must sound without unlocking",
+      "It retains its last commanded state": "The lock necessarily retains its last state"
+    }
+  },
+  "[\"Where is wired glass often used?\",\"Types of glass\",\"In fire-rated doors with a window\"]": {
+    "prompt": "Where might firefighters encounter older wire-reinforced glazing that was installed for fire-protection purposes?",
+    "why": "Wired glass has historically been installed in some fire door and window openings. Fire and impact-safety ratings depend on the tested and listed product; traditional wired glass itself can present an injury hazard."
+  },
+  "[\"What is a privacy lockset?\",\"Locksets\",\"One operated by depressing a button or another simple action\"]": {
+    "prompt": "Which lockset function is commonly installed on a bedroom or bathroom door and allows privacy from the outside without a conventional keyed exterior entry cylinder?",
+    "why": "A privacy lockset typically has an interior button or turn control; designs vary."
+  },
+  "[\"What is wired glass?\",\"Types of glass\",\"Plate glass or tempered glass that has been reinforced with wire\"]": {
+    "prompt": "Which description identifies traditional wired glass used in some building openings?",
+    "why": "Traditional wired glass contains a steel mesh embedded within the glass. The wire does not make it tempered or automatically impact-safe; verify applicable fire and safety glazing ratings.",
+    "choices": {
+      "Plate glass or tempered glass that has been reinforced with wire": "Glass with a metal wire mesh embedded within it",
+      "Annealed glass with a wire frame around its outer edge": "Ordinary clear glass with a metal border only",
+      "Laminated glass with a wire mesh between the layers": "Glass with a plastic interlayer but no embedded wire",
+      "Glass block with wire ties set into the mortar joints": "A glass block held in place by exterior ties"
+    }
+  },
+  "[\"What is true of solid-core doors?\",\"Door systems\",\"They may be fire rated\"]": {
+    "prompt": "What should firefighters remember about the fire rating of a solid-core door?",
+    "why": "A solid-core door may be fire rated, but the core material alone does not establish the rating. Confirm the door and assembly’s listing or markings."
+  },
+  "[\"How do awning and jalousie windows differ?\",\"Types of windows\",\"Jalousie windows have shorter glass sections and more of them\"]": {
+    "prompt": "Which description distinguishes a jalousie window from a conventional awning window?",
+    "why": "A jalousie has multiple narrow overlapping glass slats that tilt. A conventional awning window has a larger sash hinged at its top.",
+    "choices": {
+      "Jalousie windows have shorter glass sections and more of them": "A jalousie uses multiple narrow tilting slats rather than one or more large top-hinged sashes",
+      "Jalousie windows have larger sections and fewer of them": "A jalousie is always a fixed window with no moving parts",
+      "Awning windows overlap when closed and jalousie windows do not": "An awning window slides horizontally while a jalousie slides vertically",
+      "Awning windows are hinged at the bottom and jalousie at the top": "Both are identical in layout and operation"
+    }
+  },
+  "[\"What is a set screw?\",\"Locksets\",\"A screw used to secure an object by pressure or friction against another object\"]": {
+    "prompt": "What is the mechanical function of a set screw in a hardware assembly?"
+  },
+  "[\"What are the panels of a revolving door designed to do?\",\"Door systems\",\"Collapse outward onto one another with a certain amount of pressure\"]": {
+    "prompt": "Some revolving doors have a listed emergency breakout feature. What happens to the door wings when that feature operates?",
+    "why": "Some revolving door assemblies have a breakout or collapse feature to assist emergency movement. Do not assume every revolving door has it or works the same way."
+  },
+  "[\"What is a hollow-core door?\",\"Door systems\",\"A door with a sheet metal, wood, or fiberglass veneer over a light framework\"]": {
+    "prompt": "Which description identifies a typical hollow-core door, as opposed to one with a solid core?",
+    "why": "A hollow-core door commonly uses thin facing material over a lightweight internal framework or honeycomb core. It is not necessarily completely empty."
+  },
+  "[\"What is an awning window?\",\"Types of windows\",\"One with one large or multiple medium-size panels that do not overlap when closed, hinged at the top\"]": {
+    "prompt": "Which window type has an operable sash hinged at the top that swings outward at the bottom?",
+    "why": "An awning window is hinged at the top. Casement windows are generally side-hinged; hung windows slide vertically.",
+    "choices": {
+      "One with one large or multiple medium-size panels that do not overlap when closed, hinged at the top": "An awning window",
+      "One made of small slats of tempered glass that overlap one another whenever the window is in the fully closed position": "A side-hinged casement window",
+      "One that opens away from the building on a side hinge": "A double-hung window",
+      "One with two sashes that slide vertically in the frame": "A fixed picture window"
+    }
+  },
+  "[\"Which inert gas is used between the panes of insulated glass?\",\"Types of glass\",\"Argon\"]": {
+    "prompt": "Which inert gas is commonly used to fill the space between panes in insulated glazing units?",
+    "why": "Argon is a common fill gas, but other gases, such as krypton, are also used in some products."
+  },
+  "[\"How are single- and double-hung windows secured?\",\"Types of windows\",\"By one or two sash locks\"]": {
+    "prompt": "Which hardware is commonly used to secure the moving sash of a single- or double-hung window in its closed position?"
+  },
+  "[\"What is a mortise lockset?\",\"Locksets\",\"A rectangular-shaped lockset that fits into a rectangular cavity within a door\"]": {
+    "prompt": "Which description identifies a mortise lockset by its installation in the door?",
+    "why": "A mortise lock case fits within a pocket cut into the door edge. Bored and rim locksets use different mounting arrangements."
+  },
+  "[\"Why should projected windows be avoided for entry?\",\"Types of windows\",\"They are not usually large enough for a person to enter through\"]": {
+    "prompt": "Why may a projected or awning-style window be unsuitable as a firefighter entry opening?",
+    "why": "The available opening may be too small or obstructed by the sash and its hardware. Assess the actual opening and use a safer available entry point."
+  },
+  "[\"How are glass blocks held together?\",\"Types of glass\",\"With a mortar similar to that used in masonry wall construction\"]": {
+    "prompt": "How are conventional mortar-set glass blocks commonly joined in a wall assembly?",
+    "why": "Mortar-set blocks use mortar joints. Other proprietary glass-block installation systems may use different joining materials."
+  },
+  "[\"What is true of the stop on a wood-rabbeted frame?\",\"Door systems\",\"It cannot be removed\"]": {
+    "prompt": "What distinguishes the door stop in a wood-rabbeted frame from a separate planted wood stop?",
+    "why": "The rabbet creates an integral stop as part of the frame profile. A separate planted stop is an attached component.",
+    "choices": {
+      "It cannot be removed": "The stop is formed as an integral part of the frame",
+      "It can be unscrewed and taken off": "The stop is always nailed on as a separate strip",
+      "It is held in place with adhesive only": "The stop is a removable aluminum extrusion",
+      "It is a separate piece snapped into a groove": "The stop is a separate rubber weatherstrip"
+    }
+  },
+  "[\"How does tempered glass break?\",\"Types of glass\",\"Into small, mostly dull-edged pieces\"]": {
+    "prompt": "How does fully tempered safety glass typically fragment when broken?",
+    "why": "Tempered glass generally breaks into many small fragments rather than large shards. Fragments can still cause injury; wear appropriate PPE.",
+    "choices": {
+      "Into small, mostly dull-edged pieces": "Into many relatively small pieces",
+      "Into large shards with sharp edges": "Into large sharp shards typical of annealed glass",
+      "Into a spider web that stays in the frame": "Into a bonded set of shards held by an interlayer",
+      "Along the wire reinforcement within the pane": "Only along an embedded steel mesh"
+    }
+  },
+  "[\"What is a dead latch?\",\"Locksets\",\"A manually operated latch bolt that is squared off and does not allow a door to be closed when slammed\"]": {
+    "prompt": "Which component helps keep a closed door’s spring latchbolt from being pushed back without operating the authorized release mechanism?",
+    "why": "An auxiliary deadlocking latch (deadlatch) prevents the spring latchbolt from being forced back when the door is closed. A deadbolt is a distinct bolt operated intentionally by a key or thumbturn.",
+    "choices": {
+      "A manually operated latch bolt that is squared off and does not allow a door to be closed when slammed": "An auxiliary deadlocking latch",
+      "A spring-loaded angled latch bolt that engages the strike plate automatically whenever the door closes": "A door closer arm",
+      "A bolt that retracts when the electric current to the lock is disrupted": "A hinge pin",
+      "A bolt mounted on the surface of the door rather than within it": "A door stop"
+    }
+  },
+  "[\"What are the five types of lockset?\",\"Locksets\",\"Bored, mortise, rim, smart, and padlock\"]": {
+    "prompt": "Which group contains common categories of door and portable locking hardware based on mounting or lock design?",
+    "why": "Bored, mortise and rim describe common mounting arrangements; smart describes electronic control, and a padlock is a portable lock. Categories can overlap and are not an exhaustive taxonomy.",
+    "choices": {
+      "Bored, mortise, rim, smart, and padlock": "Bored lock, mortise lock, rim lock, smart lock and padlock",
+      "Bored, mortise, rim, tubular, and cylinder": "Hinge, frame, glass, sill and threshold",
+      "Bored, surface, rim, electric, and shackle": "Sash, lintel, jamb, header and threshold",
+      "Mortise, rim, padlock, slam, and dead": "Door closer, hinge pin, handle, glazing and wall stud"
+    }
+  },
+  "[\"What is an entry lockset?\",\"Locksets\",\"A lockset with a keyed cylinder\"]": {
+    "prompt": "Which common door lockset function allows controlled entry using a keyed cylinder?",
+    "why": "An entry lockset commonly uses a keyed cylinder on the secured side; electronic access functions also exist."
+  },
+  "[\"What is true of most hollow-core doors?\",\"Door systems\",\"They are usually not actually hollow\"]": {
+    "prompt": "Why is the term hollow-core door not an indication that the interior of the door is completely empty?",
+    "why": "A hollow-core door may contain a honeycomb or lightweight framework between the skins, rather than a solid structural core."
+  },
+  "[\"What is a rim lockset?\",\"Locksets\",\"A lock mounted to the interior surface of a door\"]": {
+    "prompt": "Which lock type has its lock body mounted on the door surface rather than recessed into its edge?",
+    "why": "A rim lock is surface-mounted, often on the interior face of the door. A mortise lock fits into a pocket in the door edge.",
+    "choices": {
+      "A lock mounted to the interior surface of a door": "A rim lockset",
+      "A lock fitted into a cavity cut into the door edge": "A mortise lockset",
+      "A lock installed through two bored holes in the door": "A bored cylindrical lockset",
+      "A lock attached to the door frame rather than the door": "A padlock"
+    }
+  },
+  "[\"What is the hazard of broken annealed glass?\",\"Types of glass\",\"It creates large shards that can penetrate boots, gloves, and other PPE\"]": {
+    "prompt": "What injury hazard is associated with broken ordinary annealed glass?",
+    "why": "Annealed glass can form large sharp fragments capable of cutting or penetrating protective equipment. Appropriate protection and safe work practices are essential."
+  },
+  "[\"What is a casement window?\",\"Types of windows\",\"A window in a steel or wood frame that opens away from the building via a crank mechanism\"]": {
+    "prompt": "Which window type has an operable sash hinged on one vertical side, commonly opening outward with a crank or handle?",
+    "why": "A casement window is typically side-hinged. It can be crank-operated or use another opening mechanism.",
+    "choices": {
+      "A window in a steel or wood frame that opens away from the building via a crank mechanism": "A casement window",
+      "A window that projects either inward or outward from a hinge located at the top or the bottom": "An awning window",
+      "A window with two sashes that slide vertically within the frame": "A double-hung window",
+      "A window of short overlapping slats operated by a hand wheel": "A jalousie window"
+    }
+  },
+  "[\"What happens when laminated glass is broken?\",\"Types of glass\",\"It does not shatter; it cracks in a star shape or spider web pattern\"]": {
+    "prompt": "What typically happens when laminated glass is struck hard enough to fracture it?",
+    "why": "The glass may crack while fragments remain bonded to the interlayer. It can still be damaged or penetrated under sufficient force and can cause injury.",
+    "choices": {
+      "It does not shatter; it cracks in a star shape or spider web pattern": "The glass cracks, but many fragments remain attached to a bonding interlayer",
+      "It breaks into small, mostly dull-edged pieces": "It always falls into loose small cubes",
+      "It falls from the frame in large, sharp shards": "It necessarily falls out as large unbonded shards",
+      "It holds together only until the surrounding frame is disturbed": "It breaks only along embedded steel wires"
+    }
+  },
+  "[\"What is a padlock?\",\"Locksets\",\"A free-standing lock designed to be used with a chain or a hasp and a staple\"]": {
+    "prompt": "Which lock is a separate portable device that can secure a chain or hasp rather than being built into a door?"
+  },
+  "[\"What is a wood-stopped door frame?\",\"Door systems\",\"One with a slender piece of lumber attached to the middle portion of the frame as a door stop\"]": {
+    "prompt": "How is the stop formed on a wood door frame with a separate applied stop?",
+    "why": "A strip of wood is attached to the frame so that the closed door rests against it, rather than using an integral rabbet."
+  },
+  "[\"How are locksets programmed to behave if power is lost?\",\"Locksets\",\"To fail either in the locked position, which is secure, or unlocked, which is safe\"]": {
+    "prompt": "How can electrically controlled access hardware be specified to behave on the secured side of a door when power is lost?",
+    "why": "Fail-safe unlocks the secured side; fail-secure stays locked on that side. Egress arrangements depend on the device, the installation and applicable code.",
+    "choices": {
+      "To fail either in the locked position, which is secure, or unlocked, which is safe": "Fail-safe unlocks; fail-secure remains locked",
+      "To fail in the locked position in every installation": "Every electrically controlled door unlocks on power loss",
+      "To fail in the unlocked position in every installation, whatever the occupancy": "Every electrically controlled door stays locked on power loss",
+      "To hold their last state until power is restored": "All electrically controlled locks hold their last state"
+    }
+  },
+  "[\"What is a wood-rabbeted frame?\",\"Door systems\",\"One with a thicker piece of lumber with a notch cut into the frame to act as the door stop\"]": {
+    "prompt": "What shape defines a wood-rabbeted door frame, where the door rests against an integral stop?"
+  },
+  "[\"What is an electromagnetic lock?\",\"Locksets\",\"A thick metal plate on the door that is an electromagnet, with a corresponding plate on the frame\"]": {
+    "prompt": "What is the operating principle of an electromagnetic door lock (maglock)?",
+    "why": "An energized electromagnet holds an armature plate by magnetic attraction. The magnet and plate mounting locations vary by product and installation.",
+    "choices": {
+      "A thick metal plate on the door that is an electromagnet, with a corresponding plate on the frame": "An energized electromagnet attracts a metal armature plate to hold the door closed",
+      "A lockset whose bolt is driven in and out by a small electric motor": "An electric motor moves a conventional keyed deadbolt mechanically",
+      "A lock cylinder whose internal pins are aligned by an electronic signal sent from a proximity card": "A proximity reader directly moves the hinge pin",
+      "A latch that is released by a current sent from a remote button": "A spring-loaded door closer holds the door locked"
+    }
+  },
+  "[\"How is an electromagnetic lock unlocked?\",\"Locksets\",\"The current is disrupted\"]": {
+    "prompt": "When electrical power is removed from a typical electromagnetic door lock, what happens to its magnetic holding force?",
+    "why": "The holding force is released when the magnet is de-energized. Other locking hardware may still be present; follow incident procedures and assess the actual assembly.",
+    "choices": {
+      "The current is disrupted": "The magnetic holding force releases",
+      "The current is increased": "The magnetic holding force increases",
+      "A key is turned in the exterior cylinder": "A mechanical key must always be turned before the magnetic field releases",
+      "A push bar on the interior is depressed": "The door hinges automatically disengage"
+    }
+  },
+  "[\"What is the cylinder of a lockset?\",\"Locksets\",\"The mechanism within an entry lockset that prevents unauthorized entry\"]": {
+    "prompt": "In a conventional keyed door lock, what is the function of the lock cylinder?",
+    "why": "The cylinder interacts with the correct key to control authorized lock operation; the latchbolt or deadbolt secures the door.",
+    "choices": {
+      "The mechanism within an entry lockset that prevents unauthorized entry": "It accepts the correct key and controls the lock mechanism",
+      "The housing that contains the latch bolt and its return spring": "It is the spring that closes the door",
+      "The barrel into which a padlock shackle is secured": "It is the door frame member that receives the bolt",
+      "The collar that protects the keyway from attack": "It is the hinge that supports the door"
+    }
+  },
+  "[\"What is a door frame?\",\"Door systems\",\"The upright or vertical parts of a door system onto which a door is secured\"]": {
+    "prompt": "Which part of a swinging door assembly surrounds its opening and supports or receives the door leaf and associated hardware?",
+    "why": "A typical door frame includes side jambs and a head at the top; the hinge jamb supports the door and the strike jamb receives the latch or bolt.",
+    "choices": {
+      "The upright or vertical parts of a door system onto which a door is secured": "The door frame, including its jambs and head",
+      "The horizontal member above the door that carries the weight of the wall": "The structural lintel by itself",
+      "The metal plate mounted on the wall that receives the latch": "The strike plate alone",
+      "The trim applied to the wall around the opening for appearance": "The trim around the opening alone"
+    }
   }
 };
 function questionOriginalAnswer(item) {

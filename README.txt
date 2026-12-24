@@ -1,5 +1,5 @@
 FIREFIGHTER STUDY COACH — VEHICLE-FIRE CONTEXT (24 December 2026)
-App version 84.0
+App version 85.0
 
 The reported passenger-compartment question now explicitly describes a
 conventional passenger vehicle with multiple compartment fires, immediate
@@ -2231,3 +2231,8 @@ https://sfm.illinois.gov/content/dam/soi/en/web/sfm/sfmdocuments/documents/pse/p
 Release v84.0: revise 24 FF I search-and-rescue size-up questions, especially distress and recall of escaped occupants, occupant clues, risk assessment and initial size-up. Original IDs, existing exam progress keys, and section allocations remain unchanged. References: SAMHSA disaster survivor stress reactions and San Diego Fire-Rescue search-and-rescue drill manual.
 https://www.samhsa.gov/technical-assistance/dtac/disaster-survivors
 https://exams.sdfdtraining.com/firefighter/res/manuals/Drill_Manual/Chapter_18--Search_and_Rescue.pdf
+
+Release v85.0: clarify 53 FF I door, window, lockset and glazing identification questions. Correct broad definitions of hardware, sash, wire glass, deadlatch, fail-safe/fail-secure and fire ratings. Original IDs, section quotas and saved score keys remain unchanged. References:
+https://buildershardware.com/Resources/Frequently-Asked-Questions
+https://us.allegion.com/en/resources/education/leading-the-industry/decoded/fail-safe-vs-fail-secure.html
+https://www.glass.org/sites/default/files/2023-01/GANA_Glazing_Manual_2022_pw.pdf
