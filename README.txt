@@ -1,3 +1,27 @@
+FIREFIGHTER STUDY COACH — VEHICLE-FIRE CONTEXT (24 December 2026)
+App version 82.0
+
+The reported passenger-compartment question now explicitly describes a
+conventional passenger vehicle with multiple compartment fires, immediate
+rescue needs and approach hazards already addressed. The usual training
+sequence is distinguished from actual incident priorities. Related cabin,
+engine, cargo area, roadside size-up, overhaul and EV-specific questions
+are clarified; vehicle-dependent electrical and cooling guidance is qualified.
+The fire-location/attack-selection question now contrasts basement and attic
+fires with comparable resources. Related structure-fire attack questions
+qualify offensive/defensive selection, flow paths and transitional tactics.
+Original bank keys and exam/section quotas remain compatible with existing
+sessions. This is a targeted review, not a comprehensive fact-check.
+
+References:
+https://fsri.org/program-update/tactical-considerations-web-series-ep-20-initiate-your-firefight-same-level-fire
+https://fsri.org/program-update/tactical-considerations-web-series-ep-22-basement-fires-dont-get-caught-flow-path
+https://www.dhses.ny.gov/system/files/documents/2022/03/2021scbaifostudentskillspacket.pdf
+https://www.usfa.fema.gov/a-z/lithium-ion-batteries/risks-and-response-strategies/
+https://www.nhtsa.gov/emergency-response-guides
+https://www.usfa.fema.gov/downloads/pdf/publications/electric-vehicle-fire-rescue-response-operations.pdf
+
+Previous release notes:
 FIREFIGHTER STUDY COACH — CLARITY REVIEW (24 December 2026)
 App version 81.0
 
@@ -2187,3 +2211,15 @@ keyed to one of them says so in its explanation.
      Agency" in one place. The glossary and the rest of the chapter give
      "National Fire Protection Association", which is correct and is what the
      questions key.
+
+Release v82.0 full-pool wording screen: all 2,904 FF I rows were searched for vague
+subjects, procedure fragments, chapter recall, priority/sequence and absolute phrasing.
+Targeted rewrites include safe victim lifting, conscious/unconscious ladder rescues,
+portable extinguishers, PPE, ventilation, incident command, hose and equipment.
+Original question IDs and quota allocations remain stable. Not a certified review
+of every individual answer against the fifth-edition manual.
+References for patient handling, heat illness and respiratory protection:
+https://www.ems.gov/assets/EMR_Instructional_Guidelines.pdf
+https://melsafetyinstitute.org/wp-content/uploads/2023/10/MSI-Fire-EMS-Bulletin-Patient-Lifting-Moving-Best-Practices-Oct-2023.pdf
+https://www.cdc.gov/niosh/heat-stress/about/illnesses.html
+https://www.osha.gov/training/library/respiratory-protection/major-requirements

@@ -169,7 +169,7 @@ const BANK_VERSION = 79;
 // disabled rather than silently truncated, so a chapter with fewer than 25
 // questions left offers only All until it has been rewritten.
 const ROUND_LENGTHS = [0, 25, 50];
-const APP_VERSION = "81.0";
+const APP_VERSION = "82.0";
 const VOICE_TUNING_VERSION = 2;
 const synth = window.speechSynthesis;
 
@@ -1744,6 +1744,1912 @@ const QUESTION_EDITS = {
   },
   "[\"How do the two firefighters at the butt stand in this drill?\",\"Skill Drill 12-12: four-firefighter flat raise\",\"Side by side, facing the ladder\"]": {
     "prompt": "During a four-firefighter flat raise of a ground ladder, where do the two firefighters at the butt stand?"
+  },
+  "[\"Which compartment fire is extinguished first?\",\"Fire in the passenger area\",\"The passenger compartment, before the engine or cargo compartments\"]": {
+    "prompt": "During a conventional passenger-vehicle fire attack, once immediate rescue needs and approach hazards have been addressed, fire is present in the cabin, engine area and trunk. Which compartment is normally extinguished first?",
+    "choices": {
+      "The passenger compartment, before the engine or cargo compartments": "Passenger compartment",
+      "The engine compartment, before the passenger area": "Engine compartment",
+      "The cargo area, before the passenger compartment": "Cargo compartment",
+      "Whichever compartment is nearest the apparatus": "Whichever compartment is nearest the fire apparatus"
+    },
+    "why": "In the standard passenger-vehicle fire training evolution, once any approach or under-vehicle fire has been controlled, the crew normally knocks down the cabin fire before moving to the engine and trunk. This is a typical sequence when those compartments are burning, not an absolute rule for every vehicle incident. Life safety, size-up, incident command, vehicle hazards and department procedures determine the actual priorities. A battery pack fire requires vehicle-specific guidance."
+  },
+  "[\"What is true of a fire in the passenger compartment?\",\"Fire in the passenger area\",\"It is visible and accessible\"]": {
+    "prompt": "Compared with burning areas beneath a closed hood or inside a closed trunk, what is generally true of a conventional passenger-vehicle cabin fire?",
+    "choices": {
+      "It is visible and accessible": "It is often easier to see and access"
+    },
+    "why": "A cabin fire is often more visible and accessible than a fire concealed under a closed hood or in a closed trunk, but accessibility varies with vehicle design and damage."
+  },
+  "[\"What is the priority if a victim is present in the vehicle?\",\"Vehicle fire size-up\",\"Immediate rescue\"]": {
+    "prompt": "During size-up of a burning passenger vehicle, what is the operational priority when an occupant is trapped and can be rescued at acceptable risk?",
+    "choices": {
+      "Immediate rescue": "Life safety and prompt rescue"
+    },
+    "why": "The presence of a potentially savable occupant makes life safety the priority. Rescue and suppression are coordinated by incident command, with risk-benefit assessment and crew safety."
+  },
+  "[\"What are the three compartments of a vehicle?\",\"Vehicle terminology\",\"The engine compartment, the passenger compartment, and the trunk\"]": {
+    "prompt": "What are the three principal areas commonly considered during a conventional passenger-vehicle fire attack?",
+    "choices": {
+      "The engine compartment, the passenger compartment, and the trunk": "Engine compartment, passenger compartment and cargo area (trunk)"
+    },
+    "why": "The standard training evolution distinguishes the power/engine area, occupant seating cabin and cargo area. Actual vehicle compartment layouts vary."
+  },
+  "[\"How should all vehicles be approached?\",\"Attacking vehicle fires\",\"As if they are alternative-fuel vehicles\"]": {
+    "prompt": "When the fuel or powertrain type of a burning vehicle is not yet confirmed, what assumption should guide initial firefighter approach?",
+    "choices": {
+      "As if they are alternative-fuel vehicles": "Treat it as potentially an alternative-fuel vehicle"
+    },
+    "why": "Do not assume gasoline or diesel propulsion based on appearance. Identify the powertrain and hazards through size-up and applicable vehicle-specific emergency response guidance."
+  },
+  "[\"How common are vehicle fires?\",\"Vehicle fires\",\"They are one of the most common types of fires handled by fire departments\"]": {
+    "prompt": "How frequently do fire departments encounter passenger-vehicle fires?"
+  },
+  "[\"How are vehicle fires often regarded?\",\"Vehicle fires\",\"As an often-overlooked part of the fire problem\"]": {
+    "prompt": "How have vehicle fires often been characterized in fire-service training?"
+  },
+  "[\"Which pressurized hazard do vehicles contain?\",\"Vehicle fires\",\"Gas-filled, pressurized cylinders and containers that may explode\"]": {
+    "prompt": "Which pressurized component hazard may be present in a burning passenger vehicle?"
+  },
+  "[\"What do the plastics in a vehicle produce when they burn?\",\"Vehicle fires\",\"Large quantities of heat and toxic smoke\"]": {
+    "prompt": "What hazards can burning plastic components of a passenger vehicle produce?"
+  },
+  "[\"Which petroleum products are found in vehicles?\",\"Vehicle fires\",\"Gasoline and diesel fuel, motor oil, brake fluid, and transmission fluid\"]": {
+    "prompt": "Which petroleum-based fuels and fluids may be present in a conventional passenger vehicle?"
+  },
+  "[\"What is important to determine about a burning vehicle?\",\"Vehicle fires\",\"Whether it is a conventional or an alternative-fuel vehicle\"]": {
+    "prompt": "During the initial size-up of a burning vehicle, what should firefighters determine about its propulsion system?"
+  },
+  "[\"What else in a conventional vehicle is listed as a hazard?\",\"Conventional vehicles\",\"Combustible materials in the vehicle\"]": {
+    "prompt": "Besides fuel, electrical and battery hazards, which other materials may contribute to a conventional vehicle fire?"
+  },
+  "[\"In what may toxic, flammable gases be carried at an alternative-fuel vehicle fire?\",\"Alternative-fuel vehicles\",\"Smoke or steam\"]": {
+    "prompt": "At an alternative-fuel vehicle fire, in what visible emissions may toxic or flammable gases be present?"
+  },
+  "[\"What is important for firefighters to stay current with?\",\"Alternative-fuel vehicles\",\"Best practices for mitigating the hazards\"]": {
+    "prompt": "Why must firefighters maintain current knowledge of alternative-fuel vehicle hazards and response methods?"
+  },
+  "[\"What analysis must be performed at a vehicle fire?\",\"Vehicle fire size-up\",\"A risk-benefit analysis\"]": {
+    "prompt": "During the size-up of a burning passenger vehicle, what analysis guides the decision about acceptable operational risk?"
+  },
+  "[\"Who attempts to rapidly remove a victim from a burning vehicle?\",\"Vehicle fire size-up\",\"One or more firefighters\"]": {
+    "prompt": "When incident command assigns a safe, rapid rescue of a trapped occupant from a burning vehicle, who carries out that rescue?"
+  },
+  "[\"How high is the danger posed by traffic at a vehicle fire?\",\"Traffic hazards\",\"Very high\"]": {
+    "prompt": "How serious can passing traffic be as a hazard at a roadside vehicle fire?"
+  },
+  "[\"What must be done with traffic before proceeding?\",\"Traffic hazards\",\"Slow, stop, or divert the flow of traffic\"]": {
+    "prompt": "At a roadside vehicle fire, what should be done with passing traffic to establish a safe work area before crews operate?"
+  },
+  "[\"With whom should firefighters work to control traffic?\",\"Traffic hazards\",\"Law enforcement\"]": {
+    "prompt": "Which agency should firefighters coordinate with to manage traffic at a roadside vehicle fire?"
+  },
+  "[\"What must be done about other motorists at an accident scene?\",\"Traffic hazards\",\"Ensure they are directed away from the scene\"]": {
+    "prompt": "During a roadside vehicle fire or crash, how should approaching motorists be directed?"
+  },
+  "[\"What should firefighters look for during the vehicle fire size-up?\",\"Attacking vehicle fires\",\"People in the vehicle, to protect or remove them\"]": {
+    "prompt": "During the initial size-up of a burning passenger vehicle, who must firefighters locate to protect life safety?"
+  },
+  "[\"What should be created around a burning vehicle?\",\"Attacking vehicle fires\",\"A safe perimeter\"]": {
+    "prompt": "During a passenger-vehicle fire response, what protective boundary should be established around the incident?"
+  },
+  "[\"What size of hose line should be used on a vehicle fire?\",\"Attacking vehicle fires\",\"At least 1 1/2 in.\"]": {
+    "prompt": "In the textbook conventional passenger-vehicle fire drill, what minimum attack hose diameter is specified?"
+  },
+  "[\"Which nozzle is used on a vehicle fire attack line?\",\"Attacking vehicle fires\",\"An adjustable fog-stream nozzle\"]": {
+    "prompt": "In the specified conventional passenger-vehicle fire training evolution, what type of nozzle is used on the attack line?"
+  },
+  "[\"How is the stream changed as the crew approaches a burning vehicle?\",\"Attacking vehicle fires\",\"From a straight stream to a narrow fog stream\"]": {
+    "prompt": "In the specified vehicle-fire training evolution, how does the nozzle stream change as the crew advances toward the burning conventional vehicle?"
+  },
+  "[\"From how far away should water be applied to a vehicle fire?\",\"Attacking vehicle fires\",\"From as far away as possible\"]": {
+    "prompt": "In the conventional vehicle-fire attack drill, from what distance should the crew begin applying water, within effective stream reach?"
+  },
+  "[\"From what position should a burning vehicle be approached?\",\"Attacking vehicle fires\",\"From an uphill and upwind position\"]": {
+    "prompt": "When terrain, wind and traffic conditions permit, from what relative position should firefighters approach a burning passenger vehicle?"
+  },
+  "[\"At what angle should a vehicle fire be approached?\",\"Attacking vehicle fires\",\"At a 45-degree angle\"]": {
+    "prompt": "What approximate approach angle is taught for a conventional passenger-vehicle fire drill to avoid standing directly in front of or behind the vehicle?"
+  },
+  "[\"What is swept while advancing toward a burning vehicle?\",\"Attacking vehicle fires\",\"The ground and the bottom part of the vehicle\"]": {
+    "prompt": "During the approach to a conventional passenger-vehicle fire in the specified training drill, which areas are swept with the hose stream?"
+  },
+  "[\"What should firefighters watch for while sweeping the ground?\",\"Attacking vehicle fires\",\"Leaking flammable liquids\"]": {
+    "prompt": "During the approach to a burning conventional vehicle, what fire hazard should crews look for on the ground?"
+  },
+  "[\"How does the stream move after the ground has been swept?\",\"Attacking vehicle fires\",\"Upward through the undercarriage, changing to a fog pattern\"]": {
+    "prompt": "During the specified conventional passenger-vehicle fire drill, how is the stream directed after the approach area on the ground has been swept?"
+  },
+  "[\"What may need to be opened to extinguish a vehicle fire?\",\"Attacking vehicle fires\",\"The hood, trunk, or doors\"]": {
+    "prompt": "During suppression and overhaul of a conventional passenger-vehicle fire, which vehicle openings may need to be accessed?"
+  },
+  "[\"What is done if the windows are broken or a door is ajar?\",\"Fire in the passenger area\",\"Direct a stream of water in\"]": {
+    "prompt": "During the conventional passenger-vehicle fire training evolution, what may the assigned attack crew do when a broken window or open door provides safe access to the burning cabin?"
+  },
+  "[\"What is used to break out windows if none are already open?\",\"Fire in the passenger area\",\"A striking tool\"]": {
+    "prompt": "In the specified passenger-vehicle fire skill drill, what tool type may be used if window access to the burning cabin is necessary and appropriate?"
+  },
+  "[\"From which position should a firefighter break out vehicle windows?\",\"Fire in the passenger area\",\"Standing upwind\"]": {
+    "prompt": "In the specified vehicle cabin-fire training drill, where should the firefighter position relative to the wind if breaking a vehicle window is necessary?"
+  },
+  "[\"Why is the nozzle changed to a wider pattern in the passenger compartment?\",\"Fire in the passenger area\",\"To cool a wider area and protect the firefighter from the heat\"]": {
+    "prompt": "During the specified conventional passenger-compartment fire training evolution, why is a wider nozzle pattern used?"
+  },
+  "[\"Which areas need particular attention for cooling?\",\"Fire in the passenger area\",\"The steering column, the passenger-side dashboard, and areas with side curtain airbags\"]": {
+    "prompt": "When cooling a conventional vehicle’s passenger compartment after fire involvement, which locations contain components or systems requiring particular attention?"
+  },
+  "[\"What is found in large numbers in the engine compartment?\",\"Fire in the engine compartment\",\"Elements that use petroleum products to power or lubricate them\"]": {
+    "prompt": "What types of components and fluids are commonly found under the hood of an internal-combustion passenger vehicle?"
+  },
+  "[\"What does an engine compartment fire produce?\",\"Fire in the engine compartment\",\"A large amount of smoke\"]": {
+    "prompt": "What visible product of combustion is commonly produced by a fire beneath the hood of a conventional vehicle?"
+  },
+  "[\"Which alternative-fuel vehicles pose additional engine compartment hazards?\",\"Fire in the engine compartment\",\"Hydrogen fuel cell, CNG, LNG, and LPG vehicles\"]": {
+    "prompt": "Which compressed-gas or fuel-cell vehicle types can introduce additional hazards during engine-area fire suppression?"
+  },
+  "[\"Through which openings can water reach the engine compartment?\",\"Fire in the engine compartment\",\"The wheel well and the grille\"]": {
+    "prompt": "In a conventional vehicle-fire training scenario, which existing openings may provide a path for water into the engine area before opening a closed hood?"
+  },
+  "[\"What is pulled to open the hood of a vehicle?\",\"Fire in the engine compartment\",\"The hood-release lever inside the passenger compartment\"]": {
+    "prompt": "On a conventional vehicle with an accessible and functional manual hood release, which control releases the hood?"
+  },
+  "[\"What is often true of the hood-release lever at a vehicle fire?\",\"Fire in the engine compartment\",\"It is often damaged from fire\"]": {
+    "prompt": "Why might the normal hood-release mechanism be unusable during a conventional passenger-vehicle fire?"
+  },
+  "[\"Where is a pry bar inserted to force a vehicle hood?\",\"Fire in the engine compartment\",\"Along the side of the hood, between the edge of the hood and the fender\"]": {
+    "prompt": "In the specified conventional vehicle training procedure, at which hood seam may a firefighter use a pry bar when the normal release is unusable?"
+  },
+  "[\"What else can be broken out to reach the engine compartment?\",\"Fire in the engine compartment\",\"The plastic grille\"]": {
+    "prompt": "In the specified conventional vehicle fire procedure, which front exterior component may provide access to the engine area if removed?"
+  },
+  "[\"What is the main problem with a fire in the cargo area?\",\"Fire in the cargo area\",\"The hazards in the trunk are unknown\"]": {
+    "prompt": "Why should firefighters treat the contents of a burning passenger vehicle’s closed trunk as a potential unknown hazard?"
+  },
+  "[\"What might the trunk of an alternative-fuel vehicle contain?\",\"Fire in the cargo area\",\"A high-voltage battery or propane cylinders\"]": {
+    "prompt": "Which energy-storage or fuel components may be located in the trunk of some alternative-fuel vehicles?"
+  },
+  "[\"What is knocked out to gain access to the trunk?\",\"Fire in the cargo area\",\"The taillight assembly on the side\"]": {
+    "prompt": "In the textbook conventional vehicle-fire training example, which rear light component may be removed to gain limited access to the trunk?"
+  },
+  "[\"Which tool is used to force the trunk lock?\",\"Fire in the cargo area\",\"The pick of a Halligan tool\"]": {
+    "prompt": "In the specific conventional vehicle training evolution, which part of a Halligan tool is used to force the trunk lock?"
+  },
+  "[\"How should the cargo area be approached?\",\"Fire in the cargo area\",\"Cautiously\"]": {
+    "prompt": "When the trunk contents of a burning conventional passenger vehicle are unknown, how should firefighters approach the cargo area?"
+  },
+  "[\"How should vehicle fire overhaul be carried out?\",\"Overhauling vehicle fires\",\"Systematically and thoroughly\"]": {
+    "prompt": "How should firefighters perform overhaul of a conventional passenger vehicle following fire suppression?"
+  },
+  "[\"What does stabilizing the scene involve?\",\"Overhauling vehicle fires\",\"Reducing, removing, or mitigating hazards\"]": {
+    "prompt": "During overhaul of a vehicle fire, what does stabilizing the incident scene mean?"
+  },
+  "[\"What are the three steps after stabilizing the scene?\",\"Overhauling vehicle fires\",\"Identify, immobilize, and disable the vehicle\"]": {
+    "prompt": "When required during conventional vehicle incident stabilization, which three actions address the vehicle and its powertrain?"
+  },
+  "[\"Why is the type of drive system identified?\",\"Overhauling vehicle fires\",\"To identify potential hazards\"]": {
+    "prompt": "During vehicle fire overhaul, why should firefighters identify the vehicle’s propulsion system?"
+  },
+  "[\"What should firefighters not rely on alone to identify an alternative-fuel vehicle?\",\"Overhauling vehicle fires\",\"Badges, emblems, or labels\"]": {
+    "prompt": "When identifying an alternative-fuel vehicle at an emergency scene, which external visual markers should not be relied on alone?"
+  },
+  "[\"Which cables should firefighters look for when identifying a vehicle?\",\"Overhauling vehicle fires\",\"High-voltage or medium and intermediate voltage electrical cables\"]": {
+    "prompt": "When identifying a potentially electrified vehicle, which electrical cable types may indicate additional electrical hazards?"
+  },
+  "[\"Which vehicle feature indicates a high-voltage battery is present?\",\"Overhauling vehicle fires\",\"Battery vents\"]": {
+    "prompt": "Which listed vehicle feature may be a clue to the presence of a high-voltage battery, rather than proof?"
+  },
+  "[\"Where else can information about the drive system be found?\",\"Overhauling vehicle fires\",\"On the instrument panel\"]": {
+    "prompt": "In an emergency vehicle size-up, which interior display may provide information about propulsion type?"
+  },
+  "[\"What must be done to the scene when terminating a vehicle fire incident?\",\"Terminating a vehicle fire incident\",\"Secure it and leave it in a safe condition\"]": {
+    "prompt": "During termination of a vehicle fire incident, what condition should the scene be left in after hazards are addressed and control is transferred?"
+  },
+  "[\"What may high-voltage batteries cause after an incident?\",\"Terminating a vehicle fire incident\",\"A delayed fire\"]": {
+    "prompt": "After an incident involving an electric vehicle, what delayed hazard can a damaged or heated high-voltage battery create?"
+  },
+  "[\"What should crews stand by with after an electric vehicle fire?\",\"Terminating a vehicle fire incident\",\"A charged hose line\"]": {
+    "prompt": "During post-suppression monitoring of an electric vehicle with possible battery reignition, what fire suppression equipment should the assigned crew have ready if directed?"
+  },
+  "[\"Which warning signs should firefighters watch for after an electric vehicle fire?\",\"Terminating a vehicle fire incident\",\"Smoke, sparks, fumes, or popping or gurgling sounds\"]": {
+    "prompt": "During post-fire monitoring of a damaged EV lithium-ion battery, what warning signs may indicate continued battery activity or reignition?"
+  },
+  "[\"What happens after the crew returns to the station?\",\"Terminating a vehicle fire incident\",\"Equipment is inventoried, cleaned, serviced, and maintained\"]": {
+    "prompt": "Following termination of a vehicle fire incident and return to the station, what should the crew do with used firefighting equipment?"
+  },
+  "[\"Where is the apparatus positioned at a vehicle fire?\",\"Skill Drill 14-14: extinguishing a vehicle fire\",\"Uphill and upwind of the fire, protecting the scene from traffic\"]": {
+    "prompt": "In the conventional passenger-vehicle fire training evolution, where should the fire apparatus be positioned relative to wind, terrain and traffic when conditions permit?"
+  },
+  "[\"What should be observed under the car during the approach?\",\"Skill Drill 14-14: extinguishing a vehicle fire\",\"Any sign of leaking flammable liquids\"]": {
+    "prompt": "During the approach to a burning passenger vehicle, what fuel-related warning sign should the crew look for beneath the vehicle?"
+  },
+  "[\"What must be extinguished during the approach to a vehicle fire?\",\"Skill Drill 14-14: extinguishing a vehicle fire\",\"Any fire under the vehicle\"]": {
+    "prompt": "During the initial safe approach in the conventional passenger-vehicle fire drill, which fire is extinguished before attacking the three vehicle compartments?"
+  },
+  "[\"How is the nozzle adjusted as the crew gets closer to the vehicle?\",\"Skill Drill 14-14: extinguishing a vehicle fire\",\"To a narrow fog pattern, then widened on approach\"]": {
+    "prompt": "During the specified conventional passenger-vehicle fire training drill, how is the nozzle pattern adjusted as the attack crew advances?"
+  },
+  "[\"Which areas of the vehicle must be overhauled?\",\"Skill Drill 14-14: extinguishing a vehicle fire\",\"The passenger compartment, the engine compartment, and the cargo area\"]": {
+    "prompt": "During the conventional passenger-vehicle fire overhaul drill, which three vehicle compartments should be checked for remaining fire?"
+  },
+  "[\"What is done if the controls can be accessed?\",\"Skill Drill 14-15: immobilize and disable a vehicle\",\"Set the parking brake and place the vehicle in park\"]": {
+    "prompt": "In the specified vehicle immobilization training drill, what should firefighters do if the parking controls are safely accessible?"
+  },
+  "[\"What must be determined before the cables are cut?\",\"Skill Drill 14-15: immobilize and disable a vehicle\",\"The location of the 12-volt, low-voltage battery\"]": {
+    "prompt": "Under the vehicle-specific disabling procedure, which battery must firefighters locate before carrying out an authorized low-voltage cable disconnection?"
+  },
+  "[\"What happens to the high-voltage system in an electric-drive vehicle during a motor vehicle accident?\",\"Electric-drive vehicles\",\"It is automatically disabled\"]": {
+    "prompt": "What may a crash-triggered electrical safety system on an EV be designed to do after a collision?",
+    "choices": {
+      "It is automatically disabled": "Disconnect portions of the high-voltage system automatically"
+    },
+    "why": "Some vehicles are designed to open high-voltage contactors after a qualifying crash. This does not mean the battery or all components are de-energized. Assume high-voltage hazards remain and use the model-specific emergency response guide (ERG)."
+  },
+  "[\"How long may it take for a disabled high-voltage system to discharge?\",\"Electric-drive vehicles\",\"Several minutes\"]": {
+    "prompt": "After an EV’s high-voltage isolation procedure, what is a possible time for some stored electrical energy in disconnected components to dissipate?",
+    "choices": {
+      "Several minutes": "Several minutes, depending on the vehicle"
+    },
+    "why": "Residual energy in disconnected components can persist for a model-specific time. The traction battery itself remains an energy source. Follow the vehicle-specific ERG; elapsed time alone does not establish electrical safety."
+  },
+  "[\"What isolates the high-voltage system in most electric-drive vehicles?\",\"Electric-drive vehicles\",\"Disconnecting the 12-volt battery\"]": {
+    "prompt": "In vehicles where the manufacturer’s emergency shutdown procedure specifies it, which low-voltage power action can help isolate external high-voltage circuits?",
+    "choices": {
+      "Disconnecting the 12-volt battery": "Disconnect the designated 12-volt supply as specified"
+    },
+    "why": "Some EV designs use low-voltage-controlled high-voltage contactors, but shutdown methods vary. The battery remains energized despite contactor isolation. Never equate low-voltage disconnection with complete removal of high-voltage hazards."
+  },
+  "[\"Where are the batteries of an electric-drive vehicle usually located?\",\"Electric-drive vehicles\",\"In the trunk or under the seats\"]": {
+    "prompt": "Where may high-voltage traction batteries be located in electric-drive vehicles, depending on the vehicle design?",
+    "choices": {
+      "In the trunk or under the seats": "Under the floor, under seats or in the cargo area",
+      "In the engine compartment beside the motor": "Always in the engine compartment",
+      "Behind the front grille of the vehicle": "Always immediately behind the grille",
+      "Inside the passenger-side dashboard": "Always inside the passenger-side dashboard"
+    },
+    "why": "Traction battery packaging is model-dependent. Many modern EVs use underfloor packs; some hybrids use packs under seats or in the cargo area. Identify the exact battery location using the manufacturer’s ERG."
+  },
+  "[\"What is true of the high-voltage cables and extraction procedures?\",\"Electric-drive vehicles\",\"They do not usually interfere with extraction\"]": {
+    "prompt": "During extrication from an electric-drive vehicle, what precaution applies to high-voltage cables?",
+    "choices": {
+      "They do not usually interfere with extraction": "Identify and avoid high-voltage cables using the vehicle-specific emergency response guide",
+      "They must always be cut before any extraction": "Always cut high-voltage cables before extrication",
+      "They prevent extraction from the trunk entirely": "Assume all high-voltage cables are safe to touch after a collision",
+      "They must be energized throughout the extraction": "Keep the vehicle energized throughout extrication"
+    },
+    "why": "High-voltage cables and components may present electrical hazards after a crash. Identify them using the model-specific emergency response guide. Do not cut or contact high-voltage cables."
+  },
+  "[\"What must be established when attacking an electric or hybrid vehicle fire?\",\"Suppressing electric vehicle fires\",\"A water supply\"]": {
+    "prompt": "When incident command selects active cooling and suppression for an electric or hybrid vehicle fire involving its high-voltage battery, what resource is important to establish?",
+    "why": "A reliable water supply may be required for extended battery cooling. The incident commander considers fire involvement, exposures, available resources and the model-specific ERG."
+  },
+  "[\"What do electric and hybrid vehicle fires require?\",\"Suppressing electric vehicle fires\",\"More water and a longer period of time to extinguish\"]": {
+    "prompt": "Compared with a conventional engine-compartment fire, what additional resources can an electric vehicle fire involving the lithium-ion traction battery require?",
+    "choices": {
+      "More water and a longer period of time to extinguish": "More cooling water and a longer duration of operations"
+    },
+    "why": "Thermal runaway in an involved high-voltage lithium-ion pack may require substantial cooling and extended monitoring. Not every EV fire involves the battery; tactics depend on the incident and model-specific ERG."
+  },
+  "[\"When should water application stop at an electric vehicle fire?\",\"Suppressing electric vehicle fires\",\"Not when the flames are no longer visible, because water is applied even after that\"]": {
+    "prompt": "During an actively cooled lithium-ion traction battery fire, is the disappearance of visible flames alone enough to end cooling operations?",
+    "choices": {
+      "Not when the flames are no longer visible, because water is applied even after that": "No; continued cooling and monitoring may be required"
+    },
+    "why": "Battery cells may remain hot and reignite after visible flame disappears. Cooling, monitoring, scene transfer and termination are determined by incident command, department procedures and model-specific ERG."
+  },
+  "[\"What can happen to batteries long after the flames are extinguished?\",\"Suppressing electric vehicle fires\",\"They can reheat and reignite\"]": {
+    "prompt": "What can happen to a damaged or fire-involved EV lithium-ion battery after the visible fire has been extinguished?",
+    "why": "A damaged or heated lithium-ion battery may experience delayed thermal runaway and reignition, even after visible fire has stopped. Post-fire assessment and monitoring are important."
+  },
+  "[\"How much water should be used on a damaged lithium-ion battery pack?\",\"Suppressing electric vehicle fires\",\"Large amounts, both to extinguish the fire and to continue cooling the vehicle\"]": {
+    "prompt": "When active water cooling is prescribed for a fire-involved lithium-ion traction battery, what level of water supply may be needed?",
+    "choices": {
+      "Large amounts, both to extinguish the fire and to continue cooling the vehicle": "A substantial water supply for extinguishment and sustained cooling"
+    },
+    "why": "An actively involved battery pack may require a large amount of water to manage thermal runaway and heat. No single volume applies to all vehicles. Follow incident command, applicable department procedure and manufacturer ERG."
+  },
+  "[\"How is a vehicle disabled?\",\"Disabling a vehicle\",\"By turning the power off and disconnecting the 12-volt battery\"]": {
+    "prompt": "For a conventional passenger vehicle whose manufacturer-approved disabling procedure specifies low-voltage battery isolation, what action disables the vehicle?",
+    "choices": {
+      "By turning the power off and disconnecting the 12-volt battery": "Turn off the vehicle and disconnect its designated 12-volt supply"
+    },
+    "why": "Vehicle disabling procedures vary. Low-voltage isolation must follow the appropriate guidance and is not proof that any high-voltage battery is de-energized."
+  },
+  "[\"What is cut to disable a vehicle?\",\"Disabling a vehicle\",\"The battery cables\"]": {
+    "prompt": "In a conventional vehicle’s authorized low-voltage battery isolation drill, which cables are identified for disconnection or cutting if required?",
+    "choices": {
+      "The battery cables": "The designated 12-volt battery cables, not high-voltage cables"
+    },
+    "why": "Use the manufacturer-specific shutdown procedure and only trained, authorized personnel. High-voltage cables must not be cut; stored high-voltage energy may remain after shutdown."
+  },
+  "[\"How far should a proximity key be moved from the vehicle?\",\"Disabling a vehicle\",\"At least 16 feet\"]": {
+    "prompt": "In the textbook proximity-key isolation procedure, what minimum distance is specified for moving the key away from the vehicle?",
+    "why": "The textbook gives 16 ft (about 5 m). Model-specific emergency response guidance may specify a different distance; follow that guidance to reduce accidental restart risk."
+  },
+  "[\"How should electric-drive vehicles be towed?\",\"Terminating a vehicle fire incident\",\"Using a flatbed truck\"]": {
+    "prompt": "What towing method is commonly specified for electric-drive vehicles when permitted by the manufacturer’s emergency response and towing guidance?",
+    "choices": {
+      "Using a flatbed truck": "A flatbed truck"
+    },
+    "why": "Towing and storage following a vehicle fire depend on the make, model, damage and battery condition. Follow the ERG and communicate potential reignition hazards to recovery personnel."
+  },
+  "[\"Why must vehicle fire overhaul be thorough?\",\"Overhauling vehicle fires\",\"Some vehicle fires are used to cover a crime\"]": {
+    "prompt": "Why should firefighters preserve possible evidence while performing vehicle fire overhaul?",
+    "choices": {
+      "Some vehicle fires are used to cover a crime": "Some vehicle fires may be deliberately set to conceal a crime"
+    },
+    "why": "Overhaul must balance extinguishing remaining fire and preserving possible evidence. Do not assume a vehicle fire is criminal; origin and cause should be evaluated by qualified investigators."
+  },
+  "[\"On what does the way a fire is attacked depend?\",\"Specific fireground operations\",\"Where the fire is located\"]": {
+    "prompt": "Two similar structure fires have comparable staffing, equipment and water supplies. One fire is in the basement and the other in the attic. Which factor explains why their access and suppression tactics may differ?",
+    "choices": {
+      "Where the fire is located": "The location of the fire within the structure"
+    },
+    "why": "Fire location affects access, egress, exposure to heat and smoke, and the flow path. Staffing, water supply, building construction, fire conditions and life safety also affect the attack decision; this scenario holds resources comparable and specifically tests fire location."
+  },
+  "[\"Who decides how the fire will be attacked?\",\"Fire attack strategies\",\"The first-arriving officer, during the size-up\"]": {
+    "prompt": "Who initially selects the fire attack strategy during size-up at a structure fire?",
+    "why": "The first-arriving officer establishes the initial strategy during size-up. Incident command continually reassesses that decision as conditions and resources change."
+  },
+  "[\"Is a new firefighter responsible for determining the type of fire attack?\",\"Fire attack strategies\",\"No, but they should understand the factors behind the decision\"]": {
+    "prompt": "What is a new firefighter’s responsibility regarding the fire attack strategy selected by incident command?",
+    "choices": {
+      "No, but they should understand the factors behind the decision": "Understand the factors behind the strategy and follow the assigned plan"
+    }
+  },
+  "[\"What must be done once the type of attack is determined?\",\"Fire attack strategies\",\"It must be clearly communicated to all responders on or en route to the scene\"]": {
+    "prompt": "After incident command determines an offensive or defensive fire attack strategy, what must be done with that decision?"
+  },
+  "[\"Who continuously evaluates the attack decision throughout the incident?\",\"Fire attack strategies\",\"The incident commander\"]": {
+    "prompt": "Who is responsible for continuously reassessing a structure-fire attack strategy as conditions change?"
+  },
+  "[\"When is a defensive operation used?\",\"Defensive operations\",\"When the structure is heavily involved in fire\"]": {
+    "prompt": "Which fireground condition may favor a defensive strategy when size-up shows that interior operations would present unacceptable risk?",
+    "choices": {
+      "When the structure is heavily involved in fire": "Heavy fire involvement of the structure"
+    },
+    "why": "Defensive operations may be appropriate when fire involvement and structural or other hazards make an interior operation too dangerous. Fire involvement alone is not an automatic rule. Command evaluates life safety, hazards, structural stability, resources and risk."
+  },
+  "[\"Why is it hard to recognize a basement fire?\",\"Basement fires\",\"They spread through vertical void spaces\"]": {
+    "prompt": "Why can a below-grade structure fire be difficult to identify from the visible fire conditions on upper floors?",
+    "why": "Fire and hot gases can spread through vertical voids and openings, so visible flames on an upper floor may not reveal the actual fire location."
+  },
+  "[\"What may firefighters wrongly believe about a basement fire?\",\"Basement fires\",\"That the fire is not below them but is located where the flames are visible\"]": {
+    "prompt": "When fire from a basement has extended to upper floors, what mistaken conclusion could firefighters draw from the visible flames?"
+  },
+  "[\"What can a thermal imager not be used for at a basement fire?\",\"Basement fires\",\"Assessing structural integrity\"]": {
+    "prompt": "During basement-fire size-up, which safety determination cannot be made reliably using a thermal imaging camera alone?",
+    "why": "A thermal imaging camera can assist in identifying heat patterns, but cannot establish the load-bearing condition of a floor or guarantee structural stability."
+  },
+  "[\"What is true of the access and egress points at a basement fire?\",\"Basement fires\",\"They are often limited\"]": {
+    "prompt": "Compared with many above-grade floors, what is often true of means of access and egress at a basement fire?"
+  },
+  "[\"What is the effect of water applied via the interior stairs at a basement fire?\",\"Basement fires\",\"It does not cool the basement enough for firefighters to safely operate\"]": {
+    "prompt": "Why should a crew not assume that applying water from the top of an interior stairway has made an involved basement safe to enter?",
+    "choices": {
+      "It does not cool the basement enough for firefighters to safely operate": "Water may not adequately cool the basement, and the stairway or floor may remain hazardous"
+    },
+    "why": "FSRI research highlights the limits of some stairway approaches in ventilation-limited or developed basement fires. Actual effectiveness depends on access, fire conditions, water delivery and the flow path. Reassess conditions rather than assuming safety."
+  },
+  "[\"What should be looked for if the only point of entry is an interior stairway?\",\"Basement fires\",\"Alternative openings to apply an exterior stream\"]": {
+    "prompt": "During size-up of a basement fire with an interior stairway as the only known entry, what alternative access should be evaluated for water application?",
+    "why": "An exterior opening at the fire level may permit water application without committing personnel above the fire. Incident command evaluates the safest and most effective option."
+  },
+  "[\"What happens to a basement fire once an exterior door or window is opened?\",\"Basement fires\",\"It becomes a fuel-limited fire instead of ventilation-limited and the flow path changes\"]": {
+    "prompt": "How can opening an exterior door or window affect a ventilation-limited basement fire before suppression?",
+    "choices": {
+      "It becomes a fuel-limited fire instead of ventilation-limited and the flow path changes": "It may increase oxygen, intensify the fire and change the flow path",
+      "It becomes a ventilation-limited fire and the flow path reverses": "It always reverses the flow path and makes the basement safe to enter",
+      "It is immediately extinguished by the inrush of cool air": "It immediately extinguishes the fire with cool air",
+      "It stops producing smoke at the exterior of the building": "It guarantees that no smoke escapes at the exterior"
+    },
+    "why": "Opening a compartment can supply additional oxygen and change the flow path. A ventilation-limited fire may increase in intensity; the outcome depends on conditions and is not automatically fuel-limited. Ventilation must be coordinated with suppression."
+  },
+  "[\"Which attack does current research advise for basement fires with limited access and egress?\",\"Basement fires\",\"A transitional attack\"]": {
+    "prompt": "Which attack method involves initial exterior water application to a basement fire, followed by interior suppression when conditions and access permit?",
+    "why": "A transitional attack begins with exterior water application and transitions to interior operations as conditions permit. Limited access, floor integrity, occupant needs, resources and ventilation affect whether the tactic is appropriate."
+  },
+  "[\"What is extremely important when attacking a basement fire?\",\"Basement fires\",\"Coordinating ventilation\"]": {
+    "prompt": "During suppression of a basement fire, which activity must be coordinated with water application to manage the flow path?"
+  },
+  "[\"What can happen if ventilation is not coordinated at a basement fire?\",\"Basement fires\",\"The flow path can become very dangerous\"]": {
+    "prompt": "What hazard can uncoordinated ventilation create during a basement fire?"
+  },
+  "[\"What kind of fire is an attic fire usually?\",\"Attic fire behavior\",\"Ventilation limited\"]": {
+    "prompt": "What combustion limitation is common in a confined attic fire with restricted openings?"
+  },
+  "[\"Which attack should be used on an attic fire?\",\"Attic fire behavior\",\"A transitional attack in coordination with vertical ventilation\"]": {
+    "prompt": "During an attic fire operation, which strategy involves initial exterior water application, coordinated ventilation as appropriate, and a transition to interior suppression if conditions permit?",
+    "choices": {
+      "A transitional attack in coordination with vertical ventilation": "A transitional attack with coordinated ventilation"
+    },
+    "why": "This describes the transitional attack concept. Attic access, construction, fire conditions, structural stability, life safety and command determine whether any vertical ventilation or interior operation is appropriate. No single tactic is mandatory for every attic fire."
+  },
+  "[\"What is the flow path for an attic fire in a house?\",\"Attic fire behavior\",\"From the soffit vents to the ridge vent, or from one gable vent to the other\"]": {
+    "prompt": "In a conventionally vented house attic, which routes may form a flow path through the attic during a fire?",
+    "choices": {
+      "From the soffit vents to the ridge vent, or from one gable vent to the other": "From soffit vents toward ridge vents, or between gable vents"
+    },
+    "why": "These are possible airflow routes in a conventionally vented attic. Actual flow paths depend on openings, wind, fire conditions and construction."
+  },
+  "[\"What must happen after the initial attack on an attic fire?\",\"Attacking attic fires\",\"The attic is ventilated and the crew transitions to an interior direct attack\"]": {
+    "prompt": "During a planned transitional attic-fire attack, what may follow initial exterior knockdown when incident command determines conditions permit?",
+    "choices": {
+      "The attic is ventilated and the crew transitions to an interior direct attack": "Coordinated ventilation as appropriate and transition to interior final suppression"
+    },
+    "why": "After initial exterior water application, conditions are reassessed before any interior transition. Ventilation and suppression must be coordinated; an unsafe interior or roof operation is not required."
+  },
+  "[\"What should be used during overhaul of a chimney fire?\",\"Chimney fires\",\"A thermal imager, to ensure there are no hot spots behind walls or in the attic\"]": {
+    "prompt": "Which imaging device can assist firefighters in checking for concealed hot spots during chimney-fire overhaul?",
+    "choices": {
+      "A thermal imager, to ensure there are no hot spots behind walls or in the attic": "A thermal imaging camera"
+    },
+    "why": "Thermal imaging helps locate possible heat behind walls or in the attic. It cannot by itself guarantee that there is no concealed fire; follow thorough overhaul and assessment procedures."
+  },
+  "[\"What must be done before transmitting?\",\"Skill Drill 4-2 Using a Radio\",\"Listen to determine that the channel is clear of any other traffic\"]": {
+    "prompt": "After selecting the assigned radio channel and before pressing push-to-talk for routine traffic, what should a firefighter do?"
+  },
+  "[\"What is important to learn about the radio?\",\"Modes of fire service communication\",\"How to operate the radio system and the SOPs\"]": {
+    "prompt": "What training prepares a firefighter to communicate effectively using the department radio system?"
+  },
+  "[\"What is donned third?\",\"Donning and doffing PPE\",\"The coat, closing the front\"]": {
+    "prompt": "In the depicted structural PPE donning sequence without SCBA, the hood, boots and trousers are already on. Which item is put on before securing the helmet and gloves?",
+    "why": "This question describes a specified practice sequence, not the only possible donning order. Follow your academy or department procedure and ensure complete protection.",
+    "choices": {
+      "The coat, closing the front": "Protective coat, with the front secured",
+      "The helmet, with the chin strap secured": "Helmet first",
+      "The gloves, as the final layer": "Gloves first",
+      "The hood, pulled over the head": "Remove the hood"
+    }
+  },
+  "[\"How must donning be done?\",\"Donning and doffing PPE\",\"Properly and quickly, and in a specific order\"]": {
+    "prompt": "What principle applies when donning structural firefighting PPE for an emergency response?",
+    "why": "Use a practiced sequence that enables proper, prompt donning and complete protection. Follow approved procedures; speed never replaces a correct fit."
+  },
+  "[\"Which small tools are listed as additional personal equipment?\",\"The structural ensemble\",\"A multi-tool, cutters, wedges, webbing, screwdrivers, and a knife\"]": {
+    "prompt": "Which group consists of compact personal tools that can be carried in approved turnout gear pockets?"
+  },
+  "[\"What is required of the two EOSTIs?\",\"SCBA components\",\"Each must operate independently and activate different senses\"]": {
+    "prompt": "On an SCBA equipped with two redundant end-of-service-time indicators, how should the two warnings function?"
+  },
+  "[\"Which of these is listed as a cause of a face piece leak?\",\"SCBA components\",\"An improperly sized face piece\"]": {
+    "prompt": "Which condition could prevent an SCBA facepiece from achieving a proper facial seal?"
+  },
+  "[\"What kind of screwdriver is listed as additional personal equipment?\",\"PPE and SCBA\",\"One with an interchangeable head\"]": {
+    "prompt": "Which screwdriver design lets a firefighter carry different driver tips in one compact tool?"
+  },
+  "[\"Which of these is listed as additional personal equipment?\",\"The structural ensemble\",\"A hand light or hands-free light\"]": {
+    "prompt": "Which small personal lighting device is commonly carried on structural PPE to help a firefighter see during an incident?"
+  },
+  "[\"What is donned fourth?\",\"Donning and doffing PPE\",\"The helmet, with the chin strap securely tightened\"]": {
+    "prompt": "In a structural PPE donning practice sequence, the hood, trousers, boots and coat are secured. Which item protects the head and must have its chin strap secured?",
+    "why": "A helmet helps protect the head and must be secured according to its design. The exact donning sequence can vary by department.",
+    "choices": {
+      "The helmet, with the chin strap securely tightened": "Helmet",
+      "The gloves, covering the wrists": "Gloves",
+      "The coat, closed at the front": "Protective coat",
+      "The boots and the pants": "Boots"
+    }
+  },
+  "[\"In Skill Drill 3-8, what is the first step?\",\"Skill Drill 3-8 doffing SCBA\",\"Remove the regulator from your face piece, or disconnect the low-pressure air supply hose\"]": {
+    "prompt": "In a confirmed safe breathing atmosphere, when doffing the SCBA model described in the drill, what action disconnects the breathing-air supply from the facepiece?",
+    "why": "Only disconnect or remove breathing protection after the atmosphere is confirmed safe and according to department and manufacturer procedures."
+  },
+  "[\"In Skill Drill 3-12, what is the first step?\",\"Skill Drill 3-12 changing for another\",\"Remove the regulator from the face piece, or the face piece, so the firefighter can breathe ambient air\"]": {
+    "prompt": "In a confirmed safe breathing atmosphere, before transferring to another SCBA, how does the firefighter stop breathing through the SCBA being removed?",
+    "why": "SCBA removal and exchange must occur in a confirmed safe atmosphere, following department and manufacturer procedures; never disconnect breathing air in an IDLH atmosphere."
+  },
+  "[\"What activates the PASS device?\",\"SCBA components\",\"Turning on the air supply in the SCBA\"]": {
+    "prompt": "On an SCBA with a PASS device designed to activate automatically when the cylinder is opened, what triggers automatic activation?",
+    "why": "Automatic PASS activation varies with the SCBA design. On the described unit, opening the cylinder activates it. Verify actual operation during inspection."
+  },
+  "[\"After how long without motion does a PASS device sound?\",\"SCBA components\",\"30 seconds\"]": {
+    "prompt": "On a typical motion-sensing PASS device, approximately how long without detected motion may trigger the full alarm?",
+    "why": "Many devices enter full alarm after about 30 seconds of motionlessness. Timing and pre-alarm behavior depend on the model; know and test your equipment."
+  },
+  "[\"What should be assessed about apparatus during the survey?\",\"Preincident surveys\",\"The apparatus access locations to the building\"]": {
+    "prompt": "During a preincident building survey, which information helps determine where responding apparatus can approach and position?",
+    "why": "Preincident planning records access routes, obstacles, turning space, apparatus positions and other site details.",
+    "choices": {
+      "The apparatus access locations to the building": "Locations of suitable access points and apparatus positioning areas",
+      "The number of apparatus that could respond": "The date the apparatus was purchased",
+      "The weight of the apparatus in the district": "The names of the apparatus manufacturers",
+      "The turning radius required by the aerial apparatus at the site": "The color of the apparatus paint"
+    }
+  },
+  "[\"Which four living room hazards are named?\",\"Inside hazards\",\"Careless use of smoking materials, fires in fireplaces, overloaded circuits, and portable heating appliances\"]": {
+    "prompt": "Which combination describes common fire hazards that may be found in a residential living room?",
+    "why": "Smoking materials, heat sources and electrical overloads are common residential hazards. Other hazards may also be present.",
+    "choices": {
+      "Careless use of smoking materials, fires in fireplaces, overloaded circuits, and portable heating appliances": "Careless smoking, fireplace hazards, overloaded circuits and portable heaters",
+      "Smoking materials, candles, extension cords, and portable heaters": "Properly installed smoke alarms, exit signs, and clear walking paths",
+      "Fireplaces, candles, overloaded circuits, and flammable furnishings": "Unobstructed exits, working smoke alarms and safe clearances",
+      "Smoking materials, fireplaces, television sets, and area rugs": "Closed interior doors, tested alarms and an escape plan"
+    }
+  },
+  "[\"Which two residential and lodging target hazards are named?\",\"Preincident plans\",\"Large apartment buildings and hotels\"]": {
+    "prompt": "Which pair of occupancies typically presents sleeping-occupant concerns and may warrant detailed preincident planning?",
+    "why": "Sleeping occupants, evacuation routes and building layout are important planning considerations. Other occupancies can also be target hazards.",
+    "choices": {
+      "Large apartment buildings and hotels": "Large apartment buildings and hotels",
+      "Single-family homes and duplexes": "Open-air parking lots and vacant fields",
+      "Dormitories and boarding houses": "Unoccupied utility sheds and outdoor storage yards",
+      "Apartment buildings and condominiums": "Empty lots and standalone bus shelters"
+    }
+  },
+  "[\"How many firefighters died in vehicle-related incidents in 2020?\",\"Causes of death and injury\",\"15\"]": {
+    "prompt": "Why are apparatus responses and returns considered a firefighter safety concern?",
+    "why": "Vehicle-related incidents are a recognized safety risk. Defensive driving and restraint use are important on both response and return.",
+    "choices": {
+      "15": "Vehicle collisions can injure or kill firefighters and the public",
+      "25": "Fire apparatus is exempt from collision risks",
+      "10": "Emergency lighting prevents all crashes",
+      "35": "Return trips are always risk free"
+    }
+  },
+  "[\"What should be done before moving a victim?\",\"Lifting and moving\",\"Discuss and evaluate options\"]": {
+    "prompt": "During a non-emergency victim removal, command has been notified, the scene is safe and immediate life threats have been addressed. Before the team lifts the victim, what should the rescuers do together?",
+    "why": "When conditions allow, agree on a safe lifting plan, evaluate equipment and route, and coordinate the team. Command communication remains important; immediate life hazards may require an emergency move without delay.",
+    "choices": {
+      "Discuss and evaluate options": "Discuss and evaluate the safest lifting method, equipment and route",
+      "Notify the incident commander": "Lift immediately without coordinating roles",
+      "Apply a cervical collar": "Choose a route only after lifting",
+      "Check for additional victims": "Let each rescuer lift independently"
+    }
+  },
+  "[\"What is the first step in conducting a fire station tour?\",\"Fire station tours\",\"Introduce yourself and explain the mission of the fire department\"]": {
+    "prompt": "At the beginning of a public fire station tour, how should a firefighter welcome the visitors?"
+  },
+  "[\"What is essential for equipment?\",\"Equipment safety\",\"Proper maintenance\"]": {
+    "prompt": "Which ongoing activity helps keep firefighting equipment safe and ready for service?",
+    "why": "Equipment readiness requires inspection, maintenance and correction of deficiencies according to manufacturer and department procedures.",
+    "choices": {
+      "Proper maintenance": "Proper inspection and maintenance",
+      "Annual replacement": "Waiting for a malfunction on scene",
+      "Daily cleaning": "Using equipment without checking it",
+      "Manufacturer certification": "Ignoring the manufacturer’s instructions"
+    }
+  },
+  "[\"What should always be worn?\",\"Safety outside the workplace\",\"Your seat belt\"]": {
+    "prompt": "When riding in a moving vehicle, including a fire apparatus, which occupant restraint should be worn?"
+  },
+  "[\"What should be done as a company to stay current?\",\"Staying current\",\"A walkthrough, identifying the information laid out in the preincident plan section\"]": {
+    "prompt": "Which on-site activity allows a fire company to verify whether the building layout and access information in its preincident plan are still accurate?"
+  },
+  "[\"What should be done to the chamber inside a smoke alarm?\",\"Safety systems\",\"Vacuum it regularly\"]": {
+    "prompt": "For a smoke alarm whose manufacturer recommends periodic vacuum cleaning, what maintenance helps remove accumulated dust from the alarm?",
+    "why": "Clean alarms according to the manufacturer’s instructions; do not open a sealed chamber or introduce water."
+  },
+  "[\"What must be checked before opening the doors?\",\"Arriving at the scene\",\"Traffic\"]": {
+    "prompt": "When an apparatus has stopped at a roadside emergency, what moving hazard should firefighters check before opening a cab door?"
+  },
+  "[\"How many firefighters were injured responding to or returning from incidents in 2020?\",\"Causes of death and injury\",\"4975\"]": {
+    "prompt": "Which practice reduces the risk of firefighter injury during response and return travel?",
+    "why": "Seat belts, defensive driving and safe apparatus procedures reduce travel injuries.",
+    "choices": {
+      "4975": "Remain seated and properly restrained while the apparatus is moving",
+      "4575": "Stand to don equipment while the vehicle moves",
+      "5975": "Unbuckle before the apparatus stops",
+      "3975": "Assume other drivers will always yield"
+    }
+  },
+  "[\"What should be reported?\",\"Safety at the incident\",\"Anything that does not match expectations\"]": {
+    "prompt": "A firefighter discovers conditions substantially different from the incident action plan. What should be communicated to the supervisor or command?",
+    "why": "Conditions that differ from expectations must be reported so incident command can reassess and manage hazards.",
+    "choices": {
+      "Anything that does not match expectations": "The unexpected conditions and relevant hazards",
+      "Every change in fire conditions": "Only the original assignment, with no update",
+      "The completion of each assignment": "Nothing until the incident ends",
+      "Any equipment problem": "Only routine information unrelated to the change"
+    }
+  },
+  "[\"Which two items of safety equipment are named for the response?\",\"Skill Drill 2-1 Mounting Apparatus\",\"Hearing protection and intercom systems\"]": {
+    "prompt": "Which pair of cab safety systems helps protect hearing while allowing crew members to communicate on the apparatus?"
+  },
+  "[\"Which five occupancy types are given special consideration in a preincident plan?\",\"Occupancy considerations\",\"High-rise buildings, assembly occupancies, healthcare facilities, detention and correctional facilities, and multifamily residential\"]": {
+    "prompt": "Which group includes occupancies that may need special preincident planning because of building height, crowding or occupants who cannot readily self-evacuate?",
+    "why": "These occupancies pose distinct access, evacuation and life-safety challenges. Planning should reflect actual local hazards.",
+    "choices": {
+      "High-rise buildings, assembly occupancies, healthcare facilities, detention and correctional facilities, and multifamily residential": "High-rise, assembly, healthcare, detention and multifamily residential buildings",
+      "High-rise buildings, warehouses, schools, hospitals, and hotels": "Vacant parking lots, empty fields and unoccupied sheds",
+      "Assembly occupancies, healthcare facilities, schools, industrial plants, and garages": "Only single-family homes with one occupant each",
+      "High-rise buildings, healthcare facilities, airports, subways, and tunnels": "Only unoccupied storage yards"
+    }
+  },
+  "[\"What is the first step in teaching fire safety to the public?\",\"Teaching fire safety\",\"Plan the presentation\"]": {
+    "prompt": "Before delivering a public fire-safety lesson, what broad preparation should the instructor complete?"
+  },
+  "[\"What should students be instructed to do when they hear a smoke alarm?\",\"EDITH\",\"Roll out of bed and crawl to the exit\"]": {
+    "prompt": "A child wakes to a sounding smoke alarm and a usable exit route is smoky. What escape behavior should fire-safety education teach?",
+    "why": "Use a safe exit route, stay low if smoke is present, close doors where practical, get outside and stay outside. If the route is blocked, use the alternate escape plan and call for help.",
+    "choices": {
+      "Roll out of bed and crawl to the exit": "Stay low under smoke and exit by a safe route",
+      "Stand up and walk to the nearest exit": "Stand upright and investigate the fire",
+      "Open the bedroom door and check the hallway": "Hide under the bed",
+      "Go to the window and wait for the fire department": "Return for personal belongings"
+    }
+  },
+  "[\"What should not be done alone?\",\"Lifting and moving\",\"Moving something that is too heavy\"]": {
+    "prompt": "A firefighter needs to lift a load that exceeds their safe lifting capacity. What should they do?",
+    "why": "Assess the load and your ability. Obtain assistance or suitable equipment instead of attempting an unsafe solo lift.",
+    "choices": {
+      "Moving something that is too heavy": "Get assistance or appropriate lifting equipment",
+      "Entering a structure": "Attempt it alone with a sudden jerk",
+      "Operating a power tool": "Twist at the waist while lifting",
+      "Carrying a ladder": "Lift alone as quickly as possible"
+    }
+  },
+  "[\"How do these laws vary?\",\"Emergency vehicle operation\",\"From state to state\"]": {
+    "prompt": "Why must firefighters learn the emergency vehicle traffic laws of the jurisdiction where they operate?"
+  },
+  "[\"How many collisions involving fire department emergency vehicles did the NFPA estimate in 2020?\",\"Causes of death and injury\",\"15,675\"]": {
+    "prompt": "When driving an emergency apparatus through traffic, why should a driver not rely solely on lights and sirens?",
+    "why": "Warning devices request the right of way; they do not guarantee it. Drive according to law and department policy.",
+    "choices": {
+      "15,675": "Other motorists may not see, hear or yield to the apparatus",
+      "14,675": "Lights and sirens guarantee every driver stops",
+      "16,575": "Warning devices eliminate the need for defensive driving",
+      "15,575": "Emergency vehicles cannot be involved in collisions"
+    }
+  },
+  "[\"What do partners check?\",\"Teamwork\",\"Each other's PPE\"]": {
+    "prompt": "During a firefighter buddy check before entry, what protective equipment should partners inspect on one another?"
+  },
+  "[\"What is essential for firefighter safety?\",\"Training for safety\",\"Adequate training\"]": {
+    "prompt": "Which preparation directly develops a firefighter’s ability to perform emergency tasks safely before an incident occurs?",
+    "why": "Training develops safe proficiency. Staffing, equipment and supervision are also essential, so the question specifically tests skill preparation.",
+    "choices": {
+      "Adequate training": "Regular, realistic, supervised training",
+      "Adequate staffing": "Practicing unfamiliar skills for the first time at a fire",
+      "Adequate equipment": "Skipping drills once certified",
+      "Adequate supervision": "Working without demonstrated proficiency"
+    }
+  },
+  "[\"Which two organizations are named as having developed programs to reduce line-of-duty deaths?\",\"Reducing deaths and injuries\",\"The International Association of Fire Chiefs and the National Fallen Firefighters Foundation\"]": {
+    "prompt": "Which pair of fire-service organizations has developed national firefighter fatality-prevention initiatives, including the 16 Firefighter Life Safety Initiatives and safety campaigns?",
+    "why": "National Fallen Firefighters Foundation and IAFC provide firefighter safety resources; other agencies also contribute to safety.",
+    "choices": {
+      "The International Association of Fire Chiefs and the National Fallen Firefighters Foundation": "IAFC and the National Fallen Firefighters Foundation",
+      "The International Association of Fire Chiefs and the National Fire Protection Association": "The postal service and the transit authority",
+      "The National Fallen Firefighters Foundation and OSHA": "The library association and the parks department",
+      "The National Fire Protection Association and OSHA": "The weather service and the census bureau"
+    }
+  },
+  "[\"What protection is named for riding?\",\"Riding the apparatus\",\"Hearing protection\"]": {
+    "prompt": "When apparatus noise may damage hearing, which PPE protects a firefighter’s ears?"
+  },
+  "[\"Which five hazards are named when dismounting?\",\"Arriving at the scene\",\"Ice, snow, downed power lines, uneven terrain, and hazardous materials\"]": {
+    "prompt": "Before stepping off an apparatus at an emergency scene, which group includes hazards to look for underfoot and nearby?",
+    "why": "Dismounting requires awareness of traffic, terrain, wires, hazardous materials and other scene hazards.",
+    "choices": {
+      "Ice, snow, downed power lines, uneven terrain, and hazardous materials": "Ice, uneven surfaces, downed wires and hazardous material spills",
+      "Ice, snow, downed power lines, traffic, and hazardous materials": "Only indoor furniture and wall coverings",
+      "Ice, downed power lines, uneven terrain, debris, and hazardous materials": "Only apparatus paint colors and license plates",
+      "Snow, downed power lines, uneven terrain, traffic, and bystanders": "Only the condition of station living quarters"
+    }
+  },
+  "[\"What is the next step after ensuring a residence has working smoke alarms?\",\"Exit plans and extinguishers\",\"Discuss with the occupants what to do when they go off\"]": {
+    "prompt": "After confirming that a home has working smoke alarms, what should a firefighter teach the occupants about responding when an alarm sounds?"
+  },
+  "[\"Which potential target hazards are named among healthcare occupancies?\",\"Preincident plans\",\"Hospitals and nursing homes\"]": {
+    "prompt": "Which pair of facilities commonly houses patients who may need staff assistance during evacuation?",
+    "why": "Healthcare occupancies may involve nonambulatory patients, specialized care, and evacuation or defend-in-place planning.",
+    "choices": {
+      "Hospitals and nursing homes": "Hospitals and nursing homes",
+      "Hospitals and clinics": "Unoccupied storage sheds and vacant lots",
+      "Nursing homes and pharmacies": "Outdoor playing fields and parking lots",
+      "Hospitals and medical offices": "Public bus stops and empty garages"
+    }
+  },
+  "[\"When should SCBA be donned?\",\"Riding the apparatus\",\"When the apparatus stops at the scene\"]": {
+    "prompt": "If safe SCBA donning cannot be completed while seated and restrained in a moving apparatus, when should the firefighter finish donning it?",
+    "why": "Remain seated and restrained while the apparatus moves. Follow department procedure and complete SCBA donning safely when stopped, before entering any hazardous atmosphere."
+  },
+  "[\"Which driving messages are named for teenagers?\",\"Catering messages\",\"Seat belt use, hands-free cell phone use, and the dangers of texting and drinking and driving\"]": {
+    "prompt": "Which fire-service injury-prevention message addresses major driving risks for teen drivers?",
+    "why": "Seat belts, distraction prevention and avoiding impaired driving are core safety messages. Hands-free phone use can still distract.",
+    "choices": {
+      "Seat belt use, hands-free cell phone use, and the dangers of texting and drinking and driving": "Wear seat belts, avoid distraction and never drive impaired",
+      "Seat belt use, speed limits, and following distance": "Use a phone while driving if traffic is slow",
+      "Hands-free cell phone use, night driving, and winter driving": "Drive without restraints for short trips",
+      "Texting and driving, parking safety, and vehicle maintenance": "Ignore passengers and traffic laws"
+    }
+  },
+  "[\"What is heat exhaustion?\",\"Heat-related conditions\",\"A mild form of shock that occurs when the circulatory system begins to fail\"]": {
+    "prompt": "Which description best defines heat exhaustion?",
+    "why": "Heat exhaustion may involve weakness, heavy sweating, thirst, dizziness, headache and nausea. Seek medical evaluation; altered mental status or suspected heat stroke is an emergency.",
+    "choices": {
+      "A mild form of shock that occurs when the circulatory system begins to fail": "A heat-related illness caused by excessive loss of water and salts, often through sweating",
+      "A severe and sometimes fatal failure of the body's temperature regulation": "A localized freezing injury to skin and tissue",
+      "The condition that occurs when the body cannot get rid of excess heat": "A condition caused by insufficient environmental heat",
+      "A state in which the body's fluid losses are greater than its fluid intake over time": "An injury that only affects the skin"
+    }
+  },
+  "[\"What should be done for an overheated firefighter?\",\"Cooling\",\"PPE should be removed as soon as possible\"]": {
+    "prompt": "A firefighter in a safe rehabilitation area is showing signs of overheating. What initial measure helps release heat trapped by turnout gear?",
+    "why": "Cool the firefighter promptly and assess for heat illness. Suspected heat stroke requires emergency medical care and rapid cooling.",
+    "choices": {
+      "PPE should be removed as soon as possible": "Remove unnecessary PPE and move to a cooler area while arranging assessment",
+      "Cool water should be given immediately": "Add insulating layers",
+      "The firefighter should be laid down and covered": "Return immediately to the hot zone",
+      "A misting fan should be used before PPE is removed": "Keep all gear tightly closed to retain heat"
+    }
+  },
+  "[\"Which seven indications of heat stroke are listed?\",\"Heat-related conditions\",\"Reduced or absent sweating, 105 degrees F or higher, rapid pulse, hot dry skin, headache, confusion, unconsciousness, and convulsions\"]": {
+    "prompt": "Which signs in an overheated firefighter most strongly raise concern for heat stroke rather than uncomplicated heat exhaustion?",
+    "why": "Heat stroke is a medical emergency. Mental status changes are a major warning sign; sweating may continue, and a specific temperature threshold is not required to initiate emergency care and rapid cooling.",
+    "choices": {
+      "Reduced or absent sweating, 105 degrees F or higher, rapid pulse, hot dry skin, headache, confusion, unconsciousness, and convulsions": "Altered mental status or seizures with severe overheating, whether the skin is dry or sweaty",
+      "Reduced sweating, high temperature, slow pulse, cold clammy skin, headache, nausea, and unconsciousness": "Mild thirst alone with normal behavior",
+      "Heavy sweating, high temperature, rapid pulse, headache, cramps, confusion, and convulsions": "Localized soreness in a finger",
+      "Absent sweating, low temperature, rapid pulse, hot skin, dizziness, weakness, and fainting": "Brief sneezing in a cool room"
+    }
+  },
+  "[\"Which two cold-related conditions are named?\",\"Cold-related conditions\",\"Hypothermia and frostbite\"]": {
+    "prompt": "Which two conditions are injuries or illnesses associated with cold exposure?"
+  },
+  "[\"What indicates adequate hydration?\",\"Hydration\",\"Frequent urination\"]": {
+    "prompt": "During incident rehabilitation, which statement about hydration is most accurate?",
+    "why": "Hydration assessment considers fluid intake, symptoms and other findings; no single urine observation guarantees hydration.",
+    "choices": {
+      "Frequent urination": "Regular fluid intake and monitoring symptoms help maintain hydration; urine frequency alone is not proof",
+      "The absence of thirst": "Thirst alone reliably rules out dehydration",
+      "A steady body weight": "Dark urine always proves adequate hydration",
+      "Clear skin": "No fluids are needed if the weather is cold"
+    }
+  },
+  "[\"Which three active cooling methods are named?\",\"Cooling\",\"Engaging a misting fan, placing cool wet towels around the head and neck, and dipping the forearms in cool water\"]": {
+    "prompt": "For routine active cooling in a safe firefighter rehabilitation area, which example helps remove body heat?",
+    "why": "Active cooling complements rest and removal of excess PPE. Suspected heat stroke needs emergency care and rapid cooling, not routine rehab alone.",
+    "choices": {
+      "Engaging a misting fan, placing cool wet towels around the head and neck, and dipping the forearms in cool water": "Use a misting fan or cool wet towels as appropriate",
+      "Engaging a misting fan, applying ice packs to the chest, and dipping the hands in cool water": "Add insulation and close all PPE",
+      "Placing cool wet towels on the head, giving cool fluids, and removing all clothing": "Remain in direct sun with no airflow",
+      "Using a misting fan, immersing the feet in cool water, and applying cold compresses": "Continue heavy work to accelerate sweating"
+    }
+  },
+  "[\"What must be done when forcing windows at non-fire emergencies?\",\"Window systems\",\"Ensure any conscious occupants know that a window is being broken\"]": {
+    "prompt": "When firefighters must break a window at a non-fire rescue and there is time to warn nearby conscious occupants, what should they do before breaking the glass?"
+  },
+  "[\"Where is it best to breach a stud wall?\",\"Breaching walls\",\"At a stud space not adjacent to an outlet or other obvious utility\"]": {
+    "prompt": "If incident command authorizes breaching a non-load-bearing stud wall, which location minimizes an obvious utility hazard?",
+    "why": "Avoid visible or suspected utilities; assess both sides and the structural conditions before any wall breach. Absence of an outlet does not guarantee that a cavity is clear."
+  },
+  "[\"What must be checked before cutting with a rotary saw?\",\"Rotary saw entry\",\"That the blade and fuel cap are tight\"]": {
+    "prompt": "During the pre-use inspection of a fuel-powered rotary saw, which pair of items should be confirmed secure?",
+    "why": "Check the condition, suitability and mounting of the blade, guard, fuel system and other components as specified by the manufacturer."
+  },
+  "[\"Which tools are listed as cutting tools?\",\"Forcible entry tools\",\"Flat-head or pick-head axe, bolt cutters, rotary saws, and reciprocating saws\"]": {
+    "prompt": "Which group consists of forcible-entry tools primarily used for cutting rather than prying, striking or pulling?"
+  },
+  "[\"What is the best option for self-rescue if you are separated from your team?\",\"Self-rescue\",\"To take a normal route of egress to the exterior\"]": {
+    "prompt": "A firefighter becomes separated during interior operations, declares a Mayday as required and identifies a safe, accessible normal exit. Which self-rescue option should be preferred if conditions permit?",
+    "why": "Follow department Mayday and survival procedures, communicate location and conditions, conserve air and use a known safe egress when possible. Do not delay a Mayday while attempting self-rescue.",
+    "choices": {
+      "To take a normal route of egress to the exterior": "Use the known safe normal route to exit the structure",
+      "To breach the nearest wall": "Ignore the exit to search randomly",
+      "To remain in place and activate the PASS device": "Breach a wall even when a clear exit is available",
+      "To search the structure until you find your team again": "Remove SCBA to move faster"
+    }
+  },
+  "[\"Which three normal egress actions are named?\",\"Self-rescue\",\"Follow a hose line back to an open doorway, descend a ladder, or locate a window or door\"]": {
+    "prompt": "During firefighter self-rescue, which group contains examples of ordinary egress paths if they are safe and accessible?",
+    "why": "Normal exit paths are preferred when safe and accessible. Declare a Mayday when required; conditions dictate the best route.",
+    "choices": {
+      "Follow a hose line back to an open doorway, descend a ladder, or locate a window or door": "Follow a known hose line to an exit, use an accessible ladder or locate an exterior doorway",
+      "Follow a hose line, descend a stairway, or locate a window": "Move farther into an unknown fire compartment and shut off breathing air",
+      "Follow a search rope, descend a ladder, or locate a door": "Climb into an unassessed void and discard the radio",
+      "Follow a wall, descend a ladder, or locate an exterior door": "Enter an elevator shaft or an unsupported roof opening"
+    }
+  },
+  "[\"What below-grade location is named as an access and escape point for ladders?\",\"Non-firefighting uses\",\"A maintenance hole\"]": {
+    "prompt": "Which below-grade structure opening may require a ladder for access and escape?"
+  },
+  "[\"What is essential when using any ladder?\",\"Ladder construction\",\"Following the manufacturer's instructions and cautions\"]": {
+    "prompt": "When choosing and operating a particular ground ladder model, whose equipment-specific instructions and cautions should be followed?"
+  },
+  "[\"What must be done with a tool being carried down?\",\"Descending a ladder\",\"Establish a secure grip that allows good contact with the ladder\"]": {
+    "prompt": "If department procedure allows carrying a tool while descending a ground ladder, how should the tool be held?",
+    "why": "Maintain secure contact with the ladder and use the approved tool-carrying method. Hoist or lower equipment separately when this is safer or required."
+  },
+  "[\"What is essential for working with ladders?\",\"PPE and ladders\",\"Personal protective equipment\"]": {
+    "prompt": "What personal safety protection should firefighters wear when handling and working with ground ladders?"
+  },
+  "[\"What is essential when working with ladders?\",\"Lifting ladders\",\"Teamwork\"]": {
+    "prompt": "When several firefighters lift and raise a ground ladder together, what crew behavior helps coordinate the movement safely?"
+  },
+  "[\"What is the first step in using a ladder?\",\"Using ground ladders\",\"Selecting the best ladder for the job from those available\"]": {
+    "prompt": "Before removing a ground ladder from the apparatus for an assignment, what should the crew determine?"
+  },
+  "[\"What should be done if hazards are identified at a placement site?\",\"Placing a ladder\",\"Try to find a different location\"]": {
+    "prompt": "If size-up reveals an electrical or other unacceptable hazard at the intended ground-ladder placement site, what should the crew do?"
+  },
+  "[\"Which devices are named as presenting lithium-ion battery challenges?\",\"Lithium-ion batteries\",\"E-bikes and other lithium-ion operated devices\"]": {
+    "prompt": "Which group of devices can contain rechargeable lithium-ion batteries and present battery-fire hazards?"
+  },
+  "[\"Which materials are given as examples of stacked or piled materials?\",\"Stacked or piled materials\",\"Plastics, tires, and packaging materials\"]": {
+    "prompt": "Which group consists of solid combustible materials that may be stored in large stacked or piled quantities?"
+  },
+  "[\"What is essential for fires in large buildings?\",\"Fires in large buildings\",\"Well-organized preincident plans\"]": {
+    "prompt": "Which planning resource provides firefighters advance information about access, hazards and building layout before a large-building fire?"
+  },
+  "[\"What should be done if a basement has no external windows or doors?\",\"Basement fires\",\"Cut a small opening in the floor above\"]": {
+    "prompt": "A basement fire has no obvious exterior door or window at the fire level. What should incident command evaluate before committing firefighters above the fire?",
+    "why": "Basement fires may weaken floors and create hazardous flow paths. Evaluate access and floor integrity; specialized openings are not automatic and require an appropriate command decision.",
+    "choices": {
+      "Cut a small opening in the floor above": "Alternative water-application access and the stability of the floor above the fire",
+      "Advance a line down the interior stairway anyway": "Whether firefighters can assume the floor is safe because there is no visible flame",
+      "Allow the fire to burn until the floor collapses": "How to cut the floor without assessing the structure",
+      "Shut down the attack and go defensive at once": "Whether the basement should be entered regardless of conditions"
+    }
+  },
+  "[\"What must be done with the trash after the fire is knocked down?\",\"Trash container fires\",\"Overhaul it to make sure it is completely extinguished\"]": {
+    "prompt": "After the main fire in a trash container has been knocked down and conditions are safe, what process addresses remaining hot spots?"
+  },
+  "[\"What must be checked about the hose when advancing down a stairway?\",\"Advancing down a stairway\",\"That it does not get caught in a kink or on a friction point\"]": {
+    "prompt": "When advancing an attack hose line down a stairway, which hose movement issue should the crew check for?"
+  },
+  "[\"What is the first step in Skill Drill 13-26?\",\"Replacing a defective section\",\"Shut down or clamp off the damaged hose line\"]": {
+    "prompt": "Before disconnecting a defective attack-hose section for replacement, what must the crew coordinate with the pump operator and command?",
+    "why": "An approved isolation and depressurization procedure is required before disconnecting hose. Coordinate to maintain crew protection and water supply.",
+    "choices": {
+      "Shut down or clamp off the damaged hose line": "Stop or isolate water flow and relieve trapped pressure before disconnecting",
+      "Remove the damaged section of hose": "Disconnect the pressurized coupling",
+      "Restore the water flow": "Restore water flow before removing the damaged section",
+      "Mark the damaged hose as defective and report it to the officer": "Use more pump pressure to force the damaged section apart"
+    }
+  },
+  "[\"What must be done often with the triple-layer hose load?\",\"Triple-layer hose load\",\"It must be practiced\"]": {
+    "prompt": "What helps a crew become proficient at deploying a triple-layer hose load?"
+  },
+  "[\"What is the first priority when the command is given to advance the charged line?\",\"Charging the hose line\",\"Safety\"]": {
+    "prompt": "When ordered to advance a charged attack line, which consideration takes priority over speed or convenience?"
+  },
+  "[\"Which two pieces of firefighting equipment are listed among search tools?\",\"Search and rescue tools\",\"Hose lines and ladders\"]": {
+    "prompt": "Which two common firefighting tools help provide orientation or access and egress during a structural search?"
+  },
+  "[\"What must be done with any evidence found during a secondary search?\",\"Secondary search\",\"Protect it\"]": {
+    "prompt": "During a secondary search, how should firefighters handle possible fire-investigation evidence that does not interfere with rescue or immediate safety?"
+  },
+  "[\"What should be done even if the victim can walk without assistance?\",\"Rescue techniques\",\"Still take the person's arm or use the one-person walking assist\"]": {
+    "prompt": "A conscious ambulatory victim needs assistance walking out of a hazardous area, and it is safe to guide them. What technique may the firefighter use?",
+    "why": "Choose rescue methods according to urgency, victim status and hazards; guide a victim when assistance is appropriate rather than assuming all ambulatory victims require the same technique.",
+    "choices": {
+      "Still take the person's arm or use the one-person walking assist": "Offer arm support or a one-person walking assist as appropriate",
+      "Allow them to walk ahead of you toward the exit": "Send the victim into an unfamiliar route alone",
+      "Direct them verbally to the nearest exterior door": "Require the victim to carry firefighting equipment",
+      "Have them follow the hose line out of the building": "Leave the victim without communicating a safe exit"
+    }
+  },
+  "[\"What is important for occupants who shelter in place?\",\"Shelter-in-place\",\"That they isolate in the room away from the fire and practice good door control\"]": {
+    "prompt": "When occupants cannot safely escape a building fire and are instructed to shelter temporarily in a room, what helps reduce smoke exposure?",
+    "why": "Close the door between occupants and the fire, communicate location and follow emergency instructions. Shelter-in-place is not a substitute for safe evacuation when available."
+  },
+  "[\"Which pair of observations is listed together for occupant information?\",\"Search and rescue size-up\",\"An overflowing mailbox and locked doors\"]": {
+    "prompt": "During search and rescue size-up, which observation can suggest a building’s occupancy status but cannot prove whether anyone is inside?",
+    "why": "External clues can inform size-up but cannot establish that a structure is unoccupied. Continue the assigned search and accountability process.",
+    "choices": {
+      "An overflowing mailbox and locked doors": "An overflowing mailbox and locked doors",
+      "An open garage door and an unlocked gate": "Confirmation from command that every occupant is accounted for",
+      "A lit porch light and an open front window": "A completed primary and secondary search",
+      "A parked bicycle and an unattended stroller": "A verified evacuation roster"
+    }
+  },
+  "[\"In Skill Drill 17-6, what is the first step?\",\"Skill Drill 17-6 extremity carry\",\"Two firefighters help the victim to sit up\"]": {
+    "prompt": "For a planned two-person extremity carry of a suitable victim in a safe area, the victim is lying down and no spinal injury is suspected. What position is established before the carry?",
+    "why": "The extremity carry is suitable only in appropriate circumstances. Victim condition, hazards, available equipment and EMS protocol determine the safest method."
+  },
+  "[\"Which master stream appliance is mentioned for use on trash container fires?\",\"Trash container fires\",\"The deck gun\"]": {
+    "prompt": "Which apparatus-mounted master stream appliance is called a deck gun and may be considered for a large trash-container fire when conditions warrant?"
+  },
+  "[\"What happens if the flow of foam is interrupted?\",\"Backup foam resources\",\"The fire can destroy the foam that has already been applied\"]": {
+    "prompt": "During a flammable-liquid fire attack using a foam blanket, what can happen if foam application stops before adequate coverage is established?"
+  },
+  "[\"What happens if risks outweigh the possibility of civilian rescue or fire control?\",\"Offensive or defensive\",\"Defensive exterior operations become the only safe option\"]": {
+    "prompt": "When incident command determines an interior attack presents unacceptable risk and exterior suppression is appropriate, which strategy avoids committing crews inside?"
+  },
+  "[\"What must be done before attacking a fire involving power lines or transformers?\",\"Electrical fire suppression\",\"The power must be disconnected\"]": {
+    "prompt": "Before treating electrical equipment such as a transformer as de-energized during a fire, what confirmation is needed?",
+    "why": "Treat electrical equipment as energized until isolated and verified by qualified personnel. Maintain safe distances and follow utility and incident command procedures.",
+    "choices": {
+      "The power must be disconnected": "The appropriate utility or qualified personnel have verified electrical isolation",
+      "The structure must be completely ventilated": "The visible flames have stopped",
+      "The exposures must all be fully wetted down": "A nearby light is off",
+      "The collapse zone must be cleared of debris": "A firefighter has sprayed water near the equipment"
+    }
+  },
+  "[\"What happens if the internal pressure exceeds the strength of the container?\",\"BLEVE\",\"The container can rupture and produce a fireball\"]": {
+    "prompt": "In a heated pressurized container holding a liquefied flammable gas, what can happen if pressure and weakening of the vessel cause it to fail catastrophically?",
+    "why": "A boiling liquid expanding vapor explosion can occur when a vessel containing a pressurized liquid fails. A fireball is possible if a flammable release ignites, but is not required for a BLEVE.",
+    "choices": {
+      "The container can rupture and produce a fireball": "The vessel can rupture in a BLEVE, potentially producing a fireball if the released fuel ignites",
+      "The relief valve opens wider": "The container always releases harmless vapor slowly",
+      "The container slowly deflates": "The cylinder becomes permanently stronger",
+      "The liquid inside freezes and expands": "The contents necessarily freeze"
+    }
+  },
+  "[\"What should be done if the gas flow cannot be shut off?\",\"Natural gas\",\"Cool exposures, limit spread, and await gas company personnel\"]": {
+    "prompt": "If a natural-gas fire cannot be safely isolated by authorized personnel, which defensive action may command direct while awaiting the gas utility?",
+    "why": "Maintain safe distances, isolate the area, protect exposures from safe positions as appropriate, and coordinate with the utility. Extinguishing a flowing gas flame without stopping the leak can create an explosive atmosphere."
+  },
+  "[\"What is set according to the container label?\",\"Skill drill 23-4 in-line foam eductor\",\"The metering device on the eductor\"]": {
+    "prompt": "On an in-line foam eductor, which control is adjusted to the foam concentrate percentage specified by the manufacturer?"
+  },
+  "[\"What is the first step in negative-pressure ventilation?\",\"Negative-pressure ventilation\",\"Locate the seat of the fire\"]": {
+    "prompt": "Before selecting the placement and direction of a negative-pressure smoke ejector at a structure fire, what critical information must the ventilation team coordinate with command?",
+    "why": "Locate the fire and coordinate ventilation with suppression. The exact procedure depends on conditions, equipment and command.",
+    "choices": {
+      "Locate the seat of the fire": "Fire location, flow path and the suppression plan",
+      "Hang the smoke ejector in the opening": "Only the color of the smoke ejector",
+      "Start the fan and check the cone of air": "Only the length of the electrical cord",
+      "Open a window on the windward side": "The brand of the apparatus"
+    }
+  },
+  "[\"What happens if the fuel is in a corner of the compartment?\",\"Stages of fire\",\"It can only entrain from two sides, so it will grow faster\"]": {
+    "prompt": "Compared with a similar fuel package away from walls, why may fire growth be faster when the fuel is in a compartment corner?",
+    "why": "Wall and corner effects may restrict entrainment and increase radiant heat feedback, influencing fire growth. The outcome depends on fuel and ventilation.",
+    "choices": {
+      "It can only entrain from two sides, so it will grow faster": "Walls restrict air entrainment and can increase heat feedback to the fuel",
+      "It can entrain from four sides, so it will grow more slowly": "Corners eliminate heat transfer",
+      "It cannot entrain any air and so it will not grow at all": "Corner fires cannot receive oxygen",
+      "It entrains air at the same rate as a fuel in the center": "The fuel always burns more slowly in a corner"
+    }
+  },
+  "[\"Which examples of mechanical energy producing heat are given?\",\"Energy\",\"A fan belt rubbing against a seized pulley, and vehicle tires spinning on pavement\"]": {
+    "prompt": "Which pair of examples involves friction converting mechanical energy into heat?"
+  },
+  "[\"How is the LEL described in the chapter review?\",\"Gas-fuel fires\",\"The minimum percentage of gaseous fuel that must be present for the mixture to be flammable\"]": {
+    "prompt": "What does the lower explosive limit (LEL), also called the lower flammable limit, describe for a fuel-air mixture?"
+  },
+  "[\"Which roof openings are named as vertical ventilation pathways?\",\"Vertical ventilation\",\"Skylights, scuttles, or monitors\"]": {
+    "prompt": "Which group consists of existing roof openings that may be assessed as potential vertical ventilation points?",
+    "why": "Existing roof openings may provide ventilation access if safe and appropriate; ventilation must be coordinated with fire suppression.",
+    "choices": {
+      "Skylights, scuttles, or monitors": "Skylights, roof scuttles and roof monitors",
+      "Parapets, chimneys, or vent stacks": "Foundation footings, floor joists and basement slabs",
+      "Bulkheads, dormers, or cupolas": "Interior partitions, studs and floor tiles",
+      "Ridge vents, soffit vents, or gable vents": "Sills, baseboards and stair treads"
+    }
+  },
+  "[\"Which examples of Class B fuels are given?\",\"Classes of fire\",\"Gasoline, kerosene, diesel fuel, grease, tar, lacquer, oil-based paints, and motor oil\"]": {
+    "prompt": "Which group consists primarily of flammable or combustible liquid fuels associated with Class B fires?"
+  },
+  "[\"What happens if oxygen is introduced to a backdraft condition?\",\"Backdrafts and flashovers\",\"The fuel can ignite and explode\"]": {
+    "prompt": "Why can introducing air into a hot, ventilation-limited compartment with accumulated unburned fire gases create a backdraft hazard?"
+  },
+  "[\"Which building element is given as an example of compressive force at work?\",\"Types of forces\",\"Walls in a house\"]": {
+    "prompt": "Which example illustrates a building member primarily carrying a compressive load?",
+    "why": "Compression squeezes material together; tension pulls it apart. Building members can experience multiple forces depending on their loading.",
+    "choices": {
+      "Walls in a house": "A load-bearing wall supporting the weight above it",
+      "The horizontal leg of a triangle-shaped roof assembly spanning the structure below": "A suspended cable being pulled at both ends",
+      "The junction between a second-story floor and the walls that the floor is framed into": "A beam twisting about its long axis",
+      "A steel cable stretched under tension inside a reinforced concrete floor assembly": "A bolt being pulled apart"
+    }
+  },
+  "[\"What should be done during reduced visibility on a roof?\",\"Vertical ventilation hazards\",\"Stay low and use caution\"]": {
+    "prompt": "A roof ventilation crew experiences reduced visibility. What is the safest decision-making principle?",
+    "why": "Poor visibility can conceal openings, edges and deck damage. Maintain crew integrity, reassess hazards, communicate and withdraw if conditions are unsafe.",
+    "choices": {
+      "Stay low and use caution": "Assess footing, roof integrity and egress; withdraw if safe operation cannot be maintained",
+      "Switch to a hand tool instead of a saw": "Keep cutting regardless of changing conditions",
+      "Withdraw from the roof immediately": "Move faster without checking the roof",
+      "Call for a positive-pressure fan below": "Separate from the crew to find the edge"
+    }
+  },
+  "[\"Which natural forces are given as examples of live loads?\",\"Types of loads\",\"Snow, wind, and rain\"]": {
+    "prompt": "Which group may impose temporary or varying environmental loads on a building?",
+    "why": "Permanent structural and fixed equipment weights are dead loads; snow, wind and rain are variable environmental loads. Building codes distinguish specific environmental load categories.",
+    "choices": {
+      "Snow, wind, and rain": "Accumulated snow, wind pressure and rainwater",
+      "Gravity acting downward continuously on every component in the entire structure": "The permanent weight of the framing itself",
+      "The compressive and tensile forces carried internally by the framing members": "The permanent weight of the concrete foundation",
+      "Heat and the products of combustion generated inside the building during a fire": "The fixed weight of all built-in building components"
+    }
+  },
+  "[\"What should be done frequently while working on a roof?\",\"Vertical ventilation hazards\",\"Sound and test the roof integrity\"]": {
+    "prompt": "While operating on a roof as authorized by command, what ongoing action helps identify changes in the roof surface?",
+    "why": "Sounding may identify surface changes but does not establish load-bearing capacity. Continuously reassess and withdraw when conditions become unsafe.",
+    "choices": {
+      "Sound and test the roof integrity": "Sound and assess the roof repeatedly while monitoring fire conditions and egress",
+      "Report the progress of the cut to command": "Assume that one initial sounding guarantees stability",
+      "Check the wind direction with a smoke indicator": "Ignore sagging and changes in the roof",
+      "Rotate the crew members working the saw": "Use only the sound of the saw to judge roof strength"
+    }
+  },
+  "[\"Which of these is listed among the example occupancy classifications?\",\"Occupancy\",\"A nursing home\"]": {
+    "prompt": "Which choice describes an occupancy classification based on how a building is used, rather than a construction component?"
+  },
+  "[\"What is important to understand about a single building and construction types?\",\"Hybrid building construction\",\"A single building may contain more than one type of construction\"]": {
+    "prompt": "Why should a firefighter not assume that every portion of a building is of the same construction type?"
+  },
+  "[\"Which two poisonous gases are named as present in unknown quantities?\",\"Overhaul health hazards\",\"Carbon monoxide and hydrogen cyanide\"]": {
+    "prompt": "During overhaul of a structure fire, which two highly toxic combustion gases can remain present even after visible smoke has decreased?",
+    "why": "Carbon monoxide and hydrogen cyanide are important respiratory hazards; use SCBA until monitoring and department procedures establish safe conditions."
+  },
+  "[\"Which two categories of gas detection device are named?\",\"Gas detection\",\"Single-gas detection devices and multi-gas meters\"]": {
+    "prompt": "Which two broad types of direct-reading gas meters are classified by how many gases they can measure?"
+  },
+  "[\"What should be done with hose nozzles when they are not in use?\",\"Preventing water damage\",\"Turn them off\"]": {
+    "prompt": "During salvage after suppression, when an attack line is not actively being used and the crew has been directed to stop application, how can unnecessary water damage be reduced?"
+  },
+  "[\"What structural option is listed for removing water from a building?\",\"Removing water\",\"Cutting openings in exterior walls\"]": {
+    "prompt": "During salvage, accumulated water cannot drain through existing safe routes. What option may be evaluated by command if structural assessment permits?",
+    "why": "Use suitable existing drainage where possible and avoid unnecessary damage or structural hazards. Any new opening must be authorized and assessed.",
+    "choices": {
+      "Cutting openings in exterior walls": "Create a controlled exterior drainage opening where authorized",
+      "Removing a section of the roof decking": "Cut a load-bearing wall without assessment",
+      "Opening the ceiling of the floor below": "Remove roof decking to drain a lower floor",
+      "Breaching an interior load-bearing wall": "Open every wall indiscriminately"
+    }
+  },
+  "[\"Which two forms of ventilation are named for limiting smoke damage?\",\"Limiting smoke and heat damage\",\"Exhaust fans and natural ventilation\"]": {
+    "prompt": "After suppression has been coordinated and the fire is controlled, which pair can help remove residual smoke to limit property damage when authorized?",
+    "why": "Ventilation is coordinated with suppression and command to avoid worsening fire conditions; after control it may reduce smoke damage.",
+    "choices": {
+      "Exhaust fans and natural ventilation": "Mechanical exhaust fans and natural ventilation through appropriate openings",
+      "Hydraulic ventilation and trench cuts": "Trench cuts made without assessing roof integrity",
+      "Vertical ventilation and the roof hatch": "Increasing fire growth by opening compartments during uncontrolled burning",
+      "Positive pressure and negative pressure": "Sealing occupants in smoke-filled rooms"
+    }
+  },
+  "[\"What hazard is named involving void spaces during salvage?\",\"Salvage safety\",\"Becoming trapped in one\"]": {
+    "prompt": "When a firefighter enters or accesses a restricted building void during salvage, which personal safety hazard must be considered?"
+  },
+  "[\"Which examples of potential energy are given?\",\"Energy\",\"A raised weight and a coiled spring\"]": {
+    "prompt": "Which pair represents stored mechanical energy rather than energy of motion?"
+  },
+  "[\"What example of water hammer is given?\",\"Water hammer\",\"A water valve suddenly closed\"]": {
+    "prompt": "Which action can create a water-hammer pressure surge in a flowing water supply system?"
+  },
+  "[\"What is important for water shuttle operations?\",\"Water shuttle operations\",\"Practice\"]": {
+    "prompt": "Which crew preparation helps coordinate tanker/tender filling, travel and dumping during a water shuttle?"
+  },
+  "[\"Which location is given as an example of where hydrants are placed?\",\"Hydrant locations\",\"Every street intersection\"]": {
+    "prompt": "In many municipal water systems, which location may be a common fire hydrant placement to improve access?",
+    "why": "Hydrant spacing and locations vary with local design, water demand and the authority having jurisdiction. Intersections are common locations, not a universal requirement.",
+    "choices": {
+      "Every street intersection": "Near a street intersection where permitted by the local design",
+      "Every driveway": "Inside an inaccessible locked basement",
+      "Every block corner on one side of the street": "On the roof of every dwelling",
+      "Every point where a secondary feeder meets a distributor pipe": "Only at the center of a traffic lane"
+    }
+  },
+  "[\"Which of these are listed as water sources for a municipal system?\",\"Water sources\",\"Wells, rivers, streams, lakes, and human-made water storage facilities\"]": {
+    "prompt": "Which group includes possible raw water sources or storage sources for a municipal water supply?"
+  },
+  "[\"In which direction is the sweep made according to the chapter summary?\",\"PASS\",\"Side to side\"]": {
+    "prompt": "When using a portable extinguisher with the PASS technique, in which direction is the nozzle swept across the base of the fire?"
+  },
+  "[\"Which three ordinary hazard examples does the chapter review give?\",\"Ordinary hazard areas\",\"Retail stores, restaurant kitchens, and parking garages\"]": {
+    "prompt": "Which example would commonly have more combustible material than a typical light-hazard office, assuming normal use?",
+    "why": "Extinguisher hazard classification depends on actual combustibles, fuel quantities and fire severity, not just an occupancy name.",
+    "choices": {
+      "Retail stores, restaurant kitchens, and parking garages": "A retail sales floor with ordinary combustible stock",
+      "Retail stores, restaurant kitchens, and auto showrooms": "A nearly empty low-fuel office",
+      "Restaurant kitchens, parking garages, and research facilities": "A bare concrete parking slab with no vehicles or other fuel",
+      "Retail stores, parking garages, and hotel laundry rooms": "An empty exterior walkway"
+    }
+  },
+  "[\"How do dry powders extinguish a fire according to the agent summary?\",\"Dry-powder extinguishers\",\"They create a fire-smothering crust\"]": {
+    "prompt": "How can an appropriate Class D dry-powder extinguishing agent control a combustible-metal fire?",
+    "why": "Dry powder agents are metal-specific; some form a crust that limits air contact and heat transfer. Select the approved agent for the metal involved."
+  },
+  "[\"Which five light hazard occupancies are named on the lecture slides?\",\"Light hazard areas\",\"Offices, classrooms, churches, assembly halls, and hotel guest rooms\"]": {
+    "prompt": "Which example commonly represents a light extinguisher-hazard area when combustible quantities and fire intensity are low?",
+    "why": "The hazard classification depends on actual fuel loading and fire risk; an office is a common light-hazard example.",
+    "choices": {
+      "Offices, classrooms, churches, assembly halls, and hotel guest rooms": "An ordinary office with limited combustible contents",
+      "Offices, classrooms, churches, retail stores, and hotel guest rooms": "A flammable-liquid processing area",
+      "Offices, classrooms, churches, assembly halls, and hotel laundry rooms": "A high-piled combustible storage area",
+      "Offices, classrooms, libraries, assembly halls, and hotel guest rooms": "A combustible-metal processing facility"
+    }
+  },
+  "[\"What is the final step after shutting off the electricity?\",\"Skill Drill 14-11: shutting off electrical utilities\",\"Notify command that the electricity is shut off\"]": {
+    "prompt": "After authorized electrical isolation has been completed, who should be informed so incident operations can be coordinated?"
+  },
+  "[\"What must be done before shutting off gas utilities?\",\"Skill Drill 14-10: shutting off gas utilities\",\"Don PPE including SCBA and enter the personnel accountability system\"]": {
+    "prompt": "Before an authorized firefighter approaches a building gas shutoff at a hazardous fire scene, which protective and accountability requirements must be met?",
+    "why": "Follow command, department, utility and safety procedures. Use appropriate PPE and SCBA for hazardous atmospheres, and maintain accountability. Do not approach when conditions are unsafe."
+  },
+  "[\"What is the final step after shutting off the gas?\",\"Skill Drill 14-10: shutting off gas utilities\",\"Notify command that the gas is shut off\"]": {
+    "prompt": "After completing an authorized building gas shutoff, what should the firefighter report to incident command?"
+  },
+  "[\"Which safety system is named for electrical work?\",\"Electrical service\",\"A lock out tag out system\"]": {
+    "prompt": "Which system helps prevent isolated electrical equipment from being unintentionally re-energized during servicing?"
+  },
+  "[\"What should be done with a transformer fire on a pole?\",\"Transformer fires\",\"Allow it to burn until the power is disconnected\"]": {
+    "prompt": "A pole-mounted transformer is burning and the utility has not yet confirmed electrical isolation. Which approach protects firefighters from the electrical hazard?",
+    "why": "Treat the equipment as energized; command coordinates with the utility and follows appropriate defensive procedures.",
+    "choices": {
+      "Allow it to burn until the power is disconnected": "Keep a safe distance, isolate the area and coordinate with the utility",
+      "Apply a master stream from the ground below": "Approach and touch the pole to assess current",
+      "Cut the pole down once the area is cleared": "Apply a handline directly to energized equipment from close range",
+      "Cover the transformer with Class A foam": "Attempt to cut the pole down"
+    }
+  },
+  "[\"What should be done if the electrical service cannot be shut off?\",\"Shutting off electrical service\",\"Notify the electrical utility\"]": {
+    "prompt": "If firefighters cannot safely isolate a building’s electrical service, which organization should incident command request?"
+  },
+  "[\"Which three design features are named on the lecture slides?\",\"Wildland fire apparatus\",\"All-wheel drive, underside protection, and high road clearance\"]": {
+    "prompt": "Which set of design features helps wildland apparatus travel on rough terrain?",
+    "why": "Wildland apparatus may have specialized terrain and protection features; actual specifications vary.",
+    "choices": {
+      "All-wheel drive, underside protection, and high road clearance": "All-wheel drive, underbody protection and high ground clearance",
+      "All-wheel drive, crew cabs, and high road clearance": "Low ground clearance and smooth racing tires",
+      "Underside protection, high road clearance, and foam systems": "A low suspension and no protection underneath",
+      "All-wheel drive, underside protection, and pump-and-roll capability": "An extended low street-only chassis"
+    }
+  },
+  "[\"Which three fuels are named as burning in a ground cover fire?\",\"History of wildland fire management\",\"Grass, leaves, and branches\"]": {
+    "prompt": "Which group contains common surface fuels in a ground-cover fire?",
+    "why": "Surface fuel also includes brush, needles, litter and other combustible vegetation.",
+    "choices": {
+      "Grass, leaves, and branches": "Grass, fallen leaves and small branches",
+      "Grass, brush, and timber": "Deep underground bedrock and gravel",
+      "Leaves, needles, and duff": "Concrete pavement and steel guardrails",
+      "Grass, leaves, and shallow tree roots": "Water, soil minerals and bare sand"
+    }
+  },
+  "[\"Which two attacks are named as offensive strategies for wildland fires?\",\"Direct attack tactics\",\"The anchor, flank, tandem, and pincer attack and the flanking attack\"]": {
+    "prompt": "Which wildland fire attack method starts at a secure anchor point and works along the fire’s flanks, where conditions allow?",
+    "why": "Flanking from an anchor point is a direct attack tactic in appropriate conditions. Use approved wildland safety procedures and maintain escape routes and safety zones.",
+    "choices": {
+      "The anchor, flank, tandem, and pincer attack and the flanking attack": "Flanking attack",
+      "The flanking attack and the parallel attack": "Unanchored frontal attack from the head",
+      "The pincer attack and the frontal attack": "An interior structural attack",
+      "The flanking attack and the backfiring attack": "Uncoordinated ignition of unburned fuel"
+    }
+  },
+  "[\"Which four synthetic fibers are named?\",\"Synthetic fiber rope\",\"Nylon, polyester, polypropylene, and polyethylene\"]": {
+    "prompt": "Which group consists only of synthetic fibers used in rope manufacturing?",
+    "why": "Synthetic ropes use manufactured polymers; natural fiber ropes use plant or animal fibers. Life-safety rope selection depends on its rating and approved use.",
+    "choices": {
+      "Nylon, polyester, polypropylene, and polyethylene": "Nylon, polyester, polypropylene and polyethylene",
+      "Nylon, polyester, polypropylene, and aramid": "Manila, cotton, hemp and sisal",
+      "Nylon, polyester, polyethylene, and Kevlar": "Cotton, nylon, hemp and sisal",
+      "Nylon, polypropylene, polyethylene, and Dacron polyester": "Manila, wool, hemp and silk"
+    }
+  },
+  "[\"What should be done once a method of tying a knot is found?\",\"Knots\",\"Use it all the time\"]": {
+    "prompt": "Why should firefighters practice approved knot-tying methods consistently?",
+    "why": "Use knots approved for the task and inspect their correctness; consistent practice builds proficiency.",
+    "choices": {
+      "Use it all the time": "To develop reliable, correctly dressed and secured knots under varied conditions",
+      "Practice it once a year": "So knots never need inspection",
+      "Teach it to the rest of the crew": "To eliminate the need to learn different knots for different uses",
+      "Record it in the rope record": "To justify using any knot for life safety"
+    }
+  },
+  "[\"What must be done before a rope is put away?\",\"Cleaning rope\",\"It should be dried\"]": {
+    "prompt": "Before placing a cleaned wet fire-service rope into storage, what moisture-related step should be completed?",
+    "why": "Dry according to manufacturer instructions before storage; also inspect and document rope condition."
+  },
+  "[\"What is the first step?\",\"Skill Drill 8-9 Clove Hitch Around an Object\",\"Wrap the working end of the rope around the object\"]": {
+    "prompt": "When tying a clove hitch around an object using the working end, what initial action starts the wrap?"
+  },
+  "[\"What must be done with a roof ladder's hooks before hoisting?\",\"Hoisting\",\"They should be in the retracted position\"]": {
+    "prompt": "When hoisting a roof ladder before placement on a roof, how should its folding roof hooks be positioned according to the described hoisting procedure?"
+  },
+  "[\"What must be checked before an SCBA cylinder is refilled?\",\"SCBA inspection and maintenance\",\"The hydrostatic test date\"]": {
+    "prompt": "Before refilling an SCBA air cylinder, which inspection date must be checked to confirm the cylinder is within its required periodic test interval?"
+  },
+  "[\"In Skill Drill 3-10, what should happen when the regulator or face piece is removed?\",\"Skill Drill 3-10 operational inspection\",\"Air should flow freely\"]": {
+    "prompt": "For an SCBA operational inspection, how should the firefighter judge whether regulator airflow is functioning correctly?",
+    "why": "Regulator operation differs by model; perform the specific approved operational check in a safe atmosphere.",
+    "choices": {
+      "Air should flow freely": "Perform the manufacturer-prescribed airflow and shutoff checks for that model",
+      "Air should stop flowing immediately": "Assume that air must flow continuously from every disconnected regulator",
+      "The low-air alarm should sound": "Skip checks if the cylinder gauge reads full",
+      "The heads-up display should go blank": "Use a damaged facepiece to test leakage"
+    }
+  },
+  "[\"In Skill Drill 3-11, what must be done with the ends of the high-pressure supply hose?\",\"Skill Drill 3-11 cylinder change\",\"Keep them clean\"]": {
+    "prompt": "During an SCBA cylinder change in a safe area, how should the exposed high-pressure hose connections be protected from contamination?"
+  },
+  "[\"What should happen at the scene before PPE is doffed?\",\"Inspecting and cleaning PPE\",\"Another firefighter should spray down the protective clothing\"]": {
+    "prompt": "After leaving the contaminated fire area, what gross-decontamination step may a firefighter perform before doffing contaminated structural PPE if circumstances and department procedure permit?",
+    "why": "Use the department-approved exposure reduction process before doffing where practicable; do not compromise life safety or remove SCBA until safe.",
+    "choices": {
+      "Another firefighter should spray down the protective clothing": "Have a partner help remove surface contamination using the approved method",
+      "Each item should be inspected for damage and wear": "Brush contaminated gear onto exposed skin",
+      "The firefighter should rest for at least ten minutes": "Remove respiratory protection while still in a hazardous atmosphere",
+      "The clothing should be allowed to dry completely": "Place contaminated PPE directly into a clean apparatus cab"
+    }
+  },
+  "[\"According to what are all ladder components cleaned?\",\"Skill Drill 12-1: clean, inspect, maintain, store\",\"National standards and the manufacturer's recommendations\"]": {
+    "prompt": "Which guidance governs the cleaning of a particular ground ladder and its components?"
+  },
+  "[\"What must be done with all inspections?\",\"Inspection and maintenance\",\"They should be recorded\"]": {
+    "prompt": "How should completed ground-ladder inspections be documented?"
+  },
+  "[\"What is the final step of Skill Drill 12-1?\",\"Skill Drill 12-1: clean, inspect, maintain, store\",\"Complete the maintenance record for the ladder\"]": {
+    "prompt": "After cleaning, inspecting and servicing a ground ladder, which documentation must be completed?"
+  },
+  "[\"What should be done with hand tools before putting them back into service?\",\"Cleaning hand tools\",\"They should be inspected for damage\"]": {
+    "prompt": "After cleaning fire-service hand tools and before returning them to service, what condition check is needed?"
+  },
+  "[\"What must be done if any defects are found in a hose?\",\"Hose care and inspection\",\"The hose must be removed from service\"]": {
+    "prompt": "If inspection reveals damage that may compromise fire hose safety, what should happen to the affected hose?"
+  },
+  "[\"Which mechanical damage is named in the chapter review?\",\"Hose care and inspection\",\"Abrasions and cuts\"]": {
+    "prompt": "Which pair describes physical damage to the exterior jacket of a fire hose caused by rough contact or sharp edges?",
+    "why": "Inspect for cuts, abrasions and other damage; remove unsafe hose from service according to department procedure.",
+    "choices": {
+      "Abrasions and cuts": "Abrasions and cuts",
+      "Bulges and cracks": "Normal inspection markings and identification labels",
+      "Kinks and twists": "Water droplets and harmless surface dust",
+      "Loose couplings and worn gaskets": "Manufacturer labels and pressure ratings"
+    }
+  },
+  "[\"What must be checked about gasoline engines after use?\",\"Cleaning power tools\",\"That they are refueled with the correct fuel\"]": {
+    "prompt": "When refueling a gasoline-powered fire-service tool after it has cooled, what fuel requirement should be checked?"
+  },
+  "[\"Which marking tools are named?\",\"Skill drill 11-14 inspecting and marking hose\",\"Colored tape or paint, or other durable and visible marking devices\"]": {
+    "prompt": "Which materials may be used to create durable, visible hose inspection or identification markings when approved?"
+  },
+  "[\"What should be done with fuel for ventilation equipment?\",\"Equipment maintenance\",\"Add a stabilizing agent and rotate it\"]": {
+    "prompt": "How should stored fuel for gasoline-powered ventilation equipment be maintained to help keep the tools service-ready?",
+    "why": "Follow storage, fuel compatibility and maintenance guidance for the equipment and department. Stabilizer use depends on manufacturer instructions.",
+    "choices": {
+      "Add a stabilizing agent and rotate it": "Rotate fuel and use approved stabilizer if specified by the manufacturer",
+      "Drain it completely after each use": "Use any fuel regardless of age or equipment requirements",
+      "Replace it only when the engine will not start": "Leave fuel in open containers",
+      "Store it in the same compartment as the saw": "Mix unspecified additives into the fuel"
+    }
+  },
+  "[\"What should be done with wet hose?\",\"Cleaning and storing hose\",\"It should be hung to dry\"]": {
+    "prompt": "When fire hose that requires drying has been cleaned and is still wet, what should be done before long-term storage?",
+    "why": "Dry hose using equipment and methods appropriate to the hose construction and manufacturer recommendations."
+  },
+  "[\"According to what is lubricant selected and applied?\",\"Skill Drill 12-1: clean, inspect, maintain, store\",\"The recommended material and the manufacturer's recommendations\"]": {
+    "prompt": "When lubricating approved ground-ladder components, what determines the lubricant and application method?"
+  },
+  "[\"What is the final step in cleaning a hose?\",\"Skill drill 11-13 cleaning and drying hose\",\"A final rinse with water\"]": {
+    "prompt": "Once approved detergent has been used to clean fire hose, what washing step removes remaining detergent before drying?"
+  },
+  "[\"What must be done to all metal parts after cleaning?\",\"Cleaning hand tools\",\"They must be dried\"]": {
+    "prompt": "After washing metal fire-service hand tools, what moisture-control step helps prevent corrosion before storage?"
+  },
+  "[\"What must be done to a ladder before it is put away?\",\"Cleaning ladders\",\"Rinse and dry it\"]": {
+    "prompt": "After approved cleaning of a ground ladder, what should be done before returning it to storage?"
+  },
+  "[\"In Skill Drill 17-17, which part of the feet stays on the rungs?\",\"Skill Drill 17-17 unconscious victim\",\"The balls of both feet\"]": {
+    "prompt": "When a firefighter is carrying an unconscious victim down a ground ladder using the single-ladder rescue technique, which part of the firefighter’s feet should contact the rungs to make stepping between rungs easier?",
+    "why": "In the described ladder-rescue technique, the rescuer supports the victim while descending one rung at a time. The balls of the firefighter’s feet contact the rungs for controlled foot movement. This is a specific trained technique, not a general rule for all ladder climbing or every rescue."
+  },
+  "[\"In Skill Drill 17-17, where does the second firefighter wait?\",\"Skill Drill 17-17 unconscious victim\",\"At the window opening\"]": {
+    "prompt": "During a two-firefighter ground-ladder rescue of an unconscious victim from a window, where does the firefighter on the ladder position to receive the victim?"
+  },
+  "[\"In Skill Drill 17-17, how are the second firefighter's legs positioned?\",\"Skill Drill 17-17 unconscious victim\",\"One leg straight and the other horizontal to the ground with the knee at 90 degrees\"]": {
+    "prompt": "In the specified ground-ladder rescue of an unconscious victim, how are the receiving firefighter’s legs positioned before supporting the victim?"
+  },
+  "[\"In Skill Drill 17-17, how is the victim passed onto the ladder?\",\"Skill Drill 17-17 unconscious victim\",\"With the victim's back toward the ladder\"]": {
+    "prompt": "When transferring an unconscious adult from a window to the receiving firefighter on a ground ladder in the described rescue technique, which way does the victim face?",
+    "why": "The victim’s back is toward the ladder in this particular assisted rescue technique; other rescue configurations differ."
+  },
+  "[\"In Skill Drill 17-17, how is the victim's weight handled during the descent?\",\"Skill Drill 17-17 unconscious victim\",\"It is transferred from one leg to the other\"]": {
+    "prompt": "As the firefighter descends the ground ladder supporting an unconscious victim across a leg, how is the victim’s weight shifted between ladder steps?"
+  },
+  "[\"In Skill Drill 17-17, what else can be done with the victim's arms?\",\"Skill Drill 17-17 unconscious victim\",\"They can be secured around the firefighter's neck\"]": {
+    "prompt": "In the described ground-ladder rescue of an unconscious victim, what optional position for the victim’s arms is described to prevent them from dangling?",
+    "why": "This describes one trained technique, not a universal rule. Use the approved rescue method and avoid compromising either person’s airway, balance or safety."
+  },
+  "[\"In Skill Drill 17-17, where are the firefighter's arms positioned?\",\"Skill Drill 17-17 unconscious victim\",\"Under the victim's arms, holding on to the rungs\"]": {
+    "prompt": "While supporting an unconscious victim during the specified single-ground-ladder rescue, how does the descending firefighter position their arms?"
+  },
+  "[\"In Skill Drill 17-16, how many rungs does the second firefighter leave available?\",\"Skill Drill 17-16 conscious victim\",\"At least one\"]": {
+    "prompt": "When guiding a conscious victim from a window onto a ground ladder, how many rungs should the firefighter on the ladder leave available for the victim’s initial footing?"
+  },
+  "[\"In Skill Drill 17-16, how can the firefighter take control of the victim at any time?\",\"Skill Drill 17-16 conscious victim\",\"By leaning in toward the ladder and squeezing the victim against it\"]": {
+    "prompt": "While assisting a conscious victim down a ground ladder, how can the firefighter use their position on the ladder to help control the victim if needed?"
+  },
+  "[\"In Skill Drill 17-16, what does the first firefighter do?\",\"Skill Drill 17-16 conscious victim\",\"Climbs the ladder, makes contact with the victim, and climbs inside the window to assist\"]": {
+    "prompt": "During a two-firefighter rescue of a conscious victim from a window using a ground ladder, what is the role of the first firefighter who reaches the victim?"
+  },
+  "[\"In Skill Drill 17-16, how does the second firefighter position around the victim?\",\"Skill Drill 17-16 conscious victim\",\"Forms a semi-circle around the victim, with both hands on the beams\"]": {
+    "prompt": "During an assisted ground-ladder descent of a conscious victim, how does the firefighter descending behind the victim position their body and hands?"
+  },
+  "[\"In Skill Drill 17-16, why should contact be made as soon as possible?\",\"Skill Drill 17-16 conscious victim\",\"To calm the victim and encourage them to stay at the window until the rescue can be performed\"]": {
+    "prompt": "Why should firefighters establish verbal contact promptly with a conscious victim awaiting rescue at an upper-story window?"
+  },
+  "[\"In Skill Drill 17-16, where is the tip of the ladder placed?\",\"Skill Drill 17-16 conscious victim\",\"Just below the windowsill\"]": {
+    "prompt": "When positioning a ground ladder to assist a conscious victim out through a window, where is the ladder tip placed relative to the windowsill in the specified rescue technique?"
+  },
+  "[\"In Skill Drill 17-16, where does the firefighter stay in relation to the victim?\",\"Skill Drill 17-16 conscious victim\",\"Always one rung below the victim\"]": {
+    "prompt": "In the specified ladder-rescue technique, where does the assisting firefighter remain relative to the conscious victim while descending?"
+  },
+  "[\"In Skill Drill 17-16, at what angle is the ladder placed?\",\"Skill Drill 17-16 conscious victim\",\"The 60-degree rescue angle\"]": {
+    "prompt": "In the academy’s specified ground-ladder window-rescue drill for a conscious victim, what rescue angle is used?",
+    "why": "The referenced drill uses a 60-degree rescue angle. Other ladder operations may use a different angle; follow your academy, department and manufacturer guidance."
+  },
+  "[\"In Skill Drill 15-10, what manipulates the latch?\",\"Skill Drill 15-10 mortise lock\",\"A bent-end key tool\"]": {
+    "prompt": "When forcing a door fitted with a mortise lock, what manipulates the latch?"
+  },
+  "[\"In Skill Drill 15-9, where is the tool set?\",\"Skill Drill 15-9 A tool\",\"Behind the collar of the lockset\"]": {
+    "prompt": "When using an A-tool for through-the-lock forcible entry, where is the tool set?"
+  },
+  "[\"In Skill Drill 15-15, how far below the lock is the wedge inserted?\",\"Skill Drill 15-15 cutting a latch\",\"1 foot or more below the lock, to allow room for the saw\"]": {
+    "prompt": "When using the latch-cutting method during forcible entry, how far below the lock is the wedge inserted?"
+  },
+  "[\"In Skill Drill 15-20, where is the fifth cut made?\",\"Skill Drill 15-20 hinged cut\",\"Vertically down the hinge area, mirroring the first cut and overlapping the horizontal cut\"]": {
+    "prompt": "When making a hinged cut in an overhead metal door for forcible entry, where is the fifth cut made?"
+  },
+  "[\"In Skill Drill 15-3, when is the tool set?\",\"Skill Drill 15-3 fork outward\",\"When the fork tips have traveled past the door stop and through the seam completely\"]": {
+    "prompt": "When using the fork of a Halligan to force an outward-opening door, when is the tool set?"
+  },
+  "[\"In Skill Drill 15-1, what size head should the striking tool have?\",\"Skill Drill 15-1 sledgehammer\",\"An 8- to 12-pound head\"]": {
+    "prompt": "When using a sledgehammer during forcible entry, what size head should the striking tool have?"
+  },
+  "[\"In Skill Drill 15-7, how are the spreading tips opened?\",\"Skill Drill 15-7 hydraulic\",\"By pumping the hand-pump of the Hydra-Ram, or operating the switch on the spreaders\"]": {
+    "prompt": "When using a hydraulic forcible-entry tool on a door, how are the spreading tips opened?"
+  },
+  "[\"In Skill Drill 15-1, what is done if the structure is on fire once the door is forced?\",\"Skill Drill 15-1 sledgehammer\",\"Reach in with the head of the tool and pull the door shut on the tool shaft\"]": {
+    "prompt": "When using a sledgehammer during forcible entry, what is done if the structure is on fire once the door is forced?"
+  },
+  "[\"In Skill Drill 15-21, what is used to grab the cut slats?\",\"Skill Drill 15-21 slice and pull\",\"Locking pliers\"]": {
+    "prompt": "When using the slice-and-pull method on a metal overhead door, what is used to grab the cut slats?"
+  },
+  "[\"In Skill Drill 15-20, what is the fourth and final cut?\",\"Skill Drill 15-20 hinged cut\",\"A horizontal cut at shoulder height from the opposite side back to the first cut\"]": {
+    "prompt": "When making a hinged cut in an overhead metal door for forcible entry, what is the fourth and final cut?"
+  },
+  "[\"In Skill Drill 15-13, where is the shove knife inserted?\",\"Skill Drill 15-13 shove knife\",\"Into the seam between the door and the door frame, above or below the visible slam latch\"]": {
+    "prompt": "When using a shove knife on an appropriate door latch, where is the shove knife inserted?"
+  },
+  "[\"In Skill Drill 15-20, what is the first cut?\",\"Skill Drill 15-20 hinged cut\",\"A long vertical cut near one side, starting at head height and ending as low as you can reach\"]": {
+    "prompt": "When making a hinged cut in an overhead metal door for forcible entry, what is the first cut?"
+  },
+  "[\"In Skill Drill 15-15, where is the blade first laid in?\",\"Skill Drill 15-15 cutting a latch\",\"Into the seam above the latch\"]": {
+    "prompt": "When using the latch-cutting method during forcible entry, where is the blade first laid in?"
+  },
+  "[\"In Skill Drill 15-8, what retracts the latch?\",\"Skill Drill 15-8 bored lockset\",\"A flat-head screwdriver or needle-nose pliers turning the latch mechanism\"]": {
+    "prompt": "When forcing a door equipped with a bored lockset, what retracts the latch?"
+  },
+  "[\"In Skill Drill 15-8, how is the knob removed?\",\"Skill Drill 15-8 bored lockset\",\"Pull up sharply\"]": {
+    "prompt": "When forcing a door equipped with a bored lockset, how is the knob removed?"
+  },
+  "[\"In Skill Drill 15-3, when is the gap set?\",\"Skill Drill 15-3 fork outward\",\"When the fork tips are resting on the door stop\"]": {
+    "prompt": "When using the fork of a Halligan to force an outward-opening door, when is the gap set?"
+  },
+  "[\"In Skill Drill 15-6, what is done if the door is tight in its frame?\",\"Skill Drill 15-6 adze inward\",\"The axe firefighter strikes the Halligan to set the adze behind the door stop\"]": {
+    "prompt": "When using the Halligan adze to force an inward-opening door, what is done if the door is tight in its frame?"
+  },
+  "[\"In Skill Drill 15-17, where does the first imaginary line run?\",\"Skill Drill 15-17 hockey puck\",\"From the keyway, straight across the lock body\"]": {
+    "prompt": "When forcing a hockey-puck-style padlock, where does the first imaginary line run?"
+  },
+  "[\"In Skill Drill 15-21, at what height is a slat grabbed?\",\"Skill Drill 15-21 slice and pull\",\"About chest or head height\"]": {
+    "prompt": "When using the slice-and-pull method on a metal overhead door, at what height is a slat grabbed?"
+  },
+  "[\"In Skill Drill 15-3, how is the door forced?\",\"Skill Drill 15-3 fork outward\",\"The Halligan firefighter pushes or pulls the tool horizontally away from the door\"]": {
+    "prompt": "When using the fork of a Halligan to force an outward-opening door, how is the door forced?"
+  },
+  "[\"In Skill Drill 15-7, why must the tool not be struck with an axe or hammer?\",\"Skill Drill 15-7 hydraulic\",\"It may damage the unit\"]": {
+    "prompt": "When using a hydraulic forcible-entry tool on a door, why must the tool not be struck with an axe or hammer?"
+  },
+  "[\"In Skill Drill 15-18, at what angle is the first cut made?\",\"Skill Drill 15-18 triangle cut\",\"45 degrees\"]": {
+    "prompt": "When using a triangular cut on an overhead metal door, at what angle is the first cut made?"
+  },
+  "[\"In Skill Drill 15-5, when is the gap created?\",\"Skill Drill 15-5 fork inward\",\"When the fork tips are resting on the door frame\"]": {
+    "prompt": "When using the Halligan fork to force an inward-opening door, when is the gap created?"
+  },
+  "[\"In Skill Drill 15-22, what must be taken care to avoid?\",\"Skill Drill 15-22 wood windows\",\"Striking the glass with the hammer\"]": {
+    "prompt": "When forcing entry through a wood-frame window, what must be taken care to avoid?"
+  },
+  "[\"In Skill Drill 15-22, in which direction is the tool driven?\",\"Skill Drill 15-22 wood windows\",\"Upward\"]": {
+    "prompt": "When forcing entry through a wood-frame window, in which direction is the tool driven?"
+  },
+  "[\"In Skill Drill 15-21, what happens when a slat is pulled free?\",\"Skill Drill 15-21 slice and pull\",\"All the slats below it drop from the door on that side of the cut\"]": {
+    "prompt": "When using the slice-and-pull method on a metal overhead door, what happens when a slat is pulled free?"
+  },
+  "[\"In Skill Drill 15-12, what shape is the latch mechanism of a rim lockset?\",\"Skill Drill 15-12 rim lockset\",\"A small cross-shaped receptacle into which the tail of the cylinder fits\"]": {
+    "prompt": "When using through-the-lock entry on a rim lockset, what shape is the latch mechanism of a rim lockset?"
+  },
+  "[\"In Skill Drill 15-17, what should fall from the attachment hardware?\",\"Skill Drill 15-17 hockey puck\",\"Both the lock body and the shackle\"]": {
+    "prompt": "When forcing a hockey-puck-style padlock, what should fall from the attachment hardware?"
+  },
+  "[\"In Skill Drill 15-18, how is the cut portion removed?\",\"Skill Drill 15-18 triangle cut\",\"Push it inward at the top to drop it out, then kick it inward into the building\"]": {
+    "prompt": "When using a triangular cut on an overhead metal door, how is the cut portion removed?"
+  },
+  "[\"In Skill Drill 15-4, when is the door gapped?\",\"Skill Drill 15-4 adze outward\",\"When the tip of the adze rests on the door stop\"]": {
+    "prompt": "When using the Halligan adze to force an outward-opening door, when is the door gapped?"
+  },
+  "[\"In Skill Drill 15-13, what motion pushes the latch back?\",\"Skill Drill 15-13 shove knife\",\"A side-to-side scooping motion, while maintaining tension\"]": {
+    "prompt": "When using a shove knife on an appropriate door latch, what motion pushes the latch back?"
+  },
+  "[\"In Skill Drill 15-23, which tools are inserted between the sashes?\",\"Skill Drill 15-23 vinyl windows\",\"The small head of an S&D tool, the adze of a Halligan, or an A tool\"]": {
+    "prompt": "When forcing entry through a vinyl-frame window, which tools are inserted between the sashes?"
+  },
+  "[\"In Skill Drill 15-11, what size screwdriver is driven into a security collar's keyway?\",\"Skill Drill 15-11 pliers\",\"A 1/4- or 5/16-inch flat-head screwdriver\"]": {
+    "prompt": "When using pliers for through-the-lock door entry, what size screwdriver is driven into a security collar's keyway?"
+  },
+  "[\"In Skill Drill 15-18, what is the third cut?\",\"Skill Drill 15-18 triangle cut\",\"Connecting the two cuts at the top\"]": {
+    "prompt": "When using a triangular cut on an overhead metal door, what is the third cut?"
+  },
+  "[\"In Skill Drill 15-3, what does the axe firefighter strike?\",\"Skill Drill 15-3 fork outward\",\"The adze of the Halligan\"]": {
+    "prompt": "When using the fork of a Halligan to force an outward-opening door, what does the axe firefighter strike?"
+  },
+  "[\"In Skill Drill 15-7, where are the tips of the tool placed?\",\"Skill Drill 15-7 hydraulic\",\"Into the seam between the door and the door stop, just above or below the lockset\"]": {
+    "prompt": "When using a hydraulic forcible-entry tool on a door, where are the tips of the tool placed?"
+  },
+  "[\"In Skill Drill 15-8, how is the knob loosened?\",\"Skill Drill 15-8 bored lockset\",\"Rock the tool slowly from side to side\"]": {
+    "prompt": "When forcing a door equipped with a bored lockset, how is the knob loosened?"
+  },
+  "[\"In Skill Drill 15-16, what happens after both sides are cut?\",\"Skill Drill 15-16 padlock\",\"The padlock drops from the lock body\"]": {
+    "prompt": "When forcing a padlock during forcible entry, what happens after both sides are cut?"
+  },
+  "[\"In Skill Drill 15-14, where is the front of the J tool inserted?\",\"Skill Drill 15-14 J tool\",\"Into the gap just above the panic hardware\"]": {
+    "prompt": "When using a J-tool for forcible entry, where is the front of the J tool inserted?"
+  },
+  "[\"In Skill Drill 15-3, how is an outward-swinging door held closed at a fire?\",\"Skill Drill 15-3 fork outward\",\"The tool is placed on the ground so part of it blocks the door from closing completely\"]": {
+    "prompt": "When using the fork of a Halligan to force an outward-opening door, how is an outward-swinging door held closed at a fire?"
+  },
+  "[\"In Skill Drill 15-24, what is the purpose of the inspection hole?\",\"Skill Drill 15-24 breaching a stud wall\",\"To verify conditions and that a full breach can be accomplished\"]": {
+    "prompt": "When breaching a stud wall in a firefighter rescue drill, what is the purpose of the inspection hole?"
+  },
+  "[\"In Skill Drill 15-10, where is the tool aimed if the cylinder has a collar?\",\"Skill Drill 15-10 mortise lock\",\"Behind the collar\"]": {
+    "prompt": "When forcing a door fitted with a mortise lock, where is the tool aimed if the cylinder has a collar?"
+  },
+  "[\"In Skill Drill 15-14, through how many degrees is the J tool rotated?\",\"Skill Drill 15-14 J tool\",\"45 degrees\"]": {
+    "prompt": "When using a J-tool for forcible entry, through how many degrees is the J tool rotated?"
+  },
+  "[\"In Skill Drill 15-5, when is the tool set?\",\"Skill Drill 15-5 fork inward\",\"When the fork tips have traveled through the seam and past the inner frame casing completely\"]": {
+    "prompt": "When using the Halligan fork to force an inward-opening door, when is the tool set?"
+  },
+  "[\"In Skill Drill 15-16, what is the first thing done at the lock?\",\"Skill Drill 15-16 padlock\",\"Try the padlock to ensure it is locked and size up the attachment point and hardware\"]": {
+    "prompt": "When forcing a padlock during forcible entry, what is the first thing done at the lock?"
+  },
+  "[\"In Skill Drill 15-2, which tools may be grasped with both hands?\",\"Skill Drill 15-2 stutter-step\",\"An axe, a sledgehammer, or a Halligan\"]": {
+    "prompt": "When using the stutter-step Halligan and axe technique during forcible entry, which tools may be grasped with both hands?"
+  },
+  "[\"In Skill Drill 15-12, what retracts the latch of a rim lockset?\",\"Skill Drill 15-12 rim lockset\",\"A slotted screwdriver inserted into the hub and rotated\"]": {
+    "prompt": "When using through-the-lock entry on a rim lockset, what retracts the latch of a rim lockset?"
+  },
+  "[\"In Skill Drill 15-10, how is the threaded cylinder removed?\",\"Skill Drill 15-10 mortise lock\",\"Rock the tool slowly from side to side to walk the cylinder out of its threads\"]": {
+    "prompt": "When forcing a door fitted with a mortise lock, how is the threaded cylinder removed?"
+  },
+  "[\"In Skill Drill 15-6, how is the gap created?\",\"Skill Drill 15-6 adze inward\",\"By rolling the tool vertically, up or down\"]": {
+    "prompt": "When using the Halligan adze to force an inward-opening door, how is the gap created?"
+  },
+  "[\"In Skill Drill 15-10, what is inserted into the strap when using a K tool?\",\"Skill Drill 15-10 mortise lock\",\"The adze of a Halligan\"]": {
+    "prompt": "When forcing a door fitted with a mortise lock, what is inserted into the strap when using a K tool?"
+  },
+  "[\"In Skill Drill 15-8, where is the large head of the tool placed?\",\"Skill Drill 15-8 bored lockset\",\"Behind the knob or lever\"]": {
+    "prompt": "When forcing a door equipped with a bored lockset, where is the large head of the tool placed?"
+  },
+  "[\"In Skill Drill 15-23, how is the tool moved?\",\"Skill Drill 15-23 vinyl windows\",\"Gently rocked back and forth from left to right in a progressively larger arc\"]": {
+    "prompt": "When forcing entry through a vinyl-frame window, how is the tool moved?"
+  },
+  "[\"In Skill Drill 15-9, what is broken or stripped?\",\"Skill Drill 15-9 A tool\",\"The two screws holding the lockset together\"]": {
+    "prompt": "When using an A-tool for through-the-lock forcible entry, what is broken or stripped?"
+  },
+  "[\"In Skill Drill 15-16, how is the padlock held while cutting?\",\"Skill Drill 15-16 padlock\",\"A second firefighter secures it with locking pliers on a lanyard, rope, or webbing and pulls it under tension\"]": {
+    "prompt": "When forcing a padlock during forcible entry, how is the padlock held while cutting?"
+  },
+  "[\"In Skill Drill 15-17, how is the lock checked?\",\"Skill Drill 15-17 hockey puck\",\"Rattle it to ensure it is locked\"]": {
+    "prompt": "When forcing a hockey-puck-style padlock, how is the lock checked?"
+  },
+  "[\"What does the second firefighter loosen?\",\"Skill Drill 19-9 Two-Person Rescue\",\"Both the waist straps and the shoulder straps of the SCBA harness\"]": {
+    "prompt": "During a two-firefighter rescue of a downed firefighter, what does the second firefighter loosen?"
+  },
+  "[\"Which straps are located and loosened?\",\"Skill Drill 19-7 SCBA Waist Straps as a Rescue Harness\",\"The waist straps and, if needed, the shoulder straps\"]": {
+    "prompt": "When converting a downed firefighter’s SCBA waist straps into a rescue harness, which straps are located and loosened?"
+  },
+  "[\"What search pattern is used to locate a hose line?\",\"Skill Drill 19-2 Self-Rescue Using a Hose Line\",\"An oriented search pattern\"]": {
+    "prompt": "When a disoriented firefighter uses a hose line to find an exit, what search pattern is used to locate a hose line?"
+  },
+  "[\"How do you sit at the opening?\",\"Skill Drill 19-4 Backhanded Swim Technique\",\"With your back to the hole so your SCBA bottle fits into it\"]": {
+    "prompt": "During firefighter self-rescue from wire entanglement using the backhanded swim technique, how do you sit at the opening?"
+  },
+  "[\"Why are the arms stretched toward the head?\",\"Skill Drill 19-5 Forward Swim Technique\",\"To reduce your profile\"]": {
+    "prompt": "During firefighter self-rescue from wire entanglement using the forward swim technique, why are the arms stretched toward the head?"
+  },
+  "[\"What may larger firefighters need to loosen first?\",\"Skill Drill 19-4 Backhanded Swim Technique\",\"The right SCBA shoulder strap\"]": {
+    "prompt": "During firefighter self-rescue from wire entanglement using the backhanded swim technique, what may larger firefighters need to loosen first?"
+  },
+  "[\"How large is the hole enlarged?\",\"Skill Drill 19-4 Backhanded Swim Technique\",\"Tall enough to fit a seated firefighter\"]": {
+    "prompt": "During firefighter self-rescue from wire entanglement using the backhanded swim technique, how large is the hole enlarged?"
+  },
+  "[\"Into what does the second firefighter convert the waist straps?\",\"Skill Drill 19-9 Two-Person Rescue\",\"A rescue harness\"]": {
+    "prompt": "During a two-firefighter rescue of a downed firefighter, into what does the second firefighter convert the waist straps?"
+  },
+  "[\"Which arm is raised up and over in a backwards swim motion?\",\"Skill Drill 19-4 Backhanded Swim Technique\",\"The right arm\"]": {
+    "prompt": "During firefighter self-rescue from wire entanglement using the backhanded swim technique, which arm is raised up and over in a backwards swim motion?"
+  },
+  "[\"Which two things about the SCBA are confirmed?\",\"Skill Drill 19-7 SCBA Waist Straps as a Rescue Harness\",\"That it is working and that they have sufficient air supply\"]": {
+    "prompt": "When converting a downed firefighter’s SCBA waist straps into a rescue harness, which two things about the SCBA are confirmed?"
+  },
+  "[\"Where will the hose most likely be?\",\"Skill Drill 19-2 Self-Rescue Using a Hose Line\",\"On the ground\"]": {
+    "prompt": "When a disoriented firefighter uses a hose line to find an exit, where will the hose most likely be?"
+  },
+  "[\"What is done with the SCBA shoulder straps?\",\"Skill Drill 19-5 Forward Swim Technique\",\"Loosen them if necessary, but do not remove them\"]": {
+    "prompt": "During firefighter self-rescue from wire entanglement using the forward swim technique, what is done with the SCBA shoulder straps?"
+  },
+  "[\"Where is the third firefighter positioned?\",\"Skill Drill 12-3: two- and three-firefighter shoulder carry\",\"At the middle of the ladder\"]": {
+    "prompt": "When carrying a ground ladder on the shoulders of two or three firefighters, where is the third firefighter positioned?"
+  },
+  "[\"Where does each firefighter place an arm?\",\"Skill Drill 12-3: two- and three-firefighter shoulder carry\",\"Between two rungs\"]": {
+    "prompt": "When carrying a ground ladder on the shoulders of two or three firefighters, where does each firefighter place an arm?"
+  },
+  "[\"Where does each butt firefighter place their feet?\",\"Skill Drill 12-12: four-firefighter flat raise\",\"The inside foot on the bottom rung and the other foot on the ground outside the beam\"]": {
+    "prompt": "When four firefighters perform a flat raise of a ground ladder, where does each butt firefighter place their feet?"
+  },
+  "[\"How do all four firefighters heel the ladder after the pivot?\",\"Skill Drill 12-12: four-firefighter flat raise\",\"By placing the toe or instep of their inside leg against the closest beam\"]": {
+    "prompt": "When four firefighters perform a flat raise of a ground ladder, how do all four firefighters heel the ladder after the pivot?"
+  },
+  "[\"How does the two-firefighter flat raise begin?\",\"Skill Drill 12-9: two-firefighter flat raise\",\"With a two-firefighter shoulder or suitcase carry\"]": {
+    "prompt": "When two firefighters perform a flat raise of a ground ladder, how does the two-firefighter flat raise begin?"
+  },
+  "[\"Which way are the firefighters facing when the pivot is complete?\",\"Skill Drill 12-6: three- and four-firefighter flat shoulder carry\",\"Toward the butt end of the ladder\"]": {
+    "prompt": "When three or four firefighters perform a flat shoulder carry of a ground ladder, which way are the firefighters facing when the pivot is complete?"
+  },
+  "[\"What does each firefighter grasp in the suitcase carry?\",\"Skill Drill 12-4: two- and three-firefighter suitcase carry\",\"The upper beam of the ladder\"]": {
+    "prompt": "When two or three firefighters suitcase-carry a ground ladder, what does each firefighter grasp in the suitcase carry?"
+  },
+  "[\"How is the butt pulled out from the structure to set the angle?\",\"Skill Drill 12-8: one-firefighter flat raise\",\"By gripping a lower rung and lifting slightly while pulling outward\"]": {
+    "prompt": "When one firefighter performs a flat raise of a ground ladder, how is the butt pulled out from the structure to set the angle?"
+  },
+  "[\"How does the four-firefighter flat raise begin?\",\"Skill Drill 12-12: four-firefighter flat raise\",\"With a four-firefighter flat carry\"]": {
+    "prompt": "When four firefighters perform a flat raise of a ground ladder, how does the four-firefighter flat raise begin?"
+  },
+  "[\"What does the firefighter locate first?\",\"Skill Drill 12-2: one-firefighter shoulder carry\",\"The center of the ladder\"]": {
+    "prompt": "When one firefighter carries a ground ladder on the shoulder, what does the firefighter locate first?"
+  },
+  "[\"What does the firefighter check for while standing at the tip?\",\"Skill Drill 12-8: one-firefighter flat raise\",\"Overhead hazards\"]": {
+    "prompt": "When one firefighter performs a flat raise of a ground ladder, what does the firefighter check for while standing at the tip?"
+  },
+  "[\"How are four firefighters arranged for the flat carry?\",\"Skill Drill 12-5: three- and four-firefighter flat carry\",\"One at each corner, with two at the butt end and two at the tip end\"]": {
+    "prompt": "When three or four firefighters perform a flat carry of a ground ladder, how are four firefighters arranged for the flat carry?"
+  },
+  "[\"Which rung do the firefighters at the tip take hold of?\",\"Skill Drill 12-11: three-firefighter flat raise\",\"The same rung near the tip\"]": {
+    "prompt": "When three firefighters perform a flat raise of a ground ladder, which rung do the firefighters at the tip take hold of?"
+  },
+  "[\"How does the flat carry start?\",\"Skill Drill 12-5: three- and four-firefighter flat carry\",\"With the bed section of the ladder flat on the ground\"]": {
+    "prompt": "When three or four firefighters perform a flat carry of a ground ladder, how does the flat carry start?"
+  },
+  "[\"Which firefighter extends the fly section?\",\"Skill Drill 12-9: two-firefighter flat raise\",\"The one on the outside of the ladder facing the structure\"]": {
+    "prompt": "When two firefighters perform a flat raise of a ground ladder, which firefighter extends the fly section?"
+  },
+  "[\"Where does the middle firefighter move at the start of the three-firefighter flat raise?\",\"Skill Drill 12-11: three-firefighter flat raise\",\"To the tip\"]": {
+    "prompt": "When three firefighters perform a flat raise of a ground ladder, where does the middle firefighter move at the start of the three-firefighter flat raise?"
+  },
+  "[\"Where are the two firefighters positioned?\",\"Skill Drill 12-3: two- and three-firefighter shoulder carry\",\"One at the butt end and one near the tip\"]": {
+    "prompt": "When carrying a ground ladder on the shoulders of two or three firefighters, where are the two firefighters positioned?"
+  },
+  "[\"How does the nozzle firefighter hold the hose before attacking the fire?\",\"Skill Drill 14-7: two-firefighter large handline\",\"Cradled on the hip, grasping the nozzle with one hand and supporting the hose with the other\"]": {
+    "prompt": "When two firefighters operate a large attack handline, how does the nozzle firefighter hold the hose before attacking the fire?"
+  },
+  "[\"Which tools are used to remove building material over a hidden fire?\",\"Skill Drill 14-12: concealed-space fires\",\"An axe or Halligan tool\"]": {
+    "prompt": "During suppression of fire in a concealed building space, which tools are used to remove building material over a hidden fire?"
+  },
+  "[\"Which sign of a hidden fire should firefighters look for?\",\"Skill Drill 14-12: concealed-space fires\",\"Smoke coming from cracks or openings in walls\"]": {
+    "prompt": "During suppression of fire in a concealed building space, which sign of a hidden fire should firefighters look for?"
+  },
+  "[\"Why is extra hose allowed to extend past the crossing point?\",\"Skill Drill 14-6: one-firefighter large handline\",\"For maneuverability\"]": {
+    "prompt": "When one firefighter operates a large attack handline in the specified drill, why is extra hose allowed to extend past the crossing point?"
+  },
+  "[\"Where should the apparatus be positioned at an outside Class A fire?\",\"Skill Drill 14-13: outside Class A fire\",\"Uphill and upwind of the fire, protecting the scene from traffic\"]": {
+    "prompt": "During suppression of an exterior Class A fire, where should the apparatus be positioned at an outside Class A fire?"
+  },
+  "[\"How are the hose sections secured where they cross?\",\"Skill Drill 14-6: one-firefighter large handline\",\"Using rope or a strap, or the firefighter's body weight\"]": {
+    "prompt": "When one firefighter operates a large attack handline in the specified drill, how are the hose sections secured where they cross?"
+  },
+  "[\"What size attack line is deployed at an outside Class A fire?\",\"Skill Drill 14-13: outside Class A fire\",\"At least 1 1/2 in. in diameter\"]": {
+    "prompt": "During suppression of an exterior Class A fire, what size attack line is deployed at an outside Class A fire?"
+  },
+  "[\"How is a concealed fire extinguished once it is exposed?\",\"Skill Drill 14-12: concealed-space fires\",\"Using conventional firefighting methods\"]": {
+    "prompt": "During suppression of fire in a concealed building space, how is a concealed fire extinguished once it is exposed?"
+  },
+  "[\"How are the folds laid until the required amount of hose is loaded in an accordion load?\",\"Skill drill 13-8 accordion hose load\",\"Along the hose bed\"]": {
+    "prompt": "When placing fire hose in the apparatus hose bed using an accordion load, how are the folds laid until the required amount of hose is loaded in an accordion load?"
+  },
+  "[\"Why are the lengths of the folds alternated at each end of an accordion load?\",\"Skill drill 13-8 accordion hose load\",\"To allow more room for the folded ends\"]": {
+    "prompt": "When placing fire hose in the apparatus hose bed using an accordion load, why are the lengths of the folds alternated at each end of an accordion load?"
+  },
+  "[\"What is done when the hose reaches the rear of the bed in a flat load?\",\"Skill drill 13-6 flat hose load\",\"It is folded back on itself at the rear of the bed\"]": {
+    "prompt": "When loading fire hose into the apparatus hose bed using a flat load, what is done when the hose reaches the rear of the bed in a flat load?"
+  },
+  "[\"How are additional layers of a horseshoe load completed?\",\"Skill drill 13-7 horseshoe hose load\",\"Using the same pattern used for the first layer\"]": {
+    "prompt": "When loading fire hose into the apparatus hose bed using a horseshoe load, how are additional layers of a horseshoe load completed?"
+  },
+  "[\"Why is the last coupling placed near the rear of the hose bed?\",\"Skill drill 13-6 flat hose load\",\"So it is within reach from the rear of the apparatus\"]": {
+    "prompt": "When loading fire hose into the apparatus hose bed using a flat load, why is the last coupling placed near the rear of the hose bed?"
+  },
+  "[\"Which coupling is placed in the rear of the bed for a forward lay in a horseshoe load?\",\"Skill drill 13-7 horseshoe hose load\",\"The male coupling\"]": {
+    "prompt": "When loading fire hose into the apparatus hose bed using a horseshoe load, which coupling is placed in the rear of the bed for a forward lay in a horseshoe load?"
+  },
+  "[\"How are additional layers of an accordion load completed?\",\"Skill drill 13-8 accordion hose load\",\"Using the same pattern as the first layer\"]": {
+    "prompt": "When placing fire hose in the apparatus hose bed using an accordion load, how are additional layers of an accordion load completed?"
+  },
+  "[\"Where is the last coupling positioned in a flat hose load?\",\"Skill drill 13-6 flat hose load\",\"As close as possible to the rear of the bed\"]": {
+    "prompt": "When loading fire hose into the apparatus hose bed using a flat load, where is the last coupling positioned in a flat hose load?"
+  },
+  "[\"How is a second layer begun in an accordion hose load?\",\"Skill drill 13-8 accordion hose load\",\"By angling the hose upward to begin the second tier\"]": {
+    "prompt": "When placing fire hose in the apparatus hose bed using an accordion load, how is a second layer begun in an accordion hose load?"
+  },
+  "[\"What is done when the hose reaches the front of the bed in a horseshoe load?\",\"Skill drill 13-7 horseshoe hose load\",\"It is laid across the width of the bed and continued down the opposite side\"]": {
+    "prompt": "When loading fire hose into the apparatus hose bed using a horseshoe load, what is done when the hose reaches the front of the bed in a horseshoe load?"
+  },
+  "[\"In Skill Drill 17-7, what do the firefighters do behind the victim's back?\",\"Skill Drill 17-7 seat carry\",\"Link arms\"]": {
+    "prompt": "When two rescuers use a seat carry to move a conscious victim, what do the firefighters do behind the victim's back?"
+  },
+  "[\"In Skill Drill 17-9, where do the rescuer's arms go?\",\"Skill Drill 17-9 cradle carry\",\"One around the child's back and the other under the thighs\"]": {
+    "prompt": "When using a cradle carry to move a suitable victim, where do the rescuer's arms go?"
+  },
+  "[\"In Skill Drill 17-14, what is tied together?\",\"Skill Drill 17-14 firefighter drag\",\"The victim's wrists\"]": {
+    "prompt": "When performing the firefighter drag to move a downed firefighter, what is tied together?"
+  },
+  "[\"In Skill Drill 17-2, where does the search team take the victim?\",\"Skill Drill 17-2 oriented search\",\"Toward the exit, where care and removal is turned over to the second team\"]": {
+    "prompt": "During an oriented search of a structure for victims, where does the search team take the victim?"
+  },
+  "[\"In Skill Drill 17-14, what is a cravat?\",\"Skill Drill 17-14 firefighter drag\",\"A folded triangular bandage\"]": {
+    "prompt": "When performing the firefighter drag to move a downed firefighter, what is a cravat?"
+  },
+  "[\"In Skill Drill 17-7, where do the firefighters place their free arms?\",\"Skill Drill 17-7 seat carry\",\"Under the victim's knees\"]": {
+    "prompt": "When two rescuers use a seat carry to move a conscious victim, where do the firefighters place their free arms?"
+  },
+  "[\"In Skill Drill 17-12, where does the rescuer kneel?\",\"Skill Drill 17-12 standing drag\",\"At the head of the supine victim\"]": {
+    "prompt": "When using the standing drag to move a victim, where does the rescuer kneel?"
+  },
+  "[\"In Skill Drill 17-12, by how much is the victim's head and torso raised?\",\"Skill Drill 17-12 standing drag\",\"90 degrees\"]": {
+    "prompt": "When using the standing drag to move a victim, by how much is the victim's head and torso raised?"
+  },
+  "[\"In Skill Drill 17-5, how must the firefighters move?\",\"Skill Drill 17-5 two-person assist\",\"They must coordinate their movements and move slowly\"]": {
+    "prompt": "When assisting a conscious ambulatory victim with a two-person walking assist, how must the firefighters move?"
+  },
+  "[\"In Skill Drill 17-1, what may be used to gain access to the site?\",\"Skill Drill 17-1 standard search\",\"Hand tools or ground ladders\"]": {
+    "prompt": "During a standard primary search of a structure for victims, what may be used to gain access to the site?"
+  },
+  "[\"In Skill Drill 17-1, which locations are communicated to other team members?\",\"Skill Drill 17-1 standard search\",\"Doors, windows, and inside corners\"]": {
+    "prompt": "During a standard primary search of a structure for victims, which locations are communicated to other team members?"
+  },
+  "[\"In Skill Drill 17-8, who gives the command to lift?\",\"Skill Drill 17-8 chair carry\",\"The firefighter behind the chair\"]": {
+    "prompt": "When two rescuers use a chair carry to move a suitable victim, who gives the command to lift?"
+  },
+  "[\"In Skill Drill 17-10, how does the rescuer rise?\",\"Skill Drill 17-10 clothes drag\",\"Lift with your legs until you are fully upright\"]": {
+    "prompt": "When using a clothes drag for emergency victim removal, how does the rescuer rise?"
+  },
+  "[\"In Skill Drill 17-3, what is the search described as?\",\"Skill Drill 17-3 secondary search\",\"Systematic and thorough\"]": {
+    "prompt": "During a secondary search of a structure after the primary search, what is the search described as?"
+  },
+  "[\"In Skill Drill 17-19, how do the firefighters hold on while descending?\",\"Skill Drill 17-19 large adult\",\"Using both hands to hold on to the ladder rungs\"]": {
+    "prompt": "When using coordinated ground ladders to rescue a large adult from an upper-story window, how do the firefighters hold on while descending?"
+  },
+  "[\"In Skill Drill 17-15, how is the victim grasped?\",\"Skill Drill 17-15 vehicle drag\",\"Under the arms, with the head cradled between your arms\"]": {
+    "prompt": "When performing an emergency drag to remove a victim from a vehicle, how is the victim grasped?"
+  },
+  "[\"In Skill Drill 17-5, when are the victim's arms placed around the firefighters' necks?\",\"Skill Drill 17-5 two-person assist\",\"Once the victim is fully upright\"]": {
+    "prompt": "When assisting a conscious ambulatory victim with a two-person walking assist, when are the victim's arms placed around the firefighters' necks?"
+  },
+  "[\"In Skill Drill 17-5, where do the two firefighters stand?\",\"Skill Drill 17-5 two-person assist\",\"Facing the victim, one on each side\"]": {
+    "prompt": "When assisting a conscious ambulatory victim with a two-person walking assist, where do the two firefighters stand?"
+  },
+  "[\"In Skill Drill 17-12, how do the rescuer's arms secure the victim?\",\"Skill Drill 17-12 standing drag\",\"Reach under the arms, wrap around the chest, and lock the arms\"]": {
+    "prompt": "When using the standing drag to move a victim, how do the rescuer's arms secure the victim?"
+  },
+  "[\"In Skill Drill 17-13, where is the webbing placed on the victim?\",\"Skill Drill 17-13 webbing sling drag\",\"Behind the victim's back, just below the armpits\"]": {
+    "prompt": "When using a webbing sling drag for emergency victim removal, where is the webbing placed on the victim?"
+  },
+  "[\"In Skill Drill 17-19, where do the two receiving firefighters position themselves?\",\"Skill Drill 17-19 large adult\",\"One on each ladder, at the window opening\"]": {
+    "prompt": "When using coordinated ground ladders to rescue a large adult from an upper-story window, where do the two receiving firefighters position themselves?"
+  },
+  "[\"In Skill Drill 17-8, what is done with the victim's hands?\",\"Skill Drill 17-8 chair carry\",\"Tie them together, or have the victim clasp them or hold onto the chair\"]": {
+    "prompt": "When two rescuers use a chair carry to move a suitable victim, what is done with the victim's hands?"
+  },
+  "[\"In Skill Drill 17-12, how does the rescuer stand?\",\"Skill Drill 17-12 standing drag\",\"Straight up, using the legs\"]": {
+    "prompt": "When using the standing drag to move a victim, how does the rescuer stand?"
+  },
+  "[\"In Skill Drill 17-1, how is crew integrity maintained?\",\"Skill Drill 17-1 standard search\",\"Using visual, voice, or direct contact\"]": {
+    "prompt": "During a standard primary search of a structure for victims, how is crew integrity maintained?"
+  },
+  "[\"In Skill Drill 17-2, how many side crawls do searchers perform as necessary?\",\"Skill Drill 17-2 oriented search\",\"Two to three\"]": {
+    "prompt": "During an oriented search of a structure for victims, how many side crawls do searchers perform as necessary?"
+  },
+  "[\"In Skill Drill 17-15, against what is the victim's head and neck stabilized?\",\"Skill Drill 17-15 vehicle drag\",\"Your chest\"]": {
+    "prompt": "When performing an emergency drag to remove a victim from a vehicle, against what is the victim's head and neck stabilized?"
+  },
+  "[\"In Skill Drill 17-6, in which direction do the firefighters walk?\",\"Skill Drill 17-6 extremity carry\",\"Straight ahead\"]": {
+    "prompt": "When two firefighters use an extremity carry for a suitable victim, in which direction do the firefighters walk?"
+  },
+  "[\"In Skill Drill 17-2, what does the officer maintain and coordinate?\",\"Skill Drill 17-2 oriented search\",\"A systematic search pattern, with activities coordinated with the IC\"]": {
+    "prompt": "During an oriented search of a structure for victims, what does the officer maintain and coordinate?"
+  },
+  "[\"In Skill Drill 17-8, how is the chair tilted?\",\"Skill Drill 17-8 chair carry\",\"Slightly backward on its rear legs\"]": {
+    "prompt": "When two rescuers use a chair carry to move a suitable victim, how is the chair tilted?"
+  },
+  "[\"In Skill Drill 17-1, what is done when the search is complete?\",\"Skill Drill 17-1 standard search\",\"Conduct a personnel accountability report and report the results to your officer\"]": {
+    "prompt": "During a standard primary search of a structure for victims, what is done when the search is complete?"
+  },
+  "[\"In Skill Drill 17-11, what is done after the victim is laid back down?\",\"Skill Drill 17-11 blanket drag\",\"Pull the bunched material out from underneath and wrap it around the victim\"]": {
+    "prompt": "When using a blanket drag for emergency victim removal, what is done after the victim is laid back down?"
+  },
+  "[\"In Skill Drill 17-1, how far are stairs searched?\",\"Skill Drill 17-1 standard search\",\"Up to the landing on the next floor\"]": {
+    "prompt": "During a standard primary search of a structure for victims, how far are stairs searched?"
+  },
+  "[\"In Skill Drill 17-1, which movements are used based on the hazard encountered?\",\"Skill Drill 17-1 standard search\",\"Duck walk, crawl, and stand only when you can see your feet and it is not hot\"]": {
+    "prompt": "During a standard primary search of a structure for victims, which movements are used based on the hazard encountered?"
+  },
+  "[\"In Skill Drill 17-11, how is the victim first laid?\",\"Skill Drill 17-11 blanket drag\",\"Supine, or face up, on the ground\"]": {
+    "prompt": "When using a blanket drag for emergency victim removal, how is the victim first laid?"
+  },
+  "[\"In Skill Drill 17-13, why may hand placement need adjusting?\",\"Skill Drill 17-13 webbing sling drag\",\"To protect the victim's head while dragging\"]": {
+    "prompt": "When using a webbing sling drag for emergency victim removal, why may hand placement need adjusting?"
+  },
+  "[\"In Skill Drill 17-14, what position does the rescuer take?\",\"Skill Drill 17-14 firefighter drag\",\"On hands and knees, straddling the victim\"]": {
+    "prompt": "When performing the firefighter drag to move a downed firefighter, what position does the rescuer take?"
+  },
+  "[\"In Skill Drill 17-10, what supports the victim's head?\",\"Skill Drill 17-10 clothes drag\",\"Your arms\"]": {
+    "prompt": "When using a clothes drag for emergency victim removal, what supports the victim's head?"
+  },
+  "[\"In Skill Drill 17-18, what must the firefighter's arms do during the descent?\",\"Skill Drill 17-18 child or small adult\",\"Stay level\"]": {
+    "prompt": "When rescuing a child or small adult from an upper-story window using a ground ladder, what must the firefighter's arms do during the descent?"
+  },
+  "[\"In Skill Drill 17-1, which equipment is brought?\",\"Skill Drill 17-1 standard search\",\"Forcible entry tools, a flashlight, a radio, a thermal imager, and search ropes if indicated\"]": {
+    "prompt": "During a standard primary search of a structure for victims, which equipment is brought?"
+  },
+  "[\"In Skill Drill 17-3, which equipment is brought?\",\"Skill Drill 17-3 secondary search\",\"Hand tools, a flashlight, a radio, a thermal imaging device, and search ropes if indicated\"]": {
+    "prompt": "During a secondary search of a structure after the primary search, which equipment is brought?"
+  },
+  "[\"In Skill Drill 17-2, where does the search team go after handing over the victim?\",\"Skill Drill 17-2 oriented search\",\"Back to the last location searched, to continue the systematic search\"]": {
+    "prompt": "During an oriented search of a structure for victims, where does the search team go after handing over the victim?"
+  },
+  "[\"In Skill Drill 17-3, what is reported to the IC at the end?\",\"Skill Drill 17-3 secondary search\",\"The results of the search and the personnel accountability report\"]": {
+    "prompt": "During a secondary search of a structure after the primary search, what is reported to the IC at the end?"
+  },
+  "[\"In Skill Drill 17-1, what is reported to the IC before the search begins?\",\"Skill Drill 17-1 standard search\",\"That the search is starting, the area to be searched, and the direction of the search\"]": {
+    "prompt": "During a standard primary search of a structure for victims, what is reported to the IC before the search begins?"
+  },
+  "[\"In Skill Drill 17-19, how many ladders are placed?\",\"Skill Drill 17-19 large adult\",\"Two, side by side\"]": {
+    "prompt": "When using coordinated ground ladders to rescue a large adult from an upper-story window, how many ladders are placed?"
+  },
+  "[\"In Skill Drill 17-9, which muscles are used to stand?\",\"Skill Drill 17-9 cradle carry\",\"The leg muscles\"]": {
+    "prompt": "When using a cradle carry to move a suitable victim, which muscles are used to stand?"
+  },
+  "[\"In Skill Drill 17-1, how is the search conducted?\",\"Skill Drill 17-1 standard search\",\"Quickly and systematically, staying on an outside wall and searching from room to room\"]": {
+    "prompt": "During a standard primary search of a structure for victims, how is the search conducted?"
+  },
+  "[\"In Skill Drill 17-11, where is the material grabbed for the drag?\",\"Skill Drill 17-11 blanket drag\",\"At the head\"]": {
+    "prompt": "When using a blanket drag for emergency victim removal, where is the material grabbed for the drag?"
+  },
+  "[\"In Skill Drill 17-18, how is the victim received?\",\"Skill Drill 17-18 child or small adult\",\"Cradled across the second firefighter's arms\"]": {
+    "prompt": "When rescuing a child or small adult from an upper-story window using a ground ladder, how is the victim received?"
+  },
+  "[\"In Skill Drill 17-15, how is the victim placed down?\",\"Skill Drill 17-15 vehicle drag\",\"Into a horizontal position in a safe place\"]": {
+    "prompt": "When performing an emergency drag to remove a victim from a vehicle, how is the victim placed down?"
+  },
+  "[\"In Skill Drill 17-8, where should the victim's legs be?\",\"Skill Drill 17-8 chair carry\",\"Between the legs of the chair\"]": {
+    "prompt": "When two rescuers use a chair carry to move a suitable victim, where should the victim's legs be?"
+  },
+  "[\"In Skill Drill 17-14, where are the victim's tied hands passed?\",\"Skill Drill 17-14 firefighter drag\",\"Around the rescuer's neck\"]": {
+    "prompt": "When performing the firefighter drag to move a downed firefighter, where are the victim's tied hands passed?"
+  },
+  "[\"In Skill Drill 17-8, what does the second firefighter grasp?\",\"Skill Drill 17-8 chair carry\",\"The tips of the chair's front legs\"]": {
+    "prompt": "When two rescuers use a chair carry to move a suitable victim, what does the second firefighter grasp?"
+  },
+  "[\"What are the last three steps after exiting the hazard area?\",\"Skill drill 23-2 coordinating an interior attack\",\"Account for all members of the team and report to the IC\"]": {
+    "prompt": "When coordinating an interior attack on a structure fire, what are the last three steps after exiting the hazard area?"
+  },
+  "[\"How do the teams withdraw from the cylinder?\",\"Skill drill 23-3 flammable gas cylinder fire\",\"Slowly, while adjusting the nozzles back to a straight stream\"]": {
+    "prompt": "During a planned fire-service response to a burning flammable-gas cylinder, how do the teams withdraw from the cylinder?"
+  },
+  "[\"What do both teams continue to do after the valve is closed?\",\"Skill drill 23-3 flammable gas cylinder fire\",\"Apply water to the cylinder to cool the metal\"]": {
+    "prompt": "During a planned fire-service response to a burning flammable-gas cylinder, what do both teams continue to do after the valve is closed?"
+  },
+  "[\"From which direction must the tank not be approached?\",\"Skill drill 23-3 flammable gas cylinder fire\",\"From either end\"]": {
+    "prompt": "During a planned fire-service response to a burning flammable-gas cylinder, from which direction must the tank not be approached?"
+  },
+  "[\"How should firefighters work at an outside Class A fire?\",\"Skill Drill 14-13: outside Class A fire\",\"As a team\"]": {
+    "prompt": "During suppression of an exterior Class A fire, how should firefighters work at an outside Class A fire?"
+  },
+  "[\"What is done to the windows, seats, doors, and trunk before shutting the motor off?\",\"Skill Drill 14-15: immobilize and disable a vehicle\",\"Lower all automatic windows, move seats, unlock the doors, and open the trunk\"]": {
+    "prompt": "When securing and disabling a vehicle involved in a fire, what is done to the windows, seats, doors, and trunk before shutting the motor off?"
+  },
+  "[\"What is done with the fog streams as the teams reach the tank?\",\"Skill drill 23-3 flammable gas cylinder fire\",\"They are overlapped\"]": {
+    "prompt": "During a planned fire-service response to a burning flammable-gas cylinder, what is done with the fog streams as the teams reach the tank?"
+  },
+  "[\"Which two parts of the tank are cooled?\",\"Skill drill 23-3 flammable gas cylinder fire\",\"The part being heated and the upper part of the tank\"]": {
+    "prompt": "During a planned fire-service response to a burning flammable-gas cylinder, which two parts of the tank are cooled?"
+  },
+  "[\"What do the two teams do with their fog streams at the cylinder?\",\"Skill drill 23-3 flammable gas cylinder fire\",\"Isolate the discharge valve from the fire\"]": {
+    "prompt": "During a planned fire-service response to a burning flammable-gas cylinder, what do the two teams do with their fog streams at the cylinder?"
+  },
+  "[\"In Skill Drill 16-12, where do the parallel cuts start on a flat roof?\",\"Skill Drill 16-12 trench cut\",\"At a load-bearing wall\"]": {
+    "prompt": "When performing a trench cut for vertical ventilation under an approved incident plan, where do the parallel cuts start on a flat roof?"
+  },
+  "[\"In Skill Drill 16-13, what is checked about the throttle trigger?\",\"Skill Drill 16-13 readiness check\",\"That it operates smoothly\"]": {
+    "prompt": "When checking fireground ventilation equipment for readiness, what is checked about the throttle trigger?"
+  },
+  "[\"In Skill Drill 16-7, where should the firefighter stand for the final cut?\",\"Skill Drill 16-7 rectangular cut\",\"On the solid portion of the roof\"]": {
+    "prompt": "When performing a rectangular roof ventilation cut under an approved incident plan, where should the firefighter stand for the final cut?"
+  },
+  "[\"In Skill Drill 16-7, how are the roof supports located?\",\"Skill Drill 16-7 rectangular cut\",\"By sounding\"]": {
+    "prompt": "When performing a rectangular roof ventilation cut under an approved incident plan, how are the roof supports located?"
+  },
+  "[\"In Skill Drill 16-7, what is the purpose of the triangle at the corner?\",\"Skill Drill 16-7 rectangular cut\",\"To create a small starter hole when pulled out or pushed in\"]": {
+    "prompt": "When performing a rectangular roof ventilation cut under an approved incident plan, what is the purpose of the triangle at the corner?"
+  },
+  "[\"In Skill Drill 16-8, how long is the second cut?\",\"Skill Drill 16-8 seven nine eight\",\"1 to 2 feet\"]": {
+    "prompt": "When performing a seven-nine-eight roof ventilation cut under an approved incident plan, how long is the second cut?"
+  },
+  "[\"How should a firefighter position themselves to pull a ceiling?\",\"Skill Drill 18-16: pulling a ceiling\",\"With their back toward a door, so debris does not block the exit\"]": {
+    "prompt": "When opening a ceiling to check concealed fire during overhaul, how should a firefighter position themselves to pull a ceiling?"
+  },
+  "[\"Which way does the hook side of the pike pole tip face?\",\"Skill Drill 18-16: pulling a ceiling\",\"Away from you\"]": {
+    "prompt": "When opening a ceiling to check concealed fire during overhaul, which way does the hook side of the pike pole tip face?"
+  },
+  "[\"What else is pulled down once the ceiling is opened?\",\"Skill Drill 18-16: pulling a ceiling\",\"Any insulation, such as rolled fiberglass\"]": {
+    "prompt": "When opening a ceiling to check concealed fire during overhaul, what else is pulled down once the ceiling is opened?"
+  },
+  "[\"Which area of the ceiling is typically opened first?\",\"Skill Drill 18-16: pulling a ceiling\",\"The most heavily damaged areas, followed by the surrounding areas\"]": {
+    "prompt": "When opening a ceiling to check concealed fire during overhaul, which area of the ceiling is typically opened first?"
+  },
+  "[\"On what is the length of pike pole based?\",\"Skill Drill 18-16: pulling a ceiling\",\"The height of the ceiling\"]": {
+    "prompt": "When opening a ceiling to check concealed fire during overhaul, on what is the length of pike pole based?"
+  },
+  "[\"What is done first if the valve is locked and the key is readily available?\",\"Skill Drill 18-4: main OS&Y valve\",\"Unlock the padlock and remove the chain\"]": {
+    "prompt": "When operating an authorized main OS&Y sprinkler control valve, what is done first if the valve is locked and the key is readily available?"
+  },
+  "[\"At what angle is each corner folded over?\",\"Skill Drill 18-8: water catch-all\",\"90 degrees, creating triangles\"]": {
+    "prompt": "When using a salvage cover to create a water catch-all, at what angle is each corner folded over?"
+  },
+  "[\"Where does the firefighter stand to begin the one-person salvage cover roll?\",\"Skill Drill 18-12: one-person cover roll\",\"In front of the end of the object to be covered\"]": {
+    "prompt": "When rolling a salvage cover using the one-firefighter method, where does the firefighter stand to begin the one-person salvage cover roll?"
+  },
+  "[\"What is done after an OS&Y valve has been reopened?\",\"Skill Drill 18-4: main OS&Y valve\",\"Lock the valve in the open position\"]": {
+    "prompt": "When operating an authorized main OS&Y sprinkler control valve, what is done after an OS&Y valve has been reopened?"
+  },
+  "[\"How is a PIV reopened?\",\"Skill Drill 18-6: main post indicator valve\",\"Turn the stem the opposite way until resistance is strong and the indicator reads OPEN\"]": {
+    "prompt": "When operating an authorized main post indicator sprinkler valve, how is a PIV reopened?"
+  },
+  "[\"Where is the outside edge folded to in the first step?\",\"Skill Drill 18-11: folding and rolling\",\"To the middle of the cover, creating a fold at the quarter point\"]": {
+    "prompt": "When folding and rolling a salvage cover for storage, where is the outside edge folded to in the first step?"
+  },
+  "[\"What is removed from its storage position on the PIV?\",\"Skill Drill 18-6: main post indicator valve\",\"The handle\"]": {
+    "prompt": "When operating an authorized main post indicator sprinkler valve, what is removed from its storage position on the PIV?"
+  },
+  "[\"To what height do the firefighters bring the edge of the cover?\",\"Skill Drill 18-14: balloon toss\",\"Waist height\"]": {
+    "prompt": "When spreading a salvage cover using the balloon toss, to what height do the firefighters bring the edge of the cover?"
+  },
+  "[\"Where is the nozzle aimed on a burning liquid?\",\"Skill Drill 9-4 Class B Fire with Dry Chemical\",\"At the near edge of the surface of the burning liquid\"]": {
+    "prompt": "When extinguishing a Class B fire with a dry-chemical portable extinguisher, where is the nozzle aimed on a burning liquid?"
+  },
+  "[\"What is 5 to 45 ft in meters?\",\"Skill Drill 9-3 Class A Fire with Multipurpose Dry Chemical\",\"2 to 14 m\"]": {
+    "prompt": "When extinguishing a Class A fire with a multipurpose dry-chemical portable extinguisher, what is 5 to 45 ft in meters?"
+  },
+  "[\"Within what distance must you be for a wet-chemical extinguisher to be effective?\",\"Skill Drill 9-9 Deep-Fat Fryer with Wet Chemical\",\"8 to 12 ft\"]": {
+    "prompt": "When using the specified wet-chemical extinguisher on a deep-fat fryer fire, within what distance must you be for a wet-chemical extinguisher to be effective?"
+  },
+  "[\"Within what distance must you be for a halogenated extinguisher to be effective?\",\"Skill Drill 9-7 Halogenated Stored-Pressure Extinguisher\",\"3 to 35 ft\"]": {
+    "prompt": "When using a halogenated stored-pressure portable extinguisher, within what distance must you be for a halogenated extinguisher to be effective?"
+  },
+  "[\"What is 8 to 12 ft in meters?\",\"Skill Drill 9-9 Deep-Fat Fryer with Wet Chemical\",\"2.5 to 4 m\"]": {
+    "prompt": "When using the specified wet-chemical extinguisher on a deep-fat fryer fire, what is 8 to 12 ft in meters?"
+  },
+  "[\"What must be ensured about your safety?\",\"Skill Drill 9-2 Class A Fire with Stored-Pressure Water\",\"That you have an exit route from the fire and do not turn your back on it\"]": {
+    "prompt": "When using a stored-pressure water extinguisher on a Class A fire, what must be ensured about your safety?"
+  },
+  "[\"Where is the nozzle aimed for a deep-fat fryer fire?\",\"Skill Drill 9-9 Deep-Fat Fryer with Wet Chemical\",\"At the surface of the burning oil\"]": {
+    "prompt": "When using the specified wet-chemical extinguisher on a deep-fat fryer fire, where is the nozzle aimed for a deep-fat fryer fire?"
+  },
+  "[\"What is tied first?\",\"Skill Drill 8-11 Figure Eight Follow-Through\",\"A simple figure eight knot, left loose\"]": {
+    "prompt": "When tying a figure-eight follow-through knot with fire-service rope, what is tied first?"
+  },
+  "[\"How much rope must be left between the knot and the working end?\",\"Skill Drill 8-11 Figure Eight Follow-Through\",\"Enough to wrap around the object or pass through the opening and still tie the follow-through\"]": {
+    "prompt": "When tying a figure-eight follow-through knot with fire-service rope, how much rope must be left between the knot and the working end?"
+  },
+  "[\"From which end does the second rope enter the knot?\",\"Skill Drill 8-14 Figure Eight Bend\",\"The opposite end\"]": {
+    "prompt": "When joining two ropes with a figure-eight bend, from which end does the second rope enter the knot?"
+  },
+  "[\"How is the loop formed in the doubled section?\",\"Skill Drill 8-10 Figure Eight on a Bight\",\"By passing the working end behind the standing part of the rope\"]": {
+    "prompt": "When forming a figure-eight on a bight using fire-service rope, how is the loop formed in the doubled section?"
+  },
+  "[\"What is done after threading the end of the rope through the loop from the back?\",\"Skill Drill 8-8 Clove Hitch in the Open\",\"Uncross your hands to create a loop in each hand\"]": {
+    "prompt": "When tying a clove hitch in the open using fire-service rope, what is done after threading the end of the rope through the loop from the back?"
+  },
+  "[\"How is the clove hitch tightened?\",\"Skill Drill 8-8 Clove Hitch in the Open\",\"By pulling the ends of the rope in opposite directions perpendicular to the object\"]": {
+    "prompt": "When tying a clove hitch in the open using fire-service rope, how is the clove hitch tightened?"
+  },
+  "[\"In which direction does the working end follow the original knot?\",\"Skill Drill 8-11 Figure Eight Follow-Through\",\"The opposite direction\"]": {
+    "prompt": "When tying a figure-eight follow-through knot with fire-service rope, in which direction does the working end follow the original knot?"
   }
 };
 function questionOriginalAnswer(item) {
@@ -1776,6 +3682,9 @@ const QUESTION_TOPIC_LEAD = {
   "heat transfer":"In fire science",
   "chapter summary":"",
   "chapter review":"",
+  "fire in the passenger area":"During a passenger-vehicle cabin fire",
+  "fire in the engine compartment":"During a fire in a conventional vehicle’s engine compartment",
+  "fire in the cargo area":"During a fire in a passenger vehicle’s cargo area",
   "fire extinguisher design":"On a portable fire extinguisher",
   "purpose of a fire extinguisher":"For portable fire extinguishers",
   "labeling":"On a portable fire extinguisher label",
