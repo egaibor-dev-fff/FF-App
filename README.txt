@@ -2336,3 +2336,8 @@ https://us.msasafety.com/Portable-Gas-Detection/Multi-Gas/ALTAIR%C2%AE-4XR-Multi
 https://us.msasafety.com/Fixed-Gas-%26-Flame-Detection/Gas-Detectors/Electrochemical-Sensors/p/000140006800003060?locale=en
 https://www.london-fire.gov.uk/media/50zgyb1u/foia8855-1-fires-at-marinas-shipyards-and-on-board-boats-response.pdf
 https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir7342.pdf
+
+Release v91.0 (2026-12-26): revise seven Chapter 13 forward-lay questions, including the reported ambiguous handhold question. Distinguish the hose coupling used for connection from pulling aids and load ears; clarify single-engine roles, safe positioning and slack, conditional water-supply benefit, hose path hazards and coupling compatibility. The course-specific approximate 10-ft and 6-ft examples are retained in explanations, not presented as universal rules. Stable question keys, 2,904 FF I pool rows and all quotas are unchanged. Existing quiz-session reset behavior applies on bank version change; scores and saved Review items remain.
+References:
+https://documents.fresno.gov/WebLink/edoc/6497654/Hose%20Practices%20Guide.pdf?dbid=0&repo=LF-Repository
+https://www.co.monmouth.nj.us/Documents/23/Answer_Key.pdf

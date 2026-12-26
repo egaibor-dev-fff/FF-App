@@ -164,12 +164,12 @@ window.__ffData = { sections, quizQuestions, flashcards, loadedChapters, getMani
 const STORAGE_KEY = "ff-study-coach-v8";
 // Bumped whenever the question bank changes. A new value drops any round that was
 // in progress, so a fresh deploy never resumes a quiz built from the old questions.
-const BANK_VERSION = 80;
+const BANK_VERSION = 81;
 // The lengths the picker offers. Anything larger than the chapter's own pool is
 // disabled rather than silently truncated, so a chapter with fewer than 25
 // questions left offers only All until it has been rewritten.
 const ROUND_LENGTHS = [0, 25, 50];
-const APP_VERSION = "90.0";
+const APP_VERSION = "91.0";
 const VOICE_TUNING_VERSION = 2;
 const synth = window.speechSynthesis;
 
@@ -4651,10 +4651,24 @@ const QUESTION_EDITS = {
     "prompt": "During a multiple-firefighter shoulder carry of supply hose, after the rear firefighter finishes laying out their portion, what happens next?"
   },
   "[\"Where must the firefighter avoid standing while the apparatus pulls away?\",\"Forward hose lay\",\"Between the hose and the fire hydrant\"]": {
-    "prompt": "During a forward hose lay, while the apparatus is moving away from the hydrant to deploy dry supply hose, which position must the hydrant firefighter avoid?"
+    "prompt": "During a forward hose lay, which position puts the hydrant firefighter at risk of being caught between the hydrant and the supply hose as the hose tightens?",
+    "choices": {
+      "Between the hose and the fire hydrant": "Between the secured hose and the hydrant",
+      "Behind the hydrant": "At a designated safe position clear of the hose path",
+      "On the sidewalk next to the hydrant": "On a clear sidewalk well outside the hose movement area",
+      "Anywhere the driver and operator cannot see them in the mirrors": "At a safe location clear of the moving apparatus and hose"
+    },
+    "why": "The space between the hose and the hydrant is a pinch or entanglement hazard as the apparatus deploys the line. Remain clear of the hose path and moving apparatus, maintain communication and follow department procedures."
   },
   "[\"What does the firefighter grasp after stepping off the apparatus in a forward hose lay?\",\"Forward hose lay\",\"The coupling on the hose in the hose bed\"]": {
-    "prompt": "At the beginning of a forward hose lay, when taking dry supply hose from the apparatus to the hydrant, which part of the hose does the firefighter grasp in the described procedure?"
+    "prompt": "During a forward supply-hose lay, which component on the end of the supply hose connects it to the fire hydrant or a compatible hydrant adapter?",
+    "choices": {
+      "The coupling on the hose in the hose bed": "The hose coupling",
+      "The nozzle on the crosslay": "An attack-hose nozzle",
+      "The four-way hydrant valve": "A four-way hydrant valve",
+      "The loop or ear that has been built into the top layer of the load": "A hose-load pulling loop (ear)"
+    },
+    "why": "The coupling is the fitting at the hose end that makes the connection to the hydrant or a compatible adapter. A pulling loop or strap may help deploy hose but is not a connection fitting. The exact way a firefighter pulls hose from its bed depends on the apparatus, load and department procedure; the coupling is not the only possible handhold."
   },
   "[\"Where does the first of the two flows created by a four-way valve go?\",\"Four-way hydrant valve\",\"From the hydrant through the valve to the intake side of the pump on the supply engine\"]": {
     "prompt": "A second engine is connected to a four-way hydrant valve to boost water pressure for the attack engine. Where does the water from the hydrant flow to enter the supply engine pump?",
@@ -4670,7 +4684,14 @@ const QUESTION_EDITS = {
     "prompt": "When a four-way hydrant valve inlet does not match the hydrant outlet connection, which fitting may be needed?"
   },
   "[\"When might an adaptor be needed to connect supply hose to the hydrant outlet?\",\"Forward hose lay\",\"When large-diameter hose with a Storz-type coupling is used\"]": {
-    "prompt": "When connecting a supply hose directly to a threaded hydrant outlet, which hose coupling design commonly requires a compatible adapter?"
+    "prompt": "A hydrant has a conventional threaded outlet. Which supply-hose coupling cannot connect directly to those threads without a compatible adapter?",
+    "choices": {
+      "When large-diameter hose with a Storz-type coupling is used": "A Storz-type nonthreaded coupling",
+      "When the hose has threaded couplings": "A threaded coupling with matching diameter, thread type and connection",
+      "When the hydrant has more than one outlet": "A threaded hydrant adapter with a matching connection",
+      "When the supply hose is longer than the distance from the hydrant to the engine": "A compatible threaded swivel coupling that matches the outlet"
+    },
+    "why": "A Storz coupling uses a nonthreaded connection and requires a compatible adapter to mate with a threaded hydrant outlet. Threaded hose couplings can also require adapters if size or thread type does not match, so compatibility must be checked."
   },
   "[\"Where does the engine stop at the start of a forward hose lay?\",\"Forward hose lay\",\"Near the fire hydrant\"]": {
     "prompt": "At the start of a forward supply-hose lay from a hydrant toward the fire, where does the engine initially stop?"
@@ -5327,6 +5348,46 @@ const QUESTION_EDITS = {
       "A constant temperature in the exhausted gases": "Airflow depends only on maintaining a constant exhaust-gas temperature"
     },
     "why": "Positive-pressure ventilation increases interior pressure relative to outside air. The pressure difference promotes outward airflow through the selected exhaust opening. Wind and the ventilation configuration affect actual airflow; coordinate ventilation with incident command and interior crews."
+  },
+  "[\"Which engine is the hose pulled from in a forward hose lay?\",\"Forward hose lay\",\"The attack engine\"]": {
+    "prompt": "In a single-engine forward supply-hose lay from a hydrant toward the fire, which apparatus deploys the hose from its own hose bed?",
+    "choices": {
+      "The attack engine": "The engine that will operate at the fire",
+      "The supply engine": "A separate engine that remains at the hydrant",
+      "The second-arriving engine in every case": "A second-arriving engine that has not reached the scene",
+      "Whichever engine is carrying large-diameter hose in a split hose bed": "A ladder truck that is not providing the supply hose"
+    },
+    "why": "In the single-engine forward-lay example, the attack engine takes its supply hose from the water source toward its operating position. Multi-engine water-supply arrangements may assign roles differently."
+  },
+  "[\"How far past the hydrant does the driver and operator stop the apparatus in Skill Drill 13-2?\",\"Forward hose lay\",\"About 10 ft\"]": {
+    "prompt": "At the start of a forward hose lay, what should guide the driver in choosing a safe stopping position near the hydrant?",
+    "choices": {
+      "About 10 ft": "Department procedure, safe clearance and sufficient hose reach",
+      "About 6 ft": "A fixed six-foot distance for every apparatus and location",
+      "About 25 ft": "A fixed 25-foot distance regardless of conditions",
+      "Far enough that the hose bed is directly in line with the steamer port": "Alignment with a hydrant outlet regardless of safe clearance"
+    },
+    "why": "The course's example positions the apparatus about 10 ft (3 m) beyond the hydrant. Actual positioning depends on the apparatus, available hose, access, traffic and department procedures. The illustrated distance is not a universal requirement."
+  },
+  "[\"How far past the hydrant does the firefighter walk before turning back?\",\"Forward hose lay\",\"About 6 ft\"]": {
+    "prompt": "In a forward-lay drill where the supply hose is secured by looping it around the hydrant, why does the firefighter first pull enough dry hose beyond the hydrant?",
+    "choices": {
+      "About 6 ft": "To provide enough slack to secure the line around the hydrant",
+      "About 10 ft": "To measure a fixed 10-ft distance for every hose load",
+      "About 25 ft": "To ensure an entire hose section is left unused",
+      "Far enough to lay out one complete section of supply hose on the ground": "To charge the line before the apparatus departs"
+    },
+    "why": "The objective is to have enough hose to secure the line safely before the apparatus moves. The course illustrates pulling hose approximately 6 ft (1.8 m) past the hydrant and returning; the necessary slack varies with the layout and the department's prescribed securing method."
+  },
+  "[\"What is an advantage of the forward hose lay?\",\"Forward hose lay\",\"It establishes a water supply without assistance\"]": {
+    "prompt": "What is a potential advantage of a single-engine forward supply-hose lay when an accessible hydrant and sufficient crew and hose are available?",
+    "choices": {
+      "It establishes a water supply without assistance": "The arriving engine may establish its own water supply without a second engine",
+      "It needs no hydrant wrench": "The firefighter never needs tools to operate the hydrant",
+      "It avoids the need to anchor the hose": "The hose never needs to be secured at the water source",
+      "It allows two parallel supply lines to be laid at the same time from one hose bed": "Two engines must always lay parallel lines"
+    },
+    "why": "A forward lay may allow the initial engine company to establish a supply from an accessible hydrant without a second engine. This depends on the incident, crew, apparatus, hose and department procedures; it is not a guarantee that no assistance will be needed."
   }
 };
 function questionOriginalAnswer(item) {
@@ -5922,7 +5983,7 @@ function escapeHtml(value) {
 function registerServiceWorker() {
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker
-      .register("sw.js?v=40", { updateViaCache: "none" })
+      .register("sw.js?v=41", { updateViaCache: "none" })
       .then((registration) => {
         registration.update().catch(() => {});
 
