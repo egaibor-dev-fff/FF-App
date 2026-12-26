@@ -2341,3 +2341,6 @@ Release v91.0 (2026-12-26): revise seven Chapter 13 forward-lay questions, inclu
 References:
 https://documents.fresno.gov/WebLink/edoc/6497654/Hose%20Practices%20Guide.pdf?dbid=0&repo=LF-Repository
 https://www.co.monmouth.nj.us/Documents/23/Answer_Key.pdf
+
+
+92.0 (2026-12-26): screen all 2,904 rendered FF Exam 1 questions for overlapping choices, vague context, qualifiers and measurement conversions. Correct 36 FF Exam 1 question keys, including the reported radio/Mayday item, minimum staffing, simplex communication, ventilation, gas meter limitations, extinguisher ratings and four metric conversions. This is a targeted review based on automated screening and examination of flagged items, not independent certification of every answer. Preserve question IDs, keyed choice positions, data files and exam allocation. Bank version 82 refreshes active quiz draws; app version 92.0 updates shell cache. Reference checks: NJ firefighter emergency skills guidance; USFA Voice Radio Communications Guide for the Fire Service and extinguisher guidance; OSHA 29 CFR 1910.134(g)(4) and Direct-Reading Portable Gas Monitors; UL FSRI Impact of Ventilation on Fire Behavior; NIST unit conversions; National 911 Program CAD Interoperability.

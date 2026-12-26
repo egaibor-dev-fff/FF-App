@@ -12,7 +12,7 @@
      are kept in a cache of their own across deploys. Rewriting one chapter no
      longer re-downloads the other thirty-six. */
 
-const VERSION = "v94";
+const VERSION = "v95";
 const SHELL_CACHE = `ff-study-coach-shell-${VERSION}`;
 const DATA_CACHE = "ff-study-coach-data";
 const FONT_CACHE = "ff-study-coach-fonts";

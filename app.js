@@ -164,12 +164,12 @@ window.__ffData = { sections, quizQuestions, flashcards, loadedChapters, getMani
 const STORAGE_KEY = "ff-study-coach-v8";
 // Bumped whenever the question bank changes. A new value drops any round that was
 // in progress, so a fresh deploy never resumes a quiz built from the old questions.
-const BANK_VERSION = 81;
+const BANK_VERSION = 82;
 // The lengths the picker offers. Anything larger than the chapter's own pool is
 // disabled rather than silently truncated, so a chapter with fewer than 25
 // questions left offers only All until it has been rewritten.
 const ROUND_LENGTHS = [0, 25, 50];
-const APP_VERSION = "91.0";
+const APP_VERSION = "92.0";
 const VOICE_TUNING_VERSION = 2;
 const synth = window.speechSynthesis;
 
@@ -3197,9 +3197,9 @@ const QUESTION_EDITS = {
     "prompt": "Why are apparatus responses and returns considered a firefighter safety concern?",
     "why": "Vehicle-related incidents are a recognized safety risk. Defensive driving and restraint use are important on both response and return.",
     "choices": {
+      "10": "Emergency lighting prevents all crashes",
       "15": "Vehicle collisions can injure or kill firefighters and the public",
       "25": "Fire apparatus is exempt from collision risks",
-      "10": "Emergency lighting prevents all crashes",
       "35": "Return trips are always risk free"
     }
   },
@@ -3243,10 +3243,10 @@ const QUESTION_EDITS = {
     "prompt": "Which practice reduces the risk of firefighter injury during response and return travel?",
     "why": "Seat belts, defensive driving and safe apparatus procedures reduce travel injuries.",
     "choices": {
-      "4975": "Remain seated and properly restrained while the apparatus is moving",
+      "3975": "Assume other drivers will always yield",
       "4575": "Stand to don equipment while the vehicle moves",
-      "5975": "Unbuckle before the apparatus stops",
-      "3975": "Assume other drivers will always yield"
+      "4975": "Remain seated and properly restrained while the apparatus is moving",
+      "5975": "Unbuckle before the apparatus stops"
     }
   },
   "[\"What should be reported?\",\"Safety at the incident\",\"Anything that does not match expectations\"]": {
@@ -4547,7 +4547,14 @@ const QUESTION_EDITS = {
     "prompt": "When extinguishing a Class B fire with a dry-chemical portable extinguisher, where is the nozzle aimed on a burning liquid?"
   },
   "[\"What is 5 to 45 ft in meters?\",\"Skill Drill 9-3 Class A Fire with Multipurpose Dry Chemical\",\"2 to 14 m\"]": {
-    "prompt": "When extinguishing a Class A fire with a multipurpose dry-chemical portable extinguisher, what is 5 to 45 ft in meters?"
+    "prompt": "Rounded to the nearest tenth of a meter, what is the distance range of 5 to 45 feet?",
+    "choices": {
+      "2 to 14 m": "1.5 to 13.7 m",
+      "1.5 to 14 m": "2.0 to 14.0 m",
+      "2 to 12 m": "1.5 to 12.0 m",
+      "3 to 15 m": "3.0 to 15.0 m"
+    },
+    "why": "Multiply feet by 0.3048: 5 ft is 1.524 m and 45 ft is 13.716 m. This is a unit conversion, not an extinguisher operating-distance recommendation. Source: NIST."
   },
   "[\"Within what distance must you be for a wet-chemical extinguisher to be effective?\",\"Skill Drill 9-9 Deep-Fat Fryer with Wet Chemical\",\"8 to 12 ft\"]": {
     "prompt": "When using the specified wet-chemical extinguisher on a deep-fat fryer fire, within what distance must you be for a wet-chemical extinguisher to be effective?"
@@ -4556,7 +4563,14 @@ const QUESTION_EDITS = {
     "prompt": "When using a halogenated stored-pressure portable extinguisher, within what distance must you be for a halogenated extinguisher to be effective?"
   },
   "[\"What is 8 to 12 ft in meters?\",\"Skill Drill 9-9 Deep-Fat Fryer with Wet Chemical\",\"2.5 to 4 m\"]": {
-    "prompt": "When using the specified wet-chemical extinguisher on a deep-fat fryer fire, what is 8 to 12 ft in meters?"
+    "prompt": "Rounded to the nearest tenth of a meter, what is the distance range of 8 to 12 feet?",
+    "choices": {
+      "2.5 to 4 m": "2.4 to 3.7 m",
+      "2 to 3.5 m": "2.0 to 3.5 m",
+      "3 to 4.5 m": "3.0 to 4.5 m",
+      "2.5 to 3.5 m": "2.5 to 4.0 m"
+    },
+    "why": "Multiply feet by 0.3048: 8 ft is 2.4384 m and 12 ft is 3.6576 m. This is a conversion, not a prescribed extinguisher operating distance. Source: NIST."
   },
   "[\"What must be ensured about your safety?\",\"Skill Drill 9-2 Class A Fire with Stored-Pressure Water\",\"That you have an exit route from the fire and do not turn your back on it\"]": {
     "prompt": "When using a stored-pressure water extinguisher on a Class A fire, what must be ensured about your safety?"
@@ -5388,6 +5402,346 @@ const QUESTION_EDITS = {
       "It allows two parallel supply lines to be laid at the same time from one hose bed": "Two engines must always lay parallel lines"
     },
     "why": "A forward lay may allow the initial engine company to establish a supply from an accessible hydrant without a second engine. This depends on the incident, crew, apparatus, hose and department procedures; it is not a guarantee that no assistance will be needed."
+  },
+  "[\"What does the second word of NFPA stand for?\",\"The modern fire service\",\"Fire\"]": {
+    "prompt": "What does NFPA stand for?",
+    "choices": {
+      "Fire": "National Fire Protection Association",
+      "Federal": "National Fire Prevention Agency",
+      "Firefighting": "National Firefighter Professional Association",
+      "Fire service": "National Federal Protection Authority"
+    },
+    "why": "NFPA is the National Fire Protection Association."
+  },
+  "[\"What is a career department?\",\"The modern fire service\",\"A department in which all members are paid, full-time firefighters\"]": {
+    "prompt": "What distinguishes an all-career fire department from a combination department?",
+    "choices": {
+      "A department in which all members are paid, full-time firefighters": "All operational firefighters are paid career personnel",
+      "A department in which most members are paid, full-time firefighters": "It is staffed by both paid career and volunteer firefighters",
+      "A department in which all members are certified firefighters": "It uses only volunteer firefighters",
+      "A department that employs firefighters as a primary occupation": "It has no paid operational firefighters"
+    },
+    "why": "An all-career department uses paid career firefighters; a combination department uses a mix of career and volunteer personnel."
+  },
+  "[\"What do CAD systems capture and store?\",\"Computer-aided dispatch\",\"Every radio transmission and time stamp as they occur\"]": {
+    "prompt": "What is the primary purpose of computer-aided dispatch (CAD) in an emergency communications center?",
+    "choices": {
+      "Every radio transmission and time stamp as they occur": "To manage incident information, dispatch resources and maintain response records",
+      "Every phone call received at the center": "To replace the portable radios used by firefighters",
+      "Every dispatch message sent to stations": "To automatically detect every fire without a caller or alarm",
+      "Every status change of every unit only": "To provide respiratory protection for telecommunicators"
+    },
+    "why": "CAD supports dispatch and records management. Voice recording may be integrated with CAD, but CAD is not inherently a system that records every radio transmission. Source: National 911 Program, CAD Interoperability."
+  },
+  "[\"What advantage do digital recording systems have?\",\"Voice records and activity logs\",\"A recording can be recalled at any time\"]": {
+    "prompt": "What advantage does a digital voice-recording system provide when investigating an emergency call?",
+    "choices": {
+      "A recording can be recalled at any time": "Authorized personnel can retrieve a retained recording for review",
+      "They require no backup power": "Recordings remain available forever regardless of retention policies",
+      "They need no physical storage media": "Voice communications no longer need to be documented",
+      "They transcribe recorded calls automatically": "The system eliminates the need for backup power"
+    },
+    "why": "Digital recording systems allow retained recordings to be retrieved subject to access and retention policies."
+  },
+  "[\"How does a base station compare with portable and mobile radios?\",\"Base stations\",\"It is more powerful\"]": {
+    "prompt": "Which type of fire service radio is normally installed at a fixed location, such as an emergency communications center?",
+    "choices": {
+      "It is more powerful": "Base station",
+      "It is less powerful but has a longer range": "Handheld portable radio",
+      "It is equally powerful": "Apparatus-mounted mobile radio",
+      "It is more powerful but limited to one channel": "Personal alert safety system (PASS)"
+    },
+    "why": "A base station is installed at a fixed location; actual transmit power and coverage depend on the system configuration."
+  },
+  "[\"Why is the PTT button released only after you finish?\",\"Skill Drill 4-2 Using a Radio\",\"So the message does not get cut off\"]": {
+    "prompt": "Why should a firefighter finish speaking before releasing a radio's push-to-talk (PTT) button?",
+    "choices": {
+      "So the message does not get cut off": "To avoid cutting off the end of the radio message",
+      "So the channel remains open for a reply": "To hold the channel indefinitely after speaking",
+      "So the repeater can reset": "To change the assigned radio frequency",
+      "So the recording system captures the whole message": "To activate the radio's emergency alert automatically"
+    },
+    "why": "Releasing the push-to-talk button too early can truncate the transmitted message."
+  },
+  "[\"What may the radio be for a firefighter in a dangerous situation?\",\"Modes of fire service communication\",\"The only means to call for help\"]": {
+    "prompt": "A firefighter becomes trapped inside a structure and cannot communicate face-to-face with the crew. What is the primary emergency purpose of the portable radio?",
+    "choices": {
+      "The only means to call for help": "To transmit a Mayday and communicate the need for rescue to incident command",
+      "The fastest means to call for help": "To replace the PASS device and all other distress signals",
+      "The most reliable means to call for help": "To guarantee automatic rescue without communicating the emergency",
+      "One of several means to call for help": "To wait until an officer requests a status report before calling for help"
+    },
+    "why": "A portable radio provides a critical way to transmit a Mayday and communicate rescue information. A PASS alarm and other emergency signaling methods can supplement radio communication; radio access is not guaranteed. Follow your department's Mayday procedures. Source: NJ Firefighter I emergency skills guidance and USFA Voice Radio Communications Guide."
+  },
+  "[\"To which radios does the repeater retransmit?\",\"Repeater systems\",\"All the radios on the designated channel\"]": {
+    "prompt": "What does a radio repeater do with a received signal?",
+    "choices": {
+      "All the radios on the designated channel": "Retransmits it on the configured channel to extend communications coverage",
+      "Only the radio that originated the signal": "Sends it only back to the radio that originated the message",
+      "Only radios within line of sight": "Prevents other compatible radios from receiving it",
+      "Only base stations and mobile radios": "Automatically converts every transmission into a Mayday"
+    },
+    "why": "A repeater receives and retransmits a signal, extending the coverage of the configured radio system. Reception still depends on range, conditions and equipment."
+  },
+  "[\"What is interoperability?\",\"Radio regulation\",\"The ability to communicate across different radio bands and between different agencies\"]": {
+    "prompt": "What does communications interoperability mean during a multiagency incident?",
+    "choices": {
+      "The ability to communicate across different radio bands and between different agencies": "Responders from different agencies can communicate and exchange information when needed",
+      "The ability of a radio to operate on several frequencies in one band": "Every agency must purchase the same brand of radio",
+      "The ability of a repeater to serve multiple channels": "Each agency must use a different channel that nobody else can access",
+      "The ability of agencies to share a single dispatch center": "Only a dispatcher can speak to personnel from other agencies"
+    },
+    "why": "Interoperability is the capability of agencies or systems to communicate together when needed; it does not require identical equipment."
+  },
+  "[\"When should normal radio traffic begin again after an evacuation?\",\"Evacuation message\",\"Not until the IC conducts roll call\"]": {
+    "prompt": "After an emergency evacuation order, when should routine radio traffic resume?",
+    "choices": {
+      "Not until the IC conducts roll call": "When incident command has completed the required accountability process and authorizes routine traffic",
+      "As soon as all units are out of the building": "As soon as any one crew exits the structure",
+      "After the dispatcher clears the channel": "After an arbitrary five-minute countdown",
+      "After five minutes have elapsed": "Whenever a firefighter has a routine update to send"
+    },
+    "why": "Keep the channel available for emergency and accountability traffic until incident command clears the restriction. Follow departmental emergency communications procedures."
+  },
+  "[\"What should a firefighter understand about their department?\",\"Using a radio\",\"Its terminology\"]": {
+    "prompt": "Why should firefighters learn the radio terminology and communications procedures used by their department?",
+    "choices": {
+      "Its terminology": "To convey messages accurately and reduce misunderstandings",
+      "Its radio licensing": "To make emergency calls unintelligible to other responders",
+      "Its repeater locations": "To eliminate the need to listen for acknowledgements",
+      "Its channel assignments only": "To avoid learning how to report a Mayday"
+    },
+    "why": "Familiarity with departmental procedures promotes clear communication. Use plain language especially during interagency operations."
+  },
+  "[\"In which two situations is a simplex system used?\",\"Simplex systems\",\"When the signal is needed to penetrate a specific building, or when operational security is critical\"]": {
+    "prompt": "On a fireground, which use best describes direct (simplex) radio communication?",
+    "choices": {
+      "When the signal is needed to penetrate a specific building, or when operational security is critical": "Nearby crews communicate directly without relying on a repeater",
+      "When the signal must reach a wide area, or when security is critical": "Crews communicate worldwide through a mandatory satellite link",
+      "When a repeater has failed, or when the building is large": "Two people transmit and receive simultaneously on the same radio channel",
+      "When multiple agencies respond, or when security is critical": "A dispatch computer assigns a new frequency for every conversation"
+    },
+    "why": "Direct/simplex communication permits compatible radios to communicate directly; range and building penetration depend on conditions. Source: USFA Voice Radio Communications Guide."
+  },
+  "[\"For what is a simplex system not adequate?\",\"Simplex systems\",\"Dispatching or communicating with units\"]": {
+    "prompt": "Why is direct simplex radio communication often insufficient by itself for dispatching units across a large service area?",
+    "choices": {
+      "Dispatching or communicating with units": "Its direct radio-to-radio range can be too limited to reach all units",
+      "Communicating between units on scene": "Simplex radios cannot send voice messages",
+      "Operations inside a structure": "Simplex radios cannot be used by fireground crews",
+      "Communications in which security is required": "Simplex communication always requires a working repeater"
+    },
+    "why": "Direct simplex is useful for tactical fireground communication but may lack the coverage needed for wide-area dispatch. Source: USFA Voice Radio Communications Guide."
+  },
+  "[\"What is emergency traffic?\",\"Emergency traffic\",\"An urgent message, such as a call for help or evacuation, transmitted over a radio that takes precedence over all normal radio traffic\"]": {
+    "prompt": "Which statement defines emergency radio traffic rather than merely giving one example of it?",
+    "choices": {
+      "An urgent message, such as a call for help or evacuation, transmitted over a radio that takes precedence over all normal radio traffic": "Urgent safety-related traffic that takes priority over routine radio messages",
+      "A routine progress report given priority by the dispatcher": "Every routine status report delivered on the assigned channel",
+      "A call for help from a firefighter in imminent danger": "Any message transmitted by an officer, regardless of urgency",
+      "A message sent only by the incident commander": "A recording of radio traffic for later review"
+    },
+    "why": "Emergency traffic has priority over routine transmissions and may include a Mayday or evacuation message; follow department procedures."
+  },
+  "[\"Which radio is the most powerful of the three types?\",\"Base stations\",\"The base station\"]": {
+    "prompt": "Which radio category is designed for handheld use by a firefighter?",
+    "choices": {
+      "The base station": "Portable radio",
+      "The mobile radio": "Fixed base station",
+      "The portable radio": "Apparatus-mounted mobile radio",
+      "They are equally powerful": "Fixed dispatch console"
+    },
+    "why": "A portable radio is handheld and designed for individual use. A base station is fixed, and a mobile radio is typically mounted in a vehicle."
+  },
+  "[\"What is one of the first observable signs of a working fire?\",\"Respiratory hazards\",\"Smoke\"]": {
+    "prompt": "Which visible product of combustion can help firefighters assess a concealed fire even before they see flames?",
+    "choices": {
+      "Smoke": "Smoke",
+      "A drop in the oxygen level at the door": "A fire alarm strobe",
+      "Flame visible through a window": "An apparatus warning light",
+      "Heat radiating from an exterior wall": "A reflection from a flashlight"
+    },
+    "why": "Smoke provides clues about fire conditions even when flames are not visible. Never infer that conditions are safe from the absence of visible smoke."
+  },
+  "[\"In what size teams must firefighters work in an IDLH environment?\",\"Donning the SCBA\",\"Teams of two\"]": {
+    "prompt": "Under the two-in/two-out rule, what is the normal minimum number of firefighters entering an IDLH atmosphere for interior structural firefighting, excluding the outside standby personnel?",
+    "choices": {
+      "Teams of two": "Two",
+      "Teams of three": "Three",
+      "Teams of four": "Four",
+      "Individually, with radio contact": "One"
+    },
+    "why": "The normal requirement is at least two firefighters inside, maintaining visual or voice contact, and at least two outside. Emergency life-rescue exceptions and local procedures apply. Source: OSHA 29 CFR 1910.134(g)(4)."
+  },
+  "[\"Of how many firefighters should a firefighting team consist?\",\"Teamwork\",\"At least two\"]": {
+    "prompt": "What is the normal minimum number of firefighters in an interior structural firefighting team under the two-in/two-out rule?",
+    "choices": {
+      "At least two": "Two firefighters",
+      "At least three": "One firefighter working alone",
+      "Exactly two": "Four firefighters inside in every case",
+      "At least four": "No minimum if they carry portable radios"
+    },
+    "why": "At least two enter together and two remain available outside under the normal two-in/two-out rule. More personnel may be required; emergency rescue exceptions and local procedures apply. Source: OSHA 29 CFR 1910.134(g)(4)."
+  },
+  "[\"What other condition calls for a defensive operation?\",\"Defensive operations\",\"When the level of risk to firefighters makes an interior, offensive attack unacceptable\"]": {
+    "prompt": "During size-up, which condition supports choosing a defensive strategy instead of an interior offensive attack?",
+    "choices": {
+      "When the level of risk to firefighters makes an interior, offensive attack unacceptable": "The risks of interior operations outweigh the expected benefits",
+      "When the fire has been reported by an automatic alarm rather than a caller": "The incident was initially reported by an alarm system",
+      "When the department has a written preincident plan for that address": "The building address appears on a preincident plan",
+      "When the first-arriving company is staffed by fewer than four members": "The apparatus arrived during daylight"
+    },
+    "why": "A defensive strategy may be appropriate when interior operations present unacceptable risk. Incident command evaluates conditions, life hazard, resources and risk versus benefit."
+  },
+  "[\"What is the ideal makeup of a hose team?\",\"Advancing from the entry point\",\"Three members at the nozzle and one at the door\"]": {
+    "prompt": "In the four-person hose advancement example, three firefighters are assigned to the nozzle team. What is the fourth firefighter's assigned position?",
+    "choices": {
+      "Three members at the nozzle and one at the door": "At the entry door to assist hose advancement",
+      "Two members at the nozzle and two at the door": "On a separate apparatus as the pump operator",
+      "One member at the nozzle and one at the door": "On the roof performing ventilation alone",
+      "Four members at the nozzle only": "At the hydrant leaving the nozzle team without entry support"
+    },
+    "why": "The example assigns three to the nozzle team and one at the entry door. Actual staffing and positions depend on the incident, available staffing and department procedures."
+  },
+  "[\"What else can the firefighter manning the door do?\",\"Factors influencing ventilation\",\"Assist in advancing the hose line\"]": {
+    "prompt": "During a coordinated interior hose advance, how can the firefighter assigned to control the entry door support the hose team when conditions and the assignment permit?",
+    "choices": {
+      "Assist in advancing the hose line": "Help feed the hose line through the entry point while maintaining assigned door control",
+      "Operate the positive-pressure fan outside": "Leave the entry point without notifying the crew",
+      "Conduct the personnel accountability report": "Independently change the ventilation plan without coordinating",
+      "Monitor the radio traffic for the attack crew": "Remove the crew's hose line from the entry point"
+    },
+    "why": "A firefighter assigned to the door may assist with advancing the hose while maintaining assigned door control. Coordinate with the attack crew and incident command."
+  },
+  "[\"Which type of ventilation is described as the most efficient?\",\"Vertical ventilation\",\"Vertical ventilation\"]": {
+    "prompt": "Which ventilation method uses an opening above the fire area to allow rising hot gases and smoke to escape?",
+    "choices": {
+      "Vertical ventilation": "Vertical ventilation",
+      "Horizontal ventilation": "Horizontal ventilation",
+      "Hydraulic ventilation": "Hydraulic ventilation",
+      "Negative-pressure ventilation": "Negative-pressure ventilation using an exhaust fan"
+    },
+    "why": "Vertical ventilation uses an elevated exhaust opening. Its effectiveness and safety depend on fire conditions, construction, flow path and coordination with suppression; it is not universally the most efficient method. Source: UL FSRI ventilation research."
+  },
+  "[\"What does any introduction of oxygen likely do to a fire in the decay stage?\",\"Ventilation and fire behavior\",\"Changes it from ventilation-limited to fuel-limited\"]": {
+    "prompt": "What can happen when additional oxygen reaches a ventilation-limited fire that still has available fuel, before effective suppression?",
+    "choices": {
+      "Changes it from ventilation-limited to fuel-limited": "The fire can intensify and release more heat",
+      "Changes it from fuel-limited to ventilation-limited": "The fire must extinguish immediately",
+      "Returns it to the incipient stage of development": "The fire always returns safely to the incipient stage",
+      "Has no effect until the compartment is fully open": "The additional air guarantees a reduction in fire intensity"
+    },
+    "why": "A ventilation-limited fire can grow rapidly when oxygen is supplied. Ventilation must be coordinated with suppression. Source: UL FSRI, Impact of Ventilation on Fire Behavior."
+  },
+  "[\"What is smoke described as in the lecture outline?\",\"Products of combustion\",\"A form of fuel\"]": {
+    "prompt": "Why can smoke from an under-ventilated structure fire present a fire hazard beyond its toxicity?",
+    "choices": {
+      "A form of fuel": "It can contain combustible gases and particles that may ignite under suitable conditions",
+      "A form of oxidizer": "It consists entirely of nonflammable water vapor",
+      "A by-product with no fuel value": "It always prevents ignition of nearby fuel",
+      "A mixture of water vapor and carbon": "Its presence guarantees that oxygen is absent from the entire structure"
+    },
+    "why": "Smoke is a mixture of combustion products; combustible gases and particles can be present. Not all components are fuel, and smoke is also toxic."
+  },
+  "[\"How often does lightweight construction collapse compared with other construction?\",\"Lightweight construction\",\"More frequently\"]": {
+    "prompt": "Why should firefighters be cautious about structural collapse in a building with fire-exposed lightweight engineered floor or roof assemblies?",
+    "choices": {
+      "More frequently": "Some lightweight assemblies can lose load-bearing capacity early when exposed to fire",
+      "Less frequently, because the loads are distributed more evenly": "Lightweight assemblies cannot fail until visible flames reach every component",
+      "At exactly the same frequency as conventional solid framing": "Their collapse timing is identical for every building",
+      "Only during the overhaul phase and never during fire attack": "Engineered assemblies never collapse during interior firefighting"
+    },
+    "why": "Lightweight construction can fail early under fire exposure; actual failure time depends on the assembly, protection, loading and fire conditions. There is no universal three-times-faster collapse rule. Source: USFA lightweight construction research."
+  },
+  "[\"Why must the user understand which gases could harm the sensors?\",\"Skill Drill 18-15: multi-gas meter\",\"So other methods can be used to check those substances are not present\"]": {
+    "prompt": "Why must a firefighter know which gases or vapors can damage or interfere with the sensors in a multi-gas meter?",
+    "choices": {
+      "So other methods can be used to check those substances are not present": "Exposure can make readings unreliable, so a suitable verified detection method may be needed",
+      "So the alarm limits can be adjusted upward to compensate": "All sensor interference automatically increases the reading to a safe conservative value",
+      "So the correct sensor can be removed before sampling": "The meter can be assumed accurate whenever its display is on",
+      "So the unit can be warmed up for a longer period": "Alarm limits can be raised until the reading appears normal"
+    },
+    "why": "Sensor poisoning and cross-sensitivity can cause inaccurate or suppressed readings. Follow the manufacturer's testing and calibration instructions and use suitable detection methods. Source: OSHA, Calibrating and Testing Direct-Reading Portable Gas Monitors."
+  },
+  "[\"When might partial PPE be possible during salvage?\",\"Salvage safety\",\"In a remote area\"]": {
+    "prompt": "What must be evaluated before reducing protective equipment during salvage away from the immediate fire area?",
+    "choices": {
+      "In a remote area": "The actual hazards, atmospheric conditions, assigned task and department requirements",
+      "Whenever the fire has been knocked down": "Whether the building appears smoke-free from outside",
+      "Whenever the building has been ventilated": "Whether the salvage work has been underway for five minutes",
+      "Whenever a safety officer is on the scene": "Whether the firefighter has finished one air cylinder"
+    },
+    "why": "PPE and respiratory protection requirements depend on hazards, atmospheric monitoring, assignments and department procedures. Being away from the fire does not by itself establish safe conditions."
+  },
+  "[\"Which class of extinguisher do most buildings require?\",\"Area hazard classifications\",\"Class A\"]": {
+    "prompt": "Which extinguisher rating is appropriate for ordinary combustible materials such as paper, wood and cloth?",
+    "choices": {
+      "Class A": "Class A",
+      "Class B": "Class B",
+      "Class C": "Class C",
+      "Class K": "Class K"
+    },
+    "why": "Class A covers ordinary combustible fuels. Extinguisher selection depends on the hazards present and the listed rating. Source: USFA, Choosing and Using Fire Extinguishers."
+  },
+  "[\"On which other class of fire are Class B foam extinguishers effective?\",\"Class B foam extinguishers\",\"Class A\"]": {
+    "prompt": "A foam fire extinguisher is labeled with both Class A and Class B ratings. Which additional fuel class, besides flammable liquids, is it rated to extinguish?",
+    "choices": {
+      "Class A": "Ordinary combustibles (Class A)",
+      "Class C": "Energized electrical equipment (Class C)",
+      "Class D": "Combustible metals (Class D)",
+      "Class K": "Cooking oils and fats in commercial appliances (Class K)"
+    },
+    "why": "A dual-rated A/B extinguisher is listed for ordinary combustibles and flammable liquids. Foam formulations and ratings vary; use the rating on the extinguisher. Source: USFA extinguisher guidance."
+  },
+  "[\"For which two kinds of fire is CO2 not suitable?\",\"Carbon dioxide extinguishers\",\"Fires involving pressurized fuel and Class K fires\"]": {
+    "prompt": "Which fire is a standard Class B:C carbon dioxide extinguisher not rated to extinguish?",
+    "choices": {
+      "Fires involving pressurized fuel and Class K fires": "A fire involving cooking oils and fats in commercial cooking equipment (Class K)",
+      "Fires involving pressurized fuel and Class A fires": "A compatible flammable-liquid fire (Class B)",
+      "Class K fires and Class D fires": "A fire involving energized electrical equipment (Class C)",
+      "Fires involving pressurized fuel and Class C fires": "A fire in a flammable-liquid spill within its listed Class B rating"
+    },
+    "why": "Standard carbon dioxide extinguishers are rated B:C, not K. They are also not rated for Class A or D; always use the equipment's listed rating and applicable procedures. Source: OSHA extinguisher guidance."
+  },
+  "[\"What is 5 feet in meters?\",\"Mounting heights\",\"2 m\"]": {
+    "prompt": "What is 5 feet in meters, rounded to the nearest tenth?",
+    "choices": {
+      "2 m": "1.5 m",
+      "1.5 m": "2.0 m",
+      "1 m": "1.0 m",
+      "2.5 m": "2.5 m"
+    },
+    "why": "Five feet equals exactly 1.524 meters, or 1.5 meters rounded to one decimal place. Source: NIST (1 ft = 0.3048 m)."
+  },
+  "[\"What other function may an inverter perform?\",\"Generators and lighting\",\"Acting as a battery charger that converts AC from another source into DC\"]": {
+    "prompt": "Besides converting DC to AC, what additional function can an inverter-charger provide?",
+    "choices": {
+      "Acting as a battery charger that converts AC from another source into DC": "Convert external AC power to DC to charge batteries",
+      "Acting as a generator when the engine is running": "Produce electrical power without any energy source",
+      "Acting as a transformer to step the voltage up": "Bypass circuit protection automatically",
+      "Acting as a load bank for testing the generator": "Convert fuel directly into water"
+    },
+    "why": "An inverter-charger combines DC-to-AC inverter operation with an AC-powered battery charger. A standard inverter does not necessarily include a charger."
+  },
+  "[\"Where is the other valve usually found?\",\"Water service\",\"Inside the building in the basement, where the water line enters\"]": {
+    "prompt": "Where is an interior main water shutoff valve commonly located in a building with a basement?",
+    "choices": {
+      "Inside the building in the basement, where the water line enters": "Near the point where the water service enters the building",
+      "Inside the building at the water heater": "Inside the electrical breaker panel",
+      "Outside the building at the meter": "At the highest point of the roof",
+      "At the street connection": "Inside the fire alarm control unit"
+    },
+    "why": "An interior main shutoff commonly sits near the incoming water service line, often in a basement. Layout varies by building."
+  },
+  "[\"What is 3 to 4 ft in meters?\",\"Skill Drill 8-18 Hoisting a Ladder\",\"1 to 1.2 m\"]": {
+    "prompt": "Rounded to the nearest tenth of a meter, what distance range corresponds to 3 to 4 feet?",
+    "choices": {
+      "1 to 1.2 m": "0.9 to 1.2 m",
+      "0.9 to 1.2 m": "1.0 to 1.5 m",
+      "1 to 1.5 m": "1.2 to 1.5 m",
+      "1.2 to 1.5 m": "0.5 to 1.0 m"
+    },
+    "why": "Three feet is 0.9144 m; four feet is 1.2192 m. Rounded to one decimal, the range is 0.9 to 1.2 m. Source: NIST."
   }
 };
 function questionOriginalAnswer(item) {
@@ -5983,7 +6337,7 @@ function escapeHtml(value) {
 function registerServiceWorker() {
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker
-      .register("sw.js?v=41", { updateViaCache: "none" })
+      .register("sw.js?v=42", { updateViaCache: "none" })
       .then((registration) => {
         registration.update().catch(() => {});
 
