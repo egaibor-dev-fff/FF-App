@@ -164,12 +164,12 @@ window.__ffData = { sections, quizQuestions, flashcards, loadedChapters, getMani
 const STORAGE_KEY = "ff-study-coach-v8";
 // Bumped whenever the question bank changes. A new value drops any round that was
 // in progress, so a fresh deploy never resumes a quiz built from the old questions.
-const BANK_VERSION = 82;
+const BANK_VERSION = 83;
 // The lengths the picker offers. Anything larger than the chapter's own pool is
 // disabled rather than silently truncated, so a chapter with fewer than 25
 // questions left offers only All until it has been rewritten.
 const ROUND_LENGTHS = [0, 25, 50];
-const APP_VERSION = "92.0";
+const APP_VERSION = "93.0";
 const VOICE_TUNING_VERSION = 2;
 const synth = window.speechSynthesis;
 
@@ -5742,6 +5742,426 @@ const QUESTION_EDITS = {
       "1.2 to 1.5 m": "0.5 to 1.0 m"
     },
     "why": "Three feet is 0.9144 m; four feet is 1.2192 m. Rounded to one decimal, the range is 0.9 to 1.2 m. Source: NIST."
+  },
+  "[\"What is a PSAP also known as?\",\"Public safety answering point\",\"A 911 call center\"]": {
+    "prompt": "What does a public safety answering point (PSAP) do?",
+    "choices": {
+      "A 911 call center": "Receives and processes calls requesting emergency services",
+      "A communications center": "Stores fire apparatus and firefighting equipment",
+      "A dispatch console": "Regulates radio frequencies nationwide",
+      "An alarm office": "Maintains the public water supply"
+    },
+    "why": "A PSAP is a 911 call center that receives emergency requests; a communications center may also perform dispatch and other functions."
+  },
+  "[\"What is true of the various functions filled on the fire ground?\",\"Fire service communications\",\"Many occur simultaneously or must not start until something else has been accomplished\"]": {
+    "prompt": "Why must fireground assignments be coordinated through incident command?",
+    "choices": {
+      "Many occur simultaneously or must not start until something else has been accomplished": "Some tasks occur together while others must be coordinated with preceding actions",
+      "Each must be completed before the next begins": "All tasks can safely occur independently without coordination",
+      "Each is assigned to a single crew for the duration": "Every task must be completed before another begins",
+      "All are coordinated through a single radio channel": "Each crew should operate without informing command"
+    },
+    "why": "Incident command coordinates concurrent and dependent tasks so that operations support one another and avoid conflicting actions."
+  },
+  "[\"What do data devices in the most advanced CAD systems confirm?\",\"Computer-aided dispatch\",\"The location of fire department units\"]": {
+    "prompt": "What information can vehicle-location devices linked to CAD provide to a dispatcher?",
+    "choices": {
+      "The location of fire department units": "The geographic position of responding or available apparatus",
+      "The location of the caller": "The oxygen level inside a burning building",
+      "The status of each fire station": "The exact number of occupants in every building",
+      "The availability of mutual aid departments": "The remaining air in each firefighter's SCBA"
+    },
+    "why": "Vehicle-location technology can supply apparatus positions to CAD for resource tracking and response decisions."
+  },
+  "[\"For what can recordings be reviewed and analyzed?\",\"Voice records and activity logs\",\"Information about department operations\"]": {
+    "prompt": "Why are retained emergency communications recordings useful during an after-action review?",
+    "choices": {
+      "Information about department operations": "They allow reviewers to examine the actual communications and identify improvements",
+      "Evidence of dispatcher error": "They guarantee every radio message was understood correctly",
+      "Verification of caller identity": "They replace interviews and all other incident records",
+      "Measurement of total call volume over time": "They eliminate the need for incident documentation"
+    },
+    "why": "Recordings can help review dispatch and incident communications, including performance and improvement opportunities, subject to retention and access policies."
+  },
+  "[\"What are time marks?\",\"Status tracking\",\"Status updates provided to the communications center every 10 to 20 minutes\"]": {
+    "prompt": "In fire service incident status tracking, what is a time mark?",
+    "choices": {
+      "Status updates provided to the communications center every 10 to 20 minutes": "A periodic check or update regarding incident status",
+      "Time stamps applied by the CAD system to each transmission": "A signal that automatically declares a Mayday",
+      "The recorded en route and arrival times for each unit": "A building's original construction date",
+      "Scheduled radio checks between units and the center": "A signal that the incident has been terminated"
+    },
+    "why": "Time marks prompt or document periodic progress/status updates; their interval is set by applicable procedures."
+  },
+  "[\"What skill does selecting units require?\",\"Unit selection\",\"Quick decision-making skills\"]": {
+    "prompt": "When dispatching units, which action demonstrates appropriate resource-selection decision-making?",
+    "choices": {
+      "Quick decision-making skills": "Select available resources appropriate to the incident type and location",
+      "Detailed knowledge of apparatus capability": "Send the same unit to every incident regardless of need",
+      "Familiarity with every street in the jurisdiction": "Choose units solely in numerical order",
+      "Certification as an emergency medical dispatcher": "Delay all dispatch decisions until the incident is over"
+    },
+    "why": "Resource selection considers the nature and location of the emergency, unit availability, response plans, and applicable procedures."
+  },
+  "[\"Among whom are good communications required?\",\"Fire service communications\",\"Fire suppression crews, officers, and members of the Incident Command System\"]": {
+    "prompt": "Which communication practice helps coordinate fireground suppression crews and incident command?",
+    "choices": {
+      "Fire suppression crews, officers, and members of the Incident Command System": "Exchange clear, timely assignment and progress information through the incident communications plan",
+      "Fire suppression crews, dispatchers, and police units": "Have each crew select a separate uncoordinated radio channel",
+      "Officers, dispatchers, and municipal officials": "Transmit only after the incident has ended",
+      "Fire suppression crews, officers, and the public": "Avoid notifying officers of changing conditions"
+    },
+    "why": "Effective communication between crews, supervisors and incident command supports coordinated operations."
+  },
+  "[\"What plans need to be in place?\",\"Communications facility requirements\",\"The procedure for reporting emergencies if the emergency communications center fails\"]": {
+    "prompt": "Which continuity plan is specifically intended to maintain emergency call handling if the primary communications center becomes unusable?",
+    "choices": {
+      "The procedure for reporting emergencies if the emergency communications center fails": "A plan for transferring call receipt and dispatch functions to an available alternate center",
+      "The procedure for evacuating the communications center": "A plan for ordering replacement office furniture",
+      "The procedure for restoring commercial power": "A plan for routine fire apparatus inspections",
+      "The procedure for recalling off-duty dispatchers": "A plan for filing completed fire investigation reports"
+    },
+    "why": "Continuity planning establishes alternate call handling and dispatch procedures when the primary location cannot operate."
+  },
+  "[\"What does a regional communications center serve?\",\"Types of communications center\",\"Several fire departments\"]": {
+    "prompt": "What distinguishes a regional fire communications center from a center dedicated to one fire department?",
+    "choices": {
+      "Several fire departments": "It provides communication services to multiple fire departments in its service area",
+      "A single specific fire department": "It is prohibited from handling fire incidents",
+      "Police, fire, and EMS in one location": "It serves only a single fire company",
+      "A single county government": "It is used exclusively for equipment storage"
+    },
+    "why": "A regional center serves multiple departments; it may also handle police and EMS depending on local arrangements."
+  },
+  "[\"Which two times does the dispatcher record?\",\"Operational support and coordination\",\"En route and on-scene arrival times\"]": {
+    "prompt": "Which event pair allows the communications center to determine a dispatched unit's travel time?",
+    "choices": {
+      "En route and on-scene arrival times": "The time the unit goes en route and the time it arrives on scene",
+      "Dispatch and en route times": "The time of the initial call and the time the unit is dispatched",
+      "On-scene and under-control times": "The time of arrival and the time the incident is cleared",
+      "En route and return-to-quarters times": "The time the incident is cleared and the time the unit returns to quarters"
+    },
+    "why": "Travel time is measured between the unit beginning its response and arriving on scene. Other incident timestamps are important for other measures."
+  },
+  "[\"What is a telecommunicator also called?\",\"Dispatchers\",\"A dispatcher\"]": {
+    "prompt": "Which description identifies the work of an emergency telecommunicator?",
+    "choices": {
+      "A dispatcher": "Receives or processes requests for help and coordinates communication with responders as assigned",
+      "An operator": "Operates the fire pump at the incident",
+      "A call taker": "Inspects structural fire protection systems",
+      "A communications officer": "Performs interior search and rescue as a member of the attack crew"
+    },
+    "why": "Telecommunicators may perform call-taking, dispatch, or both according to their assigned role. Titles vary by agency."
+  },
+  "[\"Which standard defines dispatch?\",\"Communications center\",\"NFPA 450\"]": {
+    "prompt": "What does dispatching mean in emergency communications?",
+    "choices": {
+      "NFPA 450": "Assigning and notifying the appropriate response resources for an incident",
+      "NFPA 1225": "Determining the origin and cause of a fire after overhaul",
+      "NFPA 1410": "Conducting a fire apparatus maintenance inspection",
+      "NFPA 1900": "Transferring ownership of firefighting equipment"
+    },
+    "why": "Dispatching is the assignment and notification of resources to respond. This tests the operational concept rather than an edition-dependent citation."
+  },
+  "[\"To what can NG911 issue emergency alerts?\",\"Next Generation 911\",\"Wireless devices\"]": {
+    "prompt": "What capability is a key feature of Next Generation 911 (NG911)?",
+    "choices": {
+      "Wireless devices": "Supports digital emergency communications including voice, text and multimedia where implemented",
+      "Landline phones": "Requires every emergency request to use an analog landline",
+      "Mobile data terminals": "Eliminates the need to receive emergency requests",
+      "Municipal fire alarm boxes": "Replaces the fireground accountability system"
+    },
+    "why": "NG911 is an IP-based approach supporting additional types of emergency information where available. Source: National 911 Program."
+  },
+  "[\"Why is sharing data about the cause of a fire important?\",\"Fire service communications\",\"For preventing fires and being able to suppress them more safely and efficiently\"]": {
+    "prompt": "How can information learned from fire incidents improve future fire service operations?",
+    "choices": {
+      "For preventing fires and being able to suppress them more safely and efficiently": "It can inform prevention efforts and improve the safety and effectiveness of response",
+      "For satisfying the requirements of the authority having jurisdiction": "It guarantees that similar incidents will never occur",
+      "For supporting insurance investigations": "It makes incident documentation unnecessary",
+      "For determining the total cost of the response to the taxpayers of the jurisdiction": "It eliminates the need for firefighter training"
+    },
+    "why": "Incident information can support prevention, training, planning, and operational improvements."
+  },
+  "[\"Where must a backup communications center be established?\",\"Communications facility requirements\",\"At a different location\"]": {
+    "prompt": "Where should a backup emergency communications center be located relative to the primary 911 dispatch center to reduce the risk that one disaster disables both?",
+    "choices": {
+      "At a different location": "At a geographically separate site selected to reduce shared disaster risk",
+      "In the same building, on a separate floor": "On another floor of the same primary dispatch building",
+      "At the main fire station": "In the same room as the primary dispatch consoles",
+      "At the emergency operations center": "Inside the same facility served by the primary center's vulnerable infrastructure"
+    },
+    "why": "An alternate communications center should be geographically separated from the primary site, with separation based on local hazards and continuity needs. A fire station or emergency operations center can be suitable if it meets those criteria. Source: NFPA 1225 (2022), Annex A.12.2.6.2."
+  },
+  "[\"What locates a cell phone caller when location services are activated?\",\"Location validation\",\"Global positioning system\"]": {
+    "prompt": "Which satellite navigation technology can help a compatible mobile phone determine its geographic position for emergency location services?",
+    "choices": {
+      "Global positioning system": "Global Positioning System (GPS)",
+      "Automatic location identification": "Computer-aided dispatch (CAD)",
+      "Geographic information system": "Automatic number identification (ANI)",
+      "The cell tower alone": "A voice recording system"
+    },
+    "why": "GPS is a satellite navigation technology. Emergency location can also use other positioning methods; dispatchers should verify the actual incident location when possible."
+  },
+  "[\"Which five kinds of communication pass between the IC and the communications center?\",\"Operational support and coordination\",\"Progress and status reports, requests for units or their release, requests for outside resources, notifications to officials, and requests for information such as building plans\"]": {
+    "prompt": "Which communication from incident command is an example of requesting additional operational support?",
+    "choices": {
+      "Progress and status reports, requests for units or their release, requests for outside resources, notifications to officials, and requests for information such as building plans": "Asking the communications center to dispatch additional needed resources",
+      "Progress reports, requests for units, requests for outside resources, notifications to officials, and radio channel assignments": "Sending a routine personal message unrelated to the incident",
+      "Status reports, requests for units, notifications to officials, requests for building plans, and personnel accountability reports": "Asking a caller to choose the responding apparatus",
+      "Progress reports, requests for units, requests for resources, hospital notifications, and weather updates": "Requesting that all incident records be deleted"
+    },
+    "why": "An incident commander can request additional units or special resources through the communications center; other reports and notifications are also part of operational coordination."
+  },
+  "[\"To what must the address or location point?\",\"Location validation\",\"A valid location within the geographic jurisdiction\"]": {
+    "prompt": "A caller reports an emergency but the address is uncertain. What should the telecommunicator do?",
+    "choices": {
+      "A valid location within the geographic jurisdiction": "Clarify and verify the actual incident location using available location information and procedures",
+      "A address listed in the CAD database": "Assume the caller is at their billing address",
+      "A location with an existing preincident plan": "Reject every call originating outside the dispatch jurisdiction",
+      "A location served by a municipal water supply system": "Use the nearest fire station address as the incident location"
+    },
+    "why": "Location validation helps determine where responders are needed and whether another jurisdiction must handle the call."
+  },
+  "[\"Which seven basic functions does a dispatcher perform?\",\"Dispatchers\",\"Receiving calls and dispatching units, supporting operations, coordinating among agencies, tracking unit status, monitoring coverage, notifying designated individuals, and maintaining dispatch information\"]": {
+    "prompt": "Which set of duties best describes emergency dispatch operations?",
+    "choices": {
+      "Receiving calls and dispatching units, supporting operations, coordinating among agencies, tracking unit status, monitoring coverage, notifying designated individuals, and maintaining dispatch information": "Process calls, assign resources, track unit status and coordinate operational communications",
+      "Receiving calls, dispatching units, tracking status, monitoring coverage, notifying officials, recording times, and filing reports": "Inspect building sprinkler systems and conduct fire origin investigations",
+      "Receiving calls, supporting operations, coordinating agencies, tracking status, maintaining records, training responders, and testing equipment": "Operate the attack nozzle and ventilate the fire building",
+      "Dispatching units, coordinating agencies, tracking status, monitoring coverage, notifying officials, maintaining records, and supervising responders": "Perform apparatus engine repairs and hose testing"
+    },
+    "why": "Dispatchers coordinate communications, resource assignments and records according to their agency's procedures."
+  },
+  "[\"What should you know before you start talking?\",\"Skill Drill 4-2 Using a Radio\",\"What you are going to say\"]": {
+    "prompt": "After selecting the correct radio channel and confirming it is clear, what preparation helps make a routine radio message concise?",
+    "choices": {
+      "What you are going to say": "Organize what you intend to say before transmitting",
+      "Who is monitoring the channel": "Start speaking before pressing push-to-talk",
+      "How long the transmission will take": "Transmit an unrelated test message first",
+      "Whether the repeater is working": "Hold push-to-talk while deciding what to say"
+    },
+    "why": "Plan a clear, concise message and follow department radio procedures before transmitting."
+  },
+  "[\"With what is FirstNet designed to work?\",\"FirstNet\",\"NG911\"]": {
+    "prompt": "What is FirstNet designed to provide to public safety responders?",
+    "choices": {
+      "NG911": "A nationwide broadband communications network that can support integration with NG911",
+      "Enhanced 911": "A replacement for a firefighter's PASS device",
+      "Trunked radio systems": "A universal physical fire alarm pull box",
+      "Computer-aided dispatch": "A mandatory replacement for every conventional fireground radio channel"
+    },
+    "why": "FirstNet provides public safety broadband services and can support integration with Next Generation 911. It does not eliminate the need for appropriate tactical communications. Source: First Responder Network Authority."
+  },
+  "[\"To what should transmissions be pertinent?\",\"Using a radio\",\"The incident\"]": {
+    "prompt": "Which message is appropriate for a routine fireground radio transmission?",
+    "choices": {
+      "The incident": "A concise update directly relevant to the crew's incident assignment",
+      "The assignment of the transmitting unit": "A personal conversation unrelated to the emergency",
+      "The channel in use": "An extended discussion of an unrelated news story",
+      "The chain of command": "A repeated transmission with no new information after acknowledgement"
+    },
+    "why": "Keep radio traffic relevant to the incident, concise, and consistent with the communications plan."
+  },
+  "[\"What should you do if your department uses codes?\",\"Ten-codes\",\"Learn all the codes and understand how and when they are used\"]": {
+    "prompt": "If your department uses local ten-codes for some routine communications, what should you do during a multiagency incident?",
+    "choices": {
+      "Learn all the codes and understand how and when they are used": "Use plain language and follow the incident communications procedures",
+      "Use them only with your own company": "Assume every responding agency understands every local code",
+      "Use plain English instead": "Invent a new code for each unfamiliar agency",
+      "Carry a code card at all times": "Avoid transmitting emergency safety information"
+    },
+    "why": "Know local procedures, but use plain language for interoperable incident communications. Source: FEMA NIMS guidance."
+  },
+  "[\"What do most departments have to warn personnel to pull back?\",\"Evacuation message\",\"A standard signal\"]": {
+    "prompt": "How should firefighters recognize an order to withdraw from a hazardous area during an incident?",
+    "choices": {
+      "A standard signal": "Learn and respond to the department's designated evacuation signal and incident command instructions",
+      "A dedicated radio channel": "Assume a routine radio click is always an evacuation order",
+      "A hand signal from the IC": "Wait for a personal text message from another firefighter",
+      "An audible alarm on each apparatus": "Disregard the announced evacuation until the next scheduled status report"
+    },
+    "why": "Departments establish evacuation signals and procedures, which may include radio and audible warnings. Follow the designated signal and command instructions."
+  },
+  "[\"Over what does emergency traffic take priority?\",\"Emergency traffic\",\"All other communications\"]": {
+    "prompt": "When emergency radio traffic is declared, how should personnel handle ordinary radio messages?",
+    "choices": {
+      "All other communications": "Clear the channel of routine traffic so urgent messages can be communicated",
+      "All communications except a progress report": "Continue routine messages at their normal pace",
+      "Routine traffic between units only": "Give routine dispatch messages priority over the emergency",
+      "All communications except dispatch messages": "Switch off every radio at the scene"
+    },
+    "why": "Emergency traffic takes priority over routine communications; follow incident command directions and emergency radio procedures."
+  },
+  "[\"Which ten-code does almost everyone know?\",\"Ten-codes\",\"10-4, meaning acknowledgement or OK\"]": {
+    "prompt": "What does the commonly used ten-code 10-4 generally signify where that code is used?",
+    "choices": {
+      "10-4, meaning acknowledgement or OK": "Acknowledgement or message received",
+      "10-20, meaning location": "A request to evacuate a building",
+      "10-9, meaning repeat": "A report of a missing firefighter",
+      "10-33, meaning an emergency is in progress": "A request for a medical helicopter"
+    },
+    "why": "10-4 commonly indicates acknowledgement, but local codes vary. Use plain language for multiagency operations."
+  },
+  "[\"Who must sometimes interrupt normal radio transmissions?\",\"Emergency traffic\",\"The dispatcher\"]": {
+    "prompt": "Which radio practice is appropriate when a firefighter needs to communicate an immediate life-safety emergency?",
+    "choices": {
+      "The dispatcher": "Declare emergency traffic or Mayday as appropriate under departmental procedures",
+      "The incident commander": "Wait for every routine message to finish even if the danger is immediate",
+      "The company officer": "Assume only a dispatcher can declare emergency traffic",
+      "The safety officer": "Use an unofficial code unknown to other responders"
+    },
+    "why": "An emergency can be declared by personnel who encounter or witness it, not just dispatchers. Follow department emergency communication procedures. Source: NJ firefighter skills addendum, N.J.A.C. 5:75-2.6."
+  },
+  "[\"In which four situations is a mayday used?\",\"Mayday\",\"When a firefighter is in imminent danger, requires immediate assistance, is lost, or has a missing crew member\"]": {
+    "prompt": "A firefighter becomes lost or trapped in an IDLH atmosphere and needs rescue. What radio declaration should be made immediately?",
+    "choices": {
+      "When a firefighter is in imminent danger, requires immediate assistance, is lost, or has a missing crew member": "Mayday",
+      "When a firefighter is in imminent danger, is injured, is lost, or is low on air": "A routine progress update without declaring the emergency",
+      "When a firefighter requires assistance, is trapped, is injured, or is lost": "A request for a routine shift change",
+      "When a firefighter is in danger, is lost, is out of air, or is injured": "An announcement that overhaul is complete"
+    },
+    "why": "A Mayday alerts command to a firefighter emergency, including being lost, trapped, seriously endangered or missing. Do not delay; follow departmental Mayday procedures. Source: NJ Division of Fire Safety Communications guidance."
+  },
+  "[\"Which damaging forces must the center withstand?\",\"Communications facility requirements\",\"Floods, earthquakes, snowstorms, tornadoes, and hurricanes\"]": {
+    "prompt": "Why should an emergency communications center be designed with local hazard risks in mind?",
+    "choices": {
+      "Floods, earthquakes, snowstorms, tornadoes, and hurricanes": "To keep emergency communications available during reasonably anticipated natural and human-caused disruptions",
+      "Floods, fires, snowstorms, tornadoes, and hurricanes": "To ensure it only operates in fair weather",
+      "Earthquakes, snowstorms, tornadoes, hurricanes, and wildfires": "To avoid ever needing a continuity plan",
+      "Floods, earthquakes, snowstorms, hurricanes, and power surges": "To allow all backup systems to share one vulnerable location"
+    },
+    "why": "Continuity planning considers applicable hazards and the risk of losing critical functions; the relevant threats vary by jurisdiction."
+  },
+  "[\"During what social condition must the center function?\",\"Communications facility requirements\",\"Civil unrest\"]": {
+    "prompt": "Why should a communications center plan for civil unrest and other major disruptions?",
+    "choices": {
+      "Civil unrest": "Emergency call handling and dispatch must remain available as much as possible",
+      "A labor action": "Emergency communications are unnecessary during a disruption",
+      "A mass evacuation": "All calls should be deferred until the disruption ends",
+      "A public health emergency": "The center can assume outside utilities are always available"
+    },
+    "why": "Communications centers need continuity plans for major disruptions, including civil unrest and other local hazards."
+  },
+  "[\"How many ways of transmitting a message to each agency must exist?\",\"Communications facility requirements\",\"More than one\"]": {
+    "prompt": "Why should emergency dispatch have independent primary and alternate methods of reaching response agencies?",
+    "choices": {
+      "More than one": "So messages can still reach agencies if the normal communication path fails",
+      "Exactly one, which must be reliable": "So routine dispatch messages can be ignored",
+      "At least three": "So all communication paths fail together",
+      "One primary way with a manual fallback": "So responders never need to acknowledge critical messages"
+    },
+    "why": "Redundant communication methods support continuity when one path fails. The AHJ and applicable requirements determine implementation."
+  },
+  "[\"When is the backup location activated?\",\"Communications facility requirements\",\"If some unanticipated situation makes it impossible to operate from the primary location\"]": {
+    "prompt": "What circumstance is the alternate communications center intended to address?",
+    "choices": {
+      "If some unanticipated situation makes it impossible to operate from the primary location": "Loss or anticipated loss of the primary center's ability to perform its critical functions",
+      "During any power outage at the primary location": "The routine replacement of a single office chair",
+      "Whenever call volume exceeds capacity": "A minor issue with no impact on service and no planned transfer",
+      "During scheduled maintenance only": "The need to store surplus hose"
+    },
+    "why": "An alternate center allows transfer of essential services when the primary site cannot operate or when a planned transfer is needed. Follow the continuity plan."
+  },
+  "[\"Which four things does a CAD system allow?\",\"Computer-aided dispatch\",\"Real-time tracking of responders, prioritizing and allocating resources, enhanced communication with responders, and maintaining logs and run cards\"]": {
+    "prompt": "Which capability is associated with computer-aided dispatch (CAD)?",
+    "choices": {
+      "Real-time tracking of responders, prioritizing and allocating resources, enhanced communication with responders, and maintaining logs and run cards": "Managing incident records, resource assignments and unit status",
+      "Real-time tracking, automatic call classification, enhanced communication, and maintaining logs": "Measuring the temperature of fire gases inside a building",
+      "Prioritizing resources, enhanced communication, automatic dispatch, and maintaining logs": "Performing a positive-pressure ventilation operation",
+      "Real-time tracking, resource allocation, automatic alerting, and preincident planning": "Testing fire hose pressure automatically"
+    },
+    "why": "CAD supports emergency dispatch and records management; available features and integrations vary by system."
+  },
+  "[\"What must the communications center have for transmitting alarms to stations?\",\"Processing an emergency\",\"Both a primary and a backup method\"]": {
+    "prompt": "What is the purpose of an alternate method of transmitting dispatch messages to fire stations?",
+    "choices": {
+      "Both a primary and a backup method": "To maintain station notification if the normal dispatch method fails",
+      "A primary method approved by the AHJ": "To replace the need for emergency reporting",
+      "Three independent methods": "To prevent stations from receiving dispatch messages",
+      "A hard-wired circuit as the primary method": "To guarantee that all messages use only one communication path"
+    },
+    "why": "An alternate notification method improves communications resilience when the normal method is unavailable."
+  },
+  "[\"How many ways must the communications center have to send a dispatch message?\",\"Dispatch\",\"At least two\"]": {
+    "prompt": "How should the dispatch communications system address the failure of its normal message-delivery method?",
+    "choices": {
+      "At least two": "Provide a backup means of notifying response personnel",
+      "At least three": "Stop accepting all calls permanently",
+      "Exactly one, with a manual backup": "Require every dispatch message to use the same vulnerable connection",
+      "At least four": "Assume responding units will learn of incidents without notification"
+    },
+    "why": "A primary and alternate delivery method provide continuity; use the established agency procedures."
+  },
+  "[\"What must the communications center do if the message is not confirmed?\",\"Dispatch\",\"Dispatch a substitute unit\"]": {
+    "prompt": "When an assigned unit does not acknowledge an emergency dispatch, what should the communications center do?",
+    "choices": {
+      "Dispatch a substitute unit": "Follow the established no-acknowledgement procedure to ensure an appropriate response is assigned and confirmed",
+      "Retransmit the message twice": "Assume the unit is responding without confirmation",
+      "Telephone the station directly": "Ignore the incident until the original caller calls again",
+      "Notify the on-call chief": "Automatically close the incident record"
+    },
+    "why": "The dispatch center must ensure an appropriate response and use its local procedures for unacknowledged dispatches, including alternate notification or reassignment as applicable."
+  },
+  "[\"How often are time marks provided?\",\"Status tracking\",\"Every 10 to 20 minutes\"]": {
+    "prompt": "What determines the frequency of formal incident time marks or periodic status checks?",
+    "choices": {
+      "Every 10 to 20 minutes": "The communications and incident management procedures applicable to the incident",
+      "Every 15 to 30 minutes": "A universal interval that never varies by jurisdiction",
+      "Every 5 to 10 minutes": "The firefighter's personal preference alone",
+      "Every 20 to 30 minutes": "The number of characters in the incident address"
+    },
+    "why": "Periodic incident status intervals differ by jurisdiction and incident procedure. Follow the applicable communications plan."
+  },
+  "[\"Which four things should a time mark include?\",\"Status tracking\",\"The type of operation, the progress of the incident, the anticipated actions, and the need for additional resources\"]": {
+    "prompt": "Which information is most appropriate for a periodic incident progress report?",
+    "choices": {
+      "The type of operation, the progress of the incident, the anticipated actions, and the need for additional resources": "Current operations, progress, anticipated actions and resource needs",
+      "The type of operation, the progress, the personnel accountability, and the need for resources": "Unrelated personal messages and off-duty plans",
+      "The progress of the incident, the anticipated actions, the weather, and the need for resources": "The brand of radio and the station's mailing address only",
+      "The type of operation, the units assigned, the progress, and the anticipated actions": "Speculation unrelated to observed incident conditions"
+    },
+    "why": "A useful progress report communicates current status and plans, including additional resource needs as appropriate."
+  },
+  "[\"Which two sources should be used to learn radio operation?\",\"Using a radio\",\"Training materials and SOPs\"]": {
+    "prompt": "What resources should firefighters consult to learn how to use their assigned radios correctly?",
+    "choices": {
+      "Training materials and SOPs": "Applicable department procedures, training and equipment instructions",
+      "Training materials and the manufacturer's manual": "An unrelated agency's procedures regardless of local requirements",
+      "SOPs and the FCC regulations": "Unofficial code lists without training",
+      "The manufacturer's manual and department policy": "A generic procedure that ignores the radio model"
+    },
+    "why": "Use local training, SOPs, and applicable manufacturer instructions; radio controls and configurations vary."
+  },
+  "[\"How many times should the evacuation warning be announced?\",\"Evacuation message\",\"At least three times\"]": {
+    "prompt": "How should an evacuation warning be transmitted to personnel?",
+    "choices": {
+      "At least three times": "Clearly using the prescribed evacuation announcement, signal and repetition procedure",
+      "At least twice": "Only as a private message to one firefighter",
+      "Once, clearly": "With an unofficial signal unknown to responding crews",
+      "At least four separate times": "After routine radio communications resume"
+    },
+    "why": "Evacuation warning repetition and signals are set by department or incident procedures. Ensure the emergency warning is communicated clearly."
+  },
+  "[\"What may vary from the steps listed in the drill?\",\"Skill Drill 4-1 Receiving a Call at a Fire Station\",\"The SOPs in your department\"]": {
+    "prompt": "A station call-taking training drill differs from the department's established communications procedure. What should the firefighter follow during actual operations?",
+    "choices": {
+      "The SOPs in your department": "The applicable department and authority-having-jurisdiction procedures",
+      "The order in which information is gathered": "The textbook example regardless of agency policy",
+      "The greeting used to answer the phone": "A procedure chosen by the caller",
+      "The record that must be kept": "An unofficial procedure created during the call"
+    },
+    "why": "Training drills illustrate skills; follow the applicable local communications policies in actual operations."
+  },
+  "[\"How long should you wait after pressing the PTT button?\",\"Skill Drill 4-2 Using a Radio\",\"At least 2 seconds\"]": {
+    "prompt": "After pressing the push-to-talk button on a radio that uses a channel-ready tone, when should the firefighter begin speaking?",
+    "choices": {
+      "At least 2 seconds": "After the system indicates that the channel is ready",
+      "At least 1 second": "Before pressing the push-to-talk button",
+      "At least 3 seconds": "While a busy or denied-access tone is sounding",
+      "At least 5 seconds": "Only after releasing the push-to-talk button"
+    },
+    "why": "Allow the radio system to establish the transmission path and observe its ready or busy indication. Timing is system-specific; follow training and device instructions."
   }
 };
 function questionOriginalAnswer(item) {
@@ -6337,7 +6757,7 @@ function escapeHtml(value) {
 function registerServiceWorker() {
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker
-      .register("sw.js?v=42", { updateViaCache: "none" })
+      .register("sw.js?v=43", { updateViaCache: "none" })
       .then((registration) => {
         registration.update().catch(() => {});
 
