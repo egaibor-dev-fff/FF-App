@@ -2328,3 +2328,11 @@ Release v85.0: clarify 53 FF I door, window, lockset and glazing identification 
 https://buildershardware.com/Resources/Frequently-Asked-Questions
 https://us.allegion.com/en/resources/education/leading-the-industry/decoded/fail-safe-vs-fail-secure.html
 https://www.glass.org/sites/default/files/2023-01/GANA_Glazing_Manual_2022_pw.pdf
+
+Release v90.0 (2026-12-26): clarify three reported FF I questions and six related hose/gas-detection/ventilation questions through the existing stable-key QUESTION_EDITS mechanism. Correct the ambiguous first-coupling distractor and distinguish typical O2/LEL/CO/H2S meter configurations from other electrochemical sensor options (including SO2). Also clarify post-fire PPV transition when using gasoline-powered fans and correct the pressure-gradient question. Updated prompts, options and explanations apply to chapter quizzes, exam pools and saved Review items. Question counts, exam allocations and original question keys are unchanged. The bank version invalidates in-progress rounds, preserving best score and saved Review items.
+References:
+https://www.nanaimo.ca/docs/services/emergency-services/1001-chapter-16-supply-line-attack-line-evolutions.pdf
+https://us.msasafety.com/Portable-Gas-Detection/Multi-Gas/ALTAIR%C2%AE-4XR-Multigas-Detector/p/000081010113041001
+https://us.msasafety.com/Fixed-Gas-%26-Flame-Detection/Gas-Detectors/Electrochemical-Sensors/p/000140006800003060?locale=en
+https://www.london-fire.gov.uk/media/50zgyb1u/foia8855-1-fires-at-marinas-shipyards-and-on-board-boats-response.pdf
+https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir7342.pdf

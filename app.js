@@ -164,12 +164,12 @@ window.__ffData = { sections, quizQuestions, flashcards, loadedChapters, getMani
 const STORAGE_KEY = "ff-study-coach-v8";
 // Bumped whenever the question bank changes. A new value drops any round that was
 // in progress, so a fresh deploy never resumes a quiz built from the old questions.
-const BANK_VERSION = 79;
+const BANK_VERSION = 80;
 // The lengths the picker offers. Anything larger than the chapter's own pool is
 // disabled rather than silently truncated, so a chapter with fewer than 25
 // questions left offers only All until it has been rewritten.
 const ROUND_LENGTHS = [0, 25, 50];
-const APP_VERSION = "89.0";
+const APP_VERSION = "90.0";
 const VOICE_TUNING_VERSION = 2;
 const synth = window.speechSynthesis;
 
@@ -1484,7 +1484,14 @@ const QUESTION_EDITS = {
     "prompt": "Which task would require firefighters to unload hose from the existing apparatus hose bed?"
   },
   "[\"To what height is one end of the hose lifted when draining it?\",\"Draining hose\",\"Shoulder level\"]": {
-    "prompt": "In the manual draining technique for a manageable section of fire hose, to approximately what height is one end lifted to help empty the water?"
+    "prompt": "During the shoulder-draining method for fire hose laid straight on the ground, to what height is the hose initially raised?",
+    "choices": {
+      "Shoulder level": "Shoulder level",
+      "Waist level": "Waist level",
+      "Head level": "Head level",
+      "High enough that the water runs out of the opposite coupling": "Knee level"
+    },
+    "why": "In the shoulder-draining drill, the firefighter begins by raising one end of the hose to shoulder height. This question asks for the specific training method, not simply any height that allows water to flow."
   },
   "[\"What happens in a building with a heated interior when it is colder outside?\",\"Search priorities\",\"Smoke rises quickly through stairways, elevator shafts, and other vertical openings\"]": {
     "prompt": "During a fire in a heated building when the outside air is colder, how can the stack effect move smoke through vertical openings?"
@@ -1544,7 +1551,14 @@ const QUESTION_EDITS = {
     "prompt": "Besides moisture content, what geometric property of a piece of wood affects how quickly it burns?"
   },
   "[\"Which of these do electrochemical sensors test for?\",\"Gas detection\",\"Hydrogen cyanide\"]": {
-    "prompt": "Which toxic combustion gas can an electrochemical sensor specifically designed for that gas detect during overhaul?"
+    "prompt": "Which toxic combustion product can be detected by a dedicated electrochemical sensor in a suitably configured post-fire gas monitor?",
+    "choices": {
+      "Hydrogen cyanide": "Hydrogen cyanide (HCN)",
+      "Methane": "Methane (CH₄)",
+      "Propane": "Propane (C₃H₈)",
+      "Acetylene": "Acetylene (C₂H₂)"
+    },
+    "why": "Hydrogen cyanide is a toxic combustion product that can be monitored with a suitable dedicated HCN sensor. Methane, propane and acetylene are fuel gases typically assessed by combustible-gas detection technology. Not every multi-gas monitor includes an HCN sensor."
   },
   "[\"With what else should sprinkler control valves be equipped?\",\"Sprinkler valves\",\"A tamper alarm\"]": {
     "prompt": "Which monitoring device can alert personnel when a supervised sprinkler control valve is moved out of its normal position?"
@@ -3670,7 +3684,14 @@ const QUESTION_EDITS = {
     "why": "Carbon monoxide and hydrogen cyanide are important respiratory hazards; use SCBA until monitoring and department procedures establish safe conditions."
   },
   "[\"Which two categories of gas detection device are named?\",\"Gas detection\",\"Single-gas detection devices and multi-gas meters\"]": {
-    "prompt": "Which two broad types of direct-reading gas meters are classified by how many gases they can measure?"
+    "prompt": "Based on the number of gases they are designed to monitor, what are the two general categories of portable gas detectors?",
+    "choices": {
+      "Single-gas detection devices and multi-gas meters": "Single-gas detectors and multi-gas meters",
+      "Electrochemical sensors and colorimetric tubes": "Electrochemical sensors and colorimetric tubes",
+      "Thermal imagers and photoionization detectors": "Thermal imagers and photoionization detectors",
+      "Oxygen monitors and hydrogen cyanide alarms": "Oxygen monitors and hydrogen cyanide alarms"
+    },
+    "why": "Portable gas detectors are classified here by the number of gases they monitor: single-gas detectors measure one target gas, while multi-gas meters monitor multiple gases depending on their sensor configuration."
   },
   "[\"What should be done with hose nozzles when they are not in use?\",\"Preventing water damage\",\"Turn them off\"]": {
     "prompt": "During salvage after suppression, when an attack line is not actively being used and the crew has been directed to stop application, how can unnecessary water damage be reduced?"
@@ -5246,6 +5267,66 @@ const QUESTION_EDITS = {
       "The metal plate mounted on the wall that receives the latch": "The strike plate alone",
       "The trim applied to the wall around the opening for appearance": "The trim around the opening alone"
     }
+  },
+  "[\"How far does the firefighter continue when draining a hose?\",\"Draining hose\",\"Down the length until the entire hose is drained\"]": {
+    "prompt": "When draining a fire hose line made up of several sections after use, when is the draining task complete?",
+    "choices": {
+      "Down the length until the entire hose is drained": "When the full length of every hose section has been drained",
+      "Until the first coupling is reached": "When the first section has been drained, even if the other sections still contain water",
+      "Until half of the hose has been drained": "When half of the hose line has been drained",
+      "Until the hose is light enough to carry": "When the hose becomes light enough to carry"
+    },
+    "why": "The entire hose must be drained. Reaching an intermediate coupling only marks the end of one section, not the completion of the whole line. A single section ends at its opposite coupling. Follow your department's procedure for separating, draining and inspecting the hose."
+  },
+  "[\"Which sulfur compound do electrochemical sensors test for?\",\"Gas detection\",\"Hydrogen sulfide\"]": {
+    "prompt": "In a conventional four-gas meter that monitors oxygen, combustible gas (LEL) and carbon monoxide, which sulfur-containing toxic gas is typically the fourth measurement?",
+    "choices": {
+      "Hydrogen sulfide": "Hydrogen sulfide (H₂S)",
+      "Nitrous oxide": "Nitrous oxide (N₂O)",
+      "Sulfur dioxide": "Sulfur dioxide (SO₂)",
+      "Carbon dioxide": "Carbon dioxide (CO₂)"
+    },
+    "why": "Hydrogen sulfide is the typical fourth gas in the common O₂/LEL/CO/H₂S configuration. Sulfur dioxide can also be detected by a dedicated electrochemical SO₂ sensor, so it is not universally incorrect. An instrument only monitors the gases for which it has suitable installed sensors; verify its configuration and follow department procedures."
+  },
+  "[\"Which gas do electrochemical sensors test for besides the toxic products?\",\"Gas detection\",\"Oxygen\"]": {
+    "prompt": "Which atmospheric gas is routinely monitored for deficiency and enrichment by a conventional firefighting multi-gas meter?",
+    "choices": {
+      "Oxygen": "Oxygen",
+      "Nitrogen": "Nitrogen",
+      "Argon": "Argon",
+      "Helium": "Helium"
+    },
+    "why": "A conventional four-gas meter monitors oxygen concentration to warn of oxygen-deficient or oxygen-enriched atmospheres. Verify the meter's actual sensors and alarm settings. Other gases require suitable dedicated instrumentation."
+  },
+  "[\"Which two further gases do electrochemical sensors test for?\",\"Gas detection\",\"Ammonia and chlorine\"]": {
+    "prompt": "Which pair of hazardous gases can be monitored with appropriate dedicated electrochemical toxic-gas sensors?",
+    "choices": {
+      "Ammonia and chlorine": "Ammonia and chlorine",
+      "Methane and butane": "Methane and butane",
+      "Ozone and radon": "Ozone and radon",
+      "Helium and argon": "Helium and argon"
+    },
+    "why": "Appropriate electrochemical sensors are available for ammonia and chlorine. Sensor technology and target gas vary with the instrument. Ozone may also be monitored by an electrochemical sensor, but radon is measured using radiation-detection methods; the pair is therefore not correct."
+  },
+  "[\"What should be used after the structure is cleared?\",\"Positive-pressure ventilation\",\"Natural ventilation, to prevent carbon monoxide build-up\"]": {
+    "prompt": "After a controlled structure fire, visible smoke has been removed using a gasoline-powered positive-pressure ventilation (PPV) fan. Which method can continue air exchange without adding engine exhaust, when incident command determines conditions permit?",
+    "choices": {
+      "Natural ventilation, to prevent carbon monoxide build-up": "Natural ventilation through approved openings, with continued atmospheric monitoring",
+      "A second positive-pressure fan at the exhaust opening": "Continue using a gasoline-powered PPV fan solely because visible smoke is gone",
+      "Hydraulic ventilation to remove any remaining smoke": "Use a hose fog stream solely to replace the gasoline fan",
+      "A smoke ejector hung in the entry doorway": "Install another gasoline-powered PPV fan regardless of atmospheric readings"
+    },
+    "why": "Natural ventilation can allow continued air exchange without introducing exhaust from a gasoline-powered fan, when conditions permit. This applies after fire control and visible smoke removal; it does not mean the atmosphere is safe. Coordinate ventilation with incident command, maintain appropriate respiratory protection and confirm atmospheric conditions using suitable gas monitoring. Electric or battery-powered fans may also be appropriate when ventilation is still needed."
+  },
+  "[\"What must be maintained at the exhaust opening?\",\"Positive-pressure ventilation\",\"Higher pressure, to retain an efficient flow\"]": {
+    "prompt": "During positive-pressure ventilation (PPV), which pressure relationship drives contaminated air outward through the selected exhaust opening?",
+    "choices": {
+      "Higher pressure, to retain an efficient flow": "Air pressure inside the structure is higher than the outside air pressure at the exhaust",
+      "Lower pressure, to draw the smoke outward": "Outside air pressure at the exhaust is higher than the interior air pressure",
+      "The same pressure as at the entry opening": "Interior and exterior air pressures are equal at the exhaust",
+      "A constant temperature in the exhausted gases": "Airflow depends only on maintaining a constant exhaust-gas temperature"
+    },
+    "why": "Positive-pressure ventilation increases interior pressure relative to outside air. The pressure difference promotes outward airflow through the selected exhaust opening. Wind and the ventilation configuration affect actual airflow; coordinate ventilation with incident command and interior crews."
   }
 };
 function questionOriginalAnswer(item) {
@@ -5841,7 +5922,7 @@ function escapeHtml(value) {
 function registerServiceWorker() {
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker
-      .register("sw.js?v=39", { updateViaCache: "none" })
+      .register("sw.js?v=40", { updateViaCache: "none" })
       .then((registration) => {
         registration.update().catch(() => {});
 
