@@ -164,12 +164,12 @@ window.__ffData = { sections, quizQuestions, flashcards, loadedChapters, getMani
 const STORAGE_KEY = "ff-study-coach-v8";
 // Bumped whenever the question bank changes. A new value drops any round that was
 // in progress, so a fresh deploy never resumes a quiz built from the old questions.
-const BANK_VERSION = 88;
+const BANK_VERSION = 89;
 // The lengths the picker offers. Anything larger than the chapter's own pool is
 // disabled rather than silently truncated, so a chapter with fewer than 25
 // questions left offers only All until it has been rewritten.
 const ROUND_LENGTHS = [0, 25, 50];
-const APP_VERSION = "98.0";
+const APP_VERSION = "99.0";
 const VOICE_TUNING_VERSION = 2;
 const synth = window.speechSynthesis;
 
@@ -6757,7 +6757,7 @@ function escapeHtml(value) {
 function registerServiceWorker() {
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker
-      .register("sw.js?v=44", { updateViaCache: "none" })
+      .register("sw.js?v=45", { updateViaCache: "none" })
       .then((registration) => {
         registration.update().catch(() => {});
 
