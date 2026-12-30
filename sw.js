@@ -1,8 +1,8 @@
 /* Release-specific app shell. Installing an update does not activate it
    while an existing client is open: the client must explicitly request it.
    Versioned chapter responses remain available to older open rounds. */
-const VERSION = "v105";
-const APP_VERSION = "105.0";
+const VERSION = "v106";
+const APP_VERSION = "106.0";
 const SHELL_CACHE = `ff-study-coach-shell-${VERSION}`;
 const DATA_CACHE = "ff-study-coach-data";
 const FONT_CACHE = "ff-study-coach-fonts";

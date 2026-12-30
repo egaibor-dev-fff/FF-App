@@ -169,7 +169,7 @@ const BANK_VERSION = 91;
 // disabled rather than silently truncated, so a chapter with fewer than 25
 // questions left offers only All until it has been rewritten.
 const ROUND_LENGTHS = [0, 25, 50];
-const APP_VERSION = "105.0";
+const APP_VERSION = "106.0";
 const VOICE_TUNING_VERSION = 2;
 const synth = window.speechSynthesis;
 
@@ -1387,6 +1387,114 @@ function missedKey(item) {
 // Targeted clarity and technical corrections keyed by original stem, topic and answer.
 // Stable underlying identity keeps saved attempts and Review compatible.
 const QUESTION_EDITS = {
+  "[\"What is copper used for primarily in building construction?\",\"Other metals\",\"Electrical wiring and piping\"]": {"prompt": "In building construction, which common applications use copper?"},
+  "[\"Besides wiring and piping, where is copper sometimes used?\",\"Other metals\",\"Decorative roofs, gutters, and downspouts\"]": {"prompt": "Besides wiring and plumbing, in which exterior building components is copper sometimes used?"},
+  "[\"What is zinc used for primarily?\",\"Other metals\",\"As a coating to protect metal from rust and corrosion\"]": {"prompt": "In building construction, why is zinc commonly applied to steel surfaces?"},
+  "[\"What is wrought iron?\",\"Other metals\",\"Iron that has been shaped\"]": {"prompt": "In traditional building construction, what distinguishes wrought iron from cast iron?", "choices": {"Iron that has been shaped": "Low-carbon iron worked or forged into shape", "Iron that has been poured into a mold and then allowed to cool and harden": "Iron-carbon alloy poured into a mold and allowed to solidify", "Iron combined with carbon and sometimes with other metals to form an alloy": "Steel produced with a high chromium content", "Iron coated with zinc so that it resists rust and corrosion in service": "Iron coated with zinc"}, "why": "Wrought iron is traditional low-carbon iron worked into shape. Cast iron is formed by casting molten iron alloy in a mold."},
+  "[\"What is wrought iron used for?\",\"Other metals\",\"Water pipes and decorative work\"]": {"prompt": "Which of these is an example of traditional non-load-bearing wrought-iron architectural work?", "choices": {"Water pipes and decorative work": "Ornamental railings and gates", "The columns and beams that carry the structural loads of a building": "Reinforcing bars embedded in modern concrete", "The coating that protects other metal parts from rust and corrosion": "Zinc coatings used to galvanize steel", "The reinforcing bars embedded in a concrete floor or wall assembly": "Glass panes in windows"}, "why": "Wrought iron was historically used in decorative architectural features such as railings and gates, as well as some structural components. The question specifically asks about decorative rather than load-bearing use."},
+  "[\"What is cast iron?\",\"Other metals\",\"Iron that has been poured into a mold\"]": {"prompt": "In building construction, how is cast iron manufactured?", "choices": {"Iron that has been poured into a mold": "An iron-carbon alloy is melted and poured into a mold", "Iron that has been shaped and used for water pipes and decorative work": "Low-carbon iron is repeatedly forged without casting", "Iron alloyed with carbon to produce the strongest material in widespread use": "Copper is rolled into sheet metal", "Iron coated with a layer of zinc to protect it against rust and corrosion": "Steel is coated with zinc"}, "why": "Cast iron is an iron-carbon alloy formed by pouring molten alloy into a mold. It has been used for structural components, pipes and decorative work."},
+  "[\"What is cast iron used for?\",\"Other metals\",\"Columns and beams\"]": {"prompt": "Which of the following are examples of load-bearing cast-iron components found in some older buildings?", "choices": {"Columns and beams": "Structural columns and beams", "Water pipes and the decorative work applied to the exterior of a building": "Non-load-bearing ornamental facade trim and water pipes", "The protective coating applied to metal parts to keep them from rusting": "Zinc coatings that protect steel from corrosion", "The electrical wiring and the piping distributed throughout a structure": "Electrical wiring conductors and cable insulation"}, "why": "Cast iron was historically used for load-bearing columns and some beams, including in the U.S. Capitol. It was also used for pipes and ornaments; those are not the load-bearing components asked for here."},
+  "[\"How does aluminum compare with steel in cost and strength?\",\"Other metals\",\"It is more expensive and not as strong\"]": {"prompt": "When comparing aluminum with ordinary structural steel for building construction, which statement best describes the usual trade-off?", "choices": {"It is more expensive and not as strong": "Aluminum is lighter and less stiff; strength and cost depend on alloy and market conditions", "It is cheaper and considerably stronger in both tension and compression": "Aluminum is always cheaper and stronger in both tension and compression", "It costs the same and performs identically under all fire conditions": "Both materials have identical properties and performance in fires", "It is cheaper but expands far less than steel does when it is heated": "Aluminum is always cheaper and expands far less when heated"}, "why": "Aluminum has lower density and stiffness than steel. Strength depends on the alloy, and cost depends on the product and market. Neither material is universally stronger or cheaper."},
+  "[\"How does aluminum's thermal expansion compare with that of steel?\",\"Other metals\",\"Aluminum expands more\"]": {"prompt": "In building construction, which metal generally expands more per unit length for the same temperature rise: aluminum or steel?"},
+  "[\"How does aluminum's melting point compare with that of steel?\",\"Other metals\",\"It is lower\"]": {"prompt": "In building construction, how does the melting point of aluminum compare with that of steel?"},
+  "[\"What is aluminum typically used for in building construction?\",\"Other metals\",\"Light-duty applications such as awnings, siding, and window and door frames\"]": {"prompt": "Which applications are common uses of aluminum in conventional building construction?"},
+  "[\"What do the eight points represent?\",\"The Firefighter's Cross\",\"Eight key attributes of a good first responder\"]": {"prompt": "What do the eight points of the firefighter’s cross represent?"},
+  "[\"For what purpose does an ARFF firefighter take those actions?\",\"Specialized roles\",\"To maintain maximum escape routes for occupants using normal and emergency routes for egress\"]": {"prompt": "During an aircraft fire, what is a primary life-safety objective of aircraft rescue and firefighting (ARFF) personnel?"},
+  "[\"What do residents in these areas depend on for water?\",\"Rural water supplies\",\"Individual wells or cisterns\"]": {"prompt": "In rural areas without a municipal water distribution system, what do residents typically rely on for water?"},
+  "[\"When are control valves used?\",\"Control and shut-off valves\",\"When a water main breaks, or when work must be performed on a section of the system\"]": {"prompt": "In a municipal water distribution system, when are control valves used?"},
+  "[\"Where are shut-off valves located?\",\"Control and shut-off valves\",\"At connection points where the underground mains meet the distributor pipes\"]": {"prompt": "In a municipal water distribution system, where are shut-off valves located?"},
+  "[\"What is draft, as defined by NFPA 1910?\",\"Dry hydrants\",\"The use of suction to move a liquid from a vessel or source that is below the intake of a pump\"]": {"prompt": "In fire service water supply, what does drafting mean?"},
+  "[\"What does the dump valve enable?\",\"Portable tanks\",\"Fast offloading\"]": {"prompt": "What does the dump valve on a mobile water supply apparatus allow?"},
+  "[\"On what are nozzles used?\",\"Nozzles\",\"All sizes of hose and master stream appliances\"]": {"prompt": "In fire hose operations, on which types of equipment are nozzles used?"},
+  "[\"Where are ball valves used?\",\"Valves\",\"On nozzles, gated wyes, and engine discharge gates\"]": {"prompt": "In fire hose and pump operations, where are ball valves commonly used?"},
+  "[\"Where are gate valves used?\",\"Valves\",\"In fire hydrant outlets and sprinkler systems\"]": {"prompt": "In fire protection water systems, where are gate valves commonly used?"},
+  "[\"Where are rungs located?\",\"Ladder construction\",\"Between the two beams\"]": {"prompt": "Where are the rungs of a fire service ground ladder located?"},
+  "[\"What does the climbing angle provide?\",\"Vertical reach and angles\",\"The best combination of strength, stability, and vertical reach for accessing the roof or for venting operations\"]": {"prompt": "What is the purpose of the standard climbing angle for a ground ladder?"},
+  "[\"How is it often helpful to arrange two firefighters during a ladder rescue?\",\"Rescue from a ladder\",\"One assists the person while a second acts as a guide and backup\"]": {"prompt": "During an assisted ground-ladder rescue involving two firefighters, how can the rescuers divide their roles?"},
+  "[\"Where are chafing blocks placed?\",\"Connecting to a hydrant\",\"Under the hose where it contacts the ground\"]": {"prompt": "When connecting fire hose to a hydrant, where are chafing blocks placed?"},
+  "[\"When are wyed lines used?\",\"Wyed lines\",\"To reach a fire that is a distance from the engine\"]": {"prompt": "In fire hose deployment, when can a wyed supply line be useful?"},
+  "[\"What do the four rules ensure?\",\"Rules of forcible entry\",\"That the quickest possible entry is made and unnecessary building damage is not incurred\"]": {"prompt": "What are the objectives of following the rules of forcible entry?"},
+  "[\"In Skill Drill 15-5, where is the fork placed?\",\"Skill Drill 15-5 fork inward\",\"Into the seam between the door and the door stop\"]": {"prompt": "During conventional forcible entry on an inward-opening door using the fork end of a Halligan tool, where is the fork placed?"},
+  "[\"In Skill Drill 15-10, where is the lock-puller placed?\",\"Skill Drill 15-10 mortise lock\",\"Above, below, or to the side of the cylinder\"]": {"prompt": "When using a lock-pulling tool on a mortise lock, where is the puller placed relative to the cylinder?"},
+  "[\"In Skill Drill 15-15, what is the order of the final steps?\",\"Skill Drill 15-15 cutting a latch\",\"Remove the blade from the seam, shut off and set down the saw, remove the wedge, then open the door\"]": {"prompt": "After cutting the latch of a door with a rotary saw in the training procedure, what sequence completes the operation?"},
+  "[\"In Skill Drill 15-24, how is the stud space located?\",\"Skill Drill 15-24 breaching a stud wall\",\"By sounding the wall with a tool\"]": {"prompt": "When breaching a stud wall, how is the space between studs located?"},
+  "[\"Which three warning signs of flashover are listed in the lecture outline?\",\"Backdrafts and flashovers\",\"Off-gassing or smoke from furnishings, a sudden increase in heat, and zero visibility\"]": {"prompt": "Which combination of conditions may warn firefighters of impending flashover in a compartment?"},
+  "[\"Why is it important to communicate before breaking glass?\",\"Breaking glass\",\"Because of how the building may be reacting\"]": {"prompt": "Why should firefighters coordinate and communicate with incident command before breaking glass during fireground ventilation?"},
+  "[\"In Skill Drill 16-4, where is the fan placed?\",\"Skill Drill 16-4 positive pressure\",\"Outside the structure, in front of the opening to be used for the fire attack\"]": {"prompt": "When setting up a fan for positive-pressure ventilation at the attack entrance, where is the fan positioned?"},
+  "[\"Where is the thermal imager especially valuable?\",\"Thermal imagers\",\"Conducting a search in a smoke-filled building\"]": {"prompt": "During a primary search, in what conditions is a thermal imaging camera especially valuable?"},
+  "[\"When is the firefighter drag used?\",\"Emergency drags\",\"If the victim is heavier than the rescuer\"]": {"prompt": "In victim rescue, when is the firefighter drag particularly useful?"},
+  "[\"How is a water catch-all described in the lecture?\",\"Removing water\",\"As a temporary pond that holds dripping water in one location\"]": {"prompt": "In salvage operations, what is the purpose of a water catch-all?"},
+  "[\"How should these methods be practiced?\",\"Unconventional use of tools\",\"With strict safety measures in place\"]": {"prompt": "When practicing firefighter self-rescue techniques that use tools in unconventional ways, what precautions are required?"},
+  "[\"How are these methods described?\",\"Unconventional use of tools\",\"Controversial\"]": {"prompt": "How are unconventional uses of firefighter tools for self-rescue regarded when they depart from the tools’ intended design?"},
+  "[\"What is unusual about these methods?\",\"Unconventional use of tools\",\"They involve using tools and equipment in ways in which they were not designed\"]": {"prompt": "What distinguishes unconventional tool use during firefighter self-rescue from normal tool use?"},
+  "[\"Through what are these connected to the downed firefighter's SCBA?\",\"Supplying air to a downed firefighter\",\"The rapid intervention crew/company universal air connection\"]": {"prompt": "When supplying emergency air to a downed firefighter from a compatible rescue air supply, which SCBA connection is used?"},
+  "[\"Until when should SCBA be used?\",\"Cancer\",\"Through the completion of overhaul\"]": {"prompt": "To reduce exposure to combustion products, through what stage of structural firefighting should SCBA continue to be used while respiratory hazards remain?"},
+  "[\"When should PPE be checked?\",\"Preparing to respond\",\"At the beginning of each shift\"]": {"prompt": "In preparing for a firefighter shift, when should personnel check their PPE?"},
+  "[\"How should PPE be placed?\",\"Preparing to respond\",\"So it can be donned quickly\"]": {"prompt": "When preparing for an emergency response, how should firefighters arrange their PPE?"},
+  "[\"Where are the greatest risks located?\",\"Collision prevention\",\"Intersections and high speeds\"]": {"prompt": "Which locations and driving conditions present especially high collision risks during emergency vehicle response?"},
+  "[\"How is an island described on the lecture slides?\",\"Anatomy of a wildland fire\",\"An area of land untouched by fire but surrounded by burned land\"]": {"prompt": "In wildland firefighting, what is an island within a burned area?"},
+  "[\"How do the lecture notes describe slope reversal?\",\"Topography\",\"A fire starts at the top of a hill, moves down, and begins to burn uphill again\"]": {"prompt": "In wildland firefighting, what is slope reversal?"},
+  "[\"When is smothering used?\",\"Methods of extinguishment\",\"When firefighters are overhauling the last remnants of a wildland fire\"]": {"prompt": "During wildland firefighting, when is smothering used as an extinguishment method?"},
+  "[\"Why is it called the windshield size-up?\",\"Size-up\",\"It is generally given by the engine officer before they get out of the engine\"]": {"prompt": "Why is the initial size-up by an arriving engine officer often called a windshield size-up?"},
+  "[\"When are foam apparatus used?\",\"Creating foam\",\"When large quantities of foam are needed\"]": {"prompt": "In fire suppression operations, when are specialized foam apparatus used?"},
+  "[\"When setting up the annual fire hose service test described in Skill Drill 23-8, what is the hose connected to at the pumper or hose tester?\",\"Skill drill 23-8 annual hose service test\",\"A hose test gate valve on the discharge valve of a pumper or hose tester\"]": {"prompt": "When setting up an annual fire hose service test, what connection is used at the pumper or hose tester?"},
+  "[\"In the annual hose service test setup described in Skill Drill 23-8, which discharge device is attached at the end of each test hose?\",\"Skill drill 23-8 annual hose service test\",\"A nozzle\"]": {"prompt": "In the annual fire hose service test setup, which device is attached at the end of each test hose?"},
+  "[\"Where are heat detectors used?\",\"Heat detectors\",\"Where smoke detectors or alarms should not be used, such as dusty or extreme temperature areas\"]": {"prompt": "In a building fire detection system, where are heat detectors typically used instead of smoke detectors?"},
+  "[\"Where are preaction systems used?\",\"Types of sprinkler system\",\"Where accidental water discharge would be especially damaging\"]": {"prompt": "In building fire protection, where are preaction sprinkler systems particularly useful?"},
+  "[\"What does the chapter name as examples of what preaction systems protect?\",\"Types of sprinkler system\",\"Expensive equipment, archived documents, or artifacts\"]": {"prompt": "Which types of contents are commonly protected by preaction sprinkler systems because accidental water discharge could be especially damaging?"},
+  "[\"What is the firefighter role in public education about these systems?\",\"Inspection and testing\",\"Explaining how the systems protect lives and property\"]": {"prompt": "What is the firefighter’s role in educating the public about building fire protection systems?"},
+  "[\"Which safety message does the chapter say is better to focus on?\",\"Fire and life safety education\",\"Escape planning and exit drills in the home\"]": {"prompt": "When teaching home fire safety, what safety message emphasizes how occupants can get out safely?"},
+  "[\"What is a code, in the simplest terms the chapter gives?\",\"Codes\",\"A set of legally adopted rules\"]": {"prompt": "In fire prevention and building safety, what is a code?"},
+  "[\"When is it particularly important to explain what happens on an alarm?\",\"Fire station tours\",\"If the tour guide might have to leave in response to a call\"]": {"prompt": "During a fire station tour, when is it particularly important to explain the procedures that will occur if an alarm sounds?"},
+  "[\"Why is it important to identify the type of glass?\",\"Safety glass\",\"Because it determines which tool to use\"]": {"prompt": "During vehicle extrication, why must rescuers identify the type of vehicle safety glass?"},
+  "[\"When must stabilization be done?\",\"Vehicle stabilization\",\"Before disentanglement and extrication can begin\"]": {"prompt": "In vehicle extrication, when must vehicle stabilization be completed relative to disentanglement and extrication?"},
+  "[\"Where is the removed windshield placed?\",\"Disentangling, plan B\",\"In a designated area or debris pile\"]": {"prompt": "During vehicle disentanglement, where should a removed windshield be placed?"},
+  "[\"What do rope rescues require, and what are they described as?\",\"Assisting rescue crews\",\"A cohesive team effort, and labor-intensive operations\"]": {"prompt": "What are the staffing and teamwork characteristics of rope rescue operations?"},
+  "[\"When are low-angle operations used?\",\"Rope and tower rescue\",\"When the scene only requires ropes to assist in pulling or hauling up a victim or rescuer\"]": {"prompt": "During rope rescue, when are low-angle operations used?"},
+  "[\"What is a confined space, as the lecture describes it?\",\"Confined-space rescue\",\"An enclosed area not designed for people to occupy for extended periods\"]": {"prompt": "In technical rescue, what is a confined space?"},
+  "[\"What is important to implement quickly at these incidents?\",\"How you can assist\",\"The ICS\"]": {"prompt": "Which incident management system should be established promptly at technical rescue incidents?"},
+  "[\"What are the six types of evidence named in the lecture?\",\"Evidence\",\"Physical, demonstrative, documentary, testimonial, direct, and circumstantial\"]": {"prompt": "In fire investigation, what are six recognized categories of evidence?"},
+  "[\"What change of perspective does the chapter ask of a responder at a hazmat incident?\",\"Hazmat incidents vs other emergencies\",\"Slow down, think about the problem and available resources, and take well-considered actions\"]": {"prompt": "How should responders adjust their approach when they recognize that an incident involves hazardous materials?"},
+  "[\"Which two governmental bodies does the chapter name as examples of regulatory agencies?\",\"Regulations and standards\",\"OSHA and the EPA\"]": {"prompt": "Which two U.S. governmental agencies regulate aspects of hazardous materials safety and environmental protection?"},
+  "[\"What does the chapter say interoperability before the incident will do?\",\"Preplanning\",\"Help make the response run more smoothly\"]": {"prompt": "In hazardous materials preincident planning, what is the benefit of establishing interoperability among responding agencies before an incident?"},
+  "[\"How does the chapter describe the procedures, standards, regulations, and agencies that surround you at a hazmat incident?\",\"Preplanning\",\"Like ripples on a pond that inform, guide, and direct your actions\"]": {"prompt": "What is the role of applicable procedures, standards, regulations and responding agencies during a hazardous materials incident?", "choices": {"Like ripples on a pond that inform, guide, and direct your actions": "They inform and guide safe, coordinated response actions", "Like a chain of command that must be followed in strict order": "They replace the incident command system", "Like a checklist that is completed one item at a time": "They eliminate the need for scene size-up", "Like a set of hurdles that slow down the response": "They exist only to delay the response"}, "why": "Applicable procedures, standards, regulations and agency coordination guide responder actions without replacing incident command or scene size-up."},
+  "[\"According to the NFPA 1550 glossary definition used in this course, what is a rapid intervention crew or company?\",\"SCBA components\",\"A minimum of two fully equipped personnel in a ready state for immediate rescue of rescue personnel\"]": {"prompt": "Under the NFPA 1550 glossary definition used for this question, what is a rapid intervention crew or company?"},
+  "[\"When is fit testing performed?\",\"Donning the SCBA\",\"Before firefighters are permitted to use SCBA, and repeated yearly\"]": {"prompt": "For firefighters who will wear tight-fitting SCBA facepieces, when is fit testing performed?"},
+  "[\"What does the acronym SIN stand for in the chapter's size-up guidance?\",\"Scene size-up\",\"Safety, isolate, notify\"]": {"prompt": "In hazardous materials scene size-up, what does the acronym SIN stand for?"},
+  "[\"What skill does the chapter call critical at a hazardous materials incident?\",\"Scene size-up\",\"The ability to read the scene\"]": {"prompt": "What scene-size-up skill is critical when a responder arrives at a potential hazardous materials incident?"},
+  "[\"What is the chapter's advice about information sources?\",\"Markings and information sources\",\"Consult as many sources as possible, and review common go-to sources regularly\"]": {"prompt": "When gathering information about a hazardous material, how should responders use available reference sources?"},
+  "[\"What does the chapter call an open wound?\",\"Routes of entry\",\"A direct portal to the bloodstream\"]": {"prompt": "In hazardous materials exposure, why is an open wound a route of entry into the body?"},
+  "[\"What does the chapter say about incidents involving corrosives?\",\"Flammable liquid characteristics\",\"They may not be as straightforward as other types of chemical emergencies\"]": {"prompt": "What challenge may distinguish incidents involving corrosive materials from other chemical emergencies?"},
+  "[\"Where are EMS teams located?\",\"Scene control and safety\",\"In the cold zone\"]": {"prompt": "At a hazardous materials incident, in which control zone are EMS support personnel normally staged?"},
+  "[\"What ratio does the chapter give as typical for span of control?\",\"Incident command system\",\"Five responders to one supervisor\"]": {"prompt": "In the Incident Command System, what is the recommended typical span of control?"},
+  "[\"When is Level A used?\",\"OSHA and EPA levels\",\"When the highest level of protection for skin, eyes, and lungs is needed\"]": {"prompt": "In the OSHA/EPA hazardous materials PPE classification, when is Level A protection selected?"},
+  "[\"When is Level B used?\",\"OSHA and EPA levels\",\"When a high level of respiratory protection but a moderate level of skin protection is needed\"]": {"prompt": "In the OSHA/EPA hazardous materials PPE classification, when is Level B protection selected?"},
+  "[\"When is damming used?\",\"Damming\",\"When a liquid is flowing in a natural channel or depression\"]": {"prompt": "During hazardous materials spill control, in what situation is damming used?"},
+  "[\"Under whose guidance does an operations-level responder perform product control?\",\"Scope of the chapter\",\"A hazardous materials technician, an allied professional, or standard operating procedures\"]": {"prompt": "Under whose guidance or established procedures may an operations-level hazardous materials responder perform mission-specific product control?"},
+  "[\"Which NFPA standard covers the mission-specific competencies for product control?\",\"Scope of the chapter\",\"NFPA 470\"]": {"prompt": "Which NFPA standard covers mission-specific hazardous materials product-control competencies?"},
+  "[\"What are these recordings and logs?\",\"Voice records and activity logs\",\"Legal records\"]": {"prompt": "What is the legal status of emergency communications voice recordings and activity logs?"},
+  "[\"Which step does the chapter summary add after dispatch?\",\"Processing an emergency\",\"Operational support and coordination\"]": {"prompt": "After dispatching emergency units, which communications-center function provides ongoing assistance to responding units?"},
+  "[\"How is size-up described in the lecture?\",\"Size-up and progress reports\",\"A rapid evaluation and analysis of an incident by an officer or the IC\"]": {"prompt": "In incident management, what does size-up mean?"},
+  "[\"How is oxidation described in the lecture outline?\",\"Energy\",\"Oxygen combines chemically with another substance to create a new compound\"]": {"prompt": "In fire science, what happens during oxidation involving oxygen?"},
+  "[\"How does the lecture outline describe rollover?\",\"Types of fire conditions\",\"Spontaneous ignition of hot gases in the upper levels of a room or compartment\"]": {"prompt": "In compartment fire behavior, what is rollover?"},
+  "[\"How is the boiling point described in the lecture outline?\",\"Liquid-fuel fires\",\"The temperature at which a liquid continually vaporizes in sustained amounts\"]": {"prompt": "In fire science, what is the boiling point of a liquid?"},
+  "[\"What three things does the final step of reading smoke determine?\",\"Reading smoke\",\"The location of the area of origin, the size of the fire, and the potential for a hostile event\"]": {"prompt": "When firefighters finish evaluating smoke conditions, what three aspects of the fire are they trying to assess?"},
+  "[\"Why does it matter how loads are placed on structural components?\",\"How loads are placed\",\"It lets firefighters better predict a component's ability to sustain damage\"]": {"prompt": "Why does understanding how loads are applied to building structural components help firefighters assess structural damage?"},
+  "[\"Which of these does the chapter list as engineered wood?\",\"Engineered wood\",\"Particle board\"]": {"prompt": "Which of these is an example of an engineered wood product used in building construction?"},
+  "[\"How is plaster applied?\",\"Plaster and lath\",\"Over wood laths or wire mesh\"]": {"prompt": "In traditional building construction, over what material is plaster applied in a plaster-and-lath wall?"},
+  "[\"Why is it useful to understand typical building construction from the ground up?\",\"Building components\",\"It lets firefighters visualize how a structure is built and how its parts interrelate\"]": {"prompt": "Why is understanding how a building is constructed useful for firefighters assessing its structural components?"},
+  "[\"What is it important that firefighters do about collapse?\",\"Indicators of potential collapse\",\"Everything possible to anticipate it\"]": {"prompt": "What is the firefighter’s objective when evaluating the likelihood of structural collapse?"},
+  "[\"How are knots described in the lecture?\",\"Knots\",\"Prescribed ways of fastening lengths of rope or webbing to objects or to each other\"]": {"prompt": "In fire service rope work, what are knots?"},
+  "[\"How are hitches described in the lecture?\",\"Hitches\",\"Knots that can be slipped over or tied around an object to secure the rope to the object\"]": {"prompt": "In fire service rope work, what is a hitch?"},
+  "[\"What do these tools have in common?\",\"Hoisting\",\"A strong, closed handle\"]": {"prompt": "When preparing equipment for rope hoisting, what handle feature allows tools to be secured using the same handle-based method?"},
+  "[\"Where is the loop finally placed?\",\"Skill Drill 8-18 Hoisting a Ladder\",\"Over the top tip of the ladder, over the outside of both beams\"]": {"prompt": "When preparing a ground ladder for rope hoisting using the loop-around-both-beams method, where is the final loop positioned?"},
+  "[\"How is fire load described on the lecture slides?\",\"Fire load\",\"The total quantity of combustible materials present\"]": {"prompt": "In a building or compartment, what does the term fire load refer to?"},
+  "[\"How does CO2 extinguish a fire according to the agent summary?\",\"Carbon dioxide extinguishers\",\"It displaces oxygen\"]": {"prompt": "How does carbon dioxide suppress a fire when discharged into the combustion area?"},
+  "[\"How does Class B foam extinguish a fire according to the agent summary?\",\"Class B foam extinguishers\",\"It separates the fuel from oxygen\"]": {"prompt": "How does Class B firefighting foam help suppress a flammable-liquid fire?"},
+  "[\"How does wet chemical extinguish a fire according to the agent summary?\",\"Wet-chemical extinguishers\",\"It creates a soapy foam\"]": {"prompt": "How does wet chemical extinguishing agent help suppress a cooking-oil fire?"},
+  "[\"What is the first step of Skill Drill B-1, proper removal of medical gloves?\",\"Glove removal and cleaning\",\"Partially remove one glove by pinching it at the wrist and rolling it back inside out\"]": {"prompt": "When safely removing contaminated disposable medical gloves using the peel-off method, how is the first glove initially removed?"},
+  "[\"What is the first step in providing any level of medical care?\",\"Initial assessment\",\"Finding out what kind of care the victim needs\"]": {"prompt": "At the beginning of a medical response, what is the purpose of assessing the patient?"},
+  "[\"What is the first step always aimed at identifying?\",\"Initial assessment\",\"Immediate threats to the victim's life, so you can begin to correct them\"]": {"prompt": "During an initial emergency medical assessment, what is the immediate priority?"},
   "[\"What is done with the nozzle after it is purged?\",\"Skill Drill 14-1: preparing for an interior attack\",\"It is shut down until the crew is in a position to apply water\"]": {
     "prompt": "Before an interior fire attack, after charging the attack hose line, purging trapped air and verifying water flow, what should the nozzle firefighter do if water application is not yet needed?",
     "choices": {
@@ -6247,11 +6355,36 @@ const QUESTION_EDITS = {
     "why": "Allow the radio system to establish the transmission path and observe its ready or busy indication. Timing is system-specific; follow training and device instructions."
   }
 };
+const QUESTION_QUALITY_EDITS = {
+  "[\"When do these smoking prohibitions apply?\",\"Tobacco, alcohol, and drugs\",\"Both on duty and off duty\"]": {"prompt": "Some fire departments prohibit employees from using tobacco products. How broadly may such a departmental prohibition apply?"},
+  "[\"Which two historic conflagrations does the chapter name?\",\"History of wildland fire management\",\"The Chicago Fire of 1871 and the Great Boston Fire of 1872\"]": {"prompt": "Which pair of major U.S. urban conflagrations occurred in successive years in the early 1870s?", "choices": {"The Chicago Fire of 1871 and the Great Boston Fire of 1872": "Chicago (1871) and Boston (1872)", "The Chicago Fire of 1871 and the San Francisco Fire of 1906": "Chicago (1871) and San Francisco (1906)", "The Great Boston Fire of 1872 and the Baltimore Fire of 1904": "Boston (1872) and Baltimore (1904)", "The Chicago Fire of 1871 and the Peshtigo Fire of 1871": "Chicago (1871) and Peshtigo (1871)"}, "why": "The Great Chicago Fire occurred in 1871 and the Great Boston Fire in 1872."},
+  "[\"Who did the USFS decide was needed to suppress these fires?\",\"History of wildland fire management\",\"Federal foresters and firefighters\"]": {"prompt": "In the development of early federal wildland fire management, whom did the U.S. Forest Service determine it needed to suppress fires on federal lands?"},
+  "[\"What does it mean if smoke exits through the top half of a door and clean air enters through the bottom?\",\"Reading smoke\",\"The fire is on that level\"]": {"prompt": "When assessing smoke at a doorway, smoke flows out of the upper half and cooler air flows in through the lower half. What does this pattern suggest about the fire’s location?", "choices": {"The fire is on that level": "Fire may be on that level; confirm with additional size-up", "The fire is below that level": "Fire must be below that level", "The fire is above that level": "Fire must be above that level", "The fire has already been extinguished": "The fire has already been extinguished"}, "why": "Bidirectional flow through a doorway can suggest a fire on that level, but ventilation and flow paths can move smoke; it is not definitive evidence. Confirm using size-up and other observations."},
+  "[\"What does it mean if smoke rises above the level of the opening but fills the doorway?\",\"Reading smoke\",\"The fire might be below the level\"]": {"prompt": "During fireground size-up, smoke fills a doorway and rises above the opening. What possible fire location should firefighters consider?", "choices": {"The fire might be below the level": "The fire might be below that level", "The fire is on that level": "The fire must be on that level", "The fire is on the floor above": "The fire must be on the floor above", "The fire has consumed all of its fuel": "The fire has consumed all of its fuel"}, "why": "Rising smoke may indicate fire below, but smoke movement also depends on ventilation and flow paths. Do not assume a location from smoke alone."},
+  "[\"What three things does the final step of reading smoke determine?\",\"Reading smoke\",\"The location of the area of origin, the size of the fire, and the potential for a hostile event\"]": {"prompt": "When reading smoke during fireground size-up, what fire conditions can firefighters use the observations to estimate?", "choices": {"The location of the area of origin, the size of the fire, and the potential for a hostile event": "Possible fire location and size, and the potential for rapid dangerous fire development", "The number of occupants inside, the exits that are available to them, and the water supply on hand": "Exact occupant count, available exits and water supply", "The construction type, the fuel load, and the collapse potential": "Construction type, fuel load and collapse potential with certainty", "The wind direction, the ventilation openings, and the flow path": "Wind direction, exact ventilation openings and the entire flow path with certainty"}, "why": "Smoke observations help estimate possible fire location and size and dangerous fire development, but cannot independently establish them."},
+  "[\"How do clean agents extinguish a fire according to the agent summary?\",\"Halogenated-agent extinguishers\",\"They disrupt molecular chains\"]": {"prompt": "In portable extinguishers, how can halocarbon clean agents contribute to extinguishment?", "choices": {"They disrupt molecular chains": "By absorbing heat and, depending on the agent, interrupting combustion reactions", "They displace oxygen": "By creating a soapy foam on cooking oils", "They create a soapy foam": "By laying down a solid smothering crust", "They create a smothering crust": "By adding fuel to the combustion reaction"}, "why": "Halocarbon clean agents can suppress fire through heat absorption and, depending on the agent, chemical effects on combustion; different clean agents do not all act in the same way."},
+  "[\"How does the lecture material describe the make-up of a RIC?\",\"Rapid intervention crews\",\"A crew of three firefighters and an officer\"]": {"prompt": "For a four-person rapid intervention crew (RIC), which staffing combination includes a designated officer?", "choices": {"A crew of three firefighters and an officer": "Three firefighters and an officer", "A crew of two firefighters and an officer": "Two firefighters and an officer", "A crew of four firefighters": "Four firefighters without an officer", "A crew of two fully equipped firefighters in a ready state": "Two firefighters in readiness"}, "why": "The four-person crew described here includes an officer and three firefighters. A glossary minimum and a particular crew staffing configuration are not the same."},
+  "[\"Which of these appears on the chapter's list of example occupancies?\",\"Occupancy\",\"A nightclub\"]": {"prompt": "Which of these describes an assembly or entertainment occupancy, rather than a construction material or structural feature?"},
+  "[\"Which of these does the chapter give as an example of an occupancy?\",\"Occupancy\",\"A daycare\"]": {"prompt": "Which of these describes a childcare occupancy, rather than a structural feature or building material?"},
+  "[\"Which of these is one of the example occupancies the chapter lists?\",\"Occupancy\",\"An elementary school\"]": {"prompt": "Which of these describes an educational occupancy, rather than a structural feature or building material?"},
+  "[\"What did these historic conflagrations occur alongside?\",\"History of wildland fire management\",\"Major weather events that caused high winds\"]": {"prompt": "In early U.S. fire history, which severe weather condition can intensify large conflagrations?", "choices": {"Major weather events that caused high winds": "High winds associated with major weather events", "Periods of prolonged drought": "Calm air with no wind", "Widespread use of wood-frame construction": "Persistent heavy rainfall", "The absence of any organized fire departments": "The absence of an organized fire department"}, "why": "Strong winds can spread flames and embers rapidly and intensify large fires."},
+  "[\"What does the chapter review say backfiring creates?\",\"Indirect attack tactics\",\"A buffer zone\"]": {"prompt": "What is the intended result of backfiring in a wildland indirect attack?"},
+  "[\"What manual means of activation do these systems provide?\",\"Special hazard systems\",\"A manual pull station\"]": {"prompt": "What manual means of activation is commonly provided by special-hazard fire suppression systems?"},
+  "[\"Which seven ordinary hazard occupancies are named on the lecture slides?\",\"Ordinary hazard areas\",\"Retail stores with on-site storage, light manufacturing, auto showrooms, parking garages, research facilities, hotel laundry rooms, and restaurant kitchens\"]": {"prompt": "For portable fire extinguisher placement, which group consists of examples of ordinary-hazard occupancies, assuming typical fire loads and activities?"},
+  "[\"Which extra hazard occupancies are named on the lecture slides?\",\"Extra hazard areas\",\"Woodworking shops; service and repair facilities for cars, aircraft, or boats; and kitchens with deep fryers, flammable liquids, or gases under pressure\"]": {"prompt": "For portable fire extinguisher placement, which group contains examples of extra-hazard activities or occupancies?"},
+  "[\"During hydrostatic testing of a portable fire extinguisher, which components does the chapter describe as being pressure tested?\",\"Hydrostatic testing\",\"The cylinder and valve components\"]": {"prompt": "In the portable fire extinguisher hydrostatic testing procedure, which pressure-containing components are tested?"},
+  "[\"According to the NFPA 1550 glossary definition used in this course, what is a rapid intervention crew or company?\",\"Rapid intervention crews\",\"A minimum of two fully equipped personnel on site, in a ready state, for immediate rescue of disoriented, injured, lost, or trapped rescue personnel\"]": {"prompt": "Under the NFPA 1550 glossary definition, what is a rapid intervention crew or company?"},
+  "[\"According to the NFPA 1700 definition cited in this course, what is a rapid intervention crew?\",\"Fire attack strategies\",\"A dedicated crew of at least one officer and three members positioned outside the IDLH area for rapid deployment to rescue lost or trapped members\"]": {"prompt": "Under the NFPA 1700 crew definition, what is a rapid intervention crew?"},
+  "[\"What does the increased space help reduce?\",\"Roof displacement\",\"The feeling of panic\"]": {"prompt": "When a vehicle roof is displaced during extrication, what can the additional working space help reduce?"},
+  "[\"In the over-the-head method, what must happen as the pack slides down your back?\",\"Skill Drill 3-5 over-the-head\",\"Your arms must slide into the shoulder straps\"]": {"prompt": "When donning SCBA using the over-the-head method, what must happen as the pack slides down your back?"},
+};
+
 function questionOriginalAnswer(item) {
   return item.choices ? item.choices[item.answer ?? 0] : item.answer;
 }
 function questionEdit(item) {
-  return QUESTION_EDITS[JSON.stringify([String(item.q || "").trim(), String(item.context || "").trim(), questionOriginalAnswer(item)])];
+  const key = JSON.stringify([String(item.q || "").trim(), String(item.context || "").trim(), questionOriginalAnswer(item)]);
+  return QUESTION_QUALITY_EDITS[key] || QUESTION_EDITS[key];
 }
 function questionDisplayChoice(item, choice) {
   return item.savedChoices?.[choice] ?? questionEdit(item)?.choices?.[choice] ?? choice;
@@ -6271,6 +6404,94 @@ const QUESTION_DOMAIN = {
   30:"hazardous materials scene size-up",31:"hazardous materials properties",32:"hazardous materials identification",
   33:"hazardous materials response planning",34:"hazardous materials incident operations",35:"hazardous materials protective equipment",
   36:"hazardous materials product control"
+};
+const QUESTION_CONTEXT_SCOPE = {
+  "other metals": "In building construction",
+  "special conditions": "During fireground ventilation",
+  "scope of the chapter": "In hazardous materials product control",
+  "identify, immobilize, disable": "When making a vehicle safe for extrication",
+  "gaining access, plan a": "When gaining access to a vehicle during extrication",
+  "disentangling, plan b": "During vehicle disentanglement",
+  "flammmable liquid characteristics": "When assessing hazardous materials properties",
+  "flammable liquid characteristics": "When assessing hazardous materials properties",
+  "the structural ensemble": "When selecting structural firefighting PPE",
+  "history of wildland fire management": "In the history of wildland firefighting",
+  "anatomy of a wildland fire": "In wildland firefighting",
+  "what ventilation is": "During fireground ventilation",
+  "scene size-up": "When conducting incident size-up",
+  "markings and information sources": "When identifying hazardous materials",
+  "scene control and safety": "When controlling a hazardous materials incident",
+  "container recognition": "When identifying hazardous materials containers",
+  "bulk and nonbulk containers": "When identifying hazardous materials containers",
+  "special hazard systems": "In special-hazard fire protection systems",
+  "reading smoke": "When assessing smoke conditions at a fire",
+  "ppe safety considerations": "When selecting or using hazardous materials PPE",
+  "levels of training": "In hazardous materials response training",
+  "tool categories": "When selecting firefighter tools",
+  "osha and epa levels": "When selecting hazardous materials protective ensembles",
+  "characteristics of the ics": "In the Incident Command System",
+  "incident command system": "In the Incident Command System",
+  "general staff and sections": "In the Incident Command System",
+  "size-up and the action plan": "During hazardous materials incident size-up and planning",
+  "primary search methods": "During a primary building search",
+  "primary search": "During a primary building search",
+  "search priorities": "When prioritizing a building search",
+  "coordination with fire suppression": "During fireground search and suppression",
+  "protective actions and exposures": "When planning protective actions at a hazardous materials incident",
+  "calorie replacement": "During firefighter rehabilitation",
+  "dehydration": "During firefighter rehabilitation",
+  "cancer": "When reducing firefighter exposure to carcinogens",
+  "injuries and fatalities": "During fire investigation",
+  "firefighter down cpr": "During resuscitation of a downed firefighter",
+  "hands-only cpr": "During hands-only CPR",
+  "initial assessment": "During an initial patient assessment",
+  "bleeding control": "When controlling external bleeding",
+  "shock": "In emergency medical care",
+  "infectious diseases": "When preventing infectious disease exposure",
+  "standard precautions": "When applying standard precautions in patient care",
+  "glove removal and cleaning": "When removing contaminated medical gloves",
+  "specialized roles": "In specialized fire service roles",
+  "vertical reach and angles": "When positioning a ground ladder",
+  "related terms": "In fire service hose operations",
+  "skill drill 15-5 fork inward": "When forcing an inward-opening door using the fork end of a Halligan tool",
+  "skill drill 15-10 mortise lock": "When forcing entry through a mortise lock",
+  "skill drill 15-15 cutting a latch": "When cutting a door latch with a rotary saw",
+  "skill drill 15-24 breaching a stud wall": "When breaching a stud wall",
+  "skill drill 16-4 positive pressure": "When setting up positive-pressure ventilation",
+  "skill drill 18-1: illuminating a scene": "When illuminating an emergency scene",
+  "skill drill 19-5 forward swim technique": "When using the forward-swim self-rescue technique",
+  "skill drill 18-8: water catch-all": "When constructing a salvage water catch-all",
+  "skill drill 33-1": "During emergency decontamination",
+  "roof construction": "When assessing roof construction for ventilation",
+  "vertical ventilation hazards": "When assessing vertical ventilation hazards",
+  "vehicle components": "In vehicle extrication",
+  "supplemental restraint systems": "When assessing vehicle supplemental restraint systems",
+  "steering wheel and dash": "During vehicle disentanglement",
+  "posts and pillars": "In vehicle body construction",
+  "legal authority": "In fire investigation",
+  "origin and cause": "In fire investigation",
+  "safety glass": "In vehicle extrication",
+  "inside hazards": "During a home fire safety survey",
+  "catering messages": "When tailoring fire and life safety education to an audience",
+  "how you can assist": "During technical rescue support operations",
+  "states of matter and changes": "In hazardous materials chemistry",
+  "radiation": "When assessing radiation hazards",
+  "liquid-fuel fires": "During liquid-fuel fire assessment",
+  "products of combustion": "When assessing products of combustion",
+  "methods of extinguishment": "During fire suppression",
+  "classes of fire": "In fire classification",
+  "purpose of a fire extinguisher": "When selecting a portable fire extinguisher",
+  "forcible entry tools": "When selecting forcible entry tools",
+  "locksets": "When assessing a door lockset",
+  "rotary saw entry": "During rotary-saw forcible entry",
+  "through-the-lock entry": "During through-the-lock forcible entry",
+  "conventional forcible entry": "During conventional forcible entry",
+  "water distribution": "In a municipal water supply system",
+  "control and shut-off valves": "In a municipal water distribution system",
+  "water mains": "In a municipal water distribution system",
+  "fire station tours": "During a fire station tour",
+  "early america": "In the history of the American fire service",
+  "fire ground operations": "During fireground operations"
 };
 const QUESTION_TOPIC_LEAD = {
   "skill drill 10-5 flow test with a pitot gauge":"During a fire-hydrant flow test using a Pitot gauge",
@@ -6439,6 +6660,7 @@ function promptTopic(item) {
   const raw = String(item.context || "").trim();
   const key = raw.toLowerCase();
   const domain = promptDomain(item);
+  if (Object.prototype.hasOwnProperty.call(QUESTION_CONTEXT_SCOPE, key)) return QUESTION_CONTEXT_SCOPE[key];
   if (Object.prototype.hasOwnProperty.call(QUESTION_TOPIC_LEAD, key)) {
     const lead = QUESTION_TOPIC_LEAD[key];
     // Context name can be reused by unrelated chapters; use the specific domain there.
@@ -6456,13 +6678,22 @@ function promptTopic(item) {
   // These are actions rather than objects.
   if (/^(?:donning|doffing|cleaning|inspecting|maintaining|using|operating|raising|lowering|climbing|hoisting|tying|receiving|replacing|opening|closing|shutting|deploying|loading|unloading|advancing|carrying|supplying|escaping|initiating|locating|breaking|performing|constructing|preparing|transferring|establishing|setting|testing|stopping|handling|selecting|connecting|approaching|applying|working|managing|controlling|reporting|estimating|identifying|transporting|refilling|mounting|dismounting|caring|placing|suppressing|extinguishing)\b/i.test(topic)) return "When " + topic;
   if (wasDrill) {
-    if (/^(?:assisting|cleaning|inspecting|opening|shutting|operating|using|tying|deploying|maintaining)\b/i.test(topic)) return "When " + topic;
+    if (/^(?:assisting|cleaning|inspecting|opening|shutting|operating|using|tying|deploying|maintaining|illuminating|breaching|cutting|folding|rolling|extending|removing|retracting|securing|ventilating|changing|checking|pressurizing|drying|washing|draining|marking|rescuing|testing|attacking|donning|doffing)\b/i.test(topic)) return "When " + topic;
     return "During the " + topic + " procedure";
   }
   // Prefer a grammatical setting rather than reprinting a heading.
   if (/^(?:advantages|disadvantages|benefits|limitations|purpose|history|types|functions|causes|effects|factors|role|parts) of\b/i.test(topic)) return "In " + domain;
   if (/^(?:who|why|what|how|when|where)\b/i.test(topic)) return "In " + domain;
-  return "For " + topic;
+  const stem = String(item.q || "");
+  const topicWords = promptWords(topic);
+  const stemWords = new Set(promptWords(stem));
+  const sharesTopic = topicWords.some(word => stemWords.has(word));
+  // A named subject in the question itself does not need the section heading
+  // echoed. When the stem depends on a topic, identify both subject area and
+  // topic, rather than pasting a raw heading as an ungrammatical "For ...".
+  if (sharesTopic || !topicWords.length ||
+      /^(?:other|general|basic|technical|special|additional|related|miscellaneous)\b/i.test(topic)) return "In " + domain;
+  return "In " + domain + ", regarding " + topic;
 }
 function questionPrompt(item) {
   if (typeof item.savedPrompt === "string") return item.savedPrompt;
@@ -6512,7 +6743,11 @@ function questionPrompt(item) {
   if (leadGivesAnswer(lead)) lead = "In " + promptDomain(item);
   if (leadGivesAnswer(lead)) return stem;
   if (!lead || stem.toLowerCase().startsWith(lead.toLowerCase())) return stem;
+  const leadWords = promptWords(lead);
+  if (!changed && leadWords.length >= 2 && leadWords.every(w => questionTokens.has(w)) &&
+      !/\b(?:this|that|these|those|the procedure|the method|the next step)\b/i.test(stem)) return stem;
   if (/^(?:when|while|during|in the context of|in a |in an |on a |on an |on the |for a |for an |for the )/i.test(stem) && !changed) return stem;
+  if (!changed && stem.toLowerCase().startsWith("in " + promptDomain(item).toLowerCase())) return stem;
   return lead + ", " + lowerFirstTopic(stem);
 }
 
