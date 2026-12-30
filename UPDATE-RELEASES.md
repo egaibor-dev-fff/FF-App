@@ -53,3 +53,15 @@ A round explicitly upgraded mid-test keeps its original snapshot through complet
 - Regression tests assert corrections in both the chapter and FF1 exam,
   and verify the 2,904-entry progress register. Pending items must not be
   described as independently fact-checked.
+
+## Version 108.0 — question quality update
+
+- Corrected 88 additional FF1 question identities across the chapter and exam
+  banks, including technical terminology, ambiguous answer options, and
+  equipment-specific and procedure-specific context.
+- Added regression coverage for pressure, electrical terminology, solar
+  electrical hazards, fire-load density, and rehabilitation.
+- Preserve question identities, exam allocation quotas, in-progress snapshots,
+  and the optional upgrade workflow.
+- The full technical review is ongoing. Tests verify structural integrity and
+  selected corrections, not certification of every answer.

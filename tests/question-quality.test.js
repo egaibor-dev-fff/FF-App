@@ -50,6 +50,19 @@ for(const [stem,answer,why] of expectedSourceCorrections){
     assert.match(x.explanation,why,stem);
   }
 }
+const v108Corrections = [
+  ["How is water pressure defined in the key terms?", /Force exerted per unit area/, /NIST/],
+  ["What is a ground fault interrupter?", /imbalance between outgoing and returning current/, /OSHA/],
+  ["What is another name for an OS&Y valve?", /Outside screw and yoke/, /NFPA/],
+  ["In what is the fire load measured in the chapter summary?", /Potential heat energy.*per unit floor area/, /NIST/],
+  ["Can a PV system be turned off with a single switch?", /PV modules can continue producing electricity/, /DOE/],
+  ["After how many minutes of intense work is self-rehabilitation called for?", /20 minutes/, /USFA/]
+];
+for (const [stem,answer,why] of v108Corrections){
+  const copies=result.filter(x=>x.stem===stem);
+  assert(copies.some(x=>x.chapter==="exam1") && copies.some(x=>/^ch/.test(x.chapter)),stem);
+  for (const x of copies){ assert.match(x.correct,answer,stem); assert.match(x.explanation,why,stem); }
+}
 const audit=JSON.parse(fs.readFileSync("FF1-FACT-CHECK.json","utf8"));
 assert.equal(audit.questions.length,2904);
 assert(audit.questions.every((x,i)=>x.index===i && (x.status==="pending" || !!x.source)));
