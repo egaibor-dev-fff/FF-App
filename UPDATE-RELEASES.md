@@ -65,3 +65,21 @@ A round explicitly upgraded mid-test keeps its original snapshot through complet
   and the optional upgrade workflow.
 - The full technical review is ongoing. Tests verify structural integrity and
   selected corrections, not certification of every answer.
+
+## Version 109.0 — Fire Suppression item-by-item review
+
+- Individually reviewed the 242 previously pending Chapter 14 items in the
+  Firefighter I pool. Rewrote 102 identities (204 displays across relevant
+  exam and chapter banks); accepted the other 140 after source-based review.
+- Addressed ambiguous tactical context, electrical hazards, legacy transformer
+  fluids, alternative-fuel vehicles, nozzle reaction, and exterior operations.
+  Eight items with unverified drill details were replaced by source-supported
+  questions about the same practical objectives rather than retaining the
+  unsupported recall details.
+- Technical cross-checks included NHTSA electric vehicle first-responder
+  guidance, DOE alternative fuels and solar safety guidance, EPA PCB
+  inspection guidance, OSHA portable-extinguisher guidance, NIJ fire
+  investigation guidance, and FSRI fire suppression research.
+- Preserve stable question identities, exam category quotas, and the exam-safe
+  upgrade workflow. This remains a partial technical review of the entire FF1
+  bank; structural validation does not establish technical accuracy.

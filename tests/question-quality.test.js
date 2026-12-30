@@ -63,6 +63,76 @@ for (const [stem,answer,why] of v108Corrections){
   assert(copies.some(x=>x.chapter==="exam1") && copies.some(x=>/^ch/.test(x.chapter)),stem);
   for (const x of copies){ assert.match(x.correct,answer,stem); assert.match(x.explanation,why,stem); }
 }
+const v109Corrections = [
+  [
+    "When can one firefighter operate a large handline?",
+    "properly anchored or secured",
+    "stationary exterior"
+  ],
+  [
+    "What must never be applied directly to composite cylinders?",
+    "thermally activated pressure relief",
+    "DOE cautions"
+  ],
+  [
+    "How is a section of battery cable removed?",
+    "High-voltage and low-voltage",
+    "vehicle-specific emergency response guide"
+  ],
+  [
+    "Which agents limit damage to delicate electronic equipment?",
+    "Class C-rated carbon dioxide",
+    "Class C water-mist"
+  ],
+  [
+    "What does an indirect attack do without generating significant amounts of steam?",
+    "Absorbing heat",
+    "can vaporize"
+  ],
+  [
+    "What do many electrical transformers contain?",
+    "Polychlorinated biphenyls",
+    "1979"
+  ],
+  [
+    "What is used on a ground-mounted transformer after the power is disconnected?",
+    "actual burning materials",
+    "single agent"
+  ],
+  [
+    "What should never be applied to a burning transformer?",
+    "Maintain safe separation",
+    "not make utility equipment safe"
+  ],
+  [
+    "What are newer chimneys usually made from?",
+    "double-wall metal",
+    "factory-built chimney"
+  ],
+  [
+    "To what should an adjustable nozzle be set before entry?",
+    "ready to deliver",
+    "water supply"
+  ],
+  [
+    "How should a tire be chocked?",
+    "unintended rolling",
+    "approved vehicle response"
+  ],
+  [
+    "Where are the hose lines looped when setting up a portable monitor?",
+    "monitor to move",
+    "manufacturer"
+  ]
+];
+for (const [stem, answerFragment, rationaleFragment] of v109Corrections) {
+  const copies=result.filter(x=>x.stem===stem);
+  assert(copies.some(x=>x.chapter==="exam1") && copies.some(x=>/^ch/.test(x.chapter)),stem);
+  for (const x of copies) {
+    assert(x.correct.toLowerCase().includes(answerFragment.toLowerCase()),stem+" answer: "+x.correct);
+    assert(x.explanation.toLowerCase().includes(rationaleFragment.toLowerCase()),stem+" explanation: "+x.explanation);
+  }
+}
 const audit=JSON.parse(fs.readFileSync("FF1-FACT-CHECK.json","utf8"));
 assert.equal(audit.questions.length,2904);
 assert(audit.questions.every((x,i)=>x.index===i && (x.status==="pending" || !!x.source)));
