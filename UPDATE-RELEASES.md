@@ -32,3 +32,24 @@ A round explicitly upgraded mid-test keeps its original snapshot through complet
   instances, and draws 100 practice exams from each plan with exact quotas.
   This is a structural/wording audit with targeted source checks, not an
   independent technical certification of every answer or every distractor.
+
+## Version 107.0 — first source-reviewed fact-check batch
+
+- Confirmed authorized access to the academy's fifth-edition course. Prepared an
+  explicit item-level audit register (`FF1-FACT-CHECK.json`) for all 2,904 FF1
+  questions; 40 individually reviewed or corrected so far, 2,864 pending.
+  This is a partial technical review, not certification of the entire bank.
+- Fixed 20 question identities (38 displayed entries across chapter and exam
+  banks, including 18 FF1 items). Corrections include the erroneous mass-timber
+  and ordinary dry-chemical agent answers, and source-specific qualifications
+  for steel strength, SCBA duration, cylinder charging, steam expansion and
+  Type II construction height. No publisher assessment items were imported.
+- Original text/course-specific figures are distinguished from operational
+  guidance. Supplemental technical references: AISC Fire Protection FAQ;
+  ICC IBC Table 504.4; OSHA 29 CFR 1910.134(h)(3)(iii); USFA Emergency Services
+  Ergonomics and Wellness; WoodWorks Tall Mass Timber; Amerex Purple K.
+- Stable question identity and allocations are preserved, as is the active
+  exam snapshot during an optional update. New rounds receive updated text.
+- Regression tests assert corrections in both the chapter and FF1 exam,
+  and verify the 2,904-entry progress register. Pending items must not be
+  described as independently fact-checked.

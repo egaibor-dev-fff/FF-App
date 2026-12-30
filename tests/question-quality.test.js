@@ -33,6 +33,27 @@ for(const x of cast){
   assert(x.choices.some(c=>!c.isCorrect&&/Non-load-bearing.*water pipes/.test(c.text)));
   assert(/also used for pipes and ornaments/i.test(x.explanation));
 }
+// Source-specific regressions: corrections must reach both chapter and exam copies.
+const expectedSourceCorrections = [
+  ["In what size of structure is mass lumber designed to replace concrete and steel?", /Large engineered wood members can support multistory/, /Chapter 6/],
+  ["What is the agent in an ordinary dry-chemical extinguisher called?", /^Sodium bicarbonate$/, /Purple K is primarily potassium bicarbonate/],
+  ["By how much does water expand when converted to steam?", /About 1,600 times/, /actual expansion ratio varies/],
+  ["At what temperature does steel lose half of its strength?", /^650°F$/, /1,100°F/],
+  ["What is the realistic life of an air cylinder?", /Around half/, /not capped at 50%/],
+  ["To how many stories is Type II construction limited?", /Applicable building code/, /Table 504.4/],
+];
+for(const [stem,answer,why] of expectedSourceCorrections){
+  const copies=result.filter(x=>x.stem===stem);
+  assert(copies.some(x=>x.chapter==="exam1") && copies.some(x=>/^ch/.test(x.chapter)),stem);
+  for(const x of copies){
+    assert.match(x.correct,answer,stem);
+    assert.match(x.explanation,why,stem);
+  }
+}
+const audit=JSON.parse(fs.readFileSync("FF1-FACT-CHECK.json","utf8"));
+assert.equal(audit.questions.length,2904);
+assert(audit.questions.every((x,i)=>x.index===i && (x.status==="pending" || !!x.source)));
+assert.equal(audit.questions.filter(x=>x.status==="pending").length,audit.completed_counts.pending);
 for(const x of result.filter(x=>x.context==="Other metals")) assert(!/^For other metals/i.test(x.prompt),x.prompt);
 for(const chapter of ["exam1","exam2"]){
   ctx.target=chapter;
