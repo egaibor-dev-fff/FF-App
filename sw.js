@@ -1,23 +1,11 @@
-/* Firefighter Study Coach service worker.
-
-   Two caches, two strategies:
-
-   - the shell (index.html, styles.css, app.js, the web manifest) is served
-     cache-first and refreshed in the background, so a repeat visit paints
-     without waiting on the network. The old worker fetched every file from
-     the network first and only fell back to the cache, which made every
-     launch as slow as the connection.
-   - chapter data lives at data/<chapter>.json?v=<hash>. The URL changes only
-     when that chapter's content changes, so those responses are immutable and
-     are kept in a cache of their own across deploys. Rewriting one chapter no
-     longer re-downloads the other thirty-six. */
-
-const VERSION = "v104";
+/* Release-specific app shell. Installing an update does not activate it
+   while an existing client is open: the client must explicitly request it.
+   Versioned chapter responses remain available to older open rounds. */
+const VERSION = "v105";
+const APP_VERSION = "105.0";
 const SHELL_CACHE = `ff-study-coach-shell-${VERSION}`;
 const DATA_CACHE = "ff-study-coach-data";
 const FONT_CACHE = "ff-study-coach-fonts";
-const KEEP = new Set([SHELL_CACHE, DATA_CACHE, FONT_CACHE]);
-
 const SHELL_ASSETS = [
   "index.html",
   `styles.css?${VERSION.replace("v", "v=")}`,
@@ -25,148 +13,74 @@ const SHELL_ASSETS = [
   "manifest.webmanifest",
   "data-manifest.json"
 ];
+const SHELL_URLS = new Set(SHELL_ASSETS.map(path => new URL(path, self.location.href).href));
 
-self.addEventListener("install", (event) => {
-  event.waitUntil(
-    (async () => {
-      const cache = await caches.open(SHELL_CACHE);
-      await Promise.all(
-        SHELL_ASSETS.map(async (asset) => {
-          try {
-            const response = await fetch(new Request(asset, { cache: "reload" }));
-            if (response.ok) await cache.put(asset, response);
-          } catch {
-            // A shell file that cannot be precached is fetched on first use.
-          }
-        })
-      );
-      await self.skipWaiting();
-    })()
-  );
+self.addEventListener("install", event => {
+  event.waitUntil((async () => {
+    const cache = await caches.open(SHELL_CACHE);
+    // Never announce an install that has not downloaded the complete shell.
+    // Do not overwrite a prior release while a user is still studying.
+    const files = await Promise.all(SHELL_ASSETS.map(async asset => {
+      const url = new URL(asset, self.location.href);
+      const response = await fetch(new Request(url, { cache: "reload" }));
+      if (!response.ok) throw new Error(`Could not install ${asset}`);
+      if (asset === "index.html") {
+        const html = await response.clone().text();
+        if (!html.includes(`app.js?${VERSION.replace("v", "v=")}`)) throw new Error("Release files are not synchronized");
+      }
+      if (asset.startsWith("app.js")) {
+        const script = await response.clone().text();
+        if (!script.includes(`const APP_VERSION = "${APP_VERSION}";`)) throw new Error("Release script version mismatch");
+      }
+      return [url, response];
+    }));
+    await Promise.all(files.map(([url, response]) => cache.put(url, response)));
+  })());
 });
 
-self.addEventListener("activate", (event) => {
-  event.waitUntil(
-    (async () => {
-      const keys = await caches.keys();
-      await Promise.all(keys.filter((key) => !KEEP.has(key)).map((key) => caches.delete(key)));
-      await pruneChapterData();
-      await self.clients.claim();
-    })()
-  );
+self.addEventListener("message", event => {
+  if (event.data?.type === "GET_VERSION") event.ports[0]?.postMessage({ version: APP_VERSION });
+  if (event.data?.type === "SKIP_WAITING") event.waitUntil(self.skipWaiting());
 });
 
-// Drop chapter files whose version is no longer the current one.
-async function pruneChapterData() {
-  try {
-    const response = await fetch("data-manifest.json", { cache: "reload" });
-    if (!response.ok) return;
-    const manifest = await response.json();
-    const current = new Set(
-      Object.entries(manifest).map(([chapter, entry]) =>
-        new URL(`data-${chapter}.json?v=${entry.v}`, self.location.href).href)
-    );
-    const cache = await caches.open(DATA_CACHE);
-    const stored = await cache.keys();
-    await Promise.all(
-      stored
-        .filter((request) => !current.has(request.url))
-        .map((request) => cache.delete(request))
-    );
-  } catch {
-    // Offline on activate: the stale entries are harmless and go next time.
-  }
-}
+self.addEventListener("activate", event => {
+  // Leave old chapter caches intact for existing clients, and never clear
+  // unrelated origin caches or any local/session storage. Claiming a client
+  // does not reload its document.
+  event.waitUntil(self.clients.claim());
+});
 
 function isChapterData(url) {
   return /\/data-(?!manifest)[^/]+\.json$/.test(url.pathname);
 }
 
-// Cache-first, with a background refresh so the next launch has the new copy.
-async function staleWhileRevalidate(cacheName, request, cacheKey) {
+async function cacheFirst(cacheName, request) {
   const cache = await caches.open(cacheName);
-  const key = cacheKey || request;
-  const cached = await cache.match(key);
-
-  const update = fetch(new Request(request, { cache: "no-cache" }))
-    .then(async (response) => {
-      if (response.ok) await cache.put(key, response.clone());
-      return response;
-    })
-    .catch(() => null);
-
-  if (cached) {
-    update.catch(() => null);
-    return cached;
-  }
-  return (await update) || Response.error();
+  const cached = await cache.match(request);
+  if (cached) return cached;
+  const response = await fetch(request);
+  if (response.ok || response.type === "opaque") await cache.put(request, response.clone());
+  return response;
 }
 
-self.addEventListener("fetch", (event) => {
+self.addEventListener("fetch", event => {
   if (event.request.method !== "GET") return;
   const url = new URL(event.request.url);
-
   if (url.hostname === "fonts.googleapis.com" || url.hostname === "fonts.gstatic.com") {
-    event.respondWith(
-      (async () => {
-        const cache = await caches.open(FONT_CACHE);
-        const cached = await cache.match(event.request);
-        if (cached) return cached;
-        try {
-          const response = await fetch(event.request);
-          if (response.ok || response.type === "opaque") await cache.put(event.request, response.clone());
-          return response;
-        } catch {
-          return Response.error();
-        }
-      })()
-    );
+    event.respondWith(cacheFirst(FONT_CACHE, event.request));
     return;
   }
-
   if (url.origin !== self.location.origin) return;
 
-  // Chapter data: the URL carries a content hash, so a hit is always correct.
-  if (isChapterData(url)) {
-    event.respondWith(
-      (async () => {
-        const cache = await caches.open(DATA_CACHE);
-        const cached = await cache.match(event.request);
-        if (cached) return cached;
-        try {
-          const response = await fetch(event.request);
-          if (response.ok) await cache.put(event.request, response.clone());
-          return response;
-        } catch {
-          return Response.error();
-        }
-      })()
-    );
-    return;
-  }
-
-  // The manifest decides which chapter versions to ask for, so it goes to the
-  // network first and falls back to the cached copy when offline.
-  if (url.pathname.endsWith("data-manifest.json")) {
-    event.respondWith(
-      (async () => {
-        const cache = await caches.open(SHELL_CACHE);
-        try {
-          const response = await fetch(new Request(event.request, { cache: "no-cache" }));
-          if (response.ok) await cache.put("data-manifest.json", response.clone());
-          return response;
-        } catch {
-          return (await cache.match("data-manifest.json")) || Response.error();
-        }
-      })()
-    );
-    return;
-  }
-
   if (event.request.mode === "navigate") {
-    event.respondWith(staleWhileRevalidate(SHELL_CACHE, event.request, "index.html"));
+    event.respondWith(cacheFirst(SHELL_CACHE, new URL("index.html", self.location.href)));
     return;
   }
-
-  event.respondWith(staleWhileRevalidate(SHELL_CACHE, event.request));
+  if (SHELL_URLS.has(url.href)) {
+    event.respondWith(cacheFirst(SHELL_CACHE, event.request));
+    return;
+  }
+  if (isChapterData(url)) {
+    event.respondWith(cacheFirst(DATA_CACHE, event.request));
+  }
 });

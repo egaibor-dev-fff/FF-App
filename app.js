@@ -162,14 +162,14 @@ const compareChaptersCard = (left, right) => chapterRank(left[2]) - chapterRank(
 window.__ffData = { sections, quizQuestions, flashcards, loadedChapters, getManifest };
 
 const STORAGE_KEY = "ff-study-coach-v8";
-// Bumped whenever the question bank changes. A new value drops any round that was
-// in progress, so a fresh deploy never resumes a quiz built from the old questions.
+// New question banks start fresh rounds; explicitly saved update snapshots preserve
+// the exact questions and answers of an already-started round until it is finished.
 const BANK_VERSION = 91;
 // The lengths the picker offers. Anything larger than the chapter's own pool is
 // disabled rather than silently truncated, so a chapter with fewer than 25
 // questions left offers only All until it has been rewritten.
 const ROUND_LENGTHS = [0, 25, 50];
-const APP_VERSION = "104.0";
+const APP_VERSION = "105.0";
 const VOICE_TUNING_VERSION = 2;
 const synth = window.speechSynthesis;
 
@@ -191,6 +191,7 @@ let currentChoiceMap = [];
 let selectedChoice = null;
 let selectedChoiceButton = null;
 let cardFlipped = false;
+let roundSnapshot = null;
 
 const $ = (selector) => document.querySelector(selector);
 const $$ = (selector) => Array.from(document.querySelectorAll(selector));
@@ -318,9 +319,10 @@ function loadState() {
       needsWorkCards: Array.isArray(saved.needsWorkCards) ? saved.needsWorkCards : [],
       quizLength: ROUND_LENGTHS.includes(saved.quizLength) ? saved.quizLength : 25,
       bankVersion: BANK_VERSION,
-      quizSession: saved.bankVersion === BANK_VERSION && saved.quizSession && typeof saved.quizSession === "object"
-        ? saved.quizSession
-        : null,
+      completedRound: saved.completedRound && typeof saved.completedRound === "object" ? saved.completedRound : null,
+      view: ["drive", "study", "quiz", "cards", "missed"].includes(saved.view) ? saved.view : "drive",
+      quizSession: saved.quizSession && typeof saved.quizSession === "object" &&
+        (saved.bankVersion === BANK_VERSION || saved.quizSession.snapshot) ? saved.quizSession : null,
       missedScope: saved.missedScope === "all" ? "all" : "chapter"
     };
   } catch {
@@ -340,6 +342,8 @@ function loadState() {
       quizLength: 20,
       bankVersion: BANK_VERSION,
       quizSession: null,
+      completedRound: null,
+      view: "drive",
       missedScope: "chapter"
     };
   }
@@ -549,6 +553,8 @@ function switchView(viewName) {
   $(`#${viewName}View`).classList.add("is-active");
   if (viewName === "missed") renderMissed();
   if (typeof window.onViewChange === "function") window.onViewChange(viewName);
+  appState.view = viewName;
+  saveState();
 }
 
 function activeSections() {
@@ -1123,8 +1129,9 @@ function restoreExamRound(session) {
 function renderExamAllocation(round) {
   const details = $("#examAllocation");
   if (!details) return;
-  const plan = examPlan();
-  const counts = quizMode === "chapter" && isExamMode() ? verifiedExamCounts(round) : null;
+  const plan = roundSnapshot?.plan || examPlan();
+  const counts = quizMode === "chapter" && isExamMode()
+    ? (roundSnapshot ? snapshotExamCounts(roundSnapshot) : verifiedExamCounts(round)) : null;
   details.hidden = !counts;
   if (!counts) {
     details.open = false;
@@ -1194,6 +1201,8 @@ function effectiveRoundLength() {
 }
 
 function startQuiz(pool, mode = "chapter") {
+  roundSnapshot = null;
+  appState.completedRound = null;
   quizMode = mode;
   roundMissed = [];
   elements.resultActions.hidden = true;
@@ -1247,13 +1256,18 @@ function saveQuizSession() {
       examRows: quizMode === "chapter" && isExamMode()
         ? quizOrder.map(position => [quizSet[position].examPoolIndex, quizSet[position].examSectionId])
         : undefined,
-      missedKeys: roundMissed.map(missedKey)
+      missedKeys: roundMissed.map(missedKey),
+      choiceMap: currentChoiceMap,
+      selectedIndex: selectedChoice ? currentChoiceMap.indexOf(selectedChoice) : -1,
+      answered: answeredCurrent,
+      snapshot: roundSnapshot || undefined
     };
   }
   saveState();
 }
 
 function clearQuizSession() {
+  roundSnapshot = null;
   appState.quizSession = null;
   saveState();
 }
@@ -1272,15 +1286,27 @@ function findQuestion(key) {
 function restoreQuizSession() {
   const session = appState.quizSession;
   if (!session || session.chapter !== appState.chapter || !Array.isArray(session.keys) || !session.keys.length) {
+    const completed = appState.completedRound;
+    if (completed && completed.chapter === appState.chapter && Number.isInteger(completed.total) &&
+        completed.total > 0 && Number.isInteger(completed.score) && completed.score >= 0 && completed.score <= completed.total) {
+      quizMode = completed.mode === "missed" ? "missed" : "chapter";
+      roundMissed = (completed.missedKeys || []).map(findQuestion).filter(Boolean);
+      elements.quizTitle.textContent = quizMode === "missed" ? "Missed questions" : isExamMode() ? examTitle() : "Quiz";
+      $("#quizSetup").hidden = quizMode === "missed";
+      renderQuizResult(completed.score, completed.total, quizMode, completed.total - completed.score);
+      return;
+    }
     startQuiz();
     return;
   }
   const standardExam = isExamMode() && session.mode === "chapter";
-  const restored = standardExam ? restoreExamRound(session) : session.keys.map(findQuestion);
+  const snapshot = validateRoundSnapshot(session, standardExam);
+  const restored = snapshot ? snapshot.questions : standardExam ? restoreExamRound(session) : session.keys.map(findQuestion);
   if (!restored || restored.some((question) => !question)) {
     startQuiz();
     return;
   }
+  roundSnapshot = snapshot;
   quizMode = session.mode === "missed" ? "missed" : "chapter";
   quizSet = restored;
   quizOrder = [...quizSet.keys()];
@@ -1294,11 +1320,61 @@ function restoreQuizSession() {
   $("#quizSetup").hidden = quizMode === "missed";
   elements.resultActions.hidden = true;
   renderExamAllocation(quizSet);
-  renderQuizQuestion();
-  if (quizIndex > 0) {
+  renderQuizQuestion(session.choiceMap);
+  if (Number.isInteger(session.selectedIndex) && currentChoiceMap[session.selectedIndex]) {
+    const button = $$(".answer")[session.selectedIndex];
+    if (button) {
+      selectQuizAnswer(currentChoiceMap[session.selectedIndex], button, false);
+      if (session.answered) {
+        answeredCurrent = true;
+        paintAnsweredQuestion(selectedChoice, selectedChoiceButton, false);
+      }
+    }
+  }
+  if (!answeredCurrent && quizIndex > 0) {
     elements.feedback.className = "feedback";
     elements.feedback.innerHTML = `<strong>Picked up where you left off</strong>Question ${quizIndex + 1} of ${quizSet.length}, ${quizScore} correct so far.`;
   }
+  saveQuizSession();
+}
+
+// A round is frozen only when a user chooses "Upgrade now" mid-round. The
+// snapshot keeps its original content, order and verified exam allocations.
+function makeRoundSnapshot() {
+  if (roundSnapshot) return roundSnapshot;
+  const questions = quizOrder.map(position => {
+    const q = quizSet[position];
+    return { ...q, savedPrompt: questionPrompt(q), savedExplanation: questionDisplayExplanation(q),
+      savedChoices: Object.fromEntries(q.choices.map(choice => [choice, questionDisplayChoice(q, choice)])) };
+  });
+  const plan = quizMode === "chapter" && isExamMode() ? examPlan() : null;
+  if (plan && !verifiedExamCounts(quizSet, plan)) throw new Error("Cannot verify current exam");
+  return { questions, plan: plan ? { total: plan.total, sections: plan.sections.map(({ id, label, count }) => ({ id, label, count })) } : null };
+}
+
+function validateRoundSnapshot(session, standardExam) {
+  const snap = session.snapshot;
+  if (!snap || !Array.isArray(snap.questions) || snap.questions.length !== session.keys.length) return null;
+  if (!snap.questions.every((q, i) => q && typeof q.q === "string" &&
+      Array.isArray(q.choices) && q.choices.length >= 2 && Number.isInteger(q.answer) &&
+      q.answer >= 0 && q.answer < q.choices.length && missedKey(q) === session.keys[i])) return null;
+  if (standardExam && !snapshotExamCounts(snap)) return null;
+  return snap;
+}
+function snapshotExamCounts(snap) {
+  const plan = snap?.plan;
+  if (!plan || plan.total !== 100 || snap.questions.length !== 100 || !Array.isArray(plan.sections)) return null;
+  const counts = new Map(plan.sections.map(s => [s.id, 0]));
+  const used = new Set();
+  const stems = new Set();
+  for (const q of snap.questions) {
+    if (!counts.has(q.examSectionId) || !Number.isInteger(q.examPoolIndex) ||
+        used.has(q.examPoolIndex) || stems.has(q.q)) return null;
+    counts.set(q.examSectionId, counts.get(q.examSectionId) + 1);
+    used.add(q.examPoolIndex);
+    stems.add(q.q);
+  }
+  return counts.size === plan.sections.length && plan.sections.every(s => counts.get(s.id) === s.count) ? counts : null;
 }
 
 function missedKey(item) {
@@ -1311,6 +1387,16 @@ function missedKey(item) {
 // Targeted clarity and technical corrections keyed by original stem, topic and answer.
 // Stable underlying identity keeps saved attempts and Review compatible.
 const QUESTION_EDITS = {
+  "[\"What is done with the nozzle after it is purged?\",\"Skill Drill 14-1: preparing for an interior attack\",\"It is shut down until the crew is in a position to apply water\"]": {
+    "prompt": "Before an interior fire attack, after charging the attack hose line, purging trapped air and verifying water flow, what should the nozzle firefighter do if water application is not yet needed?",
+    "choices": {
+      "It is shut down until the crew is in a position to apply water": "Close the nozzle while keeping the hose line charged",
+      "It is left flowing so the line stays charged and firm": "Leave the nozzle flowing to maintain hose pressure",
+      "It is set to a wide fog and left partly open": "Leave the nozzle partly open on a wide fog pattern",
+      "It is handed off to the backup firefighter": "Hand the nozzle to the backup firefighter"
+    },
+    "why": "A supplied hose line remains charged and pressurized when the nozzle is closed. After air has been purged and flow verified, close the nozzle when water application is not yet needed. Open it as fire conditions and coordinated tactics require; follow your department procedures."
+  },
   "[\"What is fire?\",\"What fire is\",\"The visible result of combustion\"]": {
     "prompt": "Which statement best describes fire as a chemical and physical phenomenon?",
     "choices": {
@@ -2385,9 +2471,6 @@ const QUESTION_EDITS = {
   },
   "[\"What should firefighters do if, while assigned another task, they encounter a victim?\",\"Search priorities\",\"Notify the IC immediately\"]": {
     "prompt": "What should a firefighter do if they discover a victim while assigned to another fireground task?"
-  },
-  "[\"What is done with the nozzle after it is purged?\",\"Skill Drill 14-1: preparing for an interior attack\",\"It is shut down until the crew is in a position to apply water\"]": {
-    "prompt": "When preparing an attack hose line for interior firefighting, what is done with the nozzle after purging air from the line?"
   },
   "[\"Which of these is a common sign of arson?\",\"Signs of arson\",\"Significant damage\"]": {
     "prompt": "Which observation may warrant further investigation for possible intentional fire-setting?",
@@ -6171,10 +6254,10 @@ function questionEdit(item) {
   return QUESTION_EDITS[JSON.stringify([String(item.q || "").trim(), String(item.context || "").trim(), questionOriginalAnswer(item)])];
 }
 function questionDisplayChoice(item, choice) {
-  return questionEdit(item)?.choices?.[choice] ?? choice;
+  return item.savedChoices?.[choice] ?? questionEdit(item)?.choices?.[choice] ?? choice;
 }
 function questionDisplayExplanation(item) {
-  return questionEdit(item)?.why ?? item.why;
+  return item.savedExplanation ?? questionEdit(item)?.why ?? item.why;
 }
 
 const QUESTION_DOMAIN = {
@@ -6382,6 +6465,7 @@ function promptTopic(item) {
   return "For " + topic;
 }
 function questionPrompt(item) {
+  if (typeof item.savedPrompt === "string") return item.savedPrompt;
   const original = String(item.q || "").trim();
   if (!original) return original;
   const targeted = questionEdit(item);
@@ -6446,10 +6530,10 @@ function confirmRestartQuiz() {
     ? "Start a new exam? A fresh set of 100 questions will be drawn and your current score cleared."
     : "Restart this round? Your current score will be cleared.");
   if (!ok) return;
-  startQuiz(quizMode === "missed" ? [...quizSet] : undefined, quizMode);
+  startQuiz(quizMode === "missed" && quizSet.length ? [...quizSet] : undefined, quizMode === "missed" && quizSet.length ? "missed" : "chapter");
 }
 
-function renderQuizQuestion() {
+function renderQuizQuestion(savedChoiceMap) {
   if (!quizSet.length) {
     renderQuizEmpty();
     return;
@@ -6458,7 +6542,10 @@ function renderQuizQuestion() {
   selectedChoice = null;
   selectedChoiceButton = null;
   const question = quizSet[quizOrder[quizIndex]];
-  currentChoiceMap = buildExamChoices(question).map(item => ({ ...item, choice: questionDisplayChoice(question, item.choice) }));
+  currentChoiceMap = Array.isArray(savedChoiceMap) && savedChoiceMap.length >= 2 &&
+    savedChoiceMap.every(item => item && typeof item.choice === "string" && typeof item.isCorrect === "boolean") &&
+    savedChoiceMap.filter(item => item.isCorrect).length === 1
+    ? savedChoiceMap : buildExamChoices(question).map(item => ({ ...item, choice: questionDisplayChoice(question, item.choice) }));
   elements.quizCounter.textContent = `Question ${quizIndex + 1} of ${quizSet.length}`;
   elements.quizScore.textContent = `${quizScore} / ${quizIndex}`;
   elements.bestScore.textContent = `${appState.bestScore}%`;
@@ -6494,7 +6581,7 @@ function renderQuizQuestion() {
 const MARK_RIGHT = '<svg viewBox="0 0 24 24" class="mark"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
 const MARK_WRONG = '<svg viewBox="0 0 24 24" class="mark"><path d="M6 6l12 12M18 6L6 18"/></svg>';
 
-function selectQuizAnswer(choiceItem, button) {
+function selectQuizAnswer(choiceItem, button, persist = true) {
   if (answeredCurrent) return;
   $$(".answer").forEach((answerButton) => {
     answerButton.classList.remove("is-selected");
@@ -6505,6 +6592,7 @@ function selectQuizAnswer(choiceItem, button) {
   button.classList.add("is-selected");
   button.setAttribute("aria-pressed", "true");
   elements.nextQuestion.disabled = false;
+  if (persist) saveQuizSession();
 }
 
 function renderQuizEmpty() {
@@ -6531,19 +6619,23 @@ function answerQuestion(choiceItem, button) {
   answeredCurrent = true;
   const question = quizSet[quizOrder[quizIndex]];
   const isCorrect = choiceItem.isCorrect;
-  elements.quizReference.hidden = false;
-
   if (isCorrect) {
     quizScore += 1;
-    elements.feedback.className = "feedback good";
-    elements.feedback.innerHTML = `<strong>Correct</strong>${escapeHtml(questionDisplayExplanation(question))}`;
     if (quizMode === "missed") removeMissed(question);
   } else {
-    elements.feedback.className = "feedback bad";
-    elements.feedback.innerHTML = `<strong>Not quite</strong>${escapeHtml(questionDisplayExplanation(question))}`;
     addMissed(question);
     roundMissed.push(question);
   }
+  paintAnsweredQuestion(choiceItem, button, true);
+  saveQuizSession();
+}
+
+function paintAnsweredQuestion(choiceItem, button, scroll) {
+  const question = quizSet[quizOrder[quizIndex]];
+  const isCorrect = choiceItem.isCorrect;
+  elements.quizReference.hidden = false;
+  elements.feedback.className = isCorrect ? "feedback good" : "feedback bad";
+  elements.feedback.innerHTML = `<strong>${isCorrect ? "Correct" : "Not quite"}</strong>${escapeHtml(questionDisplayExplanation(question))}`;
 
   $$(".answer").forEach((answerButton, displayIndex) => {
     const mapped = currentChoiceMap[displayIndex];
@@ -6567,8 +6659,7 @@ function answerQuestion(choiceItem, button) {
   elements.quizProgress.style.width = `${((quizIndex + 1) / quizSet.length) * 100}%`;
   elements.nextQuestion.disabled = false;
   elements.nextQuestion.textContent = quizIndex === quizSet.length - 1 ? "See results" : "Next question";
-  elements.feedback.scrollIntoView({ block: "nearest", behavior: "smooth" });
-  saveQuizSession();
+  if (scroll) elements.feedback.scrollIntoView({ block: "nearest", behavior: "smooth" });
 }
 
 function removeMissed(question) {
@@ -6615,22 +6706,32 @@ function goNextQuestion() {
 }
 
 function finishQuiz() {
-  const percent = Math.round((quizScore / quizSet.length) * 100);
+  const total = quizSet.length;
+  const percent = Math.round((quizScore / total) * 100);
   appState.bestScore = Math.max(appState.bestScore, percent);
+  appState.completedRound = { chapter: appState.chapter, mode: quizMode, score: quizScore, total,
+    missedKeys: roundMissed.map(missedKey) };
   clearQuizSession();
+  renderQuizResult(quizScore, total, quizMode, roundMissed.length);
+  remindUpdateAfterRound();
+}
+
+function renderQuizResult(score, total, mode, missedCount) {
+  const percent = Math.round((score / total) * 100);
   elements.quizProgress.style.width = "100%";
   elements.quizCounter.textContent = "Round complete";
+  elements.quizScore.textContent = `${score} / ${total}`;
   elements.bestScore.textContent = `${appState.bestScore}%`;
-  elements.quizTag.textContent = quizMode === "missed" ? "Missed-question round" : "Results";
+  elements.quizTag.textContent = mode === "missed" ? "Missed-question round" : "Results";
   elements.quizReference.hidden = true;
   elements.quizReference.open = false;
   elements.quizContext.hidden = true;
-  elements.questionText.textContent = `${quizScore} of ${quizSet.length} correct`;
+  elements.questionText.textContent = `${score} of ${total} correct`;
   elements.answers.innerHTML = `<p class="result-score">${percent}%</p>`;
   elements.feedback.className = percent >= 80 ? "feedback good" : "feedback bad";
   elements.feedback.innerHTML = percent >= 80
     ? "<strong>Passing pace</strong>Clear the Review tab, then try a longer round."
-    : `<strong>Keep working</strong>Most exams require 70–80%. Retry the ${roundMissed.length} you missed while they are fresh.`;
+    : `<strong>Keep working</strong>Most exams require 70–80%. Review the ${missedCount} you missed while they are fresh.`;
   elements.resultActions.hidden = false;
   elements.retryMissedRound.hidden = !roundMissed.length;
   elements.nextQuestion.disabled = true;
@@ -6754,25 +6855,186 @@ function escapeHtml(value) {
     .replaceAll("'", "&#039;");
 }
 
-function registerServiceWorker() {
-  if ("serviceWorker" in navigator) {
-    navigator.serviceWorker
-      .register("sw.js?v=104", { updateViaCache: "none" })
-      .then((registration) => {
-        registration.update().catch(() => {});
+/* ---------- user-controlled app releases ---------- */
+let updateRegistration = null;
+let pendingRelease = null;
+let deferredVersion = null;
+let deferredUntilRoundEnd = false;
+let applyingUpdate = false;
+let updateCheckInFlight = null;
+let updateActivationTimeout = null;
 
-        document.addEventListener("visibilitychange", () => {
-          if (document.visibilityState === "visible") {
-            registration.update().catch(() => {});
-          }
-        });
+function activeRound() {
+  return Boolean(appState.quizSession && quizSet.length && (quizIndex > 0 || answeredCurrent || selectedChoice || $("#quizView").classList.contains("is-active")));
+}
 
-        window.setInterval(() => {
-          registration.update().catch(() => {});
-        }, 60 * 60 * 1000);
-      })
-      .catch(() => {});
+function workerVersion(worker) {
+  if (!worker) return Promise.resolve(null);
+  return new Promise(resolve => {
+    const channel = new MessageChannel();
+    const timeout = setTimeout(() => { channel.port1.close(); resolve(null); }, 1500);
+    channel.port1.onmessage = event => {
+      clearTimeout(timeout);
+      channel.port1.close();
+      resolve(typeof event.data?.version === "string" ? event.data.version : null);
+    };
+    try { worker.postMessage({ type: "GET_VERSION" }, [channel.port2]); }
+    catch { clearTimeout(timeout); channel.port1.close(); resolve(null); }
+  });
+}
+
+function showUpdateDialog() {
+  if (!pendingRelease || applyingUpdate) return;
+  const dialog = $("#updateDialog");
+  if (!dialog || dialog.open) return;
+  $("#updateVersion").textContent = `Version ${pendingRelease.version} is ready.`;
+  $("#updateMessage").textContent = activeRound()
+    ? "Your round is in progress. Upgrade now and resume the same questions, or finish this round first. Your score and progress will be kept."
+    : appState.completedRound ? "Your round is complete. Upgrade when ready — your result and review history will be kept."
+    : "Install the latest fixes and improvements when you are ready. Your saved progress will be kept.";
+  $("#updateError").textContent = "";
+  $("#updateNow").disabled = false;
+  $("#updateLater").disabled = false;
+  dialog.showModal();
+}
+
+function deferUpdate() {
+  if (!pendingRelease || applyingUpdate) return;
+  deferredVersion = pendingRelease.version;
+  deferredUntilRoundEnd = activeRound();
+  $("#updateDialog").close();
+  $("#forceUpdate").textContent = "Update available — upgrade";
+}
+
+function remindUpdateAfterRound() {
+  if (!pendingRelease || !deferredUntilRoundEnd) return;
+  deferredVersion = null;
+  deferredUntilRoundEnd = false;
+  showUpdateDialog();
+}
+
+async function detectUpdate(registration, manual = false) {
+  // A second tab may have activated the newer worker. Never reload this tab
+  // until its own user approves.
+  const waiting = registration.waiting;
+  const worker = waiting || registration.active;
+  const version = await workerVersion(worker);
+  if (!version || version === APP_VERSION) return false;
+  pendingRelease = { version, worker, waiting: !!waiting };
+  $("#forceUpdate").textContent = "Update available — upgrade";
+  if (manual || (deferredVersion !== version && !deferredUntilRoundEnd)) showUpdateDialog();
+  return true;
+}
+
+async function checkForUpdate(manual = false) {
+  const button = $("#forceUpdate");
+  if (pendingRelease && manual) { showUpdateDialog(); return; }
+  if (!updateRegistration) {
+    if (manual) button.textContent = "Update check unavailable — try again";
+    return;
   }
+  if (updateCheckInFlight) {
+    await updateCheckInFlight;
+    if (manual && pendingRelease) showUpdateDialog();
+    return;
+  }
+  if (manual) button.textContent = "Checking…";
+  updateCheckInFlight = (async () => {
+    try {
+      await updateRegistration.update();
+      const found = await detectUpdate(updateRegistration, manual);
+      if (manual && !found && !updateRegistration.installing && !pendingRelease)
+        button.textContent = "Up to date — check again";
+    } catch {
+      if (manual) button.textContent = "Unable to check — try again";
+    }
+  })();
+  try { await updateCheckInFlight; } finally { updateCheckInFlight = null; }
+}
+
+function updateFailed(message) {
+  applyingUpdate = false;
+  clearTimeout(updateActivationTimeout);
+  $("#updateError").textContent = message;
+  $("#updateNow").disabled = false;
+  $("#updateLater").disabled = false;
+  $("#updateNow").textContent = "Upgrade now";
+}
+
+async function applyUpdate() {
+  if (!pendingRelease || applyingUpdate) return;
+  const wasSnapshot = roundSnapshot;
+  const wasSession = appState.quizSession;
+  try {
+    if (activeRound()) {
+      // No question-bank changes can invalidate this round after a reload.
+      roundSnapshot = makeRoundSnapshot();
+      saveQuizSession();
+    } else {
+      appState.quizSession = null;
+      saveState();
+    }
+    // A storage quota or access failure must never cause an unsafe reload.
+    if (!localStorage.getItem(STORAGE_KEY)) throw new Error("Progress not stored");
+  } catch {
+    roundSnapshot = wasSnapshot;
+    appState.quizSession = wasSession;
+    updateFailed("Your progress could not be saved. Finish this round before upgrading.");
+    return;
+  }
+  applyingUpdate = true;
+  $("#updateNow").disabled = true;
+  $("#updateLater").disabled = true;
+  $("#updateNow").textContent = "Upgrading…";
+  $("#updateError").textContent = "";
+  try {
+    const waiting = updateRegistration.waiting;
+    if (waiting) {
+      updateActivationTimeout = setTimeout(() => updateFailed("The update did not finish. Your progress is saved; please try again."), 15000);
+      waiting.postMessage({ type: "SKIP_WAITING" });
+    } else {
+      const version = await workerVersion(updateRegistration.active);
+      if (version && version !== APP_VERSION) window.location.reload();
+      else updateFailed("The update is no longer ready. Please check again.");
+    }
+  } catch { updateFailed("The update could not be applied. Please try again."); }
+}
+
+function registerServiceWorker() {
+  $("#forceUpdate").addEventListener("click", () => checkForUpdate(true));
+  $("#updateNow").addEventListener("click", applyUpdate);
+  $("#updateLater").addEventListener("click", deferUpdate);
+  $("#updateDialog").addEventListener("cancel", event => { event.preventDefault(); deferUpdate(); });
+  if (!("serviceWorker" in navigator)) return;
+  navigator.serviceWorker.addEventListener("controllerchange", () => {
+    if (applyingUpdate) {
+      clearTimeout(updateActivationTimeout);
+      window.location.reload();
+    } else if (updateRegistration) detectUpdate(updateRegistration).catch(() => {});
+  });
+  navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then(registration => {
+    updateRegistration = registration;
+    const watchInstall = () => {
+      const installing = registration.installing;
+      if (!installing) return;
+      installing.addEventListener("statechange", () => {
+        if (installing.state === "installed" || installing.state === "activated")
+          detectUpdate(registration).catch(() => {});
+      });
+    };
+    registration.addEventListener("updatefound", watchInstall);
+    watchInstall();
+    detectUpdate(registration).catch(() => {});
+    checkForUpdate();
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "visible") checkForUpdate();
+    });
+    window.addEventListener("focus", () => checkForUpdate());
+    window.addEventListener("online", () => checkForUpdate());
+    window.setInterval(() => {
+      if (document.visibilityState === "visible") checkForUpdate();
+    }, 5 * 60 * 1000);
+  }).catch(() => { $("#forceUpdate").textContent = "Update check unavailable — try again"; });
 }
 
 function bindEvents() {
@@ -6863,7 +7125,7 @@ function bindEvents() {
   elements.practiceMissed.addEventListener("click", () => startMissedPractice(activeMissed()));
 
   document.addEventListener("keydown", (event) => {
-    if (!$("#quizView").classList.contains("is-active")) return;
+    if ($("#updateDialog")?.open || !$("#quizView").classList.contains("is-active")) return;
     if (event.target.closest("select, input, textarea") || event.metaKey || event.ctrlKey || event.altKey) return;
     const letter = event.key.toUpperCase();
     const index = /^[1-4]$/.test(event.key) ? Number(event.key) - 1 : "ABCD".indexOf(letter);
@@ -6895,6 +7157,7 @@ async function init() {
   renderDrive();
   renderStudy();
   restoreQuizSession();
+  switchView(appState.view || "drive");
   renderCard();
   renderMissed();
   loadVoices();
@@ -7075,24 +7338,6 @@ function setupIosShell() {
       if (!window.confirm("Reset saved progress on this device? Your best score, missed questions and current round will be cleared.")) return;
       try { localStorage.removeItem(STORAGE_KEY); } catch {}
       window.location.reload();
-    });
-  }
-
-  const updateButton = document.getElementById("forceUpdate");
-  if (updateButton) {
-    updateButton.addEventListener("click", async () => {
-      updateButton.textContent = "Checking…";
-      try {
-        if ("caches" in window) {
-          const names = await caches.keys();
-          await Promise.all(names.map((name) => caches.delete(name)));
-        }
-        if (navigator.serviceWorker) {
-          const registrations = await navigator.serviceWorker.getRegistrations();
-          await Promise.all(registrations.map((registration) => registration.unregister()));
-        }
-      } catch {}
-      window.location.reload(true);
     });
   }
 

@@ -12,7 +12,7 @@
     <title>Firefighter Study Coach</title>
     <link rel="manifest" href="manifest.webmanifest">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff3b30'/%3E%3Cpath d='M32 10l6 12 13 2-9 9 2 13-12-6-12 6 2-13-9-9 13-2z' fill='%23fff'/%3E%3C/svg%3E">
-    <link rel="stylesheet" href="styles.css?v=104">
+    <link rel="stylesheet" href="styles.css?v=105">
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to study coach</a>
@@ -260,6 +260,16 @@
       </div>
       <div class="sheet-list" id="chapterList" role="listbox" aria-labelledby="sheetTitle"></div>
     </div>
-    <script src="app.js?v=104"></script>
+    <dialog class="update-dialog" id="updateDialog" aria-labelledby="updateTitle" aria-describedby="updateVersion updateMessage">
+      <h2 id="updateTitle">Update available</h2>
+      <p id="updateVersion" class="update-version"></p>
+      <p id="updateMessage"></p>
+      <p id="updateError" class="update-error" role="alert"></p>
+      <div class="update-actions">
+        <button class="tint-btn" id="updateLater" type="button" autofocus>Later</button>
+        <button class="fill-btn" id="updateNow" type="button">Upgrade now</button>
+      </div>
+    </dialog>
+    <script src="app.js?v=105"></script>
   </body>
 </html>
