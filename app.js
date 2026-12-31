@@ -162,17 +162,21 @@ const compareChaptersCard = (left, right) => chapterRank(left[2]) - chapterRank(
 window.__ffData = { sections, quizQuestions, flashcards, loadedChapters, getManifest };
 
 const STORAGE_KEY = "ff-study-coach-v8";
-// New question banks start fresh rounds; explicitly saved update snapshots preserve
-// the exact questions and answers of an already-started round until it is finished.
+// The bank version describes the current pool, never the lifetime of a saved round.
+// Every round is captured before study begins; future rounds use the latest pool.
 const BANK_VERSION = 91;
 // The lengths the picker offers. Anything larger than the chapter's own pool is
 // disabled rather than silently truncated, so a chapter with fewer than 25
 // questions left offers only All until it has been rewritten.
 const ROUND_LENGTHS = [0, 25, 50];
-const APP_VERSION = "110.0";
+const APP_VERSION = "111.0";
 const VOICE_TUNING_VERSION = 2;
 const synth = window.speechSynthesis;
 
+let progressDbPromise = null;
+let progressWrite = Promise.resolve(false);
+let progressSavedLocally = false;
+let roundRestoreBlocked = false;
 let appState = loadState();
 let voices = [];
 let speakingMode = null;
@@ -253,9 +257,9 @@ const elements = {
 let quizMode = "chapter";
 let roundMissed = [];
 
-function loadState() {
+function loadState(source) {
   try {
-    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY)) || {};
+    const saved = source === undefined ? JSON.parse(localStorage.getItem(STORAGE_KEY)) || {} : source || {};
     const upgradeVoice = saved.voiceTuningVersion !== VOICE_TUNING_VERSION;
     return {
       theme: saved.themeChosen && saved.theme ? saved.theme : "dark",
@@ -319,10 +323,10 @@ function loadState() {
       needsWorkCards: Array.isArray(saved.needsWorkCards) ? saved.needsWorkCards : [],
       quizLength: ROUND_LENGTHS.includes(saved.quizLength) ? saved.quizLength : 25,
       bankVersion: BANK_VERSION,
+      savedAt: Number.isFinite(saved.savedAt) ? saved.savedAt : 0,
       completedRound: saved.completedRound && typeof saved.completedRound === "object" ? saved.completedRound : null,
       view: ["drive", "study", "quiz", "cards", "missed"].includes(saved.view) ? saved.view : "drive",
-      quizSession: saved.quizSession && typeof saved.quizSession === "object" &&
-        (saved.bankVersion === BANK_VERSION || saved.quizSession.snapshot) ? saved.quizSession : null,
+      quizSession: saved.quizSession && typeof saved.quizSession === "object" ? saved.quizSession : null,
       missedScope: saved.missedScope === "all" ? "all" : "chapter"
     };
   } catch {
@@ -339,8 +343,9 @@ function loadState() {
       missed: [],
       knownCards: [],
       needsWorkCards: [],
-      quizLength: 20,
+      quizLength: 25,
       bankVersion: BANK_VERSION,
+      savedAt: 0,
       quizSession: null,
       completedRound: null,
       view: "drive",
@@ -349,8 +354,128 @@ function loadState() {
   }
 }
 
+// Progress is separate from the service worker/HTTP caches. localStorage is the
+// synchronous primary store; IndexedDB is a second copy and supports large rounds.
+function progressDb() {
+  if (!progressDbPromise) progressDbPromise = new Promise(resolve => {
+    let request;
+    try { request = indexedDB.open("ff-study-coach-progress", 1); }
+    catch { resolve(null); return; }
+    const timer = setTimeout(() => resolve(null), 2500);
+    request.onupgradeneeded = () => request.result.createObjectStore("state");
+    request.onsuccess = () => { clearTimeout(timer); resolve(request.result); };
+    request.onerror = request.onblocked = () => { clearTimeout(timer); resolve(null); };
+  });
+  return progressDbPromise;
+}
+
+async function readProgressCopy() {
+  const db = await progressDb();
+  if (!db) return null;
+  return new Promise(resolve => {
+    try {
+      const request = db.transaction("state", "readonly").objectStore("state").get(STORAGE_KEY);
+      const timer = setTimeout(() => resolve(null), 3000);
+      request.onsuccess = () => { clearTimeout(timer); resolve(request.result || null); };
+      request.onerror = () => { clearTimeout(timer); resolve(null); };
+    } catch { resolve(null); }
+  });
+}
+
+async function writeProgressCopy(state) {
+  const db = await progressDb();
+  if (!db) return false;
+  return new Promise(resolve => {
+    try {
+      const tx = db.transaction("state", "readwrite");
+      tx.objectStore("state").put(state, STORAGE_KEY);
+      const timer = setTimeout(() => { try { tx.abort(); } catch {} resolve(false); }, 5000);
+      tx.oncomplete = () => { clearTimeout(timer); resolve(true); };
+      tx.onerror = tx.onabort = () => { clearTimeout(timer); resolve(false); };
+    } catch { resolve(false); }
+  });
+}
+
+function progressNotice(message) {
+  document.querySelectorAll("[data-progress-status]").forEach(el => { el.textContent = message; });
+}
+
 function saveState() {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+  appState.savedAt = Math.max(Date.now(), (appState.savedAt || 0) + 1);
+  const serialized = JSON.stringify(appState);
+  const revision = appState.savedAt;
+  try {
+    localStorage.setItem(STORAGE_KEY, serialized);
+    progressSavedLocally = localStorage.getItem(STORAGE_KEY) === serialized;
+  } catch { progressSavedLocally = false; }
+  const localOK = progressSavedLocally;
+  // Coalesce obsolete writes (large All Chapters rounds can have large snapshots).
+  progressWrite = progressWrite.catch(() => false).then(async () => {
+    if (revision !== appState.savedAt) return false;
+    const stored = await writeProgressCopy(JSON.parse(serialized));
+    if (revision === appState.savedAt)
+      progressNotice(localOK || stored ? "Progress auto-saved on this device." : "Progress not saved — save a backup before closing.");
+    return stored;
+  });
+  if (localOK) progressNotice("Progress auto-saved on this device.");
+  else progressNotice("Saving progress…");
+  return localOK;
+}
+
+async function confirmProgressSaved() {
+  const localOK = saveState();
+  return localOK || await progressWrite;
+}
+
+async function restoreProgressCopy() {
+  const backup = await readProgressCopy();
+  if (backup && Number.isFinite(backup.savedAt) && backup.savedAt > appState.savedAt)
+    appState = loadState(backup);
+}
+
+function exportProgress() {
+  const file = new Blob([JSON.stringify({ format: "ff-study-coach-progress", version: 1, state: appState })], { type: "application/json" });
+  const url = URL.createObjectURL(file);
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = `FF-study-progress-${new Date().toISOString().replace(/[:.]/g, "-")}.json`;
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 60000);
+}
+
+async function importProgress(file) {
+  if (!file) return;
+  try {
+    if (file.size > 64 * 1024 * 1024) throw new Error("Backup too large");
+    const backup = JSON.parse(await file.text());
+    const state = backup.state;
+    if (backup.format !== "ff-study-coach-progress" || backup.version !== 1 ||
+        !state || typeof state !== "object" || !Object.hasOwn(CHAPTER_LABELS, state.chapter)) throw new Error("Invalid backup");
+    const session = state.quizSession;
+    if (session && (session.chapter !== state.chapter || !Array.isArray(session.keys) || !session.keys.length ||
+        !Number.isInteger(session.index) || session.index < 0 || session.index >= session.keys.length ||
+        !Number.isInteger(session.score) || session.score < 0 || session.score > session.index + 1 ||
+        (session.snapshot && !validateRoundSnapshot(session, isExamChapter(session.chapter) && session.mode === "chapter"))))
+      throw new Error("Invalid round");
+    const description = session ? `question ${session.index + 1} of ${session.keys.length}` : "saved study history";
+    if (!window.confirm(`Restore ${description} from this backup? This replaces your current progress.`)) return;
+    // Do not allow a malformed file to replace a working session.
+    const prior = appState;
+    const incoming = loadState(state);
+    incoming.savedAt = Math.max(prior.savedAt, Date.now());
+    appState = incoming;
+    if (!await confirmProgressSaved()) {
+      appState = prior;
+      saveState();
+      throw new Error("Browser storage unavailable");
+    }
+    window.location.reload();
+  } catch {
+    progressNotice("Could not restore this file. Current progress was not replaced.");
+    window.alert("Unable to restore this backup. Check that it is a Firefighter Study Coach progress file and that Safari permits website storage.");
+  }
 }
 
 function clampIndex(value, length) {
@@ -601,6 +726,11 @@ function renderPlate() {
 }
 
 async function changeChapter(chapter) {
+  if (chapter === appState.chapter) return;
+  if (activeRound() && !window.confirm("Switch chapters and end the current round? Save a backup first if you want to return to it.")) {
+    elements.chapterSelect.value = appState.chapter;
+    return;
+  }
   cancelSpeech();
   await ensureChapter(chapter);
   appState.chapter = chapter;
@@ -1202,6 +1332,7 @@ function effectiveRoundLength() {
 
 function startQuiz(pool, mode = "chapter") {
   roundSnapshot = null;
+  roundRestoreBlocked = false;
   appState.completedRound = null;
   quizMode = mode;
   roundMissed = [];
@@ -1247,6 +1378,9 @@ function saveQuizSession() {
   if (!quizSet.length || !quizOrder.length) {
     appState.quizSession = null;
   } else {
+    // Freeze the original questions and allocation immediately, not only on
+    // the Upgrade button. Every subsequent save preserves the same snapshot.
+    if (!roundSnapshot) roundSnapshot = makeRoundSnapshot();
     appState.quizSession = {
       chapter: appState.chapter,
       mode: quizMode,
@@ -1303,7 +1437,14 @@ function restoreQuizSession() {
   const snapshot = validateRoundSnapshot(session, standardExam);
   const restored = snapshot ? snapshot.questions : standardExam ? restoreExamRound(session) : session.keys.map(findQuestion);
   if (!restored || restored.some((question) => !question)) {
-    startQuiz();
+    // A transient data-load error or a legacy key mismatch must never overwrite
+    // the only saved attempt with a randomly generated new exam.
+    roundRestoreBlocked = true;
+    renderQuizEmpty();
+    elements.quizCounter.textContent = "Saved round paused";
+    elements.questionText.textContent = "Your saved round could not be loaded.";
+    elements.feedback.textContent = "Your progress is still saved. Check for update or reconnect and reload. Save a backup before troubleshooting. Use New exam only if you want to discard this round.";
+    elements.feedback.className = "feedback bad";
     return;
   }
   roundSnapshot = snapshot;
@@ -1338,13 +1479,13 @@ function restoreQuizSession() {
   saveQuizSession();
 }
 
-// A round is frozen only when a user chooses "Upgrade now" mid-round. The
-// snapshot keeps its original content, order and verified exam allocations.
+// A round is frozen when it begins. Its content, order and verified exam
+// allocations remain identical through refreshes, closing Safari and upgrades.
 function makeRoundSnapshot() {
   if (roundSnapshot) return roundSnapshot;
   const questions = quizOrder.map(position => {
     const q = quizSet[position];
-    return { ...q, savedPrompt: questionPrompt(q), savedExplanation: questionDisplayExplanation(q),
+    return { ...q, savedPrompt: questionPrompt(q), savedExplanation: questionDisplayExplanation(q) || "",
       savedChoices: Object.fromEntries(q.choices.map(choice => [choice, questionDisplayChoice(q, choice)])) };
   });
   const plan = quizMode === "chapter" && isExamMode() ? examPlan() : null;
@@ -1356,14 +1497,20 @@ function validateRoundSnapshot(session, standardExam) {
   const snap = session.snapshot;
   if (!snap || !Array.isArray(snap.questions) || snap.questions.length !== session.keys.length) return null;
   if (!snap.questions.every((q, i) => q && typeof q.q === "string" &&
-      Array.isArray(q.choices) && q.choices.length >= 2 && Number.isInteger(q.answer) &&
-      q.answer >= 0 && q.answer < q.choices.length && missedKey(q) === session.keys[i])) return null;
-  if (standardExam && !snapshotExamCounts(snap)) return null;
+      Array.isArray(q.choices) && q.choices.length >= 2 && q.choices.every(c => typeof c === "string") &&
+      Number.isInteger(q.answer) && q.answer >= 0 && q.answer < q.choices.length &&
+      typeof q.savedPrompt === "string" && typeof q.savedExplanation === "string" &&
+      missedKey(q) === session.keys[i])) return null;
+  if (standardExam && !snapshotExamCounts(snap, session.chapter)) return null;
   return snap;
 }
-function snapshotExamCounts(snap) {
+function snapshotExamCounts(snap, chapter = appState.chapter) {
   const plan = snap?.plan;
   if (!plan || plan.total !== 100 || snap.questions.length !== 100 || !Array.isArray(plan.sections)) return null;
+  if (plan.sections.some(s => !s || typeof s.id !== "string" ||
+      typeof s.label !== "string" || !Number.isInteger(s.count) || s.count < 1) ||
+      (chapter === "exam1" && (plan.sections.length !== Object.keys(FF1_REQUIRED_COUNTS).length ||
+       plan.sections.some(s => FF1_REQUIRED_COUNTS[s.id] !== s.count)))) return null;
   const counts = new Map(plan.sections.map(s => [s.id, 0]));
   const used = new Set();
   const stems = new Set();
@@ -7424,9 +7571,10 @@ let deferredUntilRoundEnd = false;
 let applyingUpdate = false;
 let updateCheckInFlight = null;
 let updateActivationTimeout = null;
+let lastReleaseProbe = 0;
 
 function activeRound() {
-  return Boolean(appState.quizSession && quizSet.length && (quizIndex > 0 || answeredCurrent || selectedChoice || $("#quizView").classList.contains("is-active")));
+  return Boolean(appState.quizSession && (roundRestoreBlocked || (quizSet.length && (quizIndex > 0 || answeredCurrent || selectedChoice || $("#quizView").classList.contains("is-active")))));
 }
 
 function workerVersion(worker) {
@@ -7489,9 +7637,8 @@ async function detectUpdate(registration, manual = false) {
 
 async function checkForUpdate(manual = false) {
   const button = $("#forceUpdate");
-  if (pendingRelease && manual) { showUpdateDialog(); return; }
-  if (!updateRegistration) {
-    if (manual) button.textContent = "Update check unavailable — try again";
+  if (!updateRegistration && !("serviceWorker" in navigator)) {
+    if (manual) button.textContent = "Update unavailable — reload this page";
     return;
   }
   if (updateCheckInFlight) {
@@ -7502,6 +7649,24 @@ async function checkForUpdate(manual = false) {
   if (manual) button.textContent = "Checking…";
   updateCheckInFlight = (async () => {
     try {
+      if (!updateRegistration) updateRegistration = await navigator.serviceWorker.register("sw.js", { updateViaCache: "none" });
+      // Safari and CDNs can retain the worker URL even on a normal refresh.
+      // A cache-busted probe discovers the real release without touching progress.
+      if (manual || Date.now() - lastReleaseProbe > 5 * 60 * 1000) try {
+        lastReleaseProbe = Date.now();
+        const response = await fetch(`sw.js?ff_check=${Date.now()}`, { cache: "no-store" });
+        if (response.ok) {
+          const version = (await response.text()).match(/const APP_VERSION = "([0-9.]+)";/)?.[1];
+          const workerRelease = await workerVersion(updateRegistration.waiting || updateRegistration.active);
+          if (version && version !== APP_VERSION && version !== workerRelease) {
+            updateRegistration = await navigator.serviceWorker.register(`sw.js?ff_release=${encodeURIComponent(version)}&ff_check=${Date.now()}`, { updateViaCache: "none" });
+            const installing = updateRegistration.installing;
+            if (installing) installing.addEventListener("statechange", () => {
+              if (installing.state === "installed" || installing.state === "activated") detectUpdate(updateRegistration, manual).catch(() => {});
+            });
+          }
+        }
+      } catch { /* The usual service-worker update is still available offline. */ }
       await updateRegistration.update();
       const found = await detectUpdate(updateRegistration, manual);
       if (manual && !found && !updateRegistration.installing && !pendingRelease)
@@ -7524,23 +7689,13 @@ function updateFailed(message) {
 
 async function applyUpdate() {
   if (!pendingRelease || applyingUpdate) return;
-  const wasSnapshot = roundSnapshot;
-  const wasSession = appState.quizSession;
+  // Even a round at question 1 (or temporarily unavailable) must survive.
+  // Never clear the session merely because a user is on the Listen tab.
   try {
-    if (activeRound()) {
-      // No question-bank changes can invalidate this round after a reload.
-      roundSnapshot = makeRoundSnapshot();
-      saveQuizSession();
-    } else {
-      appState.quizSession = null;
-      saveState();
-    }
-    // A storage quota or access failure must never cause an unsafe reload.
-    if (!localStorage.getItem(STORAGE_KEY)) throw new Error("Progress not stored");
+    if (appState.quizSession && quizSet.length && !roundRestoreBlocked) saveQuizSession();
+    if (!await confirmProgressSaved()) throw new Error("Progress not stored");
   } catch {
-    roundSnapshot = wasSnapshot;
-    appState.quizSession = wasSession;
-    updateFailed("Your progress could not be saved. Finish this round before upgrading.");
+    updateFailed("Your progress could not be saved. Save a backup before upgrading.");
     return;
   }
   applyingUpdate = true;
@@ -7573,7 +7728,7 @@ function registerServiceWorker() {
       window.location.reload();
     } else if (updateRegistration) detectUpdate(updateRegistration).catch(() => {});
   });
-  navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then(registration => {
+  navigator.serviceWorker.getRegistration().then(existing => existing || navigator.serviceWorker.register("sw.js", { updateViaCache: "none" })).then(registration => {
     updateRegistration = registration;
     const watchInstall = () => {
       const installing = registration.installing;
@@ -7704,11 +7859,20 @@ function bindEvents() {
   });
 
   window.addEventListener("pagehide", cancelSpeech);
+  document.querySelectorAll("[data-save-backup]").forEach(button => button.addEventListener("click", exportProgress));
+  document.querySelectorAll("[data-restore-backup]").forEach(button => button.addEventListener("click", () => $("#progressBackupFile").click()));
+  $("#progressBackupFile").addEventListener("change", event => {
+    const file = event.target.files[0];
+    event.target.value = "";
+    importProgress(file);
+  });
 }
 
 async function init() {
   setTheme(appState.theme);
   await ensureChapter(appState.chapter);
+  if (appState.quizSession?.mode === "missed" && !appState.quizSession.snapshot)
+    await ensureChaptersFor(appState.missed);
   elements.chapterSelect.value = appState.chapter;
   renderPlate();
   renderLengthControl();
@@ -7895,10 +8059,15 @@ function setupIosShell() {
 
   const resetButton = document.getElementById("resetProgress");
   if (resetButton) {
-    resetButton.addEventListener("click", () => {
+    resetButton.addEventListener("click", async () => {
       if (!window.confirm("Reset saved progress on this device? Your best score, missed questions and current round will be cleared.")) return;
-      try { localStorage.removeItem(STORAGE_KEY); } catch {}
-      window.location.reload();
+      const previous = appState;
+      appState = loadState({});
+      appState.savedAt = previous.savedAt;
+      const saved = await confirmProgressSaved();
+      const mirror = await progressWrite;
+      if (saved || mirror) window.location.reload();
+      else { appState = previous; progressNotice("Reset failed — your progress is unchanged."); }
     });
   }
 
@@ -7906,5 +8075,9 @@ function setupIosShell() {
   if (!appState.chapter) setTimeout(openSheet, 400);
 }
 
-init();
-setupIosShell();
+// Load the independent copy before any render can save a default state.
+(async () => {
+  await restoreProgressCopy();
+  setupIosShell();
+  await init();
+})();

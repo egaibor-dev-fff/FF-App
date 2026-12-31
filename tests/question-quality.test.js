@@ -2,7 +2,7 @@
    through the same rendering and choice-building functions the app uses.
    This checks structural consistency and regressions, not factual certification. */
 const fs = require("fs"), vm = require("vm"), assert = require("assert/strict");
-const src = fs.readFileSync("app.js","utf8").replace(/\ninit\(\);\s*setupIosShell\(\);\s*$/, "");
+const src = fs.readFileSync("app.js","utf8").replace(/\/\/ Load the independent copy before any render can save a default state\.[\s\S]*$/, "");
 const ctx={window:{},document:{querySelector:()=>({}),querySelectorAll:()=>[]},localStorage:{getItem:()=>null,setItem:()=>{}},console};
 vm.createContext(ctx); vm.runInContext(src,ctx);
 const files=fs.readdirSync(".").filter(p=>/^data-(ch\d+|ems|exam[12])\.json$/.test(p));

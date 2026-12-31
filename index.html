@@ -12,7 +12,7 @@
     <title>Firefighter Study Coach</title>
     <link rel="manifest" href="manifest.webmanifest">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff3b30'/%3E%3Cpath d='M32 10l6 12 13 2-9 9 2 13-12-6-12 6 2-13-9-9 13-2z' fill='%23fff'/%3E%3C/svg%3E">
-    <link rel="stylesheet" href="styles.css?v=110">
+    <link rel="stylesheet" href="styles.css?v=111">
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to study coach</a>
@@ -137,9 +137,12 @@
           <p class="group-header">App</p>
           <div class="cell cell-row"><span>Version</span><span class="value" id="appVersion">—</span></div>
           <button class="cell cell-action" id="forceUpdate" type="button">Check for update</button>
+          <button class="cell cell-action" type="button" data-save-backup>Save progress backup</button>
+          <button class="cell cell-action" type="button" data-restore-backup>Restore progress backup</button>
           <button class="cell cell-action destructive" id="resetProgress" type="button">Reset saved progress</button>
         </div>
-        <p class="group-footer">Reset clears your score, missed questions and any round in progress on this device.</p>
+        <p class="group-footer" data-progress-status role="status">Progress auto-saves on this device.</p>
+        <p class="group-footer">Use Check for update instead of clearing Safari data. Keep a backup in Files or iCloud Drive; clearing all website data can erase browser saves.</p>
       </section>
 
       <section class="view" id="studyView" aria-labelledby="studyTitle">
@@ -192,9 +195,12 @@
 
         <div class="quiz-foot">
           <button class="text-btn" id="restartQuiz" type="button">Restart round</button>
+          <button class="text-btn" type="button" data-save-backup>Save backup</button>
+          <button class="text-btn" type="button" data-restore-backup>Restore</button>
           <p class="footnote keys-hint">1–4 to choose, Enter to check</p>
         </div>
 
+        <p class="group-footer" data-progress-status role="status">Progress auto-saves on this device.</p>
         <div class="toolbar">
           <button class="tint-btn" id="readQuestion" type="button">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4.5 4.5 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
@@ -270,6 +276,7 @@
         <button class="fill-btn" id="updateNow" type="button">Upgrade now</button>
       </div>
     </dialog>
-    <script src="app.js?v=110"></script>
+    <input type="file" id="progressBackupFile" accept=".json,application/json" hidden>
+    <script src="app.js?v=111"></script>
   </body>
 </html>

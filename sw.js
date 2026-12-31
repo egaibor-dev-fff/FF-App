@@ -1,8 +1,8 @@
 /* Release-specific app shell. Installing an update does not activate it
    while an existing client is open: the client must explicitly request it.
    Versioned chapter responses remain available to older open rounds. */
-const VERSION = "v110";
-const APP_VERSION = "110.0";
+const VERSION = "v111";
+const APP_VERSION = "111.0";
 const SHELL_CACHE = `ff-study-coach-shell-${VERSION}`;
 const DATA_CACHE = "ff-study-coach-data";
 const FONT_CACHE = "ff-study-coach-fonts";
@@ -22,7 +22,11 @@ self.addEventListener("install", event => {
     // Do not overwrite a prior release while a user is still studying.
     const files = await Promise.all(SHELL_ASSETS.map(async asset => {
       const url = new URL(asset, self.location.href);
-      const response = await fetch(new Request(url, { cache: "reload" }));
+      // Use a release-specific network URL for unversioned assets too;
+      // cache the response under its normal request URL for offline use.
+      const networkUrl = new URL(url);
+      networkUrl.searchParams.set("ff_shell", VERSION);
+      const response = await fetch(new Request(networkUrl, { cache: "no-store" }));
       if (!response.ok) throw new Error(`Could not install ${asset}`);
       if (asset === "index.html") {
         const html = await response.clone().text();

@@ -7,10 +7,10 @@ Version 105.0 introduces a user-controlled update lifecycle. The app checks at l
 1. Update the app version in `app.js` (`APP_VERSION`), the matching `VERSION` and `APP_VERSION` in `sw.js`, and both versioned asset URLs in `index.html`. Use one monotonically increasing release version.
 2. When actual question-bank identities or answer keys change, bump `BANK_VERSION` and update affected chapter hashes in `data-manifest.json`. Presentation-only clarity edits can preserve stable question identity.
 3. Do not reintroduce automatic `skipWaiting()`, automatic reloads, or cache/local-storage clearing in the update check. A complete, version-matched shell is required before a worker is ready.
-4. Run `node --check app.js`, `node --check sw.js` and `node tests/update-flow.test.js` from the repo root. The test exercises exam allocation, selection and score restoration, version changes, deferral, completion, and save failure with mocked browser/worker APIs.
+4. Run `node --check app.js`, `node --check sw.js` and `node tests/update-flow.test.js`, `node tests/progress-persistence.test.js` from the repo root. The test exercises exam allocation, selection and score restoration, version changes, deferral, completion, and save failure with mocked browser/worker APIs.
 5. On a browser test environment, open a round on one release, publish the next release, defer, verify progress, then upgrade and verify the exact round/score and completed result. Repeat on mobile/Safari and with more than one open tab.
 
-A round explicitly upgraded mid-test keeps its original snapshot through completion; new rounds use the current bank. If the browser cannot store the snapshot, the user remains on the current page and may finish the round before upgrading. Old versions lacking the new updater may need one close/reopen or refresh to reach version 105.
+Since version 111, every round is snapshotted when it starts and keeps its original questions through ordinary reloads and version changes; new rounds use the current bank. Do not reintroduce bank-version-based session invalidation. If the browser cannot store the snapshot, the user remains on the current page and may finish the round before upgrading. Old versions lacking the new updater may need one close/reopen or refresh to reach version 105.
 
 ## Version 106.0 — question clarity and quality gate
 
@@ -100,3 +100,11 @@ A round explicitly upgraded mid-test keeps its original snapshot through complet
   Andersen, Securitech and Hydra-Ram model specifications.
 - Keep stable question identities, 100-question section quotas, and the
   exam-safe update workflow. The full FF1 pool is still under review.
+
+## Version 111.0 — Safari update and exam-progress reliability
+
+- Preserve every active round across browser refreshes, service worker activation and question-bank version changes. Save the question snapshot, exact exam allocation, order, index, score, current choice and answer status from the beginning of each round. A legacy round with unavailable question keys is paused rather than silently replaced.
+- Keep the existing localStorage key and mirror progress in IndexedDB; load the most recent copy before rendering. Keep explicit Upgrade now / Later behavior. Check the release with cache-busted worker requests and install a synchronized cache-busted app shell without clearing study data.
+- Add Save backup / Restore controls in Quiz and Listen settings; an external JSON backup is required to recover after Safari deletes all website data. No accounts, servers or cross-device synchronization were added.
+- Add a confirmation before switching away from an active round and prevent reselecting the same chapter from resetting it.
+- The 2,904 FF1 and 1,811 FF2 pool records, question edits, exam allocations and BANK_VERSION are unchanged. Run the existing question-quality and update tests plus the new persistence regression. Real Safari/device testing is still required.

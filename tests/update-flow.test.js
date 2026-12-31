@@ -1,5 +1,5 @@
 const fs=require('fs'),vm=require('vm'),assert=require('assert/strict');
-const source=fs.readFileSync('app.js','utf8').replace(/\ninit\(\);\s*setupIosShell\(\);\s*$/,'');
+const source=fs.readFileSync('app.js','utf8').replace(/\/\/ Load the independent copy before any render can save a default state\.[\s\S]*$/,'');
 const storage=new Map();
 const baseVersion=Number(source.match(/const APP_VERSION = "(\d+)\.0";/)[1]);
 const nextVersion=offset=>String(baseVersion+offset)+".0";
