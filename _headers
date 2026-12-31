@@ -1,0 +1,7 @@
+# Ensure the recovery worker is revalidated instead of being served stale.
+/sw.js
+  Cache-Control: no-cache, no-store, must-revalidate
+/
+  Cache-Control: no-cache, must-revalidate
+/index.html
+  Cache-Control: no-cache, must-revalidate

@@ -169,7 +169,7 @@ const BANK_VERSION = 91;
 // disabled rather than silently truncated, so a chapter with fewer than 25
 // questions left offers only All until it has been rewritten.
 const ROUND_LENGTHS = [0, 25, 50];
-const APP_VERSION = "111.0";
+const APP_VERSION = "112.0";
 const VOICE_TUNING_VERSION = 2;
 const synth = window.speechSynthesis;
 

@@ -108,3 +108,11 @@ Since version 111, every round is snapshotted when it starts and keeps its origi
 - Add Save backup / Restore controls in Quiz and Listen settings; an external JSON backup is required to recover after Safari deletes all website data. No accounts, servers or cross-device synchronization were added.
 - Add a confirmation before switching away from an active round and prevent reselecting the same chapter from resetting it.
 - The 2,904 FF1 and 1,811 FF2 pool records, question edits, exam allocations and BANK_VERSION are unchanged. Run the existing question-quality and update tests plus the new persistence regression. Real Safari/device testing is still required.
+
+## Version 112.0 — Safari navigation redirect recovery (emergency)
+
+- Fix Safari's "Response served by service worker has redirections" on refresh. Cloudflare Pages canonicalizes index.html to the directory; the previous worker fetched index.html with redirect-follow and then reused the response for a manual-mode navigation.
+- Pre-cache the canonical app directory URL; allow only a final same-origin canonical-root HTML response and reject redirects for the other shell assets. Construct a fresh HTML Response from the cached bytes for every app navigation, so followed-redirect and URL metadata cannot reach Safari. Fall back to the actual navigation request if the cache is unavailable; other routes pass through. Prevent caching redirected asset responses.
+- One-time recovery activation (112.0 only) after all assets are verified and cached: an error page cannot present Upgrade now. Activation claims clients but does not reload pages or clear any caches or progress stores. Subsequent releases must retain the normal optional update behavior.
+- Revalidate the worker and app landing page using Pages headers; leave all bank files, question edits, session keys and progress persistence of v111 unchanged.
+- Add node tests/service-worker-navigation.test.js to the release gate. The regression uses a real HTTP redirect and native Fetch responses with a mocked service-worker event/cache environment. iOS Safari verification still requires the actual device.
