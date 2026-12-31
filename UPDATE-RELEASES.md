@@ -83,3 +83,20 @@ A round explicitly upgraded mid-test keeps its original snapshot through complet
 - Preserve stable question identities, exam category quotas, and the exam-safe
   upgrade workflow. This remains a partial technical review of the entire FF1
   bank; structural validation does not establish technical accuracy.
+
+## Version 110.0 — Forcible Entry item-by-item review
+
+- Completed the review of the 216 remaining FF1 forcible-entry items,
+  which brings the section to 220 of 220 reviewed. Rewrote 117 identities
+  (234 displays across exam and chapter banks); accepted 99 after checking
+  the question, all options and explanation against course material.
+- Clarified door and window types, lock hardware, door control, tool
+  selection and safety, glass hazards, masonry and wall construction.
+  Replaced unsupported exact drill positions, dimensions and movements with
+  questions on the underlying course objectives; corrected product-specific
+  specifications and assumptions about grout-filled door frames.
+- Cross-checks included UL FSRI door control research, New York OFPC
+  training, Steel Door Institute, UL Solutions fire-door guidance, Allegion,
+  Andersen, Securitech and Hydra-Ram model specifications.
+- Keep stable question identities, 100-question section quotas, and the
+  exam-safe update workflow. The full FF1 pool is still under review.

@@ -133,10 +133,34 @@ for (const [stem, answerFragment, rationaleFragment] of v109Corrections) {
     assert(x.explanation.toLowerCase().includes(rationaleFragment.toLowerCase()),stem+" explanation: "+x.explanation);
   }
 }
-const audit=JSON.parse(fs.readFileSync("FF1-FACT-CHECK.json","utf8"));
-assert.equal(audit.questions.length,2904);
-assert(audit.questions.every((x,i)=>x.index===i && (x.status==="pending" || !!x.source)));
-assert.equal(audit.questions.filter(x=>x.status==="pending").length,audit.completed_counts.pending);
+// Version 110: all corrections must reach both the chapter and exam copies.
+const v110Corrections=[
+  ["In Skill Drill 15-10, what manipulates the latch?", /A key tool/, /specific lock design/],
+  ["In Skill Drill 15-1, what is done if the structure is on fire once the door is forced?", /flow path/, /ventilation action/],
+  ["What is a non-load-bearing brick wall?", /separate structural wall/, /Visual appearance alone/],
+  ["What is distinctive about the Securitech Trident lockset?", /Multiple locking points/, /vary by model/],
+  ["How far can a Hydra-Ram spread?", /^4 inches$/, /Hydra-Ram II has a different rating/],
+  ["When is a hollow metal door frame filled with concrete?", /construction and anchors/, /not universally required/],
+  ["Which odor investigation calls for aggressive forcible entry?", /incident command/, /ignition hazards/],
+  ["What is a padlock?", /^A padlock$/, /stand-alone/],
+  ["What are the advantages of the rectangle box cut?", /large opening, but more cutting time/, /additional cutting/]
+];
+for(const [stem,answer,why] of v110Corrections){
+  const copies=result.filter(x=>x.stem===stem);
+  assert(copies.some(x=>x.chapter==="exam1") && copies.some(x=>x.chapter==="ch15"),stem);
+  for(const x of copies){
+    assert.match(x.correct,answer,stem);
+    assert.match(x.explanation,why,stem);
+  }
+}
+// Private review ledger is intentionally not shipped in the public repository.
+if(fs.existsSync("FF1-FACT-CHECK.json")){
+  const audit=JSON.parse(fs.readFileSync("FF1-FACT-CHECK.json","utf8"));
+  assert.equal(audit.questions.length,2904);
+  assert(audit.questions.every((x,i)=>x.index===i && (x.status==="pending" || !!x.source)));
+  assert.equal(audit.questions.filter(x=>x.status==="pending").length,audit.completed_counts.pending);
+  assert.equal(audit.questions.slice(540,760).filter(x=>x.status==="pending").length,0);
+}
 for(const x of result.filter(x=>x.context==="Other metals")) assert(!/^For other metals/i.test(x.prompt),x.prompt);
 for(const chapter of ["exam1","exam2"]){
   ctx.target=chapter;
