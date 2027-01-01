@@ -1322,3 +1322,126 @@ for (const x of webbingV122) {
 }
 console.log("PASS: v122 webbing sling grip and head protection in chapter and FF1 exam copies.");
 
+
+// V123: incident rehab questions must identify the context and have one defensible answer.
+const rehabV123 = [
+  {
+    "stem": "What has the introduction of structured rehabilitation procedures done?",
+    "context": "Purpose of rehabilitation",
+    "copies": [
+      "ch20",
+      "exam1"
+    ],
+    "prompt": "What is a primary health and safety benefit of structured firefighter rehabilitation (rehab) during an emergency incident?",
+    "answers": [
+      "Helps reduce the risk of heat stress, exhaustion and related injuries",
+      "Shortens the duration of every major incident",
+      "Reduces the number of firefighters required at an incident",
+      "Reduces the PPE required for hazardous operations"
+    ],
+    "why": "Incident rehab provides rest, recovery, hydration, temperature relief and appropriate medical evaluation to reduce the risk of exertion-related illness and injury. It does not automatically shorten incidents, reduce staffing or change required PPE."
+  },
+  {
+    "stem": "What is the goal of rehabilitation?",
+    "context": "Purpose of rehabilitation",
+    "copies": [
+      "ch20"
+    ],
+    "prompt": "What is the main purpose of providing recovery and evaluation before a firefighter is cleared to return to an operational assignment?",
+    "answers": [
+      "Allow the firefighter to recover and determine whether they can safely return to duty",
+      "Automatically return the firefighter to duty after a fixed rest period",
+      "Perform medical screening on everyone present regardless of their duties or condition",
+      "Record each person's time on scene without assessing recovery"
+    ],
+    "why": "Rehab supports recovery and evaluation based on exertion, environmental conditions and medical needs. Responders are cleared for reassignment or released according to the applicable rehab procedures, not solely because a fixed time has elapsed."
+  },
+  {
+    "stem": "What is rehabilitation a critical factor in?",
+    "context": "Purpose of rehabilitation",
+    "copies": [
+      "ch20"
+    ],
+    "prompt": "During a prolonged fire incident, which responsibility does an established rehabilitation group directly support?",
+    "answers": [
+      "Monitoring and protecting the health and well-being of responders",
+      "Selecting the fire attack strategy",
+      "Setting the minimum staffing level for apparatus",
+      "Setting a target time for incident termination"
+    ],
+    "why": "Rehabilitation is a responder health and safety function. Its role includes assessing, supporting and monitoring personnel during demanding operations. Incident tactics, staffing and incident duration are separate command responsibilities."
+  },
+  {
+    "stem": "What does regular rehabilitation enable firefighters to do?",
+    "context": "Purpose of rehabilitation",
+    "copies": [
+      "ch20"
+    ],
+    "prompt": "How does regular rehabilitation help sustain safe operations during a lengthy, physically demanding incident?",
+    "answers": [
+      "It supports safe crew rotation and recovery so personnel can work effectively when cleared",
+      "It eliminates the need to rotate crews",
+      "It increases the breathing-air capacity of SCBA cylinders",
+      "It eliminates medical monitoring for fatigued firefighters"
+    ],
+    "why": "Regular rest and appropriate rehabilitation help manage fatigue during prolonged operations. Rotate or relieve crews through the command structure and return personnel to assignments only when appropriately cleared."
+  },
+  {
+    "stem": "Which eight things does emergency incident rehabilitation include?",
+    "context": "Purpose of rehabilitation",
+    "copies": [
+      "ch20"
+    ],
+    "prompt": "Which group of services represents the core functions of an emergency incident rehabilitation operation under New Jersey's firefighter rehabilitation guidance?",
+    "answers": [
+      "Rest, recovery, nourishment and hydration, medical evaluation or treatment, and personnel accountability",
+      "Equipment repair, apparatus refueling, tactical planning and fire investigation",
+      "Incident communications, ventilation, forcible entry and hose deployment",
+      "Replacement of turnout gear and dispatch of additional suppression crews alone"
+    ],
+    "why": "New Jersey's incident rehabilitation guidance identifies recovery, rest, fluids and nourishment, medical evaluation and care, and tracking personnel as core functions. Other support tasks do not replace these health and safety functions."
+  },
+  {
+    "stem": "Which seven things do firefighters require relief from or receive under risk-based rehabilitation?",
+    "context": "Purpose of rehabilitation",
+    "copies": [
+      "ch20"
+    ],
+    "prompt": "How should a rehabilitation group respond to a crew that has completed strenuous work in cold weather?",
+    "answers": [
+      "Provide rest, rewarming as needed, hydration, nourishment and appropriate assessment or treatment",
+      "Use active cooling for all crew members regardless of their condition",
+      "Document the work period and release the crew without considering their condition",
+      "Replace equipment and return the crew to duty without allowing recovery"
+    ],
+    "why": "Risk-based rehab considers physical exertion, weather exposure and individual condition. Rewarm or cool as appropriate and provide rest, hydration, nourishment and medical services when indicated."
+  },
+  {
+    "stem": "What should be utilized when needed?",
+    "context": "Rehabilitation",
+    "copies": [
+      "ch2",
+      "exam1"
+    ],
+    "prompt": "During fireground operations, what should a firefighter do if fatigue or exertion makes a recovery break necessary?",
+    "answers": [
+      "Notify their supervisor and use the designated recycling or rehabilitation process as appropriate",
+      "Stay on the hazardous assignment until the entire incident ends",
+      "Return to an assignment without reporting their condition",
+      "Use the canteen as a substitute for required rehabilitation"
+    ],
+    "why": "Firefighters should communicate fatigue or other conditions affecting safe performance and use the department's recovery or rehab process as directed. Supervisors arrange relief through the command structure; medical problems require appropriate assessment and care."
+  }
+];
+for (const expected of rehabV123) {
+  const copies = result.filter(x=>x.stem===expected.stem && x.context===expected.context);
+  assert.deepEqual([...new Set(copies.map(x=>x.chapter))].sort(),expected.copies.slice().sort(),expected.stem);
+  for (const x of copies) {
+    assert.equal(x.prompt, expected.prompt);
+    assert.equal(x.correct, expected.answers[0]);
+    assert.equal(x.explanation, expected.why);
+    assert.deepEqual(x.choices.map(c=>c.text).slice().sort().join("\n"),expected.answers.slice().sort().join("\n"));
+    assert.equal(x.choices.filter(c=>c.isCorrect).length,1);
+  }
+}
+console.log("PASS: v123 rehabilitation wording and answers in Chapter 2, Chapter 20 and FF1 exam copies.");
