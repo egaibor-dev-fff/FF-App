@@ -116,3 +116,8 @@ Since version 111, every round is snapshotted when it starts and keeps its origi
 - One-time recovery activation (112.0 only) after all assets are verified and cached: an error page cannot present Upgrade now. Activation claims clients but does not reload pages or clear any caches or progress stores. Subsequent releases must retain the normal optional update behavior.
 - Revalidate the worker and app landing page using Pages headers; leave all bank files, question edits, session keys and progress persistence of v111 unchanged.
 - Add node tests/service-worker-navigation.test.js to the release gate. The regression uses a real HTTP redirect and native Fetch responses with a mocked service-worker event/cache environment. iOS Safari verification still requires the actual device.
+
+## Version 113.0 — Search and Rescue question clarity
+
+- Corrected 16 FF1 Search and Rescue items, including room-perimeter search wording, O-VEIS roles, variable visibility, transitional attack coordination, ventilation risk, and scenario-specific rescue questions. Applies to matching chapter/exam copies without changing raw identities or exam allocations.
+- No progress storage, Safari navigation or update-flow changes. Retains v112 recovery behavior for that release only; v113 waits for user-controlled activation.
