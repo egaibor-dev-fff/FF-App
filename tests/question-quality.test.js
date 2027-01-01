@@ -2285,3 +2285,304 @@ for (const expected of correctedPPEV127) {
   }
 }
 console.log("PASS: v127 PPE, SCBA, respiratory hazards: 7 distinct corrections and chapter/exam parity.");
+
+const correctedPPEV128 = [
+  {
+    "stem": "In Skill Drill 3-13, what is done after the dates have been checked?",
+    "context": "Skill Drill 3-13 refilling",
+    "prompt": "Before filling a SCBA cylinder whose required dates are current, what additional condition must the authorized fill operator verify?",
+    "correct": "The cylinder has been inspected for damage and is suitable for filling",
+    "choices": [
+      "The cylinder has been inspected for damage and is suitable for filling",
+      "The cylinder may be filled regardless of damage if its test date is current",
+      "Its marked service pressure can be exceeded temporarily",
+      "The exterior is clean enough to conceal any signs of damage"
+    ],
+    "why": "The required test and service-life dates are only part of a prefill inspection. A trained operator must also check the cylinder for damage and suitability and follow the approved fill-station procedures."
+  },
+  {
+    "stem": "In Skill Drill 3-13, what is the last step?",
+    "context": "Skill Drill 3-13 refilling",
+    "prompt": "After using an authorized SCBA cylinder fill station, what should the operator do to leave the filling equipment safe and ready for the next authorized use?",
+    "correct": "Secure the fill system using its prescribed shutdown or standby procedure",
+    "choices": [
+      "Secure the fill system using its prescribed shutdown or standby procedure",
+      "Leave the fill station pressurized and unattended contrary to the operating procedure",
+      "Leave the fill enclosure unsecured and the connections unprotected",
+      "Disconnect hoses without following the prescribed depressurization procedure"
+    ],
+    "why": "Follow the fill-station manufacturer's and department's post-use procedures, including securing the equipment and completing required records. Safe shutdown or standby details vary by system."
+  },
+  {
+    "stem": "In Skill Drill 3-14, what is done before the SCBA is placed back in service?",
+    "context": "Skill Drill 3-14 cleaning",
+    "prompt": "After the SCBA's components have been cleaned and dried, what must be done before returning the unit to service?",
+    "correct": "Reassemble it correctly and inspect and function-check it according to the approved procedure",
+    "choices": [
+      "Reassemble it correctly and inspect and function-check it according to the approved procedure",
+      "Put the components into storage separately without testing them",
+      "Assume the unit functions because its facepiece looks clean",
+      "Skip the inspection if the air cylinder was recently filled"
+    ],
+    "why": "Reassemble cleaned components correctly, inspect and verify function as prescribed, and complete the required readiness procedures before returning the SCBA to service. Remove defective equipment from service."
+  },
+  {
+    "stem": "What can two firefighters working together do?",
+    "context": "SCBA inspection and maintenance",
+    "prompt": "During a routine team-assisted SCBA cylinder replacement outside an IDLH atmosphere, what should the firefighters verify before the unit is returned to use?",
+    "correct": "The replacement cylinder is compatible, secured, correctly connected, and its air supply and operation are checked",
+    "choices": [
+      "The replacement cylinder is compatible, secured, correctly connected, and its air supply and operation are checked",
+      "The cylinder is installed without checking the connection because a second firefighter assisted",
+      "The depleted cylinder has been refilled through an emergency breathing-air connection",
+      "The facepiece has been removed while the team remains in hazardous air"
+    ],
+    "why": "A second firefighter may assist with safe handling under approved, model-specific procedures. Verify the compatible replacement cylinder, retention, connections and adequate air and function before returning the unit to service. Routine exchange occurs outside hazardous air."
+  },
+  {
+    "stem": "Which NFPA 1010 section covers inspecting and maintaining SCBA?",
+    "context": "SCBA inspection and maintenance",
+    "prompt": "In the NFPA 1010 (2024) Firefighter I training framework, which JPR is associated with cleaning and checking SCBA and other assigned equipment?",
+    "correct": "6.5.1",
+    "choices": [
+      "6.5.1",
+      "6.3.1",
+      "6.1.2",
+      "6.3.10"
+    ],
+    "why": "The 2024 Basic Operations Firefighter task book maps SCBA inspection and equipment maintenance to JPR 6.5.1. This differs from donning and operating PPE; check the applicable edition in your course."
+  },
+  {
+    "stem": "In Skill Drill 3-10, which two warning devices are confirmed working?",
+    "context": "Skill Drill 3-10 operational inspection",
+    "prompt": "Which two warning systems on an SCBA are intended to alert to a low breathing-air supply and to firefighter distress or lack of movement?",
+    "correct": "Low-air alarm and PASS device",
+    "choices": [
+      "Low-air alarm and PASS device",
+      "Remote and cylinder pressure gauges",
+      "Purge valve and air-saver switch",
+      "Cylinder retention latch and waist buckle"
+    ],
+    "why": "The low-air alarm warns that the supply has reached the model's reserve warning level. PASS can signal distress or lack of movement. Both must be checked according to the SCBA manufacturer's operational inspection procedure."
+  },
+  {
+    "stem": "What can be used to clean the SCBA harness assembly and air cylinder?",
+    "context": "SCBA inspection and maintenance",
+    "prompt": "Which cleaning agent is generally suitable for routine cleaning of an SCBA harness and cylinder when the manufacturer approves it?",
+    "correct": "A mild compatible detergent or soap-and-water solution",
+    "choices": [
+      "A mild compatible detergent or soap-and-water solution",
+      "A strong solvent chosen only for speed of soot removal",
+      "An abrasive cleaner used to remove cylinder markings",
+      "An unapproved bleach mixture applied to all components"
+    ],
+    "why": "Use compatible manufacturer-approved cleaning agents and methods for the harness and cylinder, keeping air connections protected. Disinfection has separate compatible products, contact times and procedures; do not use arbitrary solvents or chemicals."
+  },
+  {
+    "stem": "In Skill Drill 3-10, what is watched as the air pressure is exhausted?",
+    "context": "Skill Drill 3-10 operational inspection",
+    "prompt": "In the specified SCBA operational inspection, which wearer-facing electronic air-status display is observed while residual system pressure is vented?",
+    "correct": "The heads-up display (HUD)",
+    "choices": [
+      "The heads-up display (HUD)",
+      "The cylinder's mechanical pressure gauge",
+      "The cylinder label",
+      "The shoulder harness adjustment buckle"
+    ],
+    "why": "On SCBA with a HUD, the described inspection verifies display operation as the system is depressurized. Other gauges and alarms also require appropriate checks under the manufacturer's procedure."
+  },
+  {
+    "stem": "In Skill Drill 3-11, what must be done with the ends of the high-pressure supply hose?",
+    "context": "Skill Drill 3-11 cylinder change",
+    "prompt": "During a routine SCBA cylinder change, what is the key contamination-control goal for disconnected high-pressure air connections?",
+    "correct": "Keep the connections free of dirt, moisture and other contaminants using the approved protection method",
+    "choices": [
+      "Keep the connections free of dirt, moisture and other contaminants using the approved protection method",
+      "Lubricate them with any available oil before reconnecting",
+      "Rest exposed openings on a contaminated surface",
+      "Use dirty cloth to wipe the inside of the air connection"
+    ],
+    "why": "Keep disconnected breathing-air connections clean and protected according to the equipment manufacturer's procedures. Use the approved dust protection when applicable, and avoid contamination or unapproved lubricants."
+  },
+  {
+    "stem": "In Skill Drill 3-14, what size bucket is used for the cleaning solution?",
+    "context": "Skill Drill 3-14 cleaning",
+    "prompt": "When preparing a cleaning or disinfecting solution for an SCBA facepiece, what determines the correct solution and concentration?",
+    "correct": "The SCBA manufacturer's compatible product instructions and the disinfectant label",
+    "choices": [
+      "The SCBA manufacturer's compatible product instructions and the disinfectant label",
+      "A fixed bucket volume that is the same for every facepiece and detergent",
+      "Adding enough bleach to create a strong smell",
+      "Using the hottest water available regardless of the equipment instructions"
+    ],
+    "why": "Follow the specified compatible agent, dilution, water temperature and contact time for the facepiece. Container size is not the safety requirement; correct preparation and approved cleaning/disinfection are."
+  },
+  {
+    "stem": "What should you avoid after replacing a cylinder?",
+    "context": "SCBA inspection and maintenance",
+    "prompt": "During an extended incident, why should a firefighter not treat replacing an empty SCBA cylinder as proof that the firefighter is ready to resume strenuous work?",
+    "correct": "A fresh air supply does not restore the firefighter's hydration, temperature control or recovery from exertion",
+    "choices": [
+      "A fresh air supply does not restore the firefighter's hydration, temperature control or recovery from exertion",
+      "A fresh cylinder removes the need to report fatigue to a supervisor",
+      "A fresh cylinder eliminates heat stress",
+      "A fresh cylinder guarantees the firefighter can safely continue for its entire rated duration"
+    ],
+    "why": "Replacing the cylinder restores air supply but not physiological recovery. Follow the incident's rehabilitation and recycling procedures, communicate fatigue to the supervisor and return only as appropriate."
+  },
+  {
+    "stem": "Who may carry out an advanced inspection?",
+    "context": "Inspecting and cleaning PPE",
+    "prompt": "Who is qualified to perform an advanced inspection of structural firefighting garments?",
+    "correct": "A trained, qualified department inspector or appropriate manufacturer/verified independent service provider",
+    "choices": [
+      "A trained, qualified department inspector or appropriate manufacturer/verified independent service provider",
+      "Any firefighter regardless of inspection training",
+      "Any commercial laundry service regardless of qualification",
+      "Any person who can identify the garment's color"
+    ],
+    "why": "Advanced inspection requires trained, qualified personnel and approved methods, such as a department inspector trained through the manufacturer or a verified independent service provider. Routine wearer inspection is not a substitute."
+  },
+  {
+    "stem": "When is a more detailed inspection required?",
+    "context": "SCBA inspection and maintenance",
+    "prompt": "An SCBA cylinder shows signs of severe heat exposure or physical impact. What is the appropriate action before further use or filling?",
+    "correct": "Remove it from service for evaluation according to manufacturer and cylinder requirements",
+    "choices": [
+      "Remove it from service for evaluation according to manufacturer and cylinder requirements",
+      "Refill it as long as the pressure gauge still operates",
+      "Use it until the next scheduled shift inspection",
+      "Clean off the visible evidence and return it directly to service"
+    ],
+    "why": "Abnormal exposure or damage may affect cylinder integrity. Remove the suspect cylinder from service and arrange appropriate qualified evaluation; do not refill or use it based only on pressure or appearance."
+  },
+  {
+    "stem": "When should a routine inspection of PPE be done?",
+    "context": "Inspecting and cleaning PPE",
+    "prompt": "When should structural firefighting clothing receive a routine inspection under typical manufacturer guidance, in addition to any more frequent department checks?",
+    "correct": "After each use and at the prescribed periodic interval, with additional inspections after significant exposure",
+    "choices": [
+      "After each use and at the prescribed periodic interval, with additional inspections after significant exposure",
+      "Only once per year",
+      "Only after another firefighter reports visible damage",
+      "Only when the garment is scheduled for replacement"
+    ],
+    "why": "Inspect after use and at the applicable regular interval, and after significant contamination or exposure. Follow the specific manufacturer's instructions, applicable care standard and department procedures; some departments require pre-shift checks."
+  },
+  {
+    "stem": "In Skill Drill 3-9, what are you looking for on the air cylinder and valve assembly?",
+    "context": "Skill Drill 3-9 visual inspection",
+    "prompt": "During visual cylinder inspection, which physical defects on the cylinder body can indicate external mechanical damage and require evaluation?",
+    "correct": "Dents and gouges",
+    "choices": [
+      "Dents and gouges",
+      "An intact identification marking",
+      "An undamaged protective valve handwheel",
+      "A legible hydrostatic test marking"
+    ],
+    "why": "Look for dents, gouges, cracks, bulges or other physical damage, and evidence of heat exposure. Also check the valve and connections. Remove suspect or damaged cylinders from service for evaluation under the manufacturer's and cylinder requirements."
+  },
+  {
+    "stem": "Which NFPA 1010 sections cover inspecting, maintaining, and cleaning PPE?",
+    "context": "Inspecting and cleaning PPE",
+    "prompt": "What is the objective of a Firefighter I PPE cleaning and maintenance assignment?",
+    "correct": "Use approved methods to inspect and clean the equipment, identify defects and return only serviceable equipment to readiness",
+    "choices": [
+      "Use approved methods to inspect and clean the equipment, identify defects and return only serviceable equipment to readiness",
+      "Remove all labels before cleaning",
+      "Repair damaged protective components without required training",
+      "Return visibly clean PPE to service without inspecting it"
+    ],
+    "why": "PPE maintenance includes approved cleaning, inspection, recordkeeping and appropriate disposition of damaged items. Follow the department program and manufacturer; advanced inspection and repair may require trained personnel."
+  },
+  {
+    "stem": "In Skill Drill 3-11, how tight is the high-pressure hose connection made?",
+    "context": "Skill Drill 3-11 cylinder change",
+    "prompt": "In the specified SCBA cylinder-change drill using a threaded connection that the manufacturer requires to be tightened by hand, how should the connection be secured?",
+    "correct": "Hand-tighten according to the manufacturer instructions without tools",
+    "choices": [
+      "Hand-tighten according to the manufacturer instructions without tools",
+      "Use a wrench to add extra torque regardless of instructions",
+      "Tighten until the seal is visibly deformed",
+      "Apply an extra quarter turn with pliers"
+    ],
+    "why": "The specified connection is hand-tightened only. Other SCBA may use different approved connectors; follow the applicable manufacturer instructions and verify the connection and functional readiness."
+  },
+  {
+    "stem": "In Skill Drill 3-10, what is done after the face piece is donned and sealed?",
+    "context": "Skill Drill 3-10 operational inspection",
+    "prompt": "In an SCBA operational inspection on a model with a first-breath-activated regulator, what action is checked after the facepiece is sealed?",
+    "correct": "Start the regulator using the prescribed first breath and verify normal breathing airflow",
+    "choices": [
+      "Start the regulator using the prescribed first breath and verify normal breathing airflow",
+      "Close the cylinder valve before attempting the airflow check",
+      "Use only the emergency bypass for routine breathing",
+      "Disable the supply before checking the facepiece"
+    ],
+    "why": "On a first-breath-activated model, the wearer performs the approved activation and normal breathing check, then completes all functional checks. Other models can activate differently; follow the specific instructions in a safe atmosphere."
+  },
+  {
+    "stem": "In Skill Drill 3-14, what is done for heavier cleaning of the face piece?",
+    "context": "Skill Drill 3-14 cleaning",
+    "prompt": "If an SCBA facepiece requires heavier cleaning, how should any soaking or disinfection be performed?",
+    "correct": "Use the manufacturer-approved compatible solution, prescribed contact time and immersion limits",
+    "choices": [
+      "Use the manufacturer-approved compatible solution, prescribed contact time and immersion limits",
+      "Scrub the lens using a stiff abrasive brush",
+      "Soak all connected SCBA regulators for an arbitrary extended period",
+      "Raise the water temperature above the manufacturer's limit to speed cleaning"
+    ],
+    "why": "The manufacturer may permit soaking the facepiece in specified compatible cleaning or disinfecting solution for the correct contact time. Protect the lens and valves, rinse and dry as instructed. Do not immerse the regulator unless permitted."
+  },
+  {
+    "stem": "Who should perform the annual SCBA inspection?",
+    "context": "SCBA inspection and maintenance",
+    "prompt": "When SCBA requires specialized testing or repair involving its breathing-air delivery components, who should perform the work?",
+    "correct": "A qualified technician authorized and trained for that SCBA according to the manufacturer requirements",
+    "choices": [
+      "A qualified technician authorized and trained for that SCBA according to the manufacturer requirements",
+      "Any firefighter familiar with wearing the SCBA",
+      "A cylinder fill operator with no equipment repair training",
+      "The wearer regardless of whether the manufacturer permits the repair"
+    ],
+    "why": "Routine inspections by trained users are different from specialized testing and repair. NJ's model respiratory program restricts repair or replacement to personnel trained and certified by the manufacturer or the manufacturer's service facility. Follow the applicable service schedule."
+  },
+  {
+    "stem": "In Skill Drill 3-9, which parts are inspected for damage or deterioration?",
+    "context": "Skill Drill 3-9 visual inspection",
+    "prompt": "During SCBA visual inspection, which flexible breathing-air components must be examined for cracking, wear or deterioration?",
+    "correct": "Hoses and associated rubber components",
+    "choices": [
+      "Hoses and associated rubber components",
+      "The cylinder's rigid label and manufacture marking",
+      "The metal backplate and mounting latch",
+      "The external pressure gauge dial"
+    ],
+    "why": "Inspect the breathing-air hoses and flexible rubber components for damage and deterioration. Other parts also require inspection, but the question asks about the flexible breathing-system components."
+  },
+  {
+    "stem": "Why must an SCBA be cleaned as soon as possible after use?",
+    "context": "SCBA inspection and maintenance",
+    "prompt": "Why is prompt approved cleaning of SCBA exposed to combustion products important for firefighter health?",
+    "correct": "Contaminated equipment can carry harmful substances, including carcinogenic combustion residues, and transfer them to firefighters",
+    "choices": [
+      "Contaminated equipment can carry harmful substances, including carcinogenic combustion residues, and transfer them to firefighters",
+      "Clean-looking equipment is guaranteed free of contaminants",
+      "A clean cylinder eliminates the need for respiratory protection on the next incident",
+      "A facepiece that smells clean automatically passes its fit and function checks"
+    ],
+    "why": "Fireground contaminants can remain on respiratory equipment and contribute to exposure during handling or storage. Follow approved cleaning and contamination-control procedures, and inspect the unit before returning it to service."
+  }
+];
+for (const expected of correctedPPEV128) {
+  const copies = result.filter(x=>x.stem===expected.stem && x.context===expected.context);
+  assert(copies.some(x=>x.chapter==="exam1") && copies.some(x=>x.chapter==="ch3"), expected.stem);
+  for (const x of copies) {
+    assert.equal(x.prompt,expected.prompt);
+    assert.equal(x.correct,expected.correct);
+    assert.equal(x.explanation,expected.why);
+    assert.equal(x.choices.map(c=>c.text).slice().sort().join("\n"),expected.choices.slice().sort().join("\n"));
+    assert.equal(x.choices.filter(c=>c.isCorrect).length,1);
+  }
+}
+console.log("PASS: v128 PPE, SCBA, respiratory hazards: 22 distinct corrections and chapter/exam parity.");

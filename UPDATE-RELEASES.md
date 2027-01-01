@@ -198,3 +198,9 @@ Since version 111, every round is snapshotted when it starts and keeps its origi
 - Seven original question revisions clarify NFPA SCBA equipment standard consolidation, breathing-air refill systems, after-use readiness, garment and harness inspection, equipment-specific seals, and NJ operational-inspection intervals. Eight additional items individually source-checked.
 - References include the NJ Department of Health SCBA Maintenance guidance, NJ Division of Fire Safety Reference Booklet 6, NFPA standard-development pages, OSHA, manufacturer instructions, USFA and MESC skills guidance.
 - Stable raw question identities, chapter/exam copies, exact 100-question allocations, optional upgrade flow and saved progress preserved.
+
+## Version 128.0 — FF1 PPE/SCBA remaining maintenance review
+
+- Twenty-two original question revisions address safe refill and shutdown, readiness checks, team-assisted changeover, specific alarms and displays, approved cleaning and disinfection, rehab, qualified inspection and repair, cylinder defects, and equipment-specific connections and regulator function. Four additional items individually source-checked.
+- State-specific NJ DFS and NJ Department of Health guidance, NFPA 1010 (2024) task mapping, OSHA, NIOSH, manufacturer instructions, USFA and MESC skill references.
+- Stable raw question identities, exact 100-question allocations, optional upgrade flow and saved progress preserved.
