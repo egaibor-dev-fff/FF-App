@@ -1259,3 +1259,44 @@ for (const expected of correctedPPEV120) {
   }
 }
 console.log("PASS: v120 PPE targeted wording, answer, explanation in chapter and exam copies.");
+
+const correctedPPEV121 = [
+  {
+    "stem": "Roughly how much can protective clothing and SCBA weigh together?",
+    "context": "Limitations of SCBA",
+    "prompt": "Why should a firefighter account for the combined weight of structural turnout clothing and SCBA when planning work and air management?",
+    "correct": "The combined equipment can exceed 50 pounds, although actual weight varies, creating additional physical workload",
+    "why": "Turnout clothing and SCBA add considerable weight, often approximately 50 pounds or more depending on the configuration. The load and the task affect exertion and breathing-air consumption; actual equipment weight varies."
+  },
+  {
+    "stem": "What is an advantage of extrication coveralls or jumpsuits?",
+    "context": "Specialized protective clothing",
+    "prompt": "Compared with heavy structural turnout gear, what is a potential advantage of protective coveralls specifically designed for vehicle extrication?",
+    "correct": "Reduced weight and improved freedom of movement for the intended rescue task",
+    "why": "Purpose-designed technical rescue garments may be lighter and more flexible than structural turnout clothing. Select certified equipment for the assigned hazards; extrication clothing is not a substitute for structural firefighting or chemical protection when those hazards require it."
+  },
+  {
+    "stem": "Which three gases are commonly present in smoke?",
+    "context": "Respiratory hazards and smoke",
+    "prompt": "Which additional toxic gas can be formed during thermal decomposition of certain chlorine-containing materials, in addition to other smoke hazards?",
+    "correct": "Phosgene",
+    "why": "Fire smoke varies with fuel and combustion conditions. Carbon monoxide and hydrogen cyanide can be important hazards; decomposition of chlorine-containing compounds can also produce substances such as phosgene. Do not assume every fire produces the same mixture or that any smoke is safe."
+  },
+  {
+    "stem": "What kind of screwdriver is listed as additional personal equipment?",
+    "context": "PPE and SCBA",
+    "prompt": "What feature of a compact multi-bit screwdriver lets the user select different screw-driving tips without carrying a separate screwdriver for each tip?",
+    "correct": "Interchangeable driver bits",
+    "why": "A multi-bit screwdriver accepts interchangeable bits for different screw-drive shapes. Carry only department-approved tools that can be secured without interfering with PPE."
+  }
+];
+for (const expected of correctedPPEV121) {
+  const copies = result.filter(x=>x.stem===expected.stem && x.context===expected.context);
+  assert(copies.some(x=>x.chapter==="exam1") && copies.some(x=>x.chapter==="ch3"), expected.stem);
+  for (const x of copies) {
+    assert.equal(x.prompt,expected.prompt);
+    assert.equal(x.correct,expected.correct);
+    assert.equal(x.explanation,expected.why);
+  }
+}
+console.log("PASS: v121 PPE targeted wording, answer, explanation in chapter and exam copies.");
