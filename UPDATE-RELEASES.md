@@ -174,3 +174,9 @@ Since version 111, every round is snapshotted when it starts and keeps its origi
 - Rewrote the reported ambiguous rehabilitation-benefit question and six related items. Specify firefighter incident rehab explicitly; distinguish its safety purpose from incident duration, staffing and PPE requirements; replace unsupported claims about historical injury counts or exact lists with clear, risk-based concepts.
 - Source: New Jersey Division of Fire Safety, Fire Service Reference Booklet 11, 2023, *Rehab Guidelines for Emergency Responders*, especially Appendix A (N.J.A.C. 5:75-2.9), and guidance on environmental conditions and disposition: https://www.nj.gov/dca/dfs/pdf/Ref%20Booklets/2023%20booklet%2011%20Rehab%20Guideliens%20for%20Emergency%20Responder.pdf .
 - Stable raw question identities, answer keys, allocations, saved progress and optional update behavior unchanged. New rounds receive corrected wording; existing exam snapshots retain their original questions and score.
+
+## Version 124.0 — FF1 PPE, SCBA and smoke-hazard clarity
+
+- Twenty-two targeted original question revisions address smoke composition and harm, SCBA equipment inspection and operation, RIC responsibilities, PPE selection and limitations, infection control, and specific toxic exposure. Eight further existing questions were individually source-checked.
+- Corroborating public references: OSHA 29 CFR 1910.134 and 1910.1030; NIST Smoke lexicon; EPA Particulate Matter Basics; manufacturer SCBA and helmet guidance; MESC 2026 fifth-edition training skill sheets; CDC carbon monoxide clinical guidance; FDA-approved CYANOKIT label. Equipment-specific procedures are appropriately scoped; use current department protocols.
+- Stable raw identities, exact 100-question exam allocations, saved-progress schema and optional update behavior preserved.
