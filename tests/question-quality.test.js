@@ -3543,3 +3543,213 @@ for (const expected of correctedLadderV132) {
   }
 }
 console.log("PASS: v132 ground ladders: 16 distinct corrections and chapter/exam parity.");
+
+const correctedLadderV133 = [
+  {
+    "stem": "What can be done if a ladder must be placed in a hazardous location anyway?",
+    "context": "Placing a ladder",
+    "prompt": "What should a crew do if its intended ladder location presents a hazard that cannot yet be controlled?",
+    "correct": "Do not use that placement until the hazard is controlled or a safe alternative is selected",
+    "choices": [
+      "Do not use that placement until the hazard is controlled or a safe alternative is selected",
+      "Continue the raise because the assignment is urgent",
+      "Shorten the ladder without reassessing the hazard",
+      "Assign a heeling firefighter and ignore the hazard"
+    ],
+    "why": "Assess and control hazards before raising the ladder. If an unacceptable hazard remains, select a safe alternative and notify the appropriate personnel. Do not approach energized electrical hazards."
+  },
+  {
+    "stem": "What is another name for a flat raise?",
+    "context": "Raising a ladder",
+    "prompt": "What is the distinguishing feature of a flat raise compared with a beam raise of a ground ladder?",
+    "correct": "The ladder begins in a flat orientation rather than resting on one beam",
+    "choices": [
+      "The ladder begins in a flat orientation rather than resting on one beam",
+      "The fly must be fully extended before raising",
+      "It can only be performed by a single firefighter",
+      "The ladder is lifted using the halyard instead of its structural members"
+    ],
+    "why": "The flat raise begins with the ladder flat; a beam raise starts with the ladder on one beam. Crew size and steps depend on the approved drill."
+  },
+  {
+    "stem": "Which rung do the firefighters at the tip take hold of?",
+    "context": "Skill Drill 12-11: three-firefighter flat raise",
+    "prompt": "In Monmouth County Fire Academy's three-firefighter flat-raise procedure, which ladder members do the two tip firefighters use as they lift the ladder toward vertical?",
+    "correct": "The beams",
+    "choices": [
+      "The beams",
+      "The halyard",
+      "The roof hooks",
+      "The butt spurs"
+    ],
+    "why": "The New Jersey academy's specified three-firefighter flat raise uses the beams for the raising firefighters after the initial grip and pivot, with the footer controlling the base."
+  },
+  {
+    "stem": "Whom does a person jumping before rescue endanger?",
+    "context": "Rescue from a ladder",
+    "prompt": "Why should a crew communicate clearly with an endangered conscious occupant and coordinate a ladder rescue rather than encourage an uncontrolled jump?",
+    "correct": "An uncontrolled jump can injure the occupant and endanger rescuers",
+    "choices": [
+      "An uncontrolled jump can injure the occupant and endanger rescuers",
+      "A jump always makes it easier to complete the rescue",
+      "A ladder cannot be used if the occupant can communicate",
+      "Rescuers have no role in controlling a conscious victim's descent"
+    ],
+    "why": "Clear instructions and a controlled rescue help manage movement and reduce hazards to both the occupant and rescuers. Follow the incident commander's rescue plan."
+  },
+  {
+    "stem": "How is the roof ladder pushed up toward the peak?",
+    "context": "Skill Drill 12-15: deploying a roof ladder",
+    "prompt": "When moving a roof ladder up a suitable pitched roof toward the ridge, what is the key handling requirement?",
+    "correct": "Maintain control of the ladder as it is moved toward the ridge",
+    "choices": [
+      "Maintain control of the ladder as it is moved toward the ridge",
+      "Throw the ladder up the slope to set the hooks quickly",
+      "Release the ladder when its tip reaches the ridge",
+      "Slide the ladder sideways without maintaining a handhold"
+    ],
+    "why": "Use the approved roof-ladder placement technique and maintain control so the ladder cannot slide sideways or fall. Check secure hook engagement at the ridge."
+  },
+  {
+    "stem": "What is a Fresno ladder specifically designed for?",
+    "context": "Fresno ladders",
+    "prompt": "What is the principal intended application of a narrow Fresno-style attic extension ladder?",
+    "correct": "Access through restricted indoor spaces such as attic openings",
+    "choices": [
+      "Access through restricted indoor spaces such as attic openings",
+      "Placement as a roof ladder using ridge hooks",
+      "Operation as an elevated master-stream appliance",
+      "Replacement for a long aerial ladder"
+    ],
+    "why": "A Fresno-style extension ladder is designed for restricted access where a narrow ladder is useful. Use it only where its rated reach, clearance and safe placement are suitable."
+  },
+  {
+    "stem": "To what point does the firefighter climb before shouldering the roof ladder?",
+    "context": "Skill Drill 12-15: deploying a roof ladder",
+    "prompt": "In the specified Fresno Fire Department roof-ladder carry-up drill, what must the climber establish before lifting the roof ladder onto the shoulder?",
+    "correct": "A position where the trained arm-through-rungs grip and secure support can be maintained",
+    "choices": [
+      "A position where the trained arm-through-rungs grip and secure support can be maintained",
+      "A position above the roof peak before lifting",
+      "A position with both hands released from the climbing ladder",
+      "A position where the roof ladder is unsupported"
+    ],
+    "why": "The referenced drill positions the firefighter to reach through the roof-ladder rungs while maintaining a grip on the climbing ladder. Exact positioning varies with technique and equipment."
+  },
+  {
+    "stem": "How does the flat carry start?",
+    "context": "Skill Drill 12-5: three- and four-firefighter flat carry",
+    "prompt": "In the specified flat-arm carry of a large ground ladder, what is the ladder's general initial orientation?",
+    "correct": "Flat on the ground before the coordinated lift",
+    "choices": [
+      "Flat on the ground before the coordinated lift",
+      "Vertical with the fly fully extended",
+      "Balanced on one beam for the entire carry",
+      "Already resting on the firefighters' shoulders"
+    ],
+    "why": "For a flat-arm carry, the crew begins with the ladder flat and performs a coordinated lift. Large pole-ladder handling follows the department's procedure."
+  },
+  {
+    "stem": "What is done once the hooks have passed the peak?",
+    "context": "Skill Drill 12-15: deploying a roof ladder",
+    "prompt": "Once a roof ladder's deployed hooks have passed the ridge and are oriented to engage it, what must the crew do before relying on the ladder?",
+    "correct": "Draw the ladder back to engage both hooks securely and verify that it holds",
+    "choices": [
+      "Draw the ladder back to engage both hooks securely and verify that it holds",
+      "Push the ladder farther beyond the ridge and immediately climb",
+      "Close both hooks while the ladder remains on the roof",
+      "Rely solely on the ladder's weight without checking the hooks"
+    ],
+    "why": "After the hooks are oriented for engagement, set them securely against the ridge and verify the ladder is properly secured before use. Some placement methods require rotating the ladder first."
+  },
+  {
+    "stem": "Which rung position is another method of heeling?",
+    "context": "Heeling",
+    "prompt": "In an approved outside-heeling method for a placed ground ladder, which action helps prevent the butt from moving?",
+    "correct": "Chock the butt with a foot at the spur or bottom rung while controlling the beams",
+    "choices": [
+      "Chock the butt with a foot at the spur or bottom rung while controlling the beams",
+      "Stand on the second rung without controlling the beams",
+      "Stand clear of the ladder and observe only",
+      "Pull the halyard to stabilize the entire ladder"
+    ],
+    "why": "An approved outside-heeling technique uses a foot to help control the base while the firefighter grips the beams and stabilizes the ladder. Follow the department's precise positioning method."
+  },
+  {
+    "stem": "Who determines the exact site at which to position the ladder?",
+    "context": "Placing a ladder",
+    "prompt": "In the Monmouth County Fire Academy flat-raise guidelines, which firefighter issues the crew's ladder-handling commands?",
+    "correct": "The firefighter assigned to the foot or butt of the ladder",
+    "choices": [
+      "The firefighter assigned to the foot or butt of the ladder",
+      "The firefighter at the tip regardless of assigned leader",
+      "The apparatus driver regardless of crew role",
+      "The newest firefighter regardless of assigned position"
+    ],
+    "why": "Monmouth County's specified guideline assigns ladder-handling commands to the foot firefighter; this does not override incident command's assignment or another department's procedures."
+  },
+  {
+    "stem": "What happens after the ladder has been raised and secured?",
+    "context": "Using ground ladders",
+    "prompt": "What must be confirmed before a firefighter climbs a newly raised ground ladder?",
+    "correct": "Correct placement angle, secure footing and support, and engaged locks if it is an extension ladder",
+    "choices": [
+      "Correct placement angle, secure footing and support, and engaged locks if it is an extension ladder",
+      "Only that the ladder is above the ground",
+      "Only that another firefighter has carried it",
+      "Only that the ladder was service tested sometime in the past"
+    ],
+    "why": "The final setup check verifies stability, a suitable angle, secure support and fly locks where applicable before climbing. Use the ladder only when the approved setup is complete."
+  },
+  {
+    "stem": "What is the minimum number of firefighters for the flat shoulder carry?",
+    "context": "Carrying ladders",
+    "prompt": "In the specified North Carolina OSFM flat-shoulder carry drill for extension ladders up to 35 feet, how many firefighters participate?",
+    "correct": "Three",
+    "choices": [
+      "Three",
+      "One",
+      "Two",
+      "Five"
+    ],
+    "why": "This particular training drill is a three-firefighter flat-shoulder carry. Other ladder lengths, weights and carry techniques require crew sizes specified by the department."
+  },
+  {
+    "stem": "How are the sections of an aerial device arranged?",
+    "context": "Aerial devices",
+    "prompt": "How do the sections of a telescoping aerial ladder extend to increase its reach?",
+    "correct": "They slide outward from one another",
+    "choices": [
+      "They slide outward from one another",
+      "They unfold only around a single fixed hinge",
+      "They detach and are tied together",
+      "They extend by swinging a roof hook out"
+    ],
+    "why": "A telescoping aerial ladder extends by sliding nested sections outward. Other aerial devices may have articulating boom designs, so telescoping does not describe every aerial device."
+  },
+  {
+    "stem": "What are the three types of ladder beam construction?",
+    "context": "Ladder construction",
+    "prompt": "Which broad construction categories are used for fire-service ground-ladder beams, with an I-shaped beam being one example of a solid-beam design?",
+    "correct": "Trussed beam and solid beam",
+    "choices": [
+      "Trussed beam and solid beam",
+      "Roof hook and halyard beam",
+      "Bed and fly beam only",
+      "Folding and aerial beam"
+    ],
+    "why": "Ground-ladder construction is commonly grouped into trussed and solid beam designs; a solid I-beam is one of the possible solid cross-sections."
+  }
+];
+for (const expected of correctedLadderV133) {
+  const copies = result.filter(x=>x.stem===expected.stem && x.context===expected.context);
+  assert(copies.some(x=>x.chapter==="exam1") && copies.some(x=>x.chapter==="ch12"), expected.stem);
+  for (const x of copies) {
+    assert.equal(x.prompt,expected.prompt);
+    assert.equal(x.correct,expected.correct);
+    assert.equal(x.explanation,expected.why);
+    assert.equal(x.choices.map(c=>c.text).slice().sort().join("\n"),expected.choices.slice().sort().join("\n"));
+    assert.equal(x.choices.filter(c=>c.isCorrect).length,1);
+  }
+}
+console.log("PASS: v133 ground ladders: 15 distinct corrections and chapter/exam parity.");
