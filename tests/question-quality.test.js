@@ -1038,3 +1038,114 @@ for (const expected of correctedPPEV117) {
   }
 }
 console.log("PASS: v117 PPE targeted wording, answer, explanation in chapter and exam copies.");
+
+const correctedPPEV118 = [
+  {
+    "stem": "In the over-the-head method, how is the SCBA laid out?",
+    "context": "Skill Drill 3-5 over-the-head",
+    "prompt": "In the specified over-the-head SCBA donning drill, how is the pack positioned before lifting it?",
+    "correct": "Cylinder resting on the floor, backplate up and valve pointing away from the firefighter",
+    "why": "The over-the-head drill starts with the SCBA cylinder resting on the ground, harness/backplate uppermost, valve directed away. The coat-method layout differs. Use the method approved for your equipment and department."
+  },
+  {
+    "stem": "What is on the front of the protective coat?",
+    "context": "The structural ensemble",
+    "prompt": "What is the purpose of the overlapping storm flap on a structural turnout coat equipped with one?",
+    "correct": "Cover the front closure and help protect the interface from heat and debris",
+    "why": "The overlapping fabric flap protects the closure area when the coat is properly fastened. It is not an airtight seal or a substitute for the closures. Follow the garment's instructions."
+  },
+  {
+    "stem": "What is a closed-circuit SCBA?",
+    "context": "Types of respiratory protection",
+    "prompt": "What distinguishes a closed-circuit SCBA from a conventional open-circuit SCBA?",
+    "correct": "It recycles exhaled breathing gas after removing carbon dioxide and replenishing oxygen",
+    "why": "A closed-circuit SCBA recirculates breathing gas, removes carbon dioxide and replenishes oxygen from an onboard source. Designs and use limitations vary; only use a device approved for the assigned hazard."
+  },
+  {
+    "stem": "Which two gases are called the silent killers?",
+    "context": "Respiratory hazards and smoke",
+    "prompt": "Which pair of common combustion-generated chemical asphyxiants can interfere with oxygen transport in the blood or oxygen use by cells?",
+    "correct": "Carbon monoxide and hydrogen cyanide",
+    "why": "Carbon monoxide interferes with oxygen carriage in the blood, while hydrogen cyanide interferes with cellular oxygen use. Both are serious smoke-inhalation hazards. An atmosphere can be dangerous without obvious sensory warning; do not rely on smell or appearance."
+  },
+  {
+    "stem": "In Skill Drill 3-7, in what direction are the straps pulled?",
+    "context": "Skill Drill 3-7 face piece",
+    "prompt": "In the specified SCBA facepiece donning drill, in which direction are the lower adjustment straps pulled?",
+    "correct": "Straight back toward the rear of the head",
+    "why": "The lower straps in this drill are tightened by pulling rearward instead of outward. The exact adjustment method depends on facepiece design; follow the manufacturer's instructions and complete the required seal check."
+  },
+  {
+    "stem": "Why must each item of protective clothing overlap the next?",
+    "context": "The structural ensemble",
+    "prompt": "Why should compatible structural turnout garments overlap at interfaces such as the wrist, waist and ankle?",
+    "correct": "To reduce exposed skin and gaps in protection as the firefighter moves",
+    "why": "Proper overlap helps maintain coverage at the junction of adjacent garments, even during normal movement. It does not make structural gear impervious to gases, heat or contaminants. Inspect fit and compatibility according to the equipment instructions."
+  },
+  {
+    "stem": "What is the order of the last three items doffed?",
+    "context": "Donning and doffing PPE",
+    "prompt": "In the specified clean-gear, turnout-clothing-only doffing practice drill, what are the last three items removed after the helmet?",
+    "correct": "Coat, then pants and boots, then hood",
+    "why": "This is the sequence in the specified clean-gear training drill. Post-incident contaminated-gear removal may require a different sequence that reduces skin contact, including approved overhead hood removal; retain required respiratory protection until removal is safe."
+  },
+  {
+    "stem": "Are air-purifying respirators suitable for firefighting operations?",
+    "context": "Types of respiratory protection",
+    "prompt": "Is an air-purifying respirator an acceptable substitute for required positive-pressure SCBA during interior structural firefighting in an IDLH atmosphere?",
+    "correct": "No, an air-purifying respirator does not provide an independent breathing-air supply",
+    "why": "Interior structural firefighting and unknown or otherwise IDLH conditions require appropriate atmosphere-supplying respiratory protection. A filter cannot supply missing oxygen. Follow incident command, atmospheric assessment and applicable respiratory-protection rules."
+  },
+  {
+    "stem": "Why does climbing stairs matter to air management?",
+    "context": "Limitations of SCBA",
+    "prompt": "Why should a firefighter allow for greater air consumption when assessing a route that requires climbing several flights of stairs?",
+    "correct": "Climbing increases physical workload and may increase both breathing rate and time required",
+    "why": "Stair climbing with PPE and equipment can require substantial exertion and increase breathing-air consumption. Monitor actual pressure and plan adequate air for travel, work and safe exit in accordance with department policy."
+  },
+  {
+    "stem": "What is required of the two EOSTIs?",
+    "context": "SCBA components",
+    "prompt": "What is the safety benefit of independent low-air warning channels, such as an audible alarm and a visual heads-up display, on an SCBA?",
+    "correct": "The wearer can receive a warning through more than one channel, reducing reliance on a single indicator",
+    "why": "Redundant warning channels help alert the user to reduced breathing-air supply and reduce dependence on a single indicator. Verify all required alarms during equipment checks and follow air-management procedures; the warnings do not add breathing air."
+  },
+  {
+    "stem": "What are the three layers of the protective coat?",
+    "context": "The structural ensemble",
+    "prompt": "Which three functional layers make up a typical structural firefighting turnout coat?",
+    "correct": "Flame-resistant outer shell, moisture barrier and thermal barrier",
+    "why": "The shell provides exterior protection, the moisture barrier helps resist liquid penetration, and the thermal barrier helps resist heat transfer. The layers work together as a certified garment system."
+  },
+  {
+    "stem": "What do gloves protect the hands from?",
+    "context": "The structural ensemble",
+    "prompt": "Which combination of hazards are structural firefighting gloves specifically designed to help protect the hands against?",
+    "correct": "Cuts, punctures and heat penetration",
+    "why": "Certified structural gloves provide limited protection against heat and mechanical hazards including cuts, abrasion and puncture. They are not a substitute for specialized electrical, chemical, respiratory or rescue protection."
+  },
+  {
+    "stem": "Why should structural firefighting equipment not be worn for wildland fires?",
+    "context": "Specialized protective clothing",
+    "prompt": "Why is PPE designed for wildland firefighting normally preferred over heavy structural turnout gear during extended wildland suppression?",
+    "correct": "Heavy insulated structural gear can trap body heat and increase heat stress during prolonged exertion",
+    "why": "Wildland PPE is selected for the assignment and conditions. Its design helps balance flame protection with heat dissipation during prolonged activity. Heavy structural gear can increase internal heat strain; follow applicable equipment requirements and incident-specific procedures."
+  },
+  {
+    "stem": "When is fit testing performed?",
+    "context": "Donning the SCBA",
+    "prompt": "Under OSHA respiratory protection rules, when is fit testing required for a tight-fitting SCBA facepiece?",
+    "correct": "Before initial use, at least annually, and when a different facepiece or relevant physical change requires retesting",
+    "why": "Fit testing is required before initial use, at least annually and when changing the facepiece's make, model, size or style. Additional testing is required when a physical change may affect fit. A routine user seal check is not a substitute for fit testing."
+  }
+];
+for (const expected of correctedPPEV118) {
+  const copies = result.filter(x=>x.stem===expected.stem && x.context===expected.context);
+  assert(copies.some(x=>x.chapter==="exam1") && copies.some(x=>x.chapter==="ch3"), expected.stem);
+  for (const x of copies) {
+    assert.equal(x.prompt,expected.prompt);
+    assert.equal(x.correct,expected.correct);
+    assert.equal(x.explanation,expected.why);
+  }
+}
+console.log("PASS: v118 PPE targeted wording, answer, explanation in chapter and exam copies.");
