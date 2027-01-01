@@ -3045,3 +3045,278 @@ for (const expected of correctedLadderV130) {
   }
 }
 console.log("PASS: v130 ground ladders: 16 distinct corrections and chapter/exam parity.");
+
+const correctedLadderV131 = [
+  {
+    "stem": "How is the 75-degree climbing angle achieved?",
+    "context": "Vertical reach and angles",
+    "prompt": "For a normal climbing angle of approximately 75 degrees, how far from the vertical support should the base of a conventional leaning ground ladder be placed?",
+    "correct": "About one-quarter of its working length",
+    "choices": [
+      "About one-quarter of its working length",
+      "About one-half of its working length",
+      "Directly against the wall",
+      "About three-quarters of its working length"
+    ],
+    "why": "The standard placement guideline is about one-quarter of the working length (the distance along the ladder from its feet to the support). Verify the actual angle and stability."
+  },
+  {
+    "stem": "Where does the ladder rest once lifted?",
+    "context": "Skill Drill 12-2: one-firefighter shoulder carry",
+    "prompt": "During the specified ground-ladder shoulder carry, which part of the firefighter supports the ladder after a safe lift?",
+    "correct": "The shoulder",
+    "choices": [
+      "The shoulder",
+      "The forearm held at waist height",
+      "The top of the helmet",
+      "The hip with no hand control"
+    ],
+    "why": "The shoulder supports the ladder during a shoulder carry, with hands maintaining control. A suitcase carry uses a different support position."
+  },
+  {
+    "stem": "What is essential when using any ladder?",
+    "context": "Ladder construction",
+    "prompt": "Whose equipment-specific instructions should a firefighter follow when selecting and operating a particular ground ladder?",
+    "correct": "The ladder manufacturer's instructions and the department's approved procedures",
+    "choices": [
+      "The ladder manufacturer's instructions and the department's approved procedures",
+      "The operator of any other ladder model regardless of design",
+      "Only the apparatus driver even if unfamiliar with the ladder",
+      "Only the ladder's last service-test label"
+    ],
+    "why": "Manufacturer guidance and department procedures determine safe use of a specific model. A service-test label is not a substitute for operating instructions."
+  },
+  {
+    "stem": "What risk does raising the ladder to shoulder height increase?",
+    "context": "Carrying ladders",
+    "prompt": "Which lifting technique helps reduce back strain when moving a ground ladder to shoulder height?",
+    "correct": "Lift with the legs and keep the load close to the body",
+    "choices": [
+      "Lift with the legs and keep the load close to the body",
+      "Lift with the back bent and legs straight",
+      "Hold the ladder as far from the body as possible",
+      "Twist at the waist while lifting the load"
+    ],
+    "why": "Use an approved coordinated lift with sound body mechanics, leg muscles and the load close to the body. Obtain help when the ladder exceeds safe handling ability."
+  },
+  {
+    "stem": "What is the three-point contact for a firefighter stepping onto a roof?",
+    "context": "Dismounting the ladder",
+    "prompt": "During a controlled transition from a climbing ladder onto a roof, which contact arrangement allows one foot to test the roof while the firefighter remains securely supported on the ladder?",
+    "correct": "Two hands and one foot on the ladder",
+    "choices": [
+      "Two hands and one foot on the ladder",
+      "Both feet and one hand placed on the ladder",
+      "One hand and one foot on the ladder",
+      "Both feet off the ladder and one hand holding it"
+    ],
+    "why": "While checking the roof with one foot, retaining two hands and the other foot on the ladder provides three points of contact. Make a controlled transition only when the roof and conditions are suitable."
+  },
+  {
+    "stem": "How does the four-firefighter flat raise begin?",
+    "context": "Skill Drill 12-12: four-firefighter flat raise",
+    "prompt": "In a four-firefighter flat-raise drill using two footers and two raising firefighters, how should the ladder be positioned at the start of the raise?",
+    "correct": "Flat with the butt ends contacting the ground",
+    "choices": [
+      "Flat with the butt ends contacting the ground",
+      "Balanced on a single beam for the whole raise",
+      "Vertical with the fly extended",
+      "With its tip supported on the building before the crew begins"
+    ],
+    "why": "In the specified flat-raise method, the ladder begins flat on the ground with the footers controlling the base and the other firefighters lifting at the tip."
+  },
+  {
+    "stem": "How are ladders often mounted on the side of an engine?",
+    "context": "Removing the ladder",
+    "prompt": "What is essential when ground ladders are stored on the side of a fire apparatus?",
+    "correct": "They are retained in designed brackets or another secure mounting arrangement",
+    "choices": [
+      "They are retained in designed brackets or another secure mounting arrangement",
+      "They are held in place only by their own weight",
+      "All ladders must be hung vertically regardless of apparatus design",
+      "They must be stored against the exhaust system"
+    ],
+    "why": "Secure ladder storage prevents movement or falling during apparatus travel. Mounting and nesting arrangements vary; use the apparatus's approved retention system."
+  },
+  {
+    "stem": "Why is achieving the proper ladder angle critical?",
+    "context": "Vertical reach and angles",
+    "prompt": "Why is the correct placement angle important for an occupied ground ladder?",
+    "correct": "It helps maintain stability and reduces the risk of the butt sliding or the ladder tipping",
+    "choices": [
+      "It helps maintain stability and reduces the risk of the butt sliding or the ladder tipping",
+      "It guarantees the building wall can support any load",
+      "It eliminates the need to check the rung locks",
+      "It increases the ladder's rated load above its manufacturer rating"
+    ],
+    "why": "A suitable angle and secure footing allow the ladder to bear its rated load safely. An improper angle can compromise stability; a good angle does not eliminate other safety checks."
+  },
+  {
+    "stem": "How do the butt firefighters grip the ladder in this drill?",
+    "context": "Skill Drill 12-12: four-firefighter flat raise",
+    "prompt": "In the four-firefighter flat-raise drill that uses two footers, why must the footers maintain a secure grip and control of the base while the tip is lifted?",
+    "correct": "To provide counterbalance and prevent unwanted movement of the butt",
+    "choices": [
+      "To provide counterbalance and prevent unwanted movement of the butt",
+      "To raise the fly while the ladder is still horizontal",
+      "To change the number of sections in the ladder",
+      "To eliminate the need for overhead hazard checks"
+    ],
+    "why": "In this specified drill the footers grip the ladder, maintain their balance and help control the base. Exact hand placement follows the local academy's approved procedure."
+  },
+  {
+    "stem": "Which ladder does the first variation of the one-firefighter flat raise apply to?",
+    "context": "One-firefighter flat raise",
+    "prompt": "In the referenced one-firefighter flat-raise drill intended for a short ground ladder, which ladder is within the drill's stated size limit?",
+    "correct": "A small ladder shorter than 14 feet",
+    "choices": [
+      "A small ladder shorter than 14 feet",
+      "A 35-foot extension ladder",
+      "A 40-foot ladder with staypoles",
+      "A 45-foot three-section extension ladder"
+    ],
+    "why": "The referenced drill is for a ground ladder shorter than 14 feet. Crew size and permitted raises depend on the ladder, department procedures and safe handling capability."
+  },
+  {
+    "stem": "What does the tip extending above the roofline provide?",
+    "context": "Ladder placement for roof access",
+    "prompt": "Why does a climbing ladder placed for roof access normally extend above the roof edge?",
+    "correct": "To provide a handhold for a controlled transition on and off the roof",
+    "choices": [
+      "To provide a handhold for a controlled transition on and off the roof",
+      "To allow the ladder to be climbed without heeling or other stabilization",
+      "To increase the maximum number of people allowed on the ladder",
+      "To provide a location for suspending a master-stream appliance"
+    ],
+    "why": "The extension above the roof gives a firefighter a useful handhold when moving between the ladder and roof. Follow the department's required extension and secure placement."
+  },
+  {
+    "stem": "How do the firefighters at the tip rotate the ladder in this drill?",
+    "context": "Skill Drill 12-11: three-firefighter flat raise",
+    "prompt": "Before climbing an extension ladder after a team raise, what should the crew confirm about the fly section?",
+    "correct": "It is correctly oriented for that ladder and procedure and locked in position",
+    "choices": [
+      "It is correctly oriented for that ladder and procedure and locked in position",
+      "It is always on the bottom during every raising technique",
+      "It is always facing the building regardless of model",
+      "It is free to retract when weight is applied"
+    ],
+    "why": "Fly orientation and raising technique depend on the ladder and department procedure. The crew must verify the approved orientation, locked fly, correct angle and stable setup before climbing."
+  },
+  {
+    "stem": "How are most ladders carried?",
+    "context": "Carrying ladders",
+    "prompt": "In the specified shoulder-carry procedure for a 24-foot extension ladder, which end is carried forward?",
+    "correct": "The butt end",
+    "choices": [
+      "The butt end",
+      "The fly tip",
+      "The middle of the ladder",
+      "The halyard pulley"
+    ],
+    "why": "In the referenced shoulder-carry drill, the butt leads while the firefighter balances the ladder and checks for obstructions. Other carries may use different orientations."
+  },
+  {
+    "stem": "Across which rung is the rope pulled tight?",
+    "context": "Skill Drill 12-7: tying the halyard",
+    "prompt": "Besides keeping the extension ladder's halyard secured after extension, why should excess rope be managed rather than left loose near the base?",
+    "correct": "To reduce the tripping or entanglement hazard",
+    "choices": [
+      "To reduce the tripping or entanglement hazard",
+      "To allow the rope to serve as a substitute for locked pawls",
+      "To increase the ladder's load rating",
+      "To change the ladder's working length"
+    ],
+    "why": "Secure the halyard and excess rope in accordance with the approved method so it does not present a trip hazard. Proper pawl engagement remains essential."
+  },
+  {
+    "stem": "How does the four-firefighter flat shoulder carry differ from the three-firefighter version?",
+    "context": "Carrying ladders",
+    "prompt": "In the specified three-firefighter flat-arm carry, two firefighters are at the tip and butt on one side. Where is the third positioned?",
+    "correct": "Near the middle on the opposite side",
+    "choices": [
+      "Near the middle on the opposite side",
+      "At the tip next to the first firefighter on the same side",
+      "At the butt on the same side",
+      "Walking behind without supporting the ladder"
+    ],
+    "why": "This three-person flat-arm drill distributes support with two members on one side and one centered on the other. A four-person carry can pair members at both ends."
+  },
+  {
+    "stem": "How many methods are there to position a roof ladder on a sloping roof?",
+    "context": "Placing a roof ladder",
+    "prompt": "When choosing a method to position a roof ladder on a sloping roof, what is the deciding safety requirement?",
+    "correct": "Use an approved method that keeps the ladder controlled and allows secure hook engagement",
+    "choices": [
+      "Use an approved method that keeps the ladder controlled and allows secure hook engagement",
+      "Use one method for all roofs even if the roof design is unsuitable",
+      "Choose whichever method requires the fewest checks",
+      "Position the hooks anywhere on the roof surface"
+    ],
+    "why": "More than one approved roof-ladder placement technique exists. The selected technique must suit the roof and ladder, maintain control, and achieve secure hook engagement."
+  },
+  {
+    "stem": "What must be ensured about the ladder before descending?",
+    "context": "Descending a ladder",
+    "prompt": "Before beginning descent on a previously placed extension access ladder, what should a firefighter recheck?",
+    "correct": "That the ladder still has secure support and the correct climbing angle",
+    "choices": [
+      "That the ladder still has secure support and the correct climbing angle",
+      "That the fly has been completely retracted",
+      "That the ladder has been turned sideways",
+      "That the bottom has moved directly against the wall"
+    ],
+    "why": "Conditions can change during an incident. Verify that the access ladder remains stable, properly positioned, and safe to descend before transferring onto it."
+  },
+  {
+    "stem": "In what lengths are folding ladders commonly available?",
+    "context": "Folding ladders",
+    "prompt": "Which range of nominal lengths is offered for the specified Duo-Safety 585-A folding attic ladder?",
+    "correct": "8 to 14 feet",
+    "choices": [
+      "8 to 14 feet",
+      "16 to 22 feet",
+      "24 to 35 feet",
+      "40 to 45 feet"
+    ],
+    "why": "The 585-A folding attic ladder is offered in several nominal lengths from 8 to 14 feet. Other folding ladder designs and manufacturers can offer different sizes."
+  },
+  {
+    "stem": "Who ties the halyard at the end of this drill?",
+    "context": "Skill Drill 12-9: two-firefighter flat raise",
+    "prompt": "In the specified two-firefighter flat-raise drill, who ties the halyard after the extension ladder is positioned?",
+    "correct": "The firefighter on the inside, between the ladder and the structure",
+    "choices": [
+      "The firefighter on the inside, between the ladder and the structure",
+      "The firefighter outside the ladder on the side away from the structure",
+      "Both team members must tie it simultaneously",
+      "The first firefighter who climbs the ladder"
+    ],
+    "why": "In this referenced two-person drill, the inside firefighter secures the halyard. Other procedures may assign the task differently; confirm the crew's training and locked fly."
+  },
+  {
+    "stem": "What does the firefighter locate first?",
+    "context": "Skill Drill 12-2: one-firefighter shoulder carry",
+    "prompt": "When preparing a one-firefighter shoulder carry of a ground ladder, which part of the ladder should the firefighter identify first for controlled handling?",
+    "correct": "Its balance point near the middle",
+    "choices": [
+      "Its balance point near the middle",
+      "The sharp butt spur as the main lifting point",
+      "The top rung regardless of ladder length",
+      "The halyard as the main lifting handle"
+    ],
+    "why": "Find the balance point, generally near the center, before the trained lift and carry. Actual balance can vary with ladder design and section configuration."
+  }
+];
+for (const expected of correctedLadderV131) {
+  const copies = result.filter(x=>x.stem===expected.stem && x.context===expected.context);
+  assert(copies.some(x=>x.chapter==="exam1") && copies.some(x=>x.chapter==="ch12"), expected.stem);
+  for (const x of copies) {
+    assert.equal(x.prompt,expected.prompt);
+    assert.equal(x.correct,expected.correct);
+    assert.equal(x.explanation,expected.why);
+    assert.equal(x.choices.map(c=>c.text).slice().sort().join("\n"),expected.choices.slice().sort().join("\n"));
+    assert.equal(x.choices.filter(c=>c.isCorrect).length,1);
+  }
+}
+console.log("PASS: v131 ground ladders: 20 distinct corrections and chapter/exam parity.");
