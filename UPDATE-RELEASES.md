@@ -186,3 +186,9 @@ Since version 111, every round is snapshotted when it starts and keeps its origi
 - Nineteen original revisions clarify clothing versus respiratory protection, SCBA thermal damage and exhalation valve function, emergency breathing support, turnout coat construction, role-specific extrication PPE, reserve air, and wildland footwear. Six more questions individually source-checked.
 - Public references: OSHA 1910.134, NIST facepiece lens thermal exposure research, NIOSH and CDC, ATSDR PAHs, manufacturer documentation, MESC fifth-edition skill drills, NWCG, and department extrication directives. Equipment and incident-specific choices are scoped.
 - Stable question identity, exact 100-item allocations, optional upgrade flow and saved progress preserved.
+
+## Version 126.0 — FF1 SCBA inspection, cleaning and maintenance
+
+- Twelve original revisions sharpen seal interference, coat-method clearance, operational indicators, routine cylinder change, fill-station training and recordkeeping, contamination control, model-specific cleaning and the legacy NFPA 1404/2026 NFPA 1400 distinction. Seven other questions individually source-checked.
+- NJ Division of Fire Safety Model Respiratory Protection Program (Reference Booklet 6), OSHA 1910.134, manufacturer instructions, NIOSH and MESC fifth-edition skill drills support the revisions.
+- Existing raw question identities, exact 100-question exam allocations, optional update flow and saved progress retained.

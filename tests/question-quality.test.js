@@ -2008,3 +2008,174 @@ for (const expected of correctedPPEV125) {
   }
 }
 console.log("PASS: v125 PPE, SCBA, respiratory hazards: 19 distinct corrections and chapter/exam parity.");
+
+const correctedPPEV126 = [
+  {
+    "stem": "In the coat method, what must you be mindful of while swinging the SCBA?",
+    "context": "Skill Drill 3-6 coat method",
+    "prompt": "When lifting and positioning an SCBA using the coat-method drill, what should you check before swinging the unit onto your shoulder?",
+    "correct": "Clearance from nearby people and objects",
+    "choices": [
+      "Clearance from nearby people and objects",
+      "Whether the waist belt has already been fully tightened around the body",
+      "Whether the facepiece lens has been covered with a cloth",
+      "Whether the cylinder has been released from its retention system"
+    ],
+    "why": "The SCBA is a substantial load. Ensure adequate clearance so the pack does not strike people or nearby objects during the movement. Follow the approved donning technique and maintain control of the pack."
+  },
+  {
+    "stem": "What is not permitted in the face piece seal area?",
+    "context": "Donning the SCBA",
+    "prompt": "Which condition involving facial hair is prohibited when using a tight-fitting SCBA facepiece?",
+    "correct": "Hair that lies between the sealing surface and the face or interferes with valve operation",
+    "choices": [
+      "Hair that lies between the sealing surface and the face or interferes with valve operation",
+      "Hair elsewhere on the head that does not interfere with the seal or valve",
+      "A correctly installed manufacturer-approved nose cup",
+      "An intact exhalation valve that operates correctly"
+    ],
+    "why": "Facial hair must not interfere with the facepiece seal or valves. Other items, including a hood or eyewear, also must not interfere with the seal. Perform the required user seal check every time the respirator is donned."
+  },
+  {
+    "stem": "In Skill Drill 3-10, how is the air cylinder valve closed?",
+    "context": "Skill Drill 3-10 operational inspection",
+    "prompt": "During a routine operational SCBA inspection, how do you shut off the cylinder supply on an SCBA equipped with a rotary cylinder valve?",
+    "correct": "Close the cylinder valve using its handwheel as specified by the manufacturer",
+    "choices": [
+      "Close the cylinder valve using its handwheel as specified by the manufacturer",
+      "Press the regulator air-saver switch instead of closing the cylinder valve",
+      "Release the cylinder retention latch while the unit remains pressurized",
+      "Use the purge control as a substitute for closing the cylinder valve"
+    ],
+    "why": "The cylinder valve controls the cylinder's supply. Close it according to the unit's instructions and follow the approved depressurization procedure before disconnecting components. The air-saver switch and purge control have different functions."
+  },
+  {
+    "stem": "In Skill Drill 3-10, which two displays are checked for proper operation?",
+    "context": "Skill Drill 3-10 operational inspection",
+    "prompt": "During SCBA operational inspection, which pair checks the wearer-facing air-status display and the warning for inadequate electronic battery power?",
+    "correct": "Heads-up display and low-battery indicator",
+    "choices": [
+      "Heads-up display and low-battery indicator",
+      "Cylinder gauge and remote pressure gauge",
+      "Low-air alarm and cylinder retention latch",
+      "Purge control and facepiece straps"
+    ],
+    "why": "On equipment with these features, verify the heads-up display and battery warning operation during the manufacturer's functional check. Also check pressure gauges, low-air alarm, PASS and other required functions; they are not excluded."
+  },
+  {
+    "stem": "Why is proper training important when refilling cylinders?",
+    "context": "SCBA inspection and maintenance",
+    "prompt": "Why must an SCBA fill station be operated only by personnel trained on that system?",
+    "correct": "Incorrect handling of high-pressure breathing-air cylinders can cause serious injury if equipment fails",
+    "choices": [
+      "Incorrect handling of high-pressure breathing-air cylinders can cause serious injury if equipment fails",
+      "A successful annual facepiece fit test qualifies the wearer to operate any fill station",
+      "The automatic fill controls eliminate the need for operator inspection or training",
+      "Matching the connector and cylinder color establishes that a cylinder is safe to refill"
+    ],
+    "why": "The stored energy in a high-pressure cylinder makes cylinder failure dangerous. Training includes prefill inspection, approved breathing-air quality, safe fill-station operation, manufacturer instructions and recordkeeping. Do not fill damaged, out-of-test or otherwise unsuitable cylinders."
+  },
+  {
+    "stem": "In Skill Drill 3-13, what three items go on the fill record form?",
+    "context": "Skill Drill 3-13 refilling",
+    "prompt": "Why is completing required fill-station records important when an SCBA cylinder is refilled?",
+    "correct": "It documents cylinder/fill activity for accountability and helps verify the department's required checks",
+    "choices": [
+      "It documents cylinder/fill activity for accountability and helps verify the department's required checks",
+      "It makes inspection of the cylinder unnecessary",
+      "It allows the operator to ignore the cylinder's required test interval",
+      "It replaces fill-station training and manufacturer instructions"
+    ],
+    "why": "The NJ model respiratory protection program includes recordkeeping in fill-station training. Complete the department's required records accurately; specific form fields may vary. The records do not replace cylinder inspection or safe filling procedures."
+  },
+  {
+    "stem": "What must a firefighter working alone do to replace an air cylinder?",
+    "context": "SCBA inspection and maintenance",
+    "prompt": "For the routine cylinder-replacement drill performed by one firefighter on a confirmed safe work surface, how should the SCBA be positioned before the cylinder is changed?",
+    "correct": "Remove the carrying harness from the body and set it securely on a suitable floor or bench",
+    "choices": [
+      "Remove the carrying harness from the body and set it securely on a suitable floor or bench",
+      "Keep the SCBA on the body and remove the pressurized cylinder",
+      "Suspend the SCBA from a loose shoulder strap",
+      "Use the emergency air-sharing system as a routine cylinder-change method"
+    ],
+    "why": "This drill places the SCBA on a stable work surface before the approved cylinder replacement. Perform routine cylinder changes outside hazardous atmospheres, using the manufacturer and department procedures."
+  },
+  {
+    "stem": "Which items are easy to forget when cleaning PPE?",
+    "context": "Inspecting and cleaning PPE",
+    "prompt": "After structural firefighting, which additional protective items should be included in contamination-control and manufacturer-approved cleaning, not just the turnout coat and pants?",
+    "correct": "Helmet, hood, gloves and boots",
+    "choices": [
+      "Helmet, hood, gloves and boots",
+      "Helmet and hood only, because gloves and boots do not collect contaminants",
+      "Gloves and boots only, because the helmet and hood are shielded from smoke",
+      "Only visibly soiled accessories, because contamination is always visible"
+    ],
+    "why": "Contaminants can be present on the protective helmet, hood, gloves and boots as well as turnout clothing and SCBA. Address the entire affected ensemble using approved contamination reduction, cleaning and inspection methods."
+  },
+  {
+    "stem": "In Skill Drill 3-14, what is done while rinsing the unit?",
+    "context": "Skill Drill 3-14 cleaning",
+    "prompt": "While performing the initial rinse in the specified SCBA cleaning drill, what additional inspection should be performed before further cleaning?",
+    "correct": "Look for signs of damage to the apparatus from previous use",
+    "choices": [
+      "Look for signs of damage to the apparatus from previous use",
+      "Test the unit by intentionally allowing water into its air passages",
+      "Remove a pressurized high-pressure connection",
+      "Assume that a clean-looking unit has no damage"
+    ],
+    "why": "The described drill includes inspecting for damage during initial cleaning. Use the manufacturer's approved cleaning method, avoid water intrusion, and remove damaged or malfunctioning equipment from service for appropriate evaluation."
+  },
+  {
+    "stem": "Which NFPA standard sets the requirements for an SCBA training program?",
+    "context": "SCBA inspection and maintenance",
+    "prompt": "Which legacy NFPA standard, titled Standard for Fire Service Respiratory Protection Training, was used before its consolidation into NFPA 1400?",
+    "correct": "NFPA 1404",
+    "choices": [
+      "NFPA 1404",
+      "NFPA 1550",
+      "NFPA 1970",
+      "NFPA 1010"
+    ],
+    "why": "NFPA 1404 was the standalone respiratory protection training standard. NFPA consolidated it into NFPA 1400, Standard on Fire Service Training. The appropriate exam edition and jurisdictional adoption matter; follow the applicable training program."
+  },
+  {
+    "stem": "In Skill Drill 3-9, what is checked on the face piece?",
+    "context": "Skill Drill 3-9 visual inspection",
+    "prompt": "During a visual inspection of an SCBA facepiece equipped with a nose cup, what should you inspect before use?",
+    "correct": "Condition of the lens, worn or damaged components, and the presence and condition of the nose cup",
+    "choices": [
+      "Condition of the lens, worn or damaged components, and the presence and condition of the nose cup",
+      "Only the date of the last formal fit test",
+      "Only the cylinder gauge reading",
+      "Only the head harness strap length without checking the lens or other parts"
+    ],
+    "why": "Inspect the facepiece lens and all necessary parts for wear or damage, including the nose cup on models that require it, according to manufacturer instructions. Check the head harness and other components too, and perform the prescribed fit and seal checks."
+  },
+  {
+    "stem": "How is the face piece cleaned after a fire?",
+    "context": "SCBA inspection and maintenance",
+    "prompt": "Which approach is appropriate for cleaning and disinfecting an SCBA facepiece after a fire?",
+    "correct": "Use the manufacturer-approved cleaning/disinfection process and compatible solutions while protecting the lens and valves",
+    "choices": [
+      "Use the manufacturer-approved cleaning/disinfection process and compatible solutions while protecting the lens and valves",
+      "Use an abrasive pad to remove soot from the lens",
+      "Clean only the outside with a dry cloth and skip disinfection when required",
+      "Immerse the entire SCBA including the regulator regardless of manufacturer instructions"
+    ],
+    "why": "Clean and disinfect according to the respirator manufacturer's instructions and the department program. Mild compatible detergent, rinsing and appropriate disinfectant may be specified; protect the lens and components, and do not submerge equipment not approved for immersion. Inspect before returning to service."
+  }
+];
+for (const expected of correctedPPEV126) {
+  const copies = result.filter(x=>x.stem===expected.stem && x.context===expected.context);
+  assert(copies.some(x=>x.chapter==="exam1") && copies.some(x=>x.chapter==="ch3"), expected.stem);
+  for (const x of copies) {
+    assert.equal(x.prompt,expected.prompt);
+    assert.equal(x.correct,expected.correct);
+    assert.equal(x.explanation,expected.why);
+    assert.equal(x.choices.map(c=>c.text).slice().sort().join("\n"),expected.choices.slice().sort().join("\n"));
+    assert.equal(x.choices.filter(c=>c.isCorrect).length,1);
+  }
+}
+console.log("PASS: v126 PPE, SCBA, respiratory hazards: 12 distinct corrections and chapter/exam parity.");
