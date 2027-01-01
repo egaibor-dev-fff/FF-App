@@ -161,3 +161,10 @@ Since version 111, every round is snapshotted when it starts and keeps its origi
 
 - Revised four questions on PPE and SCBA load, extrication clothing selection, fuel-dependent smoke toxicity, and compact tool terminology.
 - Raw question identity, all exam allocations, saved-progress schema and optional update behavior preserved.
+
+## Version 122.0 — FF1 webbing sling drag question fairness
+
+- Rewrote the reported ambiguous emergency-drag item and its related hand-placement item in Chapter 17 and FF Exam 1. The sling secures the upper body; hand placement can help protect the head. The updated choices distinguish these functions and do not imply that a sling guarantees spinal immobilization.
+- Source corroboration: Illinois Office of the State Fire Marshal, Basic Operations Firefighter practical task book, NFPA 1010 (2024), 6.3.9-5, webbing sling drag (page 71): https://sfm.illinois.gov/content/dam/soi/en/web/sfm/sfmdocuments/documents/pse/practical-task-books/basicoperationsfirefighter-NFPA1010-24.pdf#page=72 . Also San Diego Fire-Rescue Department Search & Rescue drill manual, page 18-26: https://exams.sdfdtraining.com/firefighter/res/manuals/Drill_Manual/Chapter_18--Search_and_Rescue.pdf#page=30 . These are corroborating sources, not a claim about exact NJ exam wording.
+- Raw question identities, all exam allocations, saved-progress schema, and optional update behavior preserved. New rounds show the revised questions; existing exam snapshots retain their original wording and score.
+- Test harness now recognizes the archived public v107 audit snapshot and preserves the completed-PPE-batch assertion for later audit ledgers; no private audit data is published.

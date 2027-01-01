@@ -2,8 +2,8 @@
    Version 112 is a one-time recovery for the broken v111 Safari navigation:
    it activates only after a complete, verified install, without reloading
    existing documents or touching their localStorage/IndexedDB progress. */
-const VERSION = "v121";
-const APP_VERSION = "121.0";
+const VERSION = "v122";
+const APP_VERSION = "122.0";
 const SHELL_CACHE = `ff-study-coach-shell-${VERSION}`;
 const DATA_CACHE = "ff-study-coach-data";
 const FONT_CACHE = "ff-study-coach-fonts";
