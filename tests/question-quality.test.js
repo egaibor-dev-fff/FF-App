@@ -3320,3 +3320,226 @@ for (const expected of correctedLadderV131) {
   }
 }
 console.log("PASS: v131 ground ladders: 20 distinct corrections and chapter/exam parity.");
+
+const correctedLadderV132 = [
+  {
+    "stem": "What is a maintenance hole?",
+    "context": "Non-firefighting uses",
+    "prompt": "What is a maintenance hole, also called a utility manhole?",
+    "correct": "A ground-level opening providing access to underground utility systems",
+    "choices": [
+      "A ground-level opening providing access to underground utility systems",
+      "A roof opening cut specifically for ventilation",
+      "An attic opening in a building's ceiling",
+      "A window opening used for ladder rescue"
+    ],
+    "why": "A maintenance hole provides access to underground utility infrastructure for inspection or maintenance. Confined-space entry precautions may apply."
+  },
+  {
+    "stem": "How are the hooks released from the peak during removal?",
+    "context": "Skill Drill 12-15: deploying a roof ladder",
+    "prompt": "When retrieving a roof ladder that is secured by hooks at a pitched roof's ridge, what must happen before the ladder is brought back down?",
+    "correct": "Disengage the hooks using the approved removal method while controlling the ladder",
+    "choices": [
+      "Disengage the hooks using the approved removal method while controlling the ladder",
+      "Pull the ladder down the slope with its hooks still engaged",
+      "Release the ladder so it slides down without control",
+      "Stand on the roof ladder while its hooks are disengaged"
+    ],
+    "why": "Reverse the approved roof-ladder placement operation, keeping control and disengaging the ridge hooks before removing the ladder. Use the designated crew and safe working position."
+  },
+  {
+    "stem": "Which ladders must a truck company's 115 feet include?",
+    "context": "Ground ladder requirements",
+    "prompt": "Under the older NFPA 1901 aerial-apparatus 115-foot ground-ladder complement, which types were included?",
+    "correct": "Two roof ladders, two extension ladders and one folding ladder",
+    "choices": [
+      "Two roof ladders, two extension ladders and one folding ladder",
+      "One roof ladder, one extension ladder and one folding ladder",
+      "Two folding ladders and one roof ladder only",
+      "One combination ladder of 12 feet or longer"
+    ],
+    "why": "The legacy NFPA 1901 aerial-apparatus complement specified 115 feet with at least two roof ladders, two extension ladders and one folding ladder. NFPA 1900 consolidated NFPA 1901; current requirements and recommendations must be checked against the applicable edition and local specifications."
+  },
+  {
+    "stem": "What do engine and truck company apparatus usually carry?",
+    "context": "Selecting the ladder",
+    "prompt": "Why are several types and lengths of ground ladders commonly carried on engine and truck company apparatus?",
+    "correct": "Different assignments and access heights require different ladder selections",
+    "choices": [
+      "Different assignments and access heights require different ladder selections",
+      "A single ladder length is required for every building",
+      "Every ground ladder is intended only for roof work",
+      "All ladders have identical reach at the same nominal length"
+    ],
+    "why": "Apparatus commonly carry a selection of roof, extension, straight or folding ladders suited to local needs. Select the ladder appropriate to the assignment."
+  },
+  {
+    "stem": "How should the back be held during descent?",
+    "context": "Descending a ladder",
+    "prompt": "What body position is generally recommended during controlled ascent or descent of a ground ladder?",
+    "correct": "Remain nearly upright, centered and facing the ladder",
+    "choices": [
+      "Remain nearly upright, centered and facing the ladder",
+      "Lean far back away from the ladder",
+      "Press the face against the rungs",
+      "Turn the body sideways to the beams throughout the climb"
+    ],
+    "why": "A nearly upright, centered position and controlled contact help keep the ladder stable. Maintain three points of contact and adjust to conditions and trained technique."
+  },
+  {
+    "stem": "What should firefighters practice?",
+    "context": "PPE and ladders",
+    "prompt": "How should firefighters practice ladder evolutions intended for fireground use?",
+    "correct": "Wear the PPE required for the exercise and expected assignment",
+    "choices": [
+      "Wear the PPE required for the exercise and expected assignment",
+      "Remove gloves whenever the ladder is heavy",
+      "Practice only without turnout gear so there is no added weight",
+      "Skip eye protection when lifting the ladder"
+    ],
+    "why": "Practice with the required protective equipment so the crew is familiar with handling ladders while equipped. Follow the training site's and department's PPE requirements."
+  },
+  {
+    "stem": "What does the third firefighter do in a three-firefighter flat raise?",
+    "context": "Three- and four-firefighter raises",
+    "prompt": "In the Monmouth County Fire Academy three-firefighter flat-raise procedure, what is the role of the two firefighters at the tip?",
+    "correct": "Work together to raise the ladder while a third firefighter controls the base",
+    "choices": [
+      "Work together to raise the ladder while a third firefighter controls the base",
+      "Both hold the butt while the third lifts the tip alone",
+      "Extend the fly while the ladder is on the ground",
+      "Stand clear while only the footer lifts the ladder"
+    ],
+    "why": "The referenced New Jersey academy procedure assigns the base to the foot firefighter and the two tip firefighters coordinate the raise using the beams. Other approved drills may differ."
+  },
+  {
+    "stem": "Around how many rungs is the excess halyard rope wrapped?",
+    "context": "Skill Drill 12-7: tying the halyard",
+    "prompt": "In the North Carolina Office of State Fire Marshal's specified halyard-securing drill, which knot is used on the ladder rung?",
+    "correct": "Clove hitch",
+    "choices": [
+      "Clove hitch",
+      "Bowline",
+      "Sheet bend",
+      "Figure-eight on a bight"
+    ],
+    "why": "The referenced approved drill uses a clove hitch on the rung to secure the halyard. Other approved halyard-securing methods vary; always verify the pawls independently."
+  },
+  {
+    "stem": "How should weight be arranged on a ladder?",
+    "context": "Climbing the ladder",
+    "prompt": "When more than one firefighter is permitted on a ground ladder, what load-management principle applies?",
+    "correct": "Follow the rated total load, spacing and occupancy limits for that ladder and setup",
+    "choices": [
+      "Follow the rated total load, spacing and occupancy limits for that ladder and setup",
+      "Concentrate all personnel at the same rung",
+      "Count firefighters but ignore the weight of their equipment",
+      "Assume every ladder supports an unlimited number of firefighters if heeled"
+    ],
+    "why": "Personnel, equipment and other loads must remain within the ladder's rating and approved occupancy limits. Follow manufacturer and department guidance on spacing, angle and placement."
+  },
+  {
+    "stem": "Which ladder material is less frequently used in the fire service?",
+    "context": "Ladder construction",
+    "prompt": "Which fire-service ground-ladder side-rail material has nonconductive properties when clean and dry, although electrical hazards still require precautions?",
+    "correct": "Fiberglass",
+    "choices": [
+      "Fiberglass",
+      "Aluminum",
+      "Steel",
+      "Copper"
+    ],
+    "why": "Fiberglass side rails offer reduced conductivity compared with metal rails, but contamination, moisture and conductive ladder components can introduce electrical hazards. Always follow electrical clearance and department safety procedures."
+  },
+  {
+    "stem": "What do ladders provide during roof operations?",
+    "context": "Uses of ladders",
+    "prompt": "What is a key purpose of a correctly secured roof ladder on a suitable pitched roof?",
+    "correct": "Provide supported footing and distribute the firefighter's weight over the roof surface",
+    "choices": [
+      "Provide supported footing and distribute the firefighter's weight over the roof surface",
+      "Create the ventilation opening without tools",
+      "Guarantee a weakened roof cannot collapse",
+      "Replace the climbing ladder for access from the ground"
+    ],
+    "why": "A properly placed roof ladder provides footing along the slope and helps distribute weight. It does not make an unstable roof safe or replace the need for roof assessment."
+  },
+  {
+    "stem": "Which other apparatus also carry ladders?",
+    "context": "Selecting the ladder",
+    "prompt": "When a rescue unit or mobile water supply apparatus arrives at an incident, how should personnel determine what ground ladders are available?",
+    "correct": "Check the apparatus inventory rather than assume all apparatus have the same ladders",
+    "choices": [
+      "Check the apparatus inventory rather than assume all apparatus have the same ladders",
+      "Assume all rescue units and water tankers carry the aerial-truck ladder complement",
+      "Assume no support apparatus can carry a ground ladder",
+      "Assume ladder length is determined by water-tank capacity"
+    ],
+    "why": "Support apparatus equipment is selected for its role and local needs; some may carry ground ladders but their selection is not universal. Verify actual inventory and request the needed resource."
+  },
+  {
+    "stem": "What might make the rungs slippery?",
+    "context": "Descending a ladder",
+    "prompt": "Which weather-related condition should a firefighter check for when preparing to descend a ground ladder?",
+    "correct": "Wet or icy rungs that reduce traction",
+    "choices": [
+      "Wet or icy rungs that reduce traction",
+      "A change in the ladder's rated load label",
+      "A new color on the apparatus mounting rack",
+      "The number of sections used in a clear, dry ladder"
+    ],
+    "why": "Rain, freezing conditions and other contaminants can make rungs slippery. Check footing and use controlled contact with the ladder."
+  },
+  {
+    "stem": "What is the first step in using a ladder?",
+    "context": "Using ground ladders",
+    "prompt": "Before taking a ground ladder off the apparatus, what should the crew determine for the assignment?",
+    "correct": "The appropriate ladder type and usable reach",
+    "choices": [
+      "The appropriate ladder type and usable reach",
+      "Only the easiest ladder to remove from the rack",
+      "Only the color of the ladder's identification marking",
+      "Which halyard to tie before selecting the ladder"
+    ],
+    "why": "Select the appropriate ladder using task, target height, access, and safe setup requirements, then remove, carry and raise it using the trained method."
+  },
+  {
+    "stem": "What does a ladder belt have attached to it?",
+    "context": "Working from a ladder",
+    "prompt": "What type of attachment may an approved firefighter ladder-positioning belt use to connect to the ladder?",
+    "correct": "A compatible locking carabiner or positioning hook",
+    "choices": [
+      "A compatible locking carabiner or positioning hook",
+      "A roof hook permanently attached to the ladder's tip",
+      "An unsecured piece of halyard rope",
+      "A swiveling butt plate"
+    ],
+    "why": "Some ladder-positioning belts are equipped with a locking carabiner or purpose-designed positioning hook. They must be used as rated and approved; a positioning belt is not automatically a fall-arrest or life-safety harness."
+  },
+  {
+    "stem": "What are the top and bottom surfaces of an I-beam ladder also called?",
+    "context": "I-beam ladders",
+    "prompt": "In a trussed ground-ladder beam, what are the two lengthwise members joined by truss blocks called?",
+    "correct": "Rails",
+    "choices": [
+      "Rails",
+      "Pawls",
+      "Halyards",
+      "Spurs"
+    ],
+    "why": "The upper and lower rails of a trussed beam are connected by blocks or other structural supports. In an I-shaped cross-section, the two outer portions are called flanges and the connecting center portion is the web."
+  }
+];
+for (const expected of correctedLadderV132) {
+  const copies = result.filter(x=>x.stem===expected.stem && x.context===expected.context);
+  assert(copies.some(x=>x.chapter==="exam1") && copies.some(x=>x.chapter==="ch12"), expected.stem);
+  for (const x of copies) {
+    assert.equal(x.prompt,expected.prompt);
+    assert.equal(x.correct,expected.correct);
+    assert.equal(x.explanation,expected.why);
+    assert.equal(x.choices.map(c=>c.text).slice().sort().join("\n"),expected.choices.slice().sort().join("\n"));
+    assert.equal(x.choices.filter(c=>c.isCorrect).length,1);
+  }
+}
+console.log("PASS: v132 ground ladders: 16 distinct corrections and chapter/exam parity.");

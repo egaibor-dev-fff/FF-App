@@ -222,3 +222,9 @@ Since version 111, every round is snapshotted when it starts and keeps its origi
 - Twenty original question revisions clarify normal placement angle, carry technique, roof transitions, apparatus storage, halyard management, crew roles and attic ladder model ranges. Thirteen additional questions were individually source-checked.
 - Monmouth County Fire Academy NJ ladder guidance, Illinois State Fire Marshal NFPA 1010 task mapping, New Hampshire Fire Academy training, Fresno fire-service ladder guide, OSHA and manufacturer instructions.
 - Stable raw question identities, exact 100-question allocations, optional upgrade flow and saved progress preserved.
+
+## Version 132.0 — FF1 ground ladders — handling, placement and safety
+
+- Sixteen original question revisions clarify legacy aerial ladder complement, New Jersey flat-raise assignments, ladder materials, protective equipment, rescue equipment and storage, roof ladder control and safe loading. Nine additional questions were individually source-checked.
+- Monmouth County Fire Academy NJ ladder guidance, Illinois State Fire Marshal NFPA 1010 task mapping, New Hampshire Fire Academy training, Fresno fire-service ladder guide, OSHA and manufacturer instructions.
+- Stable raw question identities, exact 100-question allocations, optional upgrade flow and saved progress preserved.
