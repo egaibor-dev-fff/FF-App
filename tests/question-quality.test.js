@@ -655,3 +655,296 @@ for (const expected of correctedSearchRescueV115) {
   }
 }
 console.log("PASS: v115 targeted Search and Rescue wording, answers and explanations in chapter and exam copies.");
+
+const correctedPPEV116 = [
+  {
+    "stem": "Why is a large face piece leak dangerous?",
+    "context": "SCBA components",
+    "prompt": "Why is a major leak around an SCBA facepiece dangerous in a hazardous atmosphere?",
+    "correct": "It can compromise respiratory protection and waste the limited breathing-air supply",
+    "why": "A properly fitted facepiece is essential to respiratory protection. A major leak can allow contaminants to enter and can waste breathing air. Follow your department's SCBA emergency procedures and leave the hazardous atmosphere."
+  },
+  {
+    "stem": "What is done after the helmet is donned?",
+    "context": "Donning and doffing PPE",
+    "prompt": "During a structural PPE readiness check, which finding requires correction before entering a hazardous area?",
+    "correct": "The neck area is exposed because the coat collar and hood are not secured correctly",
+    "why": "The hood and coat collar must work together to protect the neck. Follow the approved donning sequence and check that closures and overlapping areas are properly positioned before entry."
+  },
+  {
+    "stem": "What do boots protect the feet and ankles from?",
+    "context": "The structural ensemble",
+    "prompt": "Which combination describes hazards against which certified structural firefighting boots provide protection?",
+    "correct": "Heat, moisture, sole punctures and toe impacts",
+    "why": "Structural firefighting footwear provides limited thermal and moisture protection and incorporates protective features such as puncture-resistant soles and reinforced toe areas. It reduces injury risk rather than guaranteeing prevention."
+  },
+  {
+    "stem": "In Skill Drill 3-1, how is the helmet placed on the head?",
+    "context": "Skill Drill 3-1 and 3-2",
+    "prompt": "Which helmet features must be checked during structural firefighting PPE donning?",
+    "correct": "Ear protection is deployed and the chin strap is properly adjusted and secured",
+    "why": "The helmet should fit correctly, with the chin strap secured and ear protection deployed according to the approved equipment and donning procedure."
+  },
+  {
+    "stem": "Which small tools are listed as additional personal equipment?",
+    "context": "The structural ensemble",
+    "prompt": "Which set is made up of examples of compact personal tools that may be carried in a turnout pocket when department policy and equipment design permit?",
+    "correct": "Webbing, a small multi-tool and door wedges",
+    "why": "Compact equipment may be carried in approved pockets if it can be secured without interfering with PPE, movement or safety. The exact inventory follows department procedures."
+  },
+  {
+    "stem": "Which of these produces an oxygen-deficient or toxic atmosphere besides a fire?",
+    "context": "Respiratory hazards",
+    "prompt": "How can decomposing organic material create a respiratory hazard in a confined space even when no fire is present?",
+    "correct": "Decomposition can use up oxygen and release hazardous gases",
+    "why": "Organic decay can consume oxygen and generate gases such as carbon dioxide or hydrogen sulfide. Either oxygen deficiency or gaseous contamination can make the atmosphere dangerous; atmospheric testing and appropriate protection are necessary."
+  },
+  {
+    "stem": "Which NFPA standard covers protective ensembles for structural and proximity firefighting?",
+    "context": "The structural ensemble",
+    "prompt": "Which consolidated NFPA standard covers structural and proximity firefighting protective ensembles, open-circuit SCBA and PASS equipment?",
+    "correct": "NFPA 1970",
+    "why": "NFPA 1970 consolidates the former NFPA 1971, 1975, 1981 and 1982 standards. The initial consolidated edition is identified as the 2025 edition; it was issued in 2024. Follow the edition adopted by your authority having jurisdiction."
+  },
+  {
+    "stem": "What does the ensemble absorb that later becomes a hazard?",
+    "context": "Limitations of SCBA",
+    "prompt": "Why can contaminated structural turnout gear create an inhalation hazard after a fire even when it is no longer being worn?",
+    "correct": "Volatile and semivolatile chemicals retained on or in the gear may be released into the surrounding air",
+    "why": "Smoke can leave hazardous chemicals on and within gear. Some of these chemicals may enter the surrounding air after the incident; particles can also transfer to skin or other surfaces. Follow approved cleaning, handling and storage procedures."
+  },
+  {
+    "stem": "Which of these appears on the list of additional personal equipment?",
+    "context": "PPE and SCBA",
+    "prompt": "Which optional approved equipment is designed to help a firefighter transmit and receive voice communications while wearing a helmet?",
+    "correct": "A compatible headset with microphone and speaker connected to a radio or intercom",
+    "why": "A compatible communications headset can route voice audio and microphone signals; transmission controls vary by system. Use approved equipment without compromising PPE fit or function."
+  },
+  {
+    "stem": "What is controlled breathing?",
+    "context": "Limitations of SCBA",
+    "prompt": "What is the purpose of practicing controlled breathing during SCBA training?",
+    "correct": "To manage breathing rate and use the available air efficiently without ignoring exit and reserve requirements",
+    "why": "Controlled breathing helps manage breathing rate and air consumption. Practice the approved technique during training, keep monitoring air supply and follow the department's air-management and exit procedures."
+  },
+  {
+    "stem": "What is true of synthetic materials in a fire?",
+    "context": "PPE and SCBA",
+    "prompt": "Why can modern synthetic-content upholstered furnishings be a major concern during an interior residential fire?",
+    "correct": "Some can contribute to rapid fire growth and sharply reduce available escape time",
+    "why": "Fire research has demonstrated rapid growth in some modern furnishings. Actual burning behavior depends on the materials, construction, ignition and ventilation; never assume all synthetics behave the same or that visible smoke indicates a safe atmosphere."
+  },
+  {
+    "stem": "Which signs and symptoms indicate carbon monoxide toxicity?",
+    "context": "Respiratory hazards",
+    "prompt": "A firefighter has headache, nausea and confusion after a possible smoke exposure. Which statement is most accurate about carbon monoxide?",
+    "correct": "These symptoms are consistent with possible CO poisoning and require prompt medical evaluation",
+    "why": "Carbon monoxide poisoning may cause headache, nausea, vomiting, dizziness and altered mental status. Symptoms alone do not confirm the diagnosis; follow emergency medical protocols and obtain appropriate evaluation."
+  },
+  {
+    "stem": "What does the helmet protect the firefighter from?",
+    "context": "The structural ensemble",
+    "prompt": "What is a primary protective function of a structural firefighting helmet?",
+    "correct": "Reduce the risk of head injury from impact and falling debris",
+    "why": "Structural helmets reduce impact-related head injury. Use compatible eye and face protection as required; the helmet does not substitute for respiratory protection or other PPE."
+  },
+  {
+    "stem": "Which part of the helmet must be properly adjusted?",
+    "context": "PPE and SCBA",
+    "prompt": "Why must the chin strap on a structural firefighting helmet be properly secured?",
+    "correct": "To help keep the helmet correctly positioned during movement and impact",
+    "why": "A properly adjusted chin strap helps keep the helmet securely positioned. Helmet suspension and other adjustable features must also be fitted according to manufacturer instructions."
+  },
+  {
+    "stem": "What does the air cylinder pressure gauge show?",
+    "context": "SCBA components",
+    "prompt": "What does the cylinder-mounted pressure gauge on an SCBA directly indicate?",
+    "correct": "The current pressure of the breathing air in the cylinder",
+    "why": "The gauge indicates cylinder pressure, which helps assess the remaining air supply. Actual service time depends on workload, breathing rate and equipment characteristics; it cannot be read directly from a simple pressure gauge."
+  },
+  {
+    "stem": "In Skill Drill 3-8, what is done with the regulator purge or bypass valve?",
+    "context": "Skill Drill 3-8 doffing SCBA",
+    "prompt": "During approved SCBA shutdown in a safe atmosphere, why may the purge or bypass control be operated after the cylinder valve is closed?",
+    "correct": "To release pressure remaining in the SCBA system according to the manufacturer's instructions",
+    "why": "Some units use a purge or bypass control to release residual system pressure after shutdown. Follow the specific manufacturer's approved doffing and shutdown sequence; do not perform shutdown in a hazardous atmosphere."
+  },
+  {
+    "stem": "What does the definition of PPE include?",
+    "context": "Agencies and key terms",
+    "prompt": "Which list best represents a complete structural firefighting protective ensemble for interior operations?",
+    "correct": "Turnout coat and trousers, boots, gloves, hood, helmet with suitable eye protection, SCBA and PASS",
+    "why": "Structural firefighting requires coordinated body, head, eye, hand and foot protection and the appropriate respiratory and personal alert equipment. Other incident types may require a different ensemble."
+  },
+  {
+    "stem": "What should you never do with a contaminated hood or face piece after doffing?",
+    "context": "Donning the SCBA",
+    "prompt": "After a fire, what is the safest way to minimize contact with contamination on removed turnout hoods and facepieces?",
+    "correct": "Remove and handle them using the approved contamination-control procedure and isolate contaminated gear for cleaning",
+    "why": "Fireground gear can carry hazardous residues and release chemicals. Follow the approved doffing, isolation, cleaning and equipment-specific procedures, and avoid bringing contaminated items into clean areas."
+  },
+  {
+    "stem": "What happens to air consumption if a firefighter panics?",
+    "context": "Donning the SCBA",
+    "prompt": "Why can rapid breathing during a stressful or strenuous evolution reduce the available working time of an SCBA?",
+    "correct": "A higher breathing-air consumption rate exhausts the finite supply more quickly",
+    "why": "Air consumption generally increases with higher ventilation demand. Monitor cylinder pressure, practice approved air management and leave with the required reserve rather than relying on a rated cylinder duration."
+  },
+  {
+    "stem": "In the over-the-head method, what do you grasp to lift the SCBA?",
+    "context": "Skill Drill 3-5 over-the-head",
+    "prompt": "When lifting an SCBA using an approved over-the-head donning method during training, why is correct hand placement and strap positioning important?",
+    "correct": "It helps control the unit and avoids entanglement as the harness is positioned",
+    "why": "Use the unit's approved lifting points and keep harness straps arranged as directed by the instructor and manufacturer. Donning methods differ by equipment; practice only the approved method."
+  },
+  {
+    "stem": "What must you already be wearing before donning an SCBA?",
+    "context": "Donning the SCBA",
+    "prompt": "Before entering a structural fire with SCBA, what other protection must be in place?",
+    "correct": "The appropriate complete structural firefighting protective clothing and equipment",
+    "why": "SCBA protects the respiratory system; it is used with complete appropriate PPE for structural firefighting. Follow the approved local donning sequence and verify all components before entry."
+  },
+  {
+    "stem": "What does respiratory protection provide?",
+    "context": "Respiratory hazards and smoke",
+    "prompt": "What distinguishes SCBA from a filtering respirator during interior structural firefighting?",
+    "correct": "SCBA supplies breathing air from a source carried by the firefighter and independent of the surrounding atmosphere",
+    "why": "SCBA supplies air independent of the ambient atmosphere and has a limited air supply. Filtering respirators depend on ambient air and are not a substitute for approved SCBA during interior structural firefighting."
+  },
+  {
+    "stem": "In Skill Drill 3-12, what is checked about the O ring?",
+    "context": "Skill Drill 3-12 changing for another",
+    "prompt": "Before connecting a replacement SCBA cylinder using a threaded connection that requires a sealing O-ring, what should be confirmed?",
+    "correct": "The specified O-ring is present and in undamaged condition",
+    "why": "The specified sealing ring must be present and undamaged, and the cylinder connection must be protected from contamination. Use the manufacturer-approved inspection and cylinder-change procedure for the equipment."
+  },
+  {
+    "stem": "In Skill Drill 3-3, how tight are the shoulder straps made while seated?",
+    "context": "Skill Drill 3-3 seat mount",
+    "prompt": "In a department-approved apparatus seat-mount SCBA donning drill that calls for final harness adjustment after stopping, how should the shoulder straps be positioned initially?",
+    "correct": "Partially adjusted while keeping the required seat restraint secured",
+    "why": "Some approved seat-mount drills use partial shoulder-strap adjustment while seated, with final fitting when the vehicle has stopped. The vehicle restraint must remain properly secured during travel; follow apparatus and SCBA manufacturer instructions."
+  },
+  {
+    "stem": "What is another source of toxic gases besides a structure fire?",
+    "context": "Respiratory hazards",
+    "prompt": "Which example shows that a hazardous concentration of toxic gas can develop even when no structure fire is present?",
+    "correct": "A damaged chemical container releases toxic vapor into an enclosed work area",
+    "why": "Hazardous releases from damaged containers and industrial equipment can create dangerous atmospheres without a fire. Combustion-engine exhaust is another possible source; use approved scene assessment and respiratory protection."
+  },
+  {
+    "stem": "What does off-gas mean?",
+    "context": "Limitations of SCBA",
+    "prompt": "What does off-gassing from smoke-contaminated firefighting gear mean?",
+    "correct": "Chemicals retained by the gear are released as gases or vapors",
+    "why": "Some chemicals deposited on or absorbed by gear can volatilize and enter the air after exposure. Contaminated gear should be handled, isolated and cleaned according to approved procedures."
+  },
+  {
+    "stem": "What does the regulator purge or bypass valve do?",
+    "context": "SCBA components",
+    "prompt": "In an SCBA regulator equipped with a manual bypass control, what is the main purpose of the bypass?",
+    "correct": "Provide a manually controlled alternate airflow when normal demand airflow is impaired",
+    "why": "The manual bypass can provide alternative breathing airflow if normal demand airflow is impaired. It is not a direct unregulated path from the high-pressure cylinder; follow the specific SCBA emergency procedure and leave the hazardous atmosphere."
+  },
+  {
+    "stem": "What are LEDs used for in an SCBA?",
+    "context": "SCBA components",
+    "prompt": "What information can the LEDs in an SCBA heads-up display communicate to the wearer?",
+    "correct": "Cylinder-pressure ranges and equipment warning status",
+    "why": "The LED indicators communicate pressure status and warnings. External buddy indicators on some SCBAs also provide status information; this question specifically asks about the wearer's display."
+  },
+  {
+    "stem": "What do taller boots provide?",
+    "context": "The structural ensemble",
+    "prompt": "What protective purpose does a reinforced shin area on some structural firefighting boots serve?",
+    "correct": "Reduce injury from impacts or contact to the shin area",
+    "why": "Some boots include an extended or reinforced shin area as an additional protective feature. Boot height alone does not guarantee a particular protective performance; select certified footwear and coordinate it with trousers."
+  },
+  {
+    "stem": "What does the ensemble allow firefighters to do?",
+    "context": "PPE and SCBA",
+    "prompt": "Why do firefighters wear a complete structural protective ensemble with SCBA when conducting an approved interior fire attack?",
+    "correct": "To reduce thermal, physical and respiratory exposure within the limits of the equipment",
+    "why": "The ensemble reduces specific hazards but cannot eliminate them. Use appropriate staffing, accountability, incident procedures and air management, and remain within equipment and training limitations."
+  },
+  {
+    "stem": "What is Reilly breathing?",
+    "context": "Limitations of SCBA",
+    "prompt": "Which description matches the Reilly emergency breathing technique taught in some firefighter air-management training?",
+    "correct": "A normal inhalation followed by a slow, steady humming exhalation",
+    "why": "The Reilly technique is an emergency air-management technique using normal inhalation and a controlled humming exhalation. Practice only in approved training; emergency breathing techniques are not a substitute for a timely exit, a Mayday, or required air reserves."
+  },
+  {
+    "stem": "What are nose cups for?",
+    "context": "SCBA components",
+    "prompt": "What is one purpose of a properly fitted nose cup inside an SCBA facepiece?",
+    "correct": "Help reduce rebreathing of exhaled carbon dioxide and lens condensation",
+    "why": "The nose cup helps direct exhaled air away from the lens and reduce retained exhaled carbon dioxide. It does not replace the facepiece seal or head harness, and it must be correctly installed for the approved model."
+  },
+  {
+    "stem": "What are storage cases used for?",
+    "context": "Donning the SCBA",
+    "prompt": "What is an appropriate purpose for a manufacturer-approved SCBA storage case?",
+    "correct": "Protect a complete SCBA during storage or transport while keeping it ready for emergency use as required",
+    "why": "Use a suitable approved case or storage location to protect SCBA from damage and contamination while keeping emergency equipment accessible. Follow manufacturer and apparatus securement instructions; a case is not limited to spare equipment."
+  },
+  {
+    "stem": "Which NFPA 1010 section covers how the ensemble protects the body?",
+    "context": "The structural ensemble",
+    "prompt": "Which firefighter job-performance objective is addressed by NFPA 1010 section 6.3.1?",
+    "correct": "Using SCBA during emergency operations, including correct wear and recognition of low-air warnings",
+    "why": "Section 6.3.1 addresses emergency use of SCBA, including correct donning and wear, controlled breathing, emergency procedures and exiting before air depletion. The section is not a textbook page reference."
+  },
+  {
+    "stem": "What can a single inhalation of superheated smoke do?",
+    "context": "Respiratory hazards",
+    "prompt": "Why is inhalation of hot smoke in a structural fire a serious respiratory hazard, even when exposure is brief?",
+    "correct": "It may injure the airway and expose the person to toxic combustion products",
+    "why": "Hot smoke can injure airway tissues, and toxic combustion products can impair oxygen delivery or cellular respiration. Brief exposures can be serious; follow appropriate respiratory protection and emergency medical procedures."
+  },
+  {
+    "stem": "What is donning?",
+    "context": "Donning and doffing PPE",
+    "prompt": "What does the term donning mean in the context of firefighting personal protective equipment?",
+    "correct": "Putting on protective equipment using the appropriate procedure",
+    "why": "Donning means putting on equipment. Complete structural PPE and SCBA donning also requires correct fit, coverage and checks according to the task and approved procedure."
+  },
+  {
+    "stem": "What are smoke vapors?",
+    "context": "Respiratory hazards and smoke",
+    "prompt": "Which term describes tiny liquid droplets suspended in air, rather than a substance in its gaseous phase?",
+    "correct": "Mist or liquid aerosol",
+    "why": "A mist is an airborne suspension of tiny liquid droplets; vapor refers to a substance in the gaseous phase. Smoke may contain particles, droplets, gases and vapors, all of which may contribute to exposure hazards."
+  },
+  {
+    "stem": "In Skill Drill 3-8, what is done after the SCBA harness is removed?",
+    "context": "Skill Drill 3-8 doffing SCBA",
+    "prompt": "After removing contaminated turnout equipment at a safe fireground rehabilitation or decontamination area, which practice helps limit secondary exposure?",
+    "correct": "Follow the approved contaminated-doffing sequence and isolate removed gear for cleaning",
+    "why": "Use approved contaminated-doffing practices and keep contaminated gear separate from clean items. Follow SCBA instructions and remain on required respiratory protection until removal is safe."
+  },
+  {
+    "stem": "Where is the protective hood worn in relation to the face piece?",
+    "context": "Donning the SCBA",
+    "prompt": "When the SCBA facepiece and structural firefighting hood are correctly worn, how should the hood fit around the facepiece?",
+    "correct": "Around its outer perimeter, beneath the helmet, without interfering with the face-to-facepiece seal",
+    "why": "The protective hood covers exposed head and neck areas while leaving the facepiece unobstructed and its sealing surface in direct contact with the skin. Follow the approved donning procedure and perform the required fit and seal checks."
+  },
+  {
+    "stem": "Which signs and symptoms indicate cyanide toxicity?",
+    "context": "Respiratory hazards",
+    "prompt": "A person exposed to smoke develops confusion, dizziness and rapid breathing. Which statement about hydrogen cyanide exposure is most accurate?",
+    "correct": "Cyanide toxicity is a possible concern, but these nonspecific symptoms do not establish the diagnosis",
+    "why": "Hydrogen cyanide from some combustion products may impair cellular oxygen use. Symptoms overlap with other serious smoke-inhalation hazards; follow emergency medical protocols and obtain prompt medical evaluation rather than diagnosing by symptoms alone."
+  }
+];
+for (const expected of correctedPPEV116) {
+  const copies = result.filter(x=>x.stem===expected.stem && x.context===expected.context);
+  assert(copies.some(x=>x.chapter==="exam1") && copies.some(x=>x.chapter==="ch3"), expected.stem);
+  for (const x of copies) {
+    assert.equal(x.prompt,expected.prompt);
+    assert.equal(x.correct,expected.correct);
+    assert.equal(x.explanation,expected.why);
+  }
+}
+console.log("PASS: v116 PPE targeted wording, answer, explanation in chapter and exam copies.");
