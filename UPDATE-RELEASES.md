@@ -192,3 +192,9 @@ Since version 111, every round is snapshotted when it starts and keeps its origi
 - Twelve original revisions sharpen seal interference, coat-method clearance, operational indicators, routine cylinder change, fill-station training and recordkeeping, contamination control, model-specific cleaning and the legacy NFPA 1404/2026 NFPA 1400 distinction. Seven other questions individually source-checked.
 - NJ Division of Fire Safety Model Respiratory Protection Program (Reference Booklet 6), OSHA 1910.134, manufacturer instructions, NIOSH and MESC fifth-edition skill drills support the revisions.
 - Existing raw question identities, exact 100-question exam allocations, optional update flow and saved progress retained.
+
+## Version 127.0 — FF1 New Jersey SCBA readiness and PPE inspections
+
+- Seven original question revisions clarify NFPA SCBA equipment standard consolidation, breathing-air refill systems, after-use readiness, garment and harness inspection, equipment-specific seals, and NJ operational-inspection intervals. Eight additional items individually source-checked.
+- References include the NJ Department of Health SCBA Maintenance guidance, NJ Division of Fire Safety Reference Booklet 6, NFPA standard-development pages, OSHA, manufacturer instructions, USFA and MESC skills guidance.
+- Stable raw question identities, chapter/exam copies, exact 100-question allocations, optional upgrade flow and saved progress preserved.

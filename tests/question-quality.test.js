@@ -2179,3 +2179,109 @@ for (const expected of correctedPPEV126) {
   }
 }
 console.log("PASS: v126 PPE, SCBA, respiratory hazards: 12 distinct corrections and chapter/exam parity.");
+
+const correctedPPEV127 = [
+  {
+    "stem": "How many NFPA standards are directly related to SCBA?",
+    "context": "SCBA inspection and maintenance",
+    "prompt": "Which consolidated NFPA standard now includes the formerly standalone NFPA 1981 requirements for open-circuit SCBA equipment performance?",
+    "correct": "NFPA 1970",
+    "choices": [
+      "NFPA 1970",
+      "NFPA 1400",
+      "NFPA 1010",
+      "NFPA 1550"
+    ],
+    "why": "The earlier standalone NFPA 1981 addressed open-circuit SCBA performance. It is now incorporated into NFPA 1970. NFPA 1400 concerns fire service training, NFPA 1010 professional qualifications and NFPA 1550 emergency responder health and safety. Know the edition referenced by the training program."
+  },
+  {
+    "stem": "What are the two types of system used to refill SCBA cylinders?",
+    "context": "SCBA inspection and maintenance",
+    "prompt": "Which pair identifies two common systems used to replenish breathing-air cylinders at an approved fill station?",
+    "correct": "A breathing-air compressor system and a high-pressure air cascade system",
+    "choices": [
+      "A breathing-air compressor system and a high-pressure air cascade system",
+      "A breathing-air compressor and a hydrostatic test machine",
+      "A cascade system and an ordinary shop-air compressor",
+      "A low-pressure regulator and a building standpipe"
+    ],
+    "why": "Approved fill stations may use a breathing-air compressor or a cascade of stored breathing air; some combine them. System operation requires trained personnel, appropriate safeguards and breathing-air quality. Hydrostatic test equipment is for cylinder requalification, not routine refilling."
+  },
+  {
+    "stem": "Which three things must be done to an SCBA after use?",
+    "context": "SCBA inspection and maintenance",
+    "prompt": "After using SCBA, which set of actions best prepares a serviceable unit for its next assignment?",
+    "correct": "Restore cylinder air supply, clean and disinfect as required, inspect and function-check the unit",
+    "choices": [
+      "Restore cylinder air supply, clean and disinfect as required, inspect and function-check the unit",
+      "Replace all harness straps and facepiece parts regardless of condition",
+      "Hydrostatically retest every cylinder after each use instead of completing functional checks",
+      "Return the used unit to storage without checking its cleanliness, supply or operation"
+    ],
+    "why": "Return only serviceable SCBA to ready condition after approved cleaning and disinfection, inspection, functional checks and replenishment of the cylinder. Document checks and remove defective units from service."
+  },
+  {
+    "stem": "What should a routine inspection look for?",
+    "context": "Inspecting and cleaning PPE",
+    "prompt": "During a routine visual inspection of structural turnout clothing after use, which finding indicates a possible need for cleaning, further evaluation or repair?",
+    "correct": "Excessive wear, visible contamination, dirt or damage",
+    "choices": [
+      "Excessive wear, visible contamination, dirt or damage",
+      "A readable manufacturer identification label by itself",
+      "A secure, undamaged garment closure",
+      "Clean, intact reflective trim with no signs of degradation"
+    ],
+    "why": "Routine inspection checks for contamination, soil, wear, damage and other defects in the complete garment. Inspect at the required intervals and after exposure; follow the manufacturer and department's procedures for cleaning, repair and removal from service."
+  },
+  {
+    "stem": "In Skill Drill 3-9, which harness parts are inspected?",
+    "context": "Skill Drill 3-9 visual inspection",
+    "prompt": "During visual inspection of an SCBA carrying assembly, which group includes the components that secure the pack to the wearer and retain the air cylinder?",
+    "correct": "Harness webbing, buckles, fasteners and cylinder retention system",
+    "choices": [
+      "Harness webbing, buckles, fasteners and cylinder retention system",
+      "Facepiece lens, nose cup and exhalation valve",
+      "Cylinder pressure gauge, remote pressure gauge and heads-up display",
+      "Purge valve, regulator diaphragm and breathing hose"
+    ],
+    "why": "Inspect the carrying harness and webbing, buckles, fasteners and cylinder retention hardware for wear or damage. Facepiece, airflow and pressure-indication parts also require checks, but serve different functions."
+  },
+  {
+    "stem": "In Skill Drill 3-11, what is checked before the high-pressure hose is connected?",
+    "context": "Skill Drill 3-11 cylinder change",
+    "prompt": "In a threaded-connection SCBA cylinder-change drill that uses an O-ring at the high-pressure hose connection, what should be confirmed about the seal before coupling the hose?",
+    "correct": "The specified O-ring is present, correctly located and undamaged",
+    "choices": [
+      "The specified O-ring is present, correctly located and undamaged",
+      "The O-ring has been deliberately removed so the connection fits loosely",
+      "The sealing surface is coated with an unapproved lubricant",
+      "A damaged seal will become acceptable when the cylinder is pressurized"
+    ],
+    "why": "This drill requires checking the correct O-ring before connecting the high-pressure hose. Actual sealing components and connections vary by model; inspect and use approved parts according to the manufacturer. Do not use damaged components."
+  },
+  {
+    "stem": "How often should SCBA be checked in a career department?",
+    "context": "SCBA inspection and maintenance",
+    "prompt": "Under New Jersey firefighter SCBA maintenance guidance, how often must full operational inspections be performed, apart from any more frequent department checks?",
+    "correct": "At least monthly and before each use, with inspection after use and required documentation",
+    "choices": [
+      "At least monthly and before each use, with inspection after use and required documentation",
+      "Only once a year if the SCBA was not used",
+      "Only when a low-air alarm fails during an incident",
+      "Only after a damaged cylinder has been refilled"
+    ],
+    "why": "New Jersey health and safety guidance calls for documented full operational inspections at least monthly and before each use; inspect SCBA and spare cylinders after use. Departments can require shift-start, weekly or other more frequent checks. Follow the applicable program and manufacturer instructions."
+  }
+];
+for (const expected of correctedPPEV127) {
+  const copies = result.filter(x=>x.stem===expected.stem && x.context===expected.context);
+  assert(copies.some(x=>x.chapter==="exam1") && copies.some(x=>x.chapter==="ch3"), expected.stem);
+  for (const x of copies) {
+    assert.equal(x.prompt,expected.prompt);
+    assert.equal(x.correct,expected.correct);
+    assert.equal(x.explanation,expected.why);
+    assert.equal(x.choices.map(c=>c.text).slice().sort().join("\n"),expected.choices.slice().sort().join("\n"));
+    assert.equal(x.choices.filter(c=>c.isCorrect).length,1);
+  }
+}
+console.log("PASS: v127 PPE, SCBA, respiratory hazards: 7 distinct corrections and chapter/exam parity.");
