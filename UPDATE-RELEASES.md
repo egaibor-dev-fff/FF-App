@@ -146,3 +146,8 @@ Since version 111, every round is snapshotted when it starts and keeps its origi
 
 - Revised fourteen questions covering SCBA donning, closed-circuit breathing, PPE interface and glove protection, air management, redundant alarms, wildland PPE and fit testing.
 - Raw question identity, all exam allocations, saved-progress schema and optional update behavior preserved.
+
+## Version 119.0 — FF1 PPE and SCBA clarification
+
+- Revised seven PPE and SCBA questions, clarifying turnout protection, pressure-demand respirators, safe donning, apparatus safety, training benchmarks and smoke toxicity.
+- Raw question identity, all exam allocations, saved-progress schema and optional update behavior preserved.

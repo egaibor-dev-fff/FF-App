@@ -1149,3 +1149,65 @@ for (const expected of correctedPPEV118) {
   }
 }
 console.log("PASS: v118 PPE targeted wording, answer, explanation in chapter and exam copies.");
+
+const correctedPPEV119 = [
+  {
+    "stem": "Which four things does structural firefighting protective clothing do?",
+    "context": "The structural ensemble",
+    "prompt": "Which statement best describes the protection provided by structural firefighting turnout clothing itself?",
+    "correct": "It helps limit heat, flame, moisture and mechanical injury while providing body coverage",
+    "why": "Structural turnout clothing helps protect against thermal exposure, liquid penetration and mechanical hazards such as cuts and abrasion. It does not supply breathing air, guarantee protection from falls, or substitute for hazard-specific protective equipment."
+  },
+  {
+    "stem": "What pressure does the regulator maintain in the face piece?",
+    "context": "SCBA components",
+    "prompt": "In a properly functioning pressure-demand SCBA, what is the intended relationship of facepiece pressure to the surrounding atmosphere?",
+    "correct": "The facepiece is maintained at positive pressure relative to the surrounding air",
+    "why": "Pressure-demand SCBA delivers breathing air when inhalation reduces the positive pressure in the facepiece. The system is designed to maintain positive pressure under normal operating conditions, reducing inward leakage risk when fitted properly."
+  },
+  {
+    "stem": "What straps does the SCBA harness have?",
+    "context": "SCBA components",
+    "prompt": "What are the primary wearer-restraint straps on a typical backpack-style structural firefighting SCBA harness?",
+    "correct": "Two adjustable shoulder straps and a waist belt",
+    "why": "A typical carrier uses adjustable shoulder straps and a waist belt to secure and distribute the equipment load. Some models add an optional chest strap; use the manufacturer's approved fit and adjustment procedure."
+  },
+  {
+    "stem": "In the over-the-head method, what supports the extra weight during the lift?",
+    "context": "Skill Drill 3-5 over-the-head",
+    "prompt": "During the specified ground-to-back over-the-head SCBA donning drill, which lifting technique helps control the pack's weight?",
+    "correct": "Bend the knees and use the legs to support the lift",
+    "why": "In the instructor-supervised drill, use the legs and a controlled grasp to lift the pack. Maintain balance, work within your physical ability and follow the approved donning method."
+  },
+  {
+    "stem": "What should you NOT do while in the apparatus?",
+    "context": "Donning the SCBA",
+    "prompt": "While riding in the enclosed cab of a moving fire apparatus in New Jersey, which action is appropriate?",
+    "correct": "Remain seated and belted, with required turnout clothing donned before the apparatus moves",
+    "why": "New Jersey firefighter safety rules require turnout clothing to be donned before the vehicle moves (with the specified driver exception), and personnel must remain properly restrained. Follow the department and apparatus instructions for helmet stowage and SCBA donning; complete remaining steps safely after stopping."
+  },
+  {
+    "stem": "While already wearing structural firefighting turnout gear, how long should it take to don and activate an SCBA?",
+    "context": "Donning the SCBA",
+    "prompt": "In a firefighter practical drill using the 60-second SCBA-only benchmark, which task is being timed?",
+    "correct": "Correctly donning and activating the SCBA after the required turnout clothing is already on",
+    "why": "A 60-second SCBA-only drill assesses donning the SCBA from an already-dressed starting condition. Time limits differ between academies and skill sheets, so use the exact limit and completion criteria specified by your own JPR. Safety and correct steps take priority."
+  },
+  {
+    "stem": "What are cyanide concentrations directly related to?",
+    "context": "Respiratory hazards and smoke",
+    "prompt": "Which statement best describes the danger of hydrogen cyanide exposure in fire smoke?",
+    "correct": "Higher concentrations and longer exposures can increase the severity of poisoning",
+    "why": "Hydrogen cyanide can impair cellular oxygen use and can cause severe poisoning. The concentration and duration of exposure matter; smoke appearance and a reading for a different gas do not establish the extent of cyanide exposure. Follow respiratory protection and emergency medical protocols."
+  }
+];
+for (const expected of correctedPPEV119) {
+  const copies = result.filter(x=>x.stem===expected.stem && x.context===expected.context);
+  assert(copies.some(x=>x.chapter==="exam1") && copies.some(x=>x.chapter==="ch3"), expected.stem);
+  for (const x of copies) {
+    assert.equal(x.prompt,expected.prompt);
+    assert.equal(x.correct,expected.correct);
+    assert.equal(x.explanation,expected.why);
+  }
+}
+console.log("PASS: v119 PPE targeted wording, answer, explanation in chapter and exam copies.");
