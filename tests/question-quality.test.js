@@ -4020,3 +4020,228 @@ for (const expected of correctedLadderV134) {
   }
 }
 console.log("PASS: v134 ground ladders and water supply: 18 distinct corrections and chapter/exam parity.");
+
+const correctedLadderV135 = [
+  {
+    "stem": "What is the final step of Skill Drill 12-1?",
+    "context": "Skill Drill 12-1: clean, inspect, maintain, store",
+    "prompt": "After completing routine cleaning and inspection of a fire department ground ladder, what record should firefighters update?",
+    "correct": "The ladder maintenance and inspection record",
+    "choices": [
+      "The ladder maintenance and inspection record",
+      "The apparatus fuel-purchase record",
+      "The personnel training attendance roster",
+      "The fire incident dispatch log"
+    ],
+    "why": "Record the inspection, maintenance performed and any deficiencies or out-of-service status in the ladder record, following department procedures.",
+    "chapter": "ch12"
+  },
+  {
+    "stem": "What are roof hooks checked for first?",
+    "context": "Roof ladder inspection",
+    "prompt": "When inspecting the pointed roof hooks on a fire service roof ladder, what condition of the hook tips helps them grip the roof?",
+    "correct": "The tips are sharp and undamaged",
+    "choices": [
+      "The tips are sharp and undamaged",
+      "The tips have been rounded smooth",
+      "The tips are coated with a thick layer of grease",
+      "The tips have the same gloss as the ladder beams"
+    ],
+    "why": "Inspect roof hook tips for sharpness and damage. Also verify that the hooks deploy and operate correctly, and check for rust, contamination and appropriate lubrication.",
+    "chapter": "ch12"
+  },
+  {
+    "stem": "What could bring a ladder into direct contact with flames?",
+    "context": "Inspection and maintenance",
+    "prompt": "A change in fire conditions exposes a ground ladder to direct flame contact. What must happen before the ladder is returned to service?",
+    "correct": "Remove it from service and arrange inspection and required service testing",
+    "choices": [
+      "Remove it from service and arrange inspection and required service testing",
+      "Return it to service after the surface feels cool",
+      "Keep it available if the heat labels still look unchanged",
+      "Wipe the ladder down and return it without testing"
+    ],
+    "why": "Direct or suspected direct flame exposure is a service-testing trigger, even when damage or a heat-label change is not obvious. Remove the ladder from service and have qualified personnel evaluate and test it.",
+    "chapter": "ch12"
+  },
+  {
+    "stem": "Which defects are beams checked for?",
+    "context": "Inspecting components",
+    "prompt": "When examining the main beams of a fire service ground ladder, which finding indicates possible structural damage?",
+    "correct": "A crack, deep gouge or permanent deformation of a beam",
+    "choices": [
+      "A crack, deep gouge or permanent deformation of a beam",
+      "A readable manufacturer identification label",
+      "A clean beam surface with an intact finish",
+      "An undamaged protective plate secured to the beam"
+    ],
+    "why": "The beams carry structural loads. Look for cracks, splits, gouges, distortion and other damage; remove a ladder with a suspected safety defect from service for evaluation.",
+    "chapter": "ch12"
+  },
+  {
+    "stem": "What are fiberglass surfaces inspected for?",
+    "context": "Inspecting components",
+    "prompt": "Which change to the surface finish of a fiberglass fire service ladder should be noted during inspection?",
+    "correct": "A loss of its usual gloss",
+    "choices": [
+      "A loss of its usual gloss",
+      "A legible heat indicator label",
+      "A securely attached identification tag",
+      "An intact, undamaged finish"
+    ],
+    "why": "Deterioration of the fiberglass finish can appear as loss of gloss. Also inspect the ladder for cracks, exposed fibers and other damage according to its manufacturer.",
+    "chapter": "ch12"
+  },
+  {
+    "stem": "What is done with a ladder that passes inspection or is repaired at the station?",
+    "context": "Skill Drill 12-1: clean, inspect, maintain, store",
+    "prompt": "Where should a cleaned ground ladder that has passed all required inspections and any necessary service tests be placed?",
+    "correct": "In its designated apparatus mounting or protected storage location",
+    "choices": [
+      "In its designated apparatus mounting or protected storage location",
+      "In the out-of-service equipment holding area",
+      "Unsecured in the station driveway",
+      "At a repair facility awaiting evaluation"
+    ],
+    "why": "Return a ladder to its designated secure mounting or protected storage only after it is cleared for use. If a repair or incident requires service testing, it must pass that testing before return.",
+    "chapter": "ch12"
+  },
+  {
+    "stem": "When must ladders be cleaned?",
+    "context": "Cleaning ladders",
+    "prompt": "According to the ground ladder care guidance taught in the FF1 course, when should ladders be cleaned?",
+    "correct": "Routinely, after each use and before inspection",
+    "choices": [
+      "Routinely, after each use and before inspection",
+      "Only before the annual service test",
+      "Only after use at a structure fire",
+      "Only when the ladder will be removed from the apparatus permanently"
+    ],
+    "why": "Routine cleaning, including after use and before inspection, helps expose defects and maintain readiness. Follow the manufacturer’s approved cleaning instructions.",
+    "chapter": "ch12"
+  },
+  {
+    "stem": "If inspection of a fire service ground ladder reveals a deficiency that affects safe use, what must happen to the ladder?",
+    "context": "Inspection and maintenance",
+    "prompt": "What must firefighters do when a fire service ground ladder inspection reveals damage that could compromise safe use?",
+    "correct": "Tag and remove the ladder from service until properly repaired and cleared, including any required service testing",
+    "choices": [
+      "Tag and remove the ladder from service until properly repaired and cleared, including any required service testing",
+      "Allow continued emergency use with a warning tag",
+      "Discard it immediately without any qualified evaluation",
+      "Keep it available for training until repairs can be scheduled"
+    ],
+    "why": "Remove the affected ladder from all use. Arrange qualified evaluation and repair, if repairable, and complete any required service testing before clearing it for use; otherwise retire it.",
+    "chapter": "ch12"
+  },
+  {
+    "stem": "According to what is lubricant selected and applied?",
+    "context": "Skill Drill 12-1: clean, inspect, maintain, store",
+    "prompt": "What determines the lubricant and method used on the moving components of a fire service ground ladder?",
+    "correct": "The ladder manufacturer’s approved lubricant and maintenance instructions",
+    "choices": [
+      "The ladder manufacturer’s approved lubricant and maintenance instructions",
+      "The lubricant used for any engine or pump in the station",
+      "The type of paint on the apparatus body",
+      "The schedule of the next annual service test alone"
+    ],
+    "why": "Use only products and application methods allowed by the manufacturer and department maintenance procedures. Keep lubricant off climbing surfaces.",
+    "chapter": "ch12"
+  },
+  {
+    "stem": "What are metal surfaces inspected for?",
+    "context": "Inspecting components",
+    "prompt": "During visual inspection of an aluminum fire service ground ladder, which surface condition should firefighters look for?",
+    "correct": "Pitting or other evidence of corrosion",
+    "choices": [
+      "Pitting or other evidence of corrosion",
+      "A clear, intact safety label",
+      "An intact manufacturer-approved finish",
+      "A clean, undamaged surface"
+    ],
+    "why": "Check metal parts for corrosion and deterioration, as well as other structural or hardware defects. Evaluate any suspected unsafe condition before returning the ladder to use.",
+    "chapter": "ch12"
+  },
+  {
+    "stem": "Why are ladders cleaned before each inspection?",
+    "context": "Cleaning ladders",
+    "prompt": "Why should fire service ground ladders be cleaned before a visual condition inspection?",
+    "correct": "Dirt can conceal defects that need to be identified",
+    "choices": [
+      "Dirt can conceal defects that need to be identified",
+      "Washing resets heat exposure indicators",
+      "Cleaning replaces the need to examine each component",
+      "Soap restores the rated strength of damaged beams"
+    ],
+    "why": "Removing dirt makes cracks, deformation, corrosion and similar defects easier to identify. Cleaning does not repair structural damage or substitute for testing.",
+    "chapter": "ch12"
+  },
+  {
+    "stem": "Which three parts of an extension ladder are lubricated?",
+    "context": "Skill Drill 12-1: clean, inspect, maintain, store",
+    "prompt": "Which group of extension ladder mechanisms may require approved lubrication during routine maintenance, depending on the manufacturer’s instructions?",
+    "correct": "Pawl assemblies, guides and pulleys",
+    "choices": [
+      "Pawl assemblies, guides and pulleys",
+      "Climbing rungs, butt spurs and rung walking surfaces",
+      "Heat indicator labels, identification plates and electrical warning decals",
+      "Halyard rope, rung stepping surfaces and butt plate traction surfaces"
+    ],
+    "why": "Follow the manufacturer’s directions for lubricating moving mechanisms such as pawls, guides and pulleys. Keep climbing and traction surfaces free of lubricant.",
+    "chapter": "ch12"
+  },
+  {
+    "stem": "What are wire-rope halyard extensions checked for?",
+    "context": "Extension ladder inspection",
+    "prompt": "On a multisection extension ladder with wire-rope halyard extensions, what cable condition helps the fly sections move together correctly when operated?",
+    "correct": "The wire rope has the manufacturer-specified snugness with the ladder bedded",
+    "choices": [
+      "The wire rope has the manufacturer-specified snugness with the ladder bedded",
+      "The wire rope has been polished to a high gloss",
+      "The wire rope has been deliberately left loose in the bedded position",
+      "The wire rope is coated with paint to match the ladder"
+    ],
+    "why": "Follow the manufacturer’s cable-tension check with the ladder bedded (fully retracted). Proper snugness helps synchronize the sections; also inspect for cable wear, corrosion and other defects.",
+    "chapter": "ch12"
+  },
+  {
+    "stem": "What follows the lubrication step?",
+    "context": "Skill Drill 12-1: clean, inspect, maintain, store",
+    "prompt": "After routine maintenance of the moving mechanisms on a ground ladder, what check helps confirm that the ladder operates as intended?",
+    "correct": "Perform a functional check of the applicable moving components",
+    "choices": [
+      "Perform a functional check of the applicable moving components",
+      "Return it to service without checking its movement",
+      "Replace every heat exposure indicator regardless of condition",
+      "Record the work without checking the ladder’s operation"
+    ],
+    "why": "Verify smooth movement and correct operation of the applicable mechanisms after maintenance. Record the work; any independent service-testing requirement still applies.",
+    "chapter": "ch12"
+  },
+  {
+    "stem": "Where does road grime and dirt build up on a ladder?",
+    "context": "Cleaning ladders",
+    "prompt": "A fire service ground ladder has been stored on a fire apparatus since its last use. Why may it still need routine cleaning?",
+    "correct": "Road grime and dirt can accumulate while it is mounted on the apparatus",
+    "choices": [
+      "Road grime and dirt can accumulate while it is mounted on the apparatus",
+      "The ladder loses its rated strength every time the apparatus moves",
+      "A ladder must be repainted each time it is stored",
+      "Apparatus storage automatically activates the heat indicator labels"
+    ],
+    "why": "Apparatus-mounted ladders may collect road dirt and other contamination even between uses. Clean, inspect and maintain them using the manufacturer’s instructions.",
+    "chapter": "ch12"
+  }
+];
+for (const expected of correctedLadderV135) {
+  const copies = result.filter(x=>x.stem===expected.stem && x.context===expected.context);
+  assert(copies.some(x=>x.chapter==="exam1") && copies.some(x=>x.chapter===expected.chapter), expected.stem);
+  for (const x of copies) {
+    assert.equal(x.prompt,expected.prompt);
+    assert.equal(x.correct,expected.correct);
+    assert.equal(x.explanation,expected.why);
+    assert.equal(x.choices.map(c=>c.text).slice().sort().join("\n"),expected.choices.slice().sort().join("\n"));
+    assert.equal(x.choices.filter(c=>c.isCorrect).length,1);
+  }
+}
+console.log("PASS: v135 ground ladder maintenance: 15 distinct corrections and chapter/exam parity.");

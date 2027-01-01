@@ -242,3 +242,9 @@ Since version 111, every round is snapshotted when it starts and keeps its origi
 - EPA water distribution training and fire-service hydrant guidance support the three corrections, including one previously checked item reopened for clarity.
 - Monmouth County Fire Academy NJ ladder guidance, Illinois State Fire Marshal NFPA 1010 task mapping, New Hampshire Fire Academy training, Fresno fire-service ladder guide, OSHA and manufacturer instructions.
 - Stable raw question identities, exact 100-question allocations, optional upgrade flow and saved progress preserved.
+
+## Version 135.0 — FF1 ground ladder inspection and maintenance
+
+- Fifteen original revisions address safe return to service, testing triggers, roof-hook condition, beam and finish defects, approved cleaning and lubrication, wire-rope tension, documentation and functional checks. Fourteen additional questions were individually source-checked.
+- Cross-checked against NFPA 1930/1932 development references, the February 2026 New Jersey MEL Safety Institute equipment testing bulletin, manufacturer guidance, and fire academy performance criteria.
+- Chapter 12 ladder review is complete. Stable raw question identities, exact 100-question allocations, optional upgrade flow and saved progress preserved.
