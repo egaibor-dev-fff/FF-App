@@ -210,3 +210,9 @@ Since version 111, every round is snapshotted when it starts and keeps its origi
 - Seventeen question revisions address scope, reach, rescue positioning, team handling, tool carrying, hooks, respiratory protection and ladder locks. Six additional items individually source-checked.
 - NJ DFS respiratory guidance, NFPA 1010 task mapping, fire-service ground ladder drills, NIOSH and manufacturer instructions.
 - Stable raw question identities, exact 100-question allocations, optional upgrade flow and saved progress preserved.
+
+## Version 130.0 — FF1 ground ladders — handling, placement and safety
+
+- Sixteen question revisions clarify actual ladder reach, roof transfer, crew roles, wear protection, rescue communication, footing, approved specialized applications, aerial streams and confined-space access. Eight additional questions individually source-checked.
+- Monmouth County Fire Academy NJ ladder guidance, Illinois State Fire Marshal NFPA 1010 task mapping, New Hampshire Fire Academy training, Fresno fire-service ladder guide, OSHA and manufacturer instructions.
+- Stable raw question identities, exact 100-question allocations, optional upgrade flow and saved progress preserved.

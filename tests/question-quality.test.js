@@ -2822,3 +2822,226 @@ for (const expected of correctedLadderV129) {
   }
 }
 console.log("PASS: v129 ground ladders: 17 distinct corrections and chapter/exam parity.");
+
+const correctedLadderV130 = [
+  {
+    "stem": "By how much is vertical reach shortened at the climbing angle?",
+    "context": "Vertical reach and angles",
+    "prompt": "At the normal climbing angle, how does the vertical height reached by a ground ladder compare with its actual working length?",
+    "correct": "It is less than the working length because the ladder is inclined",
+    "choices": [
+      "It is less than the working length because the ladder is inclined",
+      "It is always equal to the working length",
+      "It is greater than the working length",
+      "It is exactly half the working length"
+    ],
+    "why": "The inclined ladder forms the hypotenuse of a right triangle, so its height is less than its length. Use the actual access height and the manufacturer's safe placement guidance rather than a fixed loss-per-foot rule."
+  },
+  {
+    "stem": "To what height does the firefighter climb while carrying the roof ladder?",
+    "context": "Skill Drill 12-15: deploying a roof ladder",
+    "prompt": "During a roof-ladder carry up a climbing ladder, what must be confirmed before transferring the roof ladder onto the roof?",
+    "correct": "A stable working position and control of the roof ladder",
+    "choices": [
+      "A stable working position and control of the roof ladder",
+      "That the climber's waist is always exactly level with the roof edge",
+      "That both hands can be released from the roof ladder",
+      "That the roof ladder can be dropped onto the roof"
+    ],
+    "why": "Follow the trained roof-ladder placement method and maintain control while working at the roof edge; the exact height varies with the setup and ladder."
+  },
+  {
+    "stem": "What two checks are made after extending an extension ladder?",
+    "context": "Ladder safety",
+    "prompt": "After extending a ground ladder equipped with a rope halyard, what two equipment checks are necessary before climbing?",
+    "correct": "The rung locks are engaged and the halyard is properly secured",
+    "choices": [
+      "The rung locks are engaged and the halyard is properly secured",
+      "The fly is unlocked and the rope is slack",
+      "The pulley has been removed and the fly is free",
+      "The heat label is covered and the rope is untied"
+    ],
+    "why": "Verify that both pawls or rung locks are engaged correctly and secure the halyard per the approved procedure. Also verify stable setup and angle."
+  },
+  {
+    "stem": "Where does each butt firefighter place their feet?",
+    "context": "Skill Drill 12-12: four-firefighter flat raise",
+    "prompt": "In the four-firefighter flat-raise drill that uses two footers, what is the footers' main responsibility as the other firefighters raise the ladder?",
+    "correct": "Maintain control of the base using their trained footing technique",
+    "choices": [
+      "Maintain control of the base using their trained footing technique",
+      "Lift the top from its midpoint",
+      "Extend the fly while the ladder is still horizontal",
+      "Release the base before the ladder is vertical"
+    ],
+    "why": "The footers control the base and provide counterbalance while the raising firefighters lift at the other end. Crew assignments and exact foot placements vary by academy."
+  },
+  {
+    "stem": "On which ladders are protection plates found?",
+    "context": "Protection plates",
+    "prompt": "Why may manufacturer-approved wear sleeves be installed on ground-ladder rungs at points where nested ladders rub?",
+    "correct": "To reduce abrasion and wear during storage and handling",
+    "choices": [
+      "To reduce abrasion and wear during storage and handling",
+      "To lock the fly in its extended position",
+      "To increase the maximum ladder angle",
+      "To replace the ladder's service-test label"
+    ],
+    "why": "Wear sleeves protect vulnerable rung contact points from abrasion. Use only parts and installation methods approved for the specific ladder."
+  },
+  {
+    "stem": "What has happened to firefighters when persons jumped before rescue?",
+    "context": "Rescue from a ladder",
+    "prompt": "A conscious victim appears panicked as a crew prepares a ladder rescue. What communication approach supports a controlled transfer?",
+    "correct": "Calm, clear instructions coordinated with the rescue crew",
+    "choices": [
+      "Calm, clear instructions coordinated with the rescue crew",
+      "Tell the victim to jump before the ladder is positioned",
+      "Allow the victim to begin climbing without guidance",
+      "Stop communicating once the ladder reaches the window"
+    ],
+    "why": "Clear communication helps the victim cooperate with the trained rescue method. The crew maintains control and manages unexpected movement."
+  },
+  {
+    "stem": "How do all four firefighters heel the ladder after the pivot?",
+    "context": "Skill Drill 12-12: four-firefighter flat raise",
+    "prompt": "After a multi-firefighter team pivots an upright ground ladder into position, why must the crew maintain control of the base?",
+    "correct": "To prevent unintended movement or loss of stability during placement",
+    "choices": [
+      "To prevent unintended movement or loss of stability during placement",
+      "To preserve the ladder's original transport orientation",
+      "To keep the fly unlocked until the first climber ascends",
+      "To avoid the need to check for obstructions"
+    ],
+    "why": "Maintain continuous ladder control and trained footing throughout the pivot and placement. Exact positions depend on the approved drill and crew size."
+  },
+  {
+    "stem": "What should a rescued person be made to realize?",
+    "context": "Rescue from a ladder",
+    "prompt": "When guiding a conscious victim down a ground ladder, what should the firefighter emphasize?",
+    "correct": "Follow instructions and make controlled movements",
+    "choices": [
+      "Follow instructions and make controlled movements",
+      "Move independently regardless of the rescuer's instructions",
+      "Lean away from the ladder to see the ground",
+      "Skip rungs to descend as rapidly as possible"
+    ],
+    "why": "The rescuer communicates with and assists the victim to maintain a controlled descent; sudden movements can destabilize the rescue."
+  },
+  {
+    "stem": "What is a butt plate?",
+    "context": "Parts of a ladder",
+    "prompt": "On ground ladders equipped with manufacturer-approved rubber safety shoes, what is their purpose?",
+    "correct": "Improve traction at the butt on suitable hard surfaces",
+    "choices": [
+      "Improve traction at the butt on suitable hard surfaces",
+      "Connect the fly to the halyard",
+      "Reinforce the middle of the ladder against heat",
+      "Secure roof hooks around a roof ridge"
+    ],
+    "why": "Rubber safety shoes are an alternative footing option on compatible ladders for appropriate hard surfaces. Select the footing equipment and placement specified by the manufacturer."
+  },
+  {
+    "stem": "Where should the foot be positioned on each rung during descent?",
+    "context": "Descending a ladder",
+    "prompt": "While descending a ground ladder, which foot-placement principle should a firefighter follow?",
+    "correct": "Establish secure footing on each rung before shifting weight",
+    "choices": [
+      "Establish secure footing on each rung before shifting weight",
+      "Keep both feet on the outside of the beams",
+      "Descend using only the tips of the toes on wet rungs",
+      "Step past as many rungs as possible without checking footing"
+    ],
+    "why": "Use firm rung contact and a controlled descent with three points of contact. Foot position can vary with footing conditions and the approved climbing technique."
+  },
+  {
+    "stem": "What can a ladder A-frame be used as?",
+    "context": "A-frame ladders",
+    "prompt": "Before a ground ladder is used as part of a specialized lifting or technical rescue system, what must be established?",
+    "correct": "The ladder and method are specifically approved for that purpose and the team is trained",
+    "choices": [
+      "The ladder and method are specifically approved for that purpose and the team is trained",
+      "A folding ladder may be used as a lifting anchor regardless of its rating",
+      "Any straight ladder can support a suspended victim if it looks sturdy",
+      "The ladder's nominal length alone determines its lifting capacity"
+    ],
+    "why": "Specialized rescue uses require equipment rated and approved for the method, trained personnel, and compliance with department procedures. Do not improvise a lifting system using an ordinary ground ladder."
+  },
+  {
+    "stem": "How do the two firefighters anchor the butt in a four-firefighter raise?",
+    "context": "Three- and four-firefighter raises",
+    "prompt": "During a four-firefighter flat raise using two footers and two raising firefighters, what role do the two footers perform?",
+    "correct": "Anchor and control the butt as the other two lift the tip",
+    "choices": [
+      "Anchor and control the butt as the other two lift the tip",
+      "Raise the fly before the ladder is upright",
+      "Carry both roof hooks to the tip",
+      "Stand at the tip to direct the two footers"
+    ],
+    "why": "In this specified drill, the footers stabilize the butt and assist with counterbalance as the raising firefighters lift. Follow the local academy's trained assignments."
+  },
+  {
+    "stem": "How does the flat shoulder carry differ from the flat carry?",
+    "context": "Carrying ladders",
+    "prompt": "What distinguishes a shoulder carry from a flat-arm carry of a ground ladder?",
+    "correct": "The ladder is supported on the firefighters' shoulders in the shoulder carry",
+    "choices": [
+      "The ladder is supported on the firefighters' shoulders in the shoulder carry",
+      "The ladder must have exactly three sections in a shoulder carry",
+      "The flat-arm carry always requires only one firefighter",
+      "The shoulder carry is only for roof ladders"
+    ],
+    "why": "A shoulder carry supports the ladder at shoulder height; a flat-arm carry supports it by hand at a lower carrying position. Select the approved technique for the ladder and crew."
+  },
+  {
+    "stem": "Which stream delivery task can a ladder be used for?",
+    "context": "Uses of ladders",
+    "prompt": "Which ladder-related apparatus can deliver an elevated master stream when equipped with a rated waterway and monitor?",
+    "correct": "An aerial ladder truck",
+    "choices": [
+      "An aerial ladder truck",
+      "An ordinary portable ground ladder",
+      "A folding attic ladder",
+      "A roof ladder with hooks"
+    ],
+    "why": "An appropriately equipped aerial ladder or platform can deliver a high-flow elevated stream through its rated waterway. A portable ground ladder is not itself a master-stream appliance."
+  },
+  {
+    "stem": "What below-grade location is named as an access and escape point for ladders?",
+    "context": "Non-firefighting uses",
+    "prompt": "Which example of a below-grade opening may require specially planned ladder access and confined-space rescue precautions?",
+    "correct": "A maintenance manhole",
+    "choices": [
+      "A maintenance manhole",
+      "An attic access hatch",
+      "An upper-story balcony",
+      "A roof ventilation opening"
+    ],
+    "why": "A maintenance manhole may involve vertical access and confined-space hazards. Ladder access alone does not authorize entry; use the appropriate trained rescue resources and applicable entry procedure."
+  },
+  {
+    "stem": "Which way are the firefighters facing when the pivot is complete?",
+    "context": "Skill Drill 12-6: three- and four-firefighter flat shoulder carry",
+    "prompt": "During a coordinated multi-firefighter ladder carry, what should the crew do before pivoting to change direction?",
+    "correct": "Follow the designated leader's command and confirm clearance",
+    "choices": [
+      "Follow the designated leader's command and confirm clearance",
+      "Pivot independently whenever each member is ready",
+      "Change direction without checking overhead or nearby obstructions",
+      "Release the ladder until the other firefighters reposition"
+    ],
+    "why": "Coordinated commands, clearance checks and continuous control reduce the risk of struck-by injuries and ladder instability. Carry direction is determined by the approved technique and route."
+  }
+];
+for (const expected of correctedLadderV130) {
+  const copies = result.filter(x=>x.stem===expected.stem && x.context===expected.context);
+  assert(copies.some(x=>x.chapter==="exam1") && copies.some(x=>x.chapter==="ch12"), expected.stem);
+  for (const x of copies) {
+    assert.equal(x.prompt,expected.prompt);
+    assert.equal(x.correct,expected.correct);
+    assert.equal(x.explanation,expected.why);
+    assert.equal(x.choices.map(c=>c.text).slice().sort().join("\n"),expected.choices.slice().sort().join("\n"));
+    assert.equal(x.choices.filter(c=>c.isCorrect).length,1);
+  }
+}
+console.log("PASS: v130 ground ladders: 16 distinct corrections and chapter/exam parity.");
