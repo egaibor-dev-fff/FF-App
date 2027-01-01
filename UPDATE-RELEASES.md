@@ -204,3 +204,9 @@ Since version 111, every round is snapshotted when it starts and keeps its origi
 - Twenty-two original question revisions address safe refill and shutdown, readiness checks, team-assisted changeover, specific alarms and displays, approved cleaning and disinfection, rehab, qualified inspection and repair, cylinder defects, and equipment-specific connections and regulator function. Four additional items individually source-checked.
 - State-specific NJ DFS and NJ Department of Health guidance, NFPA 1010 (2024) task mapping, OSHA, NIOSH, manufacturer instructions, USFA and MESC skill references.
 - Stable raw question identities, exact 100-question allocations, optional upgrade flow and saved progress preserved.
+
+## Version 129.0 — FF1 ground ladders — handling, placement and safety
+
+- Seventeen question revisions address scope, reach, rescue positioning, team handling, tool carrying, hooks, respiratory protection and ladder locks. Six additional items individually source-checked.
+- NJ DFS respiratory guidance, NFPA 1010 task mapping, fire-service ground ladder drills, NIOSH and manufacturer instructions.
+- Stable raw question identities, exact 100-question allocations, optional upgrade flow and saved progress preserved.

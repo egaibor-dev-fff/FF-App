@@ -2586,3 +2586,239 @@ for (const expected of correctedPPEV128) {
   }
 }
 console.log("PASS: v128 PPE, SCBA, respiratory hazards: 22 distinct corrections and chapter/exam parity.");
+
+const correctedLadderV129 = [
+  {
+    "stem": "What is a Fresno ladder?",
+    "context": "Fresno ladders",
+    "prompt": "Which ground ladder is commonly called a Fresno ladder?",
+    "correct": "A narrow extension ladder designed for restricted indoor spaces",
+    "choices": [
+      "A narrow extension ladder designed for restricted indoor spaces",
+      "A single roof ladder equipped with hooks",
+      "A self-supporting A-frame ladder",
+      "A long extension ladder equipped with staypoles"
+    ],
+    "why": "A Fresno or attic extension ladder is narrow enough for confined access such as an attic opening. Its operating details depend on the model."
+  },
+  {
+    "stem": "What is the rescue angle?",
+    "context": "Vertical reach and angles",
+    "prompt": "In the specified ground-ladder rescue placement drill, which angle from the ground is taught for rescue rather than the normal climbing angle?",
+    "correct": "60 degrees",
+    "choices": [
+      "60 degrees",
+      "75 degrees",
+      "45 degrees",
+      "90 degrees"
+    ],
+    "why": "The referenced training drill uses 60 degrees for rescue and about 75 degrees for normal climbing. Actual rescue placement follows the department's procedure and conditions."
+  },
+  {
+    "stem": "What must a firefighter constantly do while working on a ladder?",
+    "context": "Working from a ladder",
+    "prompt": "While working from a ground ladder, which body position helps maintain stability?",
+    "correct": "Keep the body centered and avoid overreaching",
+    "choices": [
+      "Keep the body centered and avoid overreaching",
+      "Lean outside the beams to increase reach",
+      "Stay on one side of the ladder throughout the task",
+      "Move both feet off the rungs when reaching"
+    ],
+    "why": "Keep your weight centered and maintain secure contact; reposition the ladder rather than overreaching."
+  },
+  {
+    "stem": "Where does the other hand go while climbing with a tool?",
+    "context": "Skill Drill 12-13: climbing with a tool",
+    "prompt": "What is the safest principle when a firefighter needs to take a tool up a ground ladder?",
+    "correct": "Maintain secure climbing contact; use an approved carry or hoist the tool if needed",
+    "choices": [
+      "Maintain secure climbing contact; use an approved carry or hoist the tool if needed",
+      "Grip the tool with both hands throughout the climb",
+      "Hang the tool from an unsecured rung",
+      "Climb quickly to reduce the time on the ladder"
+    ],
+    "why": "Use the trained tool-carrying technique only when safe climbing contact can be maintained. Hoist equipment when it cannot be carried safely."
+  },
+  {
+    "stem": "What must be used to secure yourself to the ladder?",
+    "context": "Ladder safety",
+    "prompt": "Before performing a task that requires releasing hand contact while working on a ladder, what should the firefighter do?",
+    "correct": "Use the approved ladder work-positioning technique for the task",
+    "choices": [
+      "Use the approved ladder work-positioning technique for the task",
+      "Use the halyard as a personal safety restraint",
+      "Balance on one foot to keep both hands available",
+      "Rely only on someone holding the ladder at ground level"
+    ],
+    "why": "Use a trained and approved method, such as a suitable ladder leg lock where authorized, or appropriate positioning equipment as required. Heeling alone does not secure the firefighter."
+  },
+  {
+    "stem": "What might a trapped person do to a firefighter on a ladder?",
+    "context": "Rescue from a ladder",
+    "prompt": "While assisting a victim onto a ground ladder, which safety concern must the firefighter manage?",
+    "correct": "Unexpected victim movement that could compromise balance",
+    "choices": [
+      "Unexpected victim movement that could compromise balance",
+      "The victim changing the service-test date",
+      "The victim shortening the ladder's beams",
+      "The victim changing the ladder's rated capacity label"
+    ],
+    "why": "Unexpected movement or grabbing can affect balance during a rescue. Maintain control and secure positioning using the trained rescue procedure."
+  },
+  {
+    "stem": "What can a 24- or 28-foot ladder reach?",
+    "context": "Ground ladder requirements",
+    "prompt": "When deciding whether a 24-foot or 28-foot extension ladder can reach a second-story roof or window, what should the crew verify?",
+    "correct": "The actual target height and usable ladder reach at a safe setup angle",
+    "choices": [
+      "The actual target height and usable ladder reach at a safe setup angle",
+      "Only the nominal number of feet printed on the ladder",
+      "Only the number of stories in the building",
+      "Only the amount of extension beyond the bed section"
+    ],
+    "why": "Nominal ladder length is not its guaranteed vertical reach. Building height, setup angle, overlap and required extension at the access point affect selection."
+  },
+  {
+    "stem": "What is another name for a stop?",
+    "context": "Extension ladder parts",
+    "prompt": "On an extension ladder, what is the function of the pawls or rung locks?",
+    "correct": "Secure the fly section at the selected extension",
+    "choices": [
+      "Secure the fly section at the selected extension",
+      "Guide the halyard around the pulley",
+      "Prevent the beams from twisting while stored",
+      "Protect the butt end from impact"
+    ],
+    "why": "Pawls or rung locks engage the rungs to support the extended fly section. Verify proper engagement before climbing."
+  },
+  {
+    "stem": "What must PPE include when operating on the fire ground?",
+    "context": "Ladder safety",
+    "prompt": "When a ladder assignment requires entering an IDLH or smoke-contaminated atmosphere, which additional respiratory protection is required?",
+    "correct": "Approved positive-pressure SCBA",
+    "choices": [
+      "Approved positive-pressure SCBA",
+      "A particulate dust mask",
+      "A ladder belt without respiratory protection",
+      "A thermal imaging camera"
+    ],
+    "why": "Firefighters entering an IDLH atmosphere require appropriate positive-pressure SCBA under respiratory-protection rules and department procedures. Ladder use alone does not determine the respiratory protection."
+  },
+  {
+    "stem": "Where is the third firefighter positioned?",
+    "context": "Skill Drill 12-3: two- and three-firefighter shoulder carry",
+    "prompt": "In a three-firefighter shoulder carry of a ground ladder, with one firefighter at each end, where does the third firefighter stand?",
+    "correct": "Near the middle of the ladder",
+    "choices": [
+      "Near the middle of the ladder",
+      "Directly behind the butt-end firefighter",
+      "Directly ahead of the tip-end firefighter",
+      "Away from the ladder to signal traffic"
+    ],
+    "why": "In the specified three-person shoulder carry, the third firefighter supports the middle section."
+  },
+  {
+    "stem": "Why must firefighters work together to lift long or heavy ladders?",
+    "context": "Lifting ladders",
+    "prompt": "Why should long or heavy ground ladders be lifted by a coordinated crew when the task requires it?",
+    "correct": "To distribute the load and reduce lifting-injury risk",
+    "choices": [
+      "To distribute the load and reduce lifting-injury risk",
+      "To avoid checking the ladder locks after placement",
+      "To increase the rated capacity of the ladder",
+      "To eliminate the need for safe lifting technique"
+    ],
+    "why": "A coordinated lift distributes the load and helps control the ladder, reducing strain and injury risk. Use the crew size and technique required for the ladder."
+  },
+  {
+    "stem": "Of what must firefighters remain aware?",
+    "context": "Ladder safety",
+    "prompt": "Before raising a ground ladder, which hazard assessment is especially important?",
+    "correct": "Look for overhead electrical hazards, unstable footing and people in the ladder's path",
+    "choices": [
+      "Look for overhead electrical hazards, unstable footing and people in the ladder's path",
+      "Check only the ladder's service-test label",
+      "Check only the position of the apparatus storage rack",
+      "Check only how many tools the crew has"
+    ],
+    "why": "Assess the entire working area, including overhead hazards, footing and people nearby, before moving or raising a ladder."
+  },
+  {
+    "stem": "On what does a firefighter's physical limit depend?",
+    "context": "One-firefighter flat raise",
+    "prompt": "A ground ladder is too long or heavy for a firefighter to control safely alone. What is the appropriate response?",
+    "correct": "Use sufficient trained personnel and the approved team raise",
+    "choices": [
+      "Use sufficient trained personnel and the approved team raise",
+      "Use the one-person raise regardless of the ladder's size",
+      "Rely on the building wall to compensate for lack of control",
+      "Raise the ladder faster to reduce the load"
+    ],
+    "why": "Choose a lift and raise method appropriate to the ladder and crew capabilities. Do not attempt a single-person raise beyond safe handling limits."
+  },
+  {
+    "stem": "Where is the butt of the ladder placed to begin this raise?",
+    "context": "Skill Drill 12-8: one-firefighter flat raise",
+    "prompt": "In the specified one-firefighter flat-raise drill for a ladder shorter than 14 feet, where are both spurs placed at the beginning of the raise?",
+    "correct": "At the ground against the base of the structure",
+    "choices": [
+      "At the ground against the base of the structure",
+      "At the final climbing position away from the structure",
+      "At the midpoint of the ladder's length from the structure",
+      "At the firefighter's initial standing position regardless of the structure"
+    ],
+    "why": "In this drill, start with the butt at the base of the structure. The final butt position is adjusted for the required angle and stable setup before use."
+  },
+  {
+    "stem": "Where are the two firefighters positioned as the raise starts?",
+    "context": "Two-firefighter flat raise",
+    "prompt": "In the two-firefighter flat-raise drill, how are the firefighters positioned at the beginning of the raise?",
+    "correct": "One heels the butt and the other raises from the tip",
+    "choices": [
+      "One heels the butt and the other raises from the tip",
+      "Both stand at the butt",
+      "Both stand at the tip",
+      "Both stand at the middle"
+    ],
+    "why": "The firefighter at the butt controls the base while the firefighter at the tip initiates the raise in this coordinated flat-raise technique."
+  },
+  {
+    "stem": "What might a person in extreme danger do before a ladder can be raised?",
+    "context": "Rescue from a ladder",
+    "prompt": "When positioning a ground ladder for a window rescue, what should be prioritized before the victim transfers onto it?",
+    "correct": "A stable ladder correctly positioned for the rescue opening",
+    "choices": [
+      "A stable ladder correctly positioned for the rescue opening",
+      "A ladder that extends as far above the window as possible in every case",
+      "The fastest possible transfer regardless of ladder stability",
+      "A ladder located away from the victim's intended exit"
+    ],
+    "why": "Correct placement, secure footing and stability are essential for the planned window rescue. The crew follows its approved rescue placement and transfer procedure."
+  },
+  {
+    "stem": "What is done after the butt end of the roof ladder is placed on the ground?",
+    "context": "Skill Drill 12-15: deploying a roof ladder",
+    "prompt": "Before using a roof ladder on a suitable pitched roof, how must its roof hooks be prepared?",
+    "correct": "Open them and verify they engage securely at the ridge",
+    "choices": [
+      "Open them and verify they engage securely at the ridge",
+      "Keep them folded against the beams",
+      "Open only one hook to allow the ladder to pivot",
+      "Let the hooks rest against the roof surface without engagement"
+    ],
+    "why": "Deploy the roof hooks according to the ladder design and confirm secure engagement at the ridge before relying on the ladder."
+  }
+];
+for (const expected of correctedLadderV129) {
+  const copies = result.filter(x=>x.stem===expected.stem && x.context===expected.context);
+  assert(copies.some(x=>x.chapter==="exam1") && copies.some(x=>x.chapter==="ch12"), expected.stem);
+  for (const x of copies) {
+    assert.equal(x.prompt,expected.prompt);
+    assert.equal(x.correct,expected.correct);
+    assert.equal(x.explanation,expected.why);
+    assert.equal(x.choices.map(c=>c.text).slice().sort().join("\n"),expected.choices.slice().sort().join("\n"));
+    assert.equal(x.choices.filter(c=>c.isCorrect).length,1);
+  }
+}
+console.log("PASS: v129 ground ladders: 17 distinct corrections and chapter/exam parity.");
