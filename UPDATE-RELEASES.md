@@ -234,3 +234,11 @@ Since version 111, every round is snapshotted when it starts and keeps its origi
 - Fifteen original question revisions clarify hazard controls, flat and beam raises, NJ crew commands, Fresno-style ladder use, safe roof-ladder handling, heeling, telescoping aerials and beam construction. Ten additional questions were individually source-checked.
 - Monmouth County Fire Academy NJ ladder guidance, Illinois State Fire Marshal NFPA 1010 task mapping, New Hampshire Fire Academy training, Fresno fire-service ladder guide, OSHA and manufacturer instructions.
 - Stable raw question identities, exact 100-question allocations, optional upgrade flow and saved progress preserved.
+
+## Version 134.0 — FF1 ground ladders and water-supply valve clarity
+
+- Fifteen revisions clarify immediate hazards, ladder components, horizontal use restrictions, fly sections, roof-ladder handling, occupant communication, staypole clearance, New Jersey-specific crew roles, and inspection documentation. Fifteen additional ladder questions were individually source-checked.
+- Edward flagged the water-supply control-valve question. Three related water-supply questions now specify sectional isolation valves or a dry-barrel hydrant outlet hose gate; explanations distinguish isolation from pressure regulation, pumps and hydrant outlet controls.
+- EPA water distribution training and fire-service hydrant guidance support the three corrections, including one previously checked item reopened for clarity.
+- Monmouth County Fire Academy NJ ladder guidance, Illinois State Fire Marshal NFPA 1010 task mapping, New Hampshire Fire Academy training, Fresno fire-service ladder guide, OSHA and manufacturer instructions.
+- Stable raw question identities, exact 100-question allocations, optional upgrade flow and saved progress preserved.

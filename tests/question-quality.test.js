@@ -3753,3 +3753,270 @@ for (const expected of correctedLadderV133) {
   }
 }
 console.log("PASS: v133 ground ladders: 15 distinct corrections and chapter/exam parity.");
+
+const correctedLadderV134 = [
+  {
+    "stem": "Which conditions would require moving quickly out of danger?",
+    "context": "Working from a ladder",
+    "prompt": "While a firefighter is working from a ground ladder, which change presents an immediate fire-exposure hazard?",
+    "correct": "Flames suddenly emerging from a nearby window and threatening the ladder position",
+    "choices": [
+      "Flames suddenly emerging from a nearby window and threatening the ladder position",
+      "The firefighter receives a routine radio update",
+      "The incident commander changes the radio channel",
+      "A correctly secured ladder remains at its assigned location"
+    ],
+    "why": "Rapid fire extension near the ladder can threaten the climber and the escape route. Notify command and withdraw to a safe position using the trained procedure. Loose equipment or shifting footing also require prompt attention.",
+    "chapter": "ch12"
+  },
+  {
+    "stem": "What is a guide?",
+    "context": "Extension ladder parts",
+    "prompt": "What is the purpose of the guide on a fire-service extension ladder?",
+    "correct": "Keep the moving fly section aligned as it extends and retracts",
+    "choices": [
+      "Keep the moving fly section aligned as it extends and retracts",
+      "Lock the fly section at the chosen height",
+      "Stop the fly at its maximum extension",
+      "Provide the rope used to raise the fly"
+    ],
+    "why": "The guide maintains the fly's alignment as it moves relative to the bed or lower section. Locks, stops and the halyard have different functions.",
+    "chapter": "ch12"
+  },
+  {
+    "stem": "What is an aerial ladder?",
+    "context": "Categories of ladders",
+    "prompt": "Which ladder is a powered, permanently apparatus-mounted device rather than a portable ground ladder?",
+    "correct": "A telescoping aerial ladder",
+    "choices": [
+      "A telescoping aerial ladder",
+      "A single-wall ground ladder",
+      "A portable extension ladder",
+      "An attic ladder"
+    ],
+    "why": "A telescoping aerial ladder is a mechanically operated ladder mounted on fire apparatus. A portable extension ladder, by contrast, is carried and placed separately.",
+    "chapter": "ch12"
+  },
+  {
+    "stem": "What is a flange on an I-beam ladder?",
+    "context": "I-beam ladders",
+    "prompt": "On a ground ladder with an I-shaped beam cross-section, what are the two outer portions joined by the central web called?",
+    "correct": "Flanges",
+    "choices": [
+      "Flanges",
+      "Rungs",
+      "Guides",
+      "Spurs"
+    ],
+    "why": "The flanges form the outer portions of the I-shaped cross-section; the web joins them. The orientation of the ladder does not change their names.",
+    "chapter": "ch12"
+  },
+  {
+    "stem": "What structure can a ladder be used to create?",
+    "context": "Uses of ladders",
+    "prompt": "Before using any ladder as a horizontal bridge during a technical rescue, what must be verified?",
+    "correct": "The equipment is designed and approved for that use, with a trained team following its limits",
+    "choices": [
+      "The equipment is designed and approved for that use, with a trained team following its limits",
+      "Any ordinary ground ladder can be loaded horizontally without restriction",
+      "A ladder's vertical climbing rating automatically permits horizontal bridging",
+      "A ladder is safe as a bridge if its roof hooks are open"
+    ],
+    "why": "A normal ground ladder must not be used horizontally as a bridge unless it is specifically designed and approved for that application. Follow the manufacturer and trained rescue procedure.",
+    "chapter": "ch12"
+  },
+  {
+    "stem": "What is the fly section?",
+    "context": "Extension ladder parts",
+    "prompt": "Which parts of a multisection portable extension ladder are called fly sections?",
+    "correct": "The movable sections that extend relative to the bed or lower sections",
+    "choices": [
+      "The movable sections that extend relative to the bed or lower sections",
+      "Only the fixed bed section",
+      "The strips that keep the sections aligned",
+      "The rope that operates the extension"
+    ],
+    "why": "The fly is a movable ladder section; a multisection extension ladder may have more than one fly. The bed is its base section.",
+    "chapter": "ch12"
+  },
+  {
+    "stem": "What does the firefighter do before placing the roof ladder on the roof?",
+    "context": "Skill Drill 12-15: deploying a roof ladder",
+    "prompt": "When placing a roof ladder from a climbing ladder using a trained method that requires releasing a handhold, what must the firefighter establish first?",
+    "correct": "Secure support on the climbing ladder using the approved positioning technique",
+    "choices": [
+      "Secure support on the climbing ladder using the approved positioning technique",
+      "Both hands off the climbing ladder before establishing support",
+      "A loose climbing-ladder halyard",
+      "A roof ladder with its hooks deliberately disengaged"
+    ],
+    "why": "Establish secure support before changing grips or moving the roof ladder, using the academy's approved positioning technique. Verify the climbing ladder and roof-ladder placement and coordinate the roof operation.",
+    "chapter": "ch12"
+  },
+  {
+    "stem": "What can one firefighter do if enough firefighters are present?",
+    "context": "Rescue from a ladder",
+    "prompt": "When enough firefighters are available during a ladder rescue of a conscious occupant, what communication assignment can be given to a firefighter while the others raise the ladder?",
+    "correct": "Maintain contact with the occupant and give clear instructions",
+    "choices": [
+      "Maintain contact with the occupant and give clear instructions",
+      "Tell the occupant to jump before the ladder arrives",
+      "End communication until the ladder is climbed",
+      "Direct the occupant to move onto an unsecured ladder"
+    ],
+    "why": "A designated firefighter can communicate with a conscious occupant while the ladder crew prepares a controlled rescue. Keep command informed and follow the rescue plan.",
+    "chapter": "ch12"
+  },
+  {
+    "stem": "Where are the staypoles planted when the ladder is positioned correctly?",
+    "context": "Bangor ladders",
+    "prompt": "When selecting an operating location for a large pole ladder equipped with staypoles, what additional space must be considered?",
+    "correct": "Clear working space for the staypoles and their assigned firefighters",
+    "choices": [
+      "Clear working space for the staypoles and their assigned firefighters",
+      "Space only for the two main ladder beams",
+      "Space beneath the apparatus for roof hooks",
+      "Space only for the climbing firefighter's feet"
+    ],
+    "why": "A pole-ladder crew needs room for the ladder and its staypoles so the assigned personnel can control and stabilize the assembly using the approved technique.",
+    "chapter": "ch12"
+  },
+  {
+    "stem": "With what must firefighters be familiar when selecting a ladder?",
+    "context": "Selecting the ladder",
+    "prompt": "What should a firefighter know about the ground ladders normally carried on the assigned apparatus when selecting one for a task?",
+    "correct": "Their types, available lengths, rated limitations and storage locations",
+    "choices": [
+      "Their types, available lengths, rated limitations and storage locations",
+      "Only the warranty expiration dates",
+      "Only the dates of the fleet's latest annual tests",
+      "Only the color of each ladder"
+    ],
+    "why": "Know the capabilities and location of the assigned apparatus ladders so the crew can select a suitable ladder within its limits.",
+    "chapter": "ch12"
+  },
+  {
+    "stem": "Which firefighter extends the fly section?",
+    "context": "Skill Drill 12-9: two-firefighter flat raise",
+    "prompt": "Under the Monmouth County Fire Academy (New Jersey) two-firefighter ground-ladder procedure, which firefighter operates the halyard after the ladder reaches vertical?",
+    "correct": "The inside firefighter, positioned between the ladder and the building",
+    "choices": [
+      "The inside firefighter, positioned between the ladder and the building",
+      "The outside firefighter, positioned away from the building",
+      "Both firefighters pull the halyard simultaneously",
+      "The apparatus driver, regardless of assignment"
+    ],
+    "why": "Monmouth County assigns extension and retraction to the inside or halyard firefighter. Other academies may assign the outside firefighter; follow the specified local drill rather than treating one method as universal.",
+    "chapter": "ch12"
+  },
+  {
+    "stem": "Where does the middle firefighter move at the start of the three-firefighter flat raise?",
+    "context": "Skill Drill 12-11: three-firefighter flat raise",
+    "prompt": "In Monmouth County Fire Academy's three-firefighter flat raise, a footer and one tip firefighter are already assigned. Where is the third firefighter assigned?",
+    "correct": "At the tip to assist the other raising firefighter",
+    "choices": [
+      "At the tip to assist the other raising firefighter",
+      "At the butt as a second footer",
+      "At the wall as the sole raising firefighter",
+      "Away from the ladder as the only safety observer"
+    ],
+    "why": "The Monmouth County three-person flat raise assigns two firefighters to the raising end and one to control the foot. A fourth firefighter, if available, can monitor hazards.",
+    "chapter": "ch12"
+  },
+  {
+    "stem": "How is a roof ladder removed from the roof?",
+    "context": "Skill Drill 12-15: deploying a roof ladder",
+    "prompt": "After using the specified controlled carry-up method to place a roof ladder, how is it ordinarily removed when the crew is using that same method in reverse?",
+    "correct": "Reverse the placement steps while maintaining positive control",
+    "choices": [
+      "Reverse the placement steps while maintaining positive control",
+      "Release the ladder and slide it unattended down the roof",
+      "Drop it from the edge after clearing the area",
+      "Fold its hooks while personnel are still relying on it"
+    ],
+    "why": "Reverse the approved carry-up placement method while controlling the ladder and maintaining secure support. Other trained retrieval techniques may be used as appropriate.",
+    "chapter": "ch12"
+  },
+  {
+    "stem": "How easily are ladders damaged?",
+    "context": "Inspection and maintenance",
+    "prompt": "Why should firefighters inspect a fire-service ground ladder before use and again after use as required by department procedures?",
+    "correct": "Damage or defects can develop during handling and operations",
+    "choices": [
+      "Damage or defects can develop during handling and operations",
+      "Damage occurs only after years of storage",
+      "A ladder is immune to damage during emergency operations",
+      "Service testing makes all routine inspections unnecessary"
+    ],
+    "why": "Operational handling and exposure can damage a ladder or its components. Inspect it at required intervals and after use; remove it from service if unsafe and arrange assessment.",
+    "chapter": "ch12"
+  },
+  {
+    "stem": "What must be done with all inspections?",
+    "context": "Inspection and maintenance",
+    "prompt": "What should firefighters do with the results of a completed ground-ladder inspection under their department's documentation procedure?",
+    "correct": "Enter the findings and any defects in the required inspection record",
+    "choices": [
+      "Enter the findings and any defects in the required inspection record",
+      "Rely only on the inspector's memory",
+      "Record only the color of the ladder",
+      "Discard all inspection results once the ladder is stored"
+    ],
+    "why": "Document inspection results using the department's required record and report any unsafe findings. Records support maintenance and service-test history.",
+    "chapter": "ch12"
+  },
+  {
+    "stem": "What do control valves allow?",
+    "context": "Control and shut-off valves",
+    "prompt": "In a municipal water distribution system that supplies fire hydrants, what is the primary purpose of sectional isolation (shut-off) valves?",
+    "correct": "To shut off specific sections of the water main for repair or maintenance",
+    "choices": [
+      "To shut off specific sections of the water main for repair or maintenance",
+      "To increase water pressure by adding energy to the water",
+      "To draw water from a pond or other static source",
+      "To operate each nozzle outlet on a wet-barrel hydrant"
+    ],
+    "why": "Sectional isolation valves close off a portion of the distribution piping. Other types of control valves may regulate pressure, and a pump adds energy to increase water pressure. A hydrant outlet valve serves a different purpose. This question refers specifically to isolation valves in water mains.",
+    "chapter": "ch10"
+  },
+  {
+    "stem": "Where are control valves installed?",
+    "context": "Control and shut-off valves",
+    "prompt": "Where are sectional isolation (shut-off) valves typically installed in a municipal water distribution system?",
+    "correct": "At intervals along the piping and at appropriate branch locations",
+    "choices": [
+      "At intervals along the piping and at appropriate branch locations",
+      "Only inside the water treatment facility",
+      "Only at the base of each hydrant",
+      "Only inside fire apparatus pumps"
+    ],
+    "why": "Isolation valves are distributed throughout water main networks so operators can interrupt a limited area for repairs rather than shutting down the whole system.",
+    "chapter": "ch10"
+  },
+  {
+    "stem": "How is a gate valve defined in this chapter?",
+    "context": "Dry barrel hydrants",
+    "prompt": "What is the function of a separate hose gate (gate valve) fitted to an outlet of a municipal dry-barrel fire hydrant?",
+    "correct": "To control water flow through that particular outlet independently of the other outfitted outlets",
+    "choices": [
+      "To control water flow through that particular outlet independently of the other outfitted outlets",
+      "To operate the hydrant's main underground shut-off valve",
+      "To isolate an entire section of the municipal water main",
+      "To increase the supply pressure by acting as a pump"
+    ],
+    "why": "An outlet hose gate controls flow at the particular connection; it is distinct from the valve at the base of a dry-barrel hydrant and from sectional distribution valves. Do not confuse a pressurized dry-barrel hydrant with a dry hydrant used for drafting.",
+    "chapter": "ch10"
+  }
+];
+for (const expected of correctedLadderV134) {
+  const copies = result.filter(x=>x.stem===expected.stem && x.context===expected.context);
+  assert(copies.some(x=>x.chapter==="exam1") && copies.some(x=>x.chapter===expected.chapter), expected.stem);
+  for (const x of copies) {
+    assert.equal(x.prompt,expected.prompt);
+    assert.equal(x.correct,expected.correct);
+    assert.equal(x.explanation,expected.why);
+    assert.equal(x.choices.map(c=>c.text).slice().sort().join("\n"),expected.choices.slice().sort().join("\n"));
+    assert.equal(x.choices.filter(c=>c.isCorrect).length,1);
+  }
+}
+console.log("PASS: v134 ground ladders and water supply: 18 distinct corrections and chapter/exam parity.");
