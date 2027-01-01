@@ -126,3 +126,8 @@ Since version 111, every round is snapshotted when it starts and keeps its origi
 
 - Reworked 20 ambiguous or unverified Search and Rescue questions into distinct, source-supported learning objectives in the chapter and exam copies. Removed unverified drill-specific positions, exact counts, and standard attributions.
 - Raw question identity, all exam allocations, saved-progress schema and optional update behavior unchanged.
+
+## Version 115.0 — FF1 Search and Rescue source-supported corrections
+
+- Reworked 28 Search and Rescue questions in chapter and exam copies; source-supported concepts, clarified ambiguous terminology and removed unsupported drill precision and standard attributions.
+- Raw question identity, all exam allocations, saved-progress schema and optional update behavior unchanged.

@@ -446,3 +446,212 @@ for (const expected of correctedSearchRescueV114) {
   }
 }
 console.log("PASS: v114 targeted Search and Rescue wording, answers and explanations in chapter and exam copies.");
+
+const correctedSearchRescueV115 = [
+  {
+    "stem": "In Skill Drill 17-5, when are the victim's arms placed around the firefighters' necks?",
+    "context": "Skill Drill 17-5 two-person assist",
+    "prompt": "A responsive victim can walk independently through a smoke-affected structure. Why might a firefighter still take the victim’s arm during evacuation?",
+    "correct": "To reduce the risk of falling or becoming separated",
+    "why": "The course recommends taking the person’s arm or using a walking assist even when the person can walk, to reduce falls and separation. Choose the appropriate assistance based on the victim and conditions."
+  },
+  {
+    "stem": "In Skill Drill 17-16, what does the first firefighter do?",
+    "context": "Skill Drill 17-16 conscious victim",
+    "prompt": "In the chapter’s two-firefighter ground-ladder window rescue of a conscious victim, what does the firefighter inside the room do?",
+    "correct": "Helps the victim get onto the secured ladder",
+    "why": "The course distinguishes the firefighter inside who assists the person onto the ladder from the firefighter who assists the descent. Secure placement and coordination are required."
+  },
+  {
+    "stem": "What is cold smoke?",
+    "context": "Primary search methods",
+    "prompt": "Which primary-search method helps a crew maintain contact with the exit and one another in a building with cool smoke and severely limited visibility?",
+    "correct": "Team search using a search rope",
+    "why": "The team or rope search method uses an anchored rope to help the crew remain connected and oriented in severe visibility limitations. Use the method only as trained and directed."
+  },
+  {
+    "stem": "In Skill Drill 17-13, where is the webbing placed on the victim?",
+    "context": "Skill Drill 17-13 webbing sling drag",
+    "prompt": "In the course’s webbing sling drag, where is the sling positioned to provide a secure grip on the victim’s upper body?",
+    "correct": "Around the chest and under the armpits",
+    "why": "The course describes positioning a suitable webbing sling around the chest and beneath the armpits, while protecting the head and neck. This is an emergency movement technique requiring training."
+  },
+  {
+    "stem": "To which companies do many departments routinely assign search and rescue?",
+    "context": "The mission of search and rescue",
+    "prompt": "Which statement about assigning structure-fire search and rescue duties is correct?",
+    "correct": "Any company or unit may be assigned according to incident command and department procedures",
+    "why": "The course states that any company or unit can be assigned search and rescue. Assignments and safe entry are coordinated by incident command."
+  },
+  {
+    "stem": "How does NFPA 2500 define a primary search?",
+    "context": "Primary search",
+    "prompt": "What is the primary objective of a primary search at a structure fire?",
+    "correct": "Quickly locate endangered potential victims in accessible areas",
+    "why": "A primary search is a rapid search of accessible areas to locate potential victims and remove them from danger. A secondary search is slower and more systematic."
+  },
+  {
+    "stem": "In Skill Drill 17-15, against what is the victim's head and neck stabilized?",
+    "context": "Skill Drill 17-15 vehicle drag",
+    "prompt": "When immediate life-threatening danger requires emergency removal of a victim from a vehicle, what is the priority regarding the neck and spine during movement?",
+    "correct": "Minimize unnecessary movement as much as possible",
+    "why": "The course explains that some neck and spinal movement is unavoidable during a single-rescuer emergency vehicle drag. Minimize unnecessary movement and use trained emergency procedures."
+  },
+  {
+    "stem": "In Skill Drill 17-6, in which direction do the firefighters walk?",
+    "context": "Skill Drill 17-6 extremity carry",
+    "prompt": "A responsive injured person who cannot walk needs an appropriate carry through a narrow space. Which advantage does the two-person extremity carry offer?",
+    "correct": "It can be performed in tight spaces without a chair or other carrying equipment",
+    "why": "The chapter lists the two-person extremity carry as requiring no equipment and being usable in narrow spaces. Assess the victim’s condition and follow approved procedures."
+  },
+  {
+    "stem": "In Skill Drill 17-1, what is done when the search is complete?",
+    "context": "Skill Drill 17-1 standard search",
+    "prompt": "After completing an assigned primary search, which information should the team ensure is communicated through its officer to incident command?",
+    "correct": "Search results, including any victims found and areas searched",
+    "why": "Search progress and results help command coordinate rescue and determine which victims or areas remain unaccounted for. Follow departmental reporting and personnel accountability procedures."
+  },
+  {
+    "stem": "In Skill Drill 17-11, what is done after the victim is laid back down?",
+    "context": "Skill Drill 17-11 blanket drag",
+    "prompt": "A blanket drag is appropriate when emergency movement is necessary and the victim’s clothing is unsuitable for a clothes drag. How is the material used?",
+    "correct": "Place it on the floor, roll the victim onto it, then pull the material toward safety",
+    "why": "The course describes spreading an appropriate sheet, blanket or similar material, rolling the victim onto it and pulling on the material to move the victim to safety."
+  },
+  {
+    "stem": "In Skill Drill 17-1, how far are stairs searched?",
+    "context": "Skill Drill 17-1 standard search",
+    "prompt": "During a primary search, what is an important reason to identify stairways even when they are not in the crew’s assigned search area?",
+    "correct": "They may provide an alternative escape route if conditions block the planned exit",
+    "why": "The search team identifies potential alternative exits such as stairs, doors and windows and continually reassesses their usability. Search only the assigned area unless directed otherwise."
+  },
+  {
+    "stem": "In Skill Drill 17-1, which movements are used based on the hazard encountered?",
+    "context": "Skill Drill 17-1 standard search",
+    "prompt": "How should a primary-search crew choose whether to walk or crawl while moving through its assigned area?",
+    "correct": "Adapt movement to visibility, heat, hazards and the trained search method",
+    "why": "The course allows walking or crawling as conditions warrant, while monitoring hazards and maintaining orientation and contact. Follow the approved search method and risk assessment."
+  },
+  {
+    "stem": "In Skill Drill 17-11, how is the victim first laid?",
+    "context": "Skill Drill 17-11 blanket drag",
+    "prompt": "Which readily available material can serve the same function as a blanket in a course-described emergency blanket drag?",
+    "correct": "A suitable large sheet or rug",
+    "why": "The course lists a sheet, blanket, curtain or rug as possible material for a blanket drag. Use only material suitable for the victim and circumstances."
+  },
+  {
+    "stem": "In Skill Drill 17-13, why may hand placement need adjusting?",
+    "context": "Skill Drill 17-13 webbing sling drag",
+    "prompt": "Besides providing a grip around the upper body, what is the protective function of the webbing sling in the course’s emergency drag?",
+    "correct": "It helps support the victim’s head and neck",
+    "why": "The course explains that the sling supports the head and neck. It does not guarantee immobilization or eliminate the need for appropriate victim handling."
+  },
+  {
+    "stem": "In Skill Drill 17-16, why should contact be made as soon as possible?",
+    "context": "Skill Drill 17-16 conscious victim",
+    "prompt": "A conscious victim at an upper-story window is becoming increasingly anxious while the rescue crew establishes the ladder. Why should the crew make verbal contact?",
+    "correct": "To reassure the victim that help is coming and encourage cooperation",
+    "why": "Prompt reassurance reduces uncertainty and helps coordinate rescue while the crew establishes the safest available route. Other observations and questions may also be needed, but immediate reassurance is the behavior-related objective tested here."
+  },
+  {
+    "stem": "In Skill Drill 17-18, what must the firefighter's arms do during the descent?",
+    "context": "Skill Drill 17-18 child or small adult",
+    "prompt": "According to Chapter 17, how may a small adult or child of suitable size be supported during a trained ground-ladder window rescue?",
+    "correct": "Cradled across the firefighter’s arms",
+    "why": "The chapter describes cradling small adults and children across the firefighter’s arms. Ladder rescues require approved training, adequate staffing and a secured ladder."
+  },
+  {
+    "stem": "What is the stack effect?",
+    "context": "Search priorities",
+    "prompt": "When planning a search in a multistory building, what is the stack effect?",
+    "correct": "Vertical airflow associated with indoor-outdoor temperature and air-density differences",
+    "why": "The course describes stack effect as vertical airflow produced by indoor-outdoor temperature differences. It can affect smoke movement through vertical openings, and the direction can reverse under different conditions."
+  },
+  {
+    "stem": "In Skill Drill 17-3, which equipment is brought?",
+    "context": "Skill Drill 17-3 secondary search",
+    "prompt": "In addition to appropriate PPE and SCBA, which set contains typical structure-fire search tools and communication equipment?",
+    "correct": "A light, portable radio, suitable forcible-entry tools, thermal imager and search rope when indicated",
+    "why": "The chapter lists lighting, radios, entry and exit tools, thermal imagers and search ropes among search resources, in addition to PPE and SCBA. Select equipment for the assignment and conditions."
+  },
+  {
+    "stem": "In Skill Drill 17-3, what is reported to the IC at the end?",
+    "context": "Skill Drill 17-3 secondary search",
+    "prompt": "Why must incident command receive the results of a completed secondary search?",
+    "correct": "To determine whether victims remain unaccounted for and coordinate further actions",
+    "why": "The secondary search is intended to locate occupants or victims who remain unaccounted for after the primary search. Report results and follow separate personnel accountability procedures."
+  },
+  {
+    "stem": "In Skill Drill 17-1, what is reported to the IC before the search begins?",
+    "context": "Skill Drill 17-1 standard search",
+    "prompt": "Before a search crew begins work, why should the crew understand its assigned search area and coordinate its assignment with command?",
+    "correct": "To coordinate coverage and reduce gaps or unintended duplication",
+    "why": "The course calls for command coordination and standard search techniques within assigned areas. Crews track their progress, remain in contact and follow the approved reporting procedure."
+  },
+  {
+    "stem": "Why is time critical during a ladder rescue?",
+    "context": "Ladder rescues",
+    "prompt": "Apart from worsening fire conditions, what victim behavior can make a window ladder rescue especially time-critical?",
+    "correct": "A frightened victim may be considering jumping",
+    "why": "The course highlights the possibility that a frightened victim is preparing to jump. Make prompt verbal contact and coordinate rescue; fire conditions and ladder safety remain important."
+  },
+  {
+    "stem": "How does NFPA 1951 define search?",
+    "context": "The mission of search and rescue",
+    "prompt": "In the chapter’s distinction between search and rescue, which action is specifically a search task?",
+    "correct": "Locating a victim in an assigned area",
+    "why": "Searching locates victims; rescue removes them from hazardous environments. Medical care follows removal to a safer location as appropriate."
+  },
+  {
+    "stem": "In Skill Drill 17-11, where is the material grabbed for the drag?",
+    "context": "Skill Drill 17-11 blanket drag",
+    "prompt": "Once a victim is supported on suitable material during an emergency blanket drag, what provides the pulling grip?",
+    "correct": "The blanket or other suitable material beneath the victim",
+    "why": "The course describes moving the victim by pulling the material beneath the body instead of unreliable clothing. Use an approved method and avoid unnecessary injury."
+  },
+  {
+    "stem": "Why must search teams practice searching in total darkness?",
+    "context": "Primary search",
+    "prompt": "Why should crews train for a primary search with effectively zero visibility even when carrying hand lights?",
+    "correct": "Dense smoke can severely limit useful vision, so the crew must also use touch, hearing and orientation",
+    "why": "A light is useful equipment, but heavy smoke may eliminate useful visibility. The course calls for using multiple senses while maintaining contact and orientation."
+  },
+  {
+    "stem": "In Skill Drill 17-16, at what angle is the ladder placed?",
+    "context": "Skill Drill 17-16 conscious victim",
+    "prompt": "According to the Chapter 12 ground-ladder course material, which rescue angle is distinguished from the usual 75-degree climbing angle?",
+    "correct": "60 degrees",
+    "why": "Chapter 12 identifies a 60-degree rescue angle as distinct from the approximately 75-degree climbing angle. Follow approved ladder rescue procedures and assess actual placement and securement."
+  },
+  {
+    "stem": "What does a thermal imager measure?",
+    "context": "Thermal imagers",
+    "prompt": "What signal does a conventional fire-service thermal imager detect to form a thermal image?",
+    "correct": "Infrared radiation emitted by surfaces",
+    "why": "A thermal imager detects infrared radiation and represents apparent surface temperature differences. It is not a direct air thermometer, oxygen meter, smoke-density meter or total heat-flux meter. Interpret images within device limitations."
+  },
+  {
+    "stem": "In Skill Drill 17-15, how is the victim placed down?",
+    "context": "Skill Drill 17-15 vehicle drag",
+    "prompt": "After an emergency vehicle drag has removed a victim from the immediate danger, what is the rescue team's next priority for that victim?",
+    "correct": "Move the victim to a safe location and provide appropriate medical care",
+    "why": "The course describes moving a victim out of danger to a safe place and then providing appropriate medical treatment. The actual position and care depend on the patient and trained procedures."
+  },
+  {
+    "stem": "What is a search rope also called?",
+    "context": "Primary search methods",
+    "prompt": "In the team or rope search method, what is the main function of the anchored search rope?",
+    "correct": "Maintain a connection to the exit and help the team stay oriented",
+    "why": "An anchored search rope supports orientation and team contact in limited visibility. Terms such as search line and tag line may vary across sources; this question tests function rather than competing names."
+  }
+];
+for (const expected of correctedSearchRescueV115) {
+  const copies = result.filter(x=>x.stem===expected.stem && x.context===expected.context);
+  assert(copies.some(x=>x.chapter==="exam1") && copies.some(x=>x.chapter==="ch17"), expected.stem);
+  for (const x of copies) {
+    assert.equal(x.prompt,expected.prompt);
+    assert.equal(x.correct,expected.correct);
+    assert.equal(x.explanation,expected.why);
+  }
+}
+console.log("PASS: v115 targeted Search and Rescue wording, answers and explanations in chapter and exam copies.");
