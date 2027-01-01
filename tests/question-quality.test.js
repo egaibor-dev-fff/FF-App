@@ -1746,3 +1746,265 @@ for (const expected of correctedPPEV124) {
   }
 }
 console.log("PASS: v124 PPE, SCBA, respiratory hazards: 22 distinct corrections and chapter/exam parity.");
+
+const correctedPPEV125 = [
+  {
+    "stem": "Which six items of protective clothing make up the ensemble?",
+    "context": "The structural ensemble",
+    "prompt": "Which group lists the six basic structural firefighting protective clothing items, apart from respiratory protection?",
+    "correct": "Helmet, hood, coat, pants, boots and gloves",
+    "choices": [
+      "Helmet, hood, coat, pants, boots and gloves",
+      "Helmet, hood, coat, pants, boots and goggles",
+      "Helmet, facepiece, coat, pants, boots and SCBA harness",
+      "Helmet, hood, high-visibility vest, pants, boots and gloves"
+    ],
+    "why": "The basic protective clothing includes head, hood, torso, leg, foot and hand protection. SCBA and its facepiece provide separate respiratory protection; use the complete required ensemble for the hazard."
+  },
+  {
+    "stem": "Why can face pieces fail?",
+    "context": "Limitations of SCBA",
+    "prompt": "Which exposure can directly cause thermal damage to an SCBA facepiece lens during interior firefighting?",
+    "correct": "Intense heat exposure",
+    "choices": [
+      "Intense heat exposure",
+      "Routine rinsing with clean water",
+      "Normal supported cylinder weight",
+      "A gradual decrease in cylinder air pressure during use"
+    ],
+    "why": "SCBA facepiece lenses can deform or fail after sufficiently severe heat exposure. The equipment has limits even when it is functioning normally; follow training, monitor conditions and leave hazardous conditions as directed."
+  },
+  {
+    "stem": "What is a drag rescue device?",
+    "context": "The structural ensemble",
+    "prompt": "What is the purpose of the drag rescue device (DRD) built into structural turnout coats that include one?",
+    "correct": "To provide a rescuer a webbing grip designed to drag an incapacitated firefighter",
+    "choices": [
+      "To provide a rescuer a webbing grip designed to drag an incapacitated firefighter",
+      "To attach a firefighter to a ladder for work positioning",
+      "To store a rope for emergency self-escape",
+      "To connect the SCBA to a breathing air supply"
+    ],
+    "why": "The DRD is an integrated rescue webbing system, commonly accessed near the upper back of the coat. Its hand loop is used as specified in training to assist a horizontal drag. It is not a generic lifting or anchoring system."
+  },
+  {
+    "stem": "Which senses does wearing an SCBA limit?",
+    "context": "Limitations of SCBA",
+    "prompt": "Why must a firefighter use approved atmospheric monitoring rather than smell to determine whether the air is safe to breathe?",
+    "correct": "Dangerous contaminants such as carbon monoxide may be present without a detectable odor",
+    "choices": [
+      "Dangerous contaminants such as carbon monoxide may be present without a detectable odor",
+      "Every hazardous gas produces a reliable odor before it reaches a dangerous concentration",
+      "A firefighter can identify the oxygen concentration by smelling the atmosphere",
+      "A clear view of the room confirms the absence of respiratory hazards"
+    ],
+    "why": "Human senses cannot establish a safe breathing atmosphere. Carbon monoxide has no odor or color, and other atmospheric hazards may not be obvious. Keep required respiratory protection until clearance using approved monitoring and department procedures."
+  },
+  {
+    "stem": "In Skill Drill 3-12, what is the first step?",
+    "context": "Skill Drill 3-12 changing for another",
+    "prompt": "Before removing an SCBA facepiece to exchange the apparatus for another unit, what condition must be established?",
+    "correct": "The firefighter is in a confirmed safe breathing atmosphere and follows the approved changeover procedure",
+    "choices": [
+      "The firefighter is in a confirmed safe breathing atmosphere and follows the approved changeover procedure",
+      "The original cylinder has reached its low-air alarm while the firefighter remains in the hazard area",
+      "The replacement cylinder is nearby, regardless of surrounding air conditions",
+      "The firefighter has a partner present but the breathing atmosphere is unknown"
+    ],
+    "why": "Routine equipment exchange and removal of respiratory protection must take place in a safe breathing atmosphere in accordance with department and equipment procedures. Do not interrupt respiratory protection while in an IDLH environment."
+  },
+  {
+    "stem": "What PPE should be worn when performing a vehicle extrication?",
+    "context": "Specialized protective clothing",
+    "prompt": "A vehicle crash presents a credible fire hazard and command assigns a crew to standby fire suppression. Which PPE is appropriate for the fire-protection assignment?",
+    "correct": "Structural firefighting PPE and SCBA as required by the hazards and command",
+    "choices": [
+      "Structural firefighting PPE and SCBA as required by the hazards and command",
+      "Wildland PPE only, because vehicle fires occur outdoors",
+      "Medical gloves and safety glasses only",
+      "A work uniform with no additional protective clothing"
+    ],
+    "why": "Select PPE for the hazards and assignment. A fire-protection crew may be assigned structural turnout gear and SCBA, while technical extrication PPE and additional eye, hand and infection protection depend on the incident and department procedures."
+  },
+  {
+    "stem": "What should you take with you when exiting the apparatus?",
+    "context": "Donning the SCBA",
+    "prompt": "After exiting apparatus wearing a seat-mounted SCBA, which detached component must be available for completing respiratory protection before entry?",
+    "correct": "The SCBA facepiece",
+    "choices": [
+      "The SCBA facepiece",
+      "A spare cylinder from the compartment",
+      "The apparatus SCBA mounting bracket",
+      "The SCBA storage case"
+    ],
+    "why": "A compatible facepiece is essential for the SCBA to protect the wearer. Complete donning, confirm seal, supply and required protective equipment according to the manufacturer's and department's procedures before entering a hazardous atmosphere."
+  },
+  {
+    "stem": "How many polycyclic aromatic hydrocarbons are there?",
+    "context": "Respiratory hazards and smoke",
+    "prompt": "Which description correctly explains what polycyclic aromatic hydrocarbons (PAHs) are in fireground contamination?",
+    "correct": "A family of carbon-and-hydrogen compounds that can be produced by incomplete burning of organic materials",
+    "choices": [
+      "A family of carbon-and-hydrogen compounds that can be produced by incomplete burning of organic materials",
+      "A family of compressed breathing gases stored in SCBA cylinders",
+      "A group of inorganic salts used only as extinguishing agents",
+      "A single pure gas produced only by complete combustion"
+    ],
+    "why": "PAHs are a large family of compounds that can occur as mixtures in soot and other combustion products. They can be generated when organic materials burn incompletely. The exact number of possible compounds is not a useful exposure criterion."
+  },
+  {
+    "stem": "What valve does the face piece have?",
+    "context": "SCBA components",
+    "prompt": "On open-circuit SCBA, which valve function permits exhaled air to leave the breathing system?",
+    "correct": "The exhalation valve",
+    "choices": [
+      "The exhalation valve",
+      "The cylinder shutoff valve",
+      "The regulator bypass control",
+      "The high-pressure cylinder relief device"
+    ],
+    "why": "An open-circuit SCBA releases exhaled air from the breathing system. The exhalation valve may be located in the facepiece or regulator assembly depending on model; it must function as designed. Follow the manufacturer's inspection instructions."
+  },
+  {
+    "stem": "Which NFPA 1010 sections cover the types of respiratory protection?",
+    "context": "Types of respiratory protection",
+    "prompt": "For interior structural firefighting in an IDLH atmosphere, which respiratory protection is appropriate for a firefighter assigned to enter?",
+    "correct": "A NIOSH-approved full-facepiece pressure-demand SCBA suitable for the operation",
+    "choices": [
+      "A NIOSH-approved full-facepiece pressure-demand SCBA suitable for the operation",
+      "An ordinary dust mask",
+      "An air-purifying half-mask with an organic vapor cartridge",
+      "A standard powered air-purifying respirator"
+    ],
+    "why": "Interior structural firefighting requires the approved SCBA specified by the respiratory-protection program; particulate or vapor filters do not supply breathing air and cannot substitute for SCBA in IDLH conditions. Follow applicable state and department requirements."
+  },
+  {
+    "stem": "What might a crew member be instructed to do at an extrication?",
+    "context": "Specialized protective clothing",
+    "prompt": "During a vehicle entrapment incident with a potential fire hazard, command assigns a dedicated fire-protection member. What readiness is consistent with that specific assignment?",
+    "correct": "Be equipped with required turnout PPE and SCBA and be ready to operate a charged hoseline as directed",
+    "choices": [
+      "Be equipped with required turnout PPE and SCBA and be ready to operate a charged hoseline as directed",
+      "Begin cutting without coordinating with the rescue crew",
+      "Take over patient care without coordinating with command",
+      "Leave the assigned fire-protection position to retrieve unrelated tools"
+    ],
+    "why": "Command may assign fire-suppression protection, including a hoseline and firefighters equipped for the anticipated hazard. That assignment supports the rescue team; other personnel manage stabilization, access, patient care and other tasks."
+  },
+  {
+    "stem": "What does an emergency breathing safety system allow?",
+    "context": "SCBA components",
+    "prompt": "What is the purpose of an approved emergency breathing safety system (EBSS) on compatible SCBA?",
+    "correct": "To provide emergency breathing-air support through compatible, approved connections",
+    "choices": [
+      "To provide emergency breathing-air support through compatible, approved connections",
+      "To refill a cylinder from an ordinary building compressed-air outlet",
+      "To replace a facepiece by passing one mask back and forth",
+      "To attach the SCBA to a rope for hauling a firefighter"
+    ],
+    "why": "An EBSS supports emergency air sharing between compatible SCBA using manufacturer-approved equipment and trained procedures. It is intended for emergency situations, not routine extension of work time or sharing a single facepiece. Equipment limitations and emergency procedures must be followed."
+  },
+  {
+    "stem": "What must you confirm before entering a hazardous environment?",
+    "context": "Donning the SCBA",
+    "prompt": "Which set of checks must be completed before entering a hazardous atmosphere with a donned SCBA?",
+    "correct": "Adequate breathing air, proper facepiece seal and operation of the PASS device",
+    "choices": [
+      "Adequate breathing air, proper facepiece seal and operation of the PASS device",
+      "Only the availability of a spare cylinder outside",
+      "Only the annual fit-test record, without checking the seal after donning",
+      "Only the cylinder's manufacture date, without checking available air"
+    ],
+    "why": "Before entry, verify usable breathing air, a properly sealed facepiece, and required functional and safety checks including active PASS. The user seal check does not replace formal fit testing, and these checks do not replace the complete equipment inspection."
+  },
+  {
+    "stem": "How many major parts does an SCBA have?",
+    "context": "SCBA components",
+    "prompt": "Which group identifies four basic functional assemblies of an open-circuit SCBA?",
+    "correct": "Carrying harness, air cylinder, regulator assembly and facepiece assembly",
+    "choices": [
+      "Carrying harness, air cylinder, regulator assembly and facepiece assembly",
+      "Turnout coat, air cylinder, gloves and helmet",
+      "Facepiece, radio, thermal imager and hose nozzle",
+      "Air cylinder, ladder, lifeline and helmet"
+    ],
+    "why": "The carrying assembly supports the cylinder; the cylinder stores breathing air, the regulator system delivers air, and the facepiece provides the sealed breathing interface. Specific models also include alarms, sensors, valves, hoses and other equipment."
+  },
+  {
+    "stem": "What is a closed-circuit SCBA also called?",
+    "context": "Types of respiratory protection",
+    "prompt": "Which name describes closed-circuit SCBA that removes carbon dioxide and replenishes oxygen in exhaled gas?",
+    "correct": "A rebreather",
+    "choices": [
+      "A rebreather",
+      "An open-circuit SCBA",
+      "An air-purifying respirator",
+      "An airline-only respirator"
+    ],
+    "why": "Closed-circuit SCBA recycles exhaled gas by removing carbon dioxide and restoring consumed oxygen. Open-circuit SCBA releases exhaled gas to the atmosphere. Both are atmosphere-supplying respirators, so that broader category is not a distinct alternative."
+  },
+  {
+    "stem": "Which breathing technique involves a short breath, holding it, another short breath, then a long exhale?",
+    "context": "Limitations of SCBA",
+    "prompt": "Which statement about SCBA breathing-air management is most appropriate for normal firefighting work?",
+    "correct": "Monitor consumption and plan to leave the hazardous atmosphere before emergency reserve air is needed",
+    "choices": [
+      "Monitor consumption and plan to leave the hazardous atmosphere before emergency reserve air is needed",
+      "Use the low-air alarm as the normal signal to begin leaving",
+      "Assume the rated cylinder duration is always the time available for work",
+      "Make breath-holding a substitute for monitoring air and planning egress"
+    ],
+    "why": "Air consumption varies with workload, stress, fitness and other factors. Plan egress with an emergency reserve, monitor air and coordinate with the crew. Breathing techniques taught for emergency survival are not a substitute for routine air management or trained emergency procedures."
+  },
+  {
+    "stem": "How many layers does the protective coat have?",
+    "context": "The structural ensemble",
+    "prompt": "What are the three basic protective layers in a conventional structural turnout coat?",
+    "correct": "Outer shell, moisture barrier and thermal barrier",
+    "choices": [
+      "Outer shell, moisture barrier and thermal barrier",
+      "Outer shell, helmet liner and reflective trim",
+      "Moisture barrier, SCBA harness and radio pocket",
+      "Thermal barrier, boot sole and glove liner"
+    ],
+    "why": "The outer shell provides the external protective layer; the moisture and thermal barriers form the inner protective system. Design, materials and construction vary, and all required components must be assembled and used as specified."
+  },
+  {
+    "stem": "What should wildland boots provide?",
+    "context": "Specialized protective clothing",
+    "prompt": "Which characteristics are important in wildland firefighting footwear for moving across rough ground and hot surfaces?",
+    "correct": "Secure fit, ankle support, suitable heat-resistant traction soles and protection from ground hazards",
+    "choices": [
+      "Secure fit, ankle support, suitable heat-resistant traction soles and protection from ground hazards",
+      "A smooth sole with minimal grip",
+      "A lightweight open-sided shoe to maximize ventilation",
+      "A soft sole that melts easily when exposed to heat"
+    ],
+    "why": "Wildland firefighting footwear must meet the agency's applicable requirements and provide appropriate traction, support and protection from ground hazards. NWCG training specifies melt-resistant lug soles for applicable boots; use footwear approved for the assignment."
+  },
+  {
+    "stem": "How tight should the SCBA harness be?",
+    "context": "SCBA components",
+    "prompt": "How should the shoulder straps and waist belt be adjusted when fitting an SCBA carrying harness?",
+    "correct": "Secure the waist belt and adjust the shoulder straps to a snug, stable fit according to the equipment instructions",
+    "choices": [
+      "Secure the waist belt and adjust the shoulder straps to a snug, stable fit according to the equipment instructions",
+      "Pull every strap as tight as physically possible",
+      "Leave the waist belt unfastened so that the unit can be removed without release",
+      "Leave enough slack for the cylinder and frame to shift freely"
+    ],
+    "why": "A properly adjusted harness is secure and stable without unnecessary restriction. Follow the specific donning sequence and adjustment instructions for the model; check fit and all connections before entry."
+  }
+];
+for (const expected of correctedPPEV125) {
+  const copies = result.filter(x=>x.stem===expected.stem && x.context===expected.context);
+  assert(copies.some(x=>x.chapter==="exam1") && copies.some(x=>x.chapter==="ch3"), expected.stem);
+  for (const x of copies) {
+    assert.equal(x.prompt,expected.prompt);
+    assert.equal(x.correct,expected.correct);
+    assert.equal(x.explanation,expected.why);
+    assert.equal(x.choices.map(c=>c.text).slice().sort().join("\n"),expected.choices.slice().sort().join("\n"));
+    assert.equal(x.choices.filter(c=>c.isCorrect).length,1);
+  }
+}
+console.log("PASS: v125 PPE, SCBA, respiratory hazards: 19 distinct corrections and chapter/exam parity.");

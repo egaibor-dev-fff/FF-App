@@ -180,3 +180,9 @@ Since version 111, every round is snapshotted when it starts and keeps its origi
 - Twenty-two targeted original question revisions address smoke composition and harm, SCBA equipment inspection and operation, RIC responsibilities, PPE selection and limitations, infection control, and specific toxic exposure. Eight further existing questions were individually source-checked.
 - Corroborating public references: OSHA 29 CFR 1910.134 and 1910.1030; NIST Smoke lexicon; EPA Particulate Matter Basics; manufacturer SCBA and helmet guidance; MESC 2026 fifth-edition training skill sheets; CDC carbon monoxide clinical guidance; FDA-approved CYANOKIT label. Equipment-specific procedures are appropriately scoped; use current department protocols.
 - Stable raw identities, exact 100-question exam allocations, saved-progress schema and optional update behavior preserved.
+
+## Version 125.0 — FF1 PPE, respiratory protection, and air management
+
+- Nineteen original revisions clarify clothing versus respiratory protection, SCBA thermal damage and exhalation valve function, emergency breathing support, turnout coat construction, role-specific extrication PPE, reserve air, and wildland footwear. Six more questions individually source-checked.
+- Public references: OSHA 1910.134, NIST facepiece lens thermal exposure research, NIOSH and CDC, ATSDR PAHs, manufacturer documentation, MESC fifth-edition skill drills, NWCG, and department extrication directives. Equipment and incident-specific choices are scoped.
+- Stable question identity, exact 100-item allocations, optional upgrade flow and saved progress preserved.
