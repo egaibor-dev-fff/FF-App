@@ -293,3 +293,156 @@ for (const expected of correctedSearchRescueV113) {
   }
 }
 console.log("PASS: v113 Search and Rescue targeted wording, correct choices and explanations in chapter and exam copies.");
+
+const correctedSearchRescueV114 = [
+  {
+    "stem": "In Skill Drill 17-16, how many rungs does the second firefighter leave available?",
+    "context": "Skill Drill 17-16 conscious victim",
+    "prompt": "Before assisting a conscious victim onto a ground ladder at a window, what must the rescue crew establish?",
+    "correct": "Proper ladder placement and securement",
+    "why": "The course identifies appropriate placement and securement of the ladder as the first step in an assisted ladder rescue. The details depend on the ladder, victim, situation and approved procedure."
+  },
+  {
+    "stem": "In Skill Drill 17-16, what keeps the victim from falling if they slip?",
+    "context": "Skill Drill 17-16 conscious victim",
+    "prompt": "When a victim must be removed from an upper floor, which alternative to a demanding ground-ladder descent should be considered if safely usable?",
+    "correct": "A stairway, fire escape, or aerial platform",
+    "why": "An available safe stairway, fire escape or aerial platform may provide a better evacuation route than a ground-ladder descent. The crew must assess conditions and follow the approved rescue plan."
+  },
+  {
+    "stem": "In Skill Drill 17-7, what do the firefighters do behind the victim's back?",
+    "context": "Skill Drill 17-7 seat carry",
+    "prompt": "What particular route limitation should a two-firefighter seat-carry team consider before moving a suitable conscious victim?",
+    "correct": "Doorways and stairs can be difficult to negotiate",
+    "why": "A two-person seat carry can help a person with impaired mobility, but narrow doorways and stairs can complicate movement. The safest appropriate rescue method depends on the route and the victim."
+  },
+  {
+    "stem": "What is sweeping?",
+    "context": "Primary search",
+    "prompt": "During a primary search with very limited visibility, why should searchers sweep ahead and to their sides as they advance?",
+    "correct": "To feel for victims or obstacles beyond their immediate position",
+    "why": "Sweeping ahead and sideways extends the searcher’s tactile coverage when sight is limited. Searchers still need to maintain orientation, crew contact and awareness of hazards."
+  },
+  {
+    "stem": "In Skill Drill 17-9, where do the rescuer's arms go?",
+    "context": "Skill Drill 17-9 cradle carry",
+    "prompt": "A firefighter is using a cradle-in-arms carry for a small child. What specific part of the child needs particular protection when moving through a doorway?",
+    "correct": "The head",
+    "why": "A cradle carry can be used for a child or small adult. Be especially mindful of the victim’s head near doorframes or stairs, where there may be insufficient clearance."
+  },
+  {
+    "stem": "In Skill Drill 17-14, what is tied together?",
+    "context": "Skill Drill 17-14 firefighter drag",
+    "prompt": "Which situation is the firefighter drag specifically intended to address in Chapter 17?",
+    "correct": "An endangered victim heavier than the rescuer can lift or carry",
+    "why": "The firefighter drag is an emergency movement technique useful when a victim is too heavy for the rescuer to lift or carry. Use only trained and appropriate techniques for the circumstances."
+  },
+  {
+    "stem": "In Skill Drill 17-11, why is the material bunched that way?",
+    "context": "Skill Drill 17-11 blanket drag",
+    "prompt": "An unconscious victim in immediate danger has clothing too flimsy for a clothes drag. Which alternative uses material spread beneath the victim?",
+    "correct": "Blanket drag",
+    "why": "A blanket drag is suited to a victim whose clothing cannot provide a secure grip. The trained rescuer uses suitable material to move the victim from danger."
+  },
+  {
+    "stem": "In Skill Drill 17-7, where do the firefighters place their free arms?",
+    "context": "Skill Drill 17-7 seat carry",
+    "prompt": "A conscious victim cannot walk and must be carried along a narrow corridor and down stairs. Which course-listed carry specifically uses a sturdy chair for this route?",
+    "correct": "Two-person chair carry",
+    "why": "A chair carry uses a sufficiently strong chair and two rescuers and is specifically described as useful for doorways, narrow corridors and stairs. The actual method must be appropriate for the victim and hazards."
+  },
+  {
+    "stem": "In Skill Drill 17-12, where does the rescuer kneel?",
+    "context": "Skill Drill 17-12 standing drag",
+    "prompt": "Which victim condition is associated with the standing drag in Chapter 17?",
+    "correct": "Unconsciousness or disorientation when emergency movement is needed",
+    "why": "The chapter describes the standing drag as an option for moving a victim who is unconscious or disoriented. Choose the appropriate trained technique based on danger, condition and resources."
+  },
+  {
+    "stem": "In Skill Drill 17-12, by how much is the victim's head and torso raised?",
+    "context": "Skill Drill 17-12 standing drag",
+    "prompt": "When feasible during an emergency drag, how should the direction of pull align with the victim’s body?",
+    "correct": "Along the body’s long axis",
+    "why": "The course directs rescuers to pull along the long axis of the body when performing an emergency drag. The situation and approved techniques govern safe movement."
+  },
+  {
+    "stem": "In Skill Drill 17-5, how must the firefighters move?",
+    "context": "Skill Drill 17-5 two-person assist",
+    "prompt": "A responsive victim cannot stand or bear weight without assistance, but an assisted exit is appropriate. Which course-described feature distinguishes a two-person walking assist?",
+    "correct": "Two rescuers support the victim’s weight",
+    "why": "The two-person walking assist is intended for a responsive victim who needs substantial support. Both rescuers support the victim’s weight and use trained coordination and appropriate movement."
+  },
+  {
+    "stem": "In Skill Drill 17-1, which locations are communicated to other team members?",
+    "context": "Skill Drill 17-1 standard search",
+    "prompt": "During a primary search, what building features should the crew identify to help establish an alternative escape route?",
+    "correct": "Stairways, doors and windows that may provide an exit",
+    "why": "Searchers should identify alternative ways out, including possible usable stairs, doors and windows. They must reassess tenability and crew orientation as conditions change."
+  },
+  {
+    "stem": "In Skill Drill 17-17, how are the second firefighter's legs positioned?",
+    "context": "Skill Drill 17-17 unconscious victim",
+    "prompt": "In the course’s ground-ladder rescue of an unconscious victim through a window, how does the victim reach the receiving firefighter on the ladder?",
+    "correct": "One or more firefighters inside transfer the victim to the firefighter on the ladder",
+    "why": "The course describes a coordinated transfer from firefighter(s) inside the building to a firefighter on the ladder. This is a demanding rescue that requires trained personnel and secure equipment."
+  },
+  {
+    "stem": "What is a rekindle?",
+    "context": "Secondary search",
+    "prompt": "During a secondary search after a structure fire has been brought under control, why is respiratory protection still necessary?",
+    "correct": "Toxic combustion gases such as carbon monoxide can remain even when visibility improves",
+    "why": "Carbon monoxide and other toxic gases may remain; collapse and rekindling are additional hazards. Wear appropriate PPE and SCBA as directed and do not assume air is safe merely because the fire is controlled."
+  },
+  {
+    "stem": "How does NFPA 1951 define rescue?",
+    "context": "The mission of search and rescue",
+    "prompt": "Which action distinguishes rescue from the act of searching for victims?",
+    "correct": "Moving an endangered person out of a hazardous environment",
+    "why": "Searching locates victims; rescue takes them from the hazard to a safer place, using assistance or transport appropriate for their condition. The course treats these operations as coordinated tasks."
+  },
+  {
+    "stem": "In Skill Drill 17-8, who gives the command to lift?",
+    "context": "Skill Drill 17-8 chair carry",
+    "prompt": "Before using an ordinary chair in a two-person chair carry, what property of that chair is essential?",
+    "correct": "It can reliably support the victim’s weight",
+    "why": "The chair used for this carry must be strong enough to support the victim. The rescue crew must choose an appropriate method and equipment based on the situation."
+  },
+  {
+    "stem": "In Skill Drill 17-10, how does the rescuer rise?",
+    "context": "Skill Drill 17-10 clothes drag",
+    "prompt": "During a course-described clothes drag, what part of the victim’s body needs support while the rescuer pulls on suitable clothing near the shoulders?",
+    "correct": "The head",
+    "why": "The course emphasizes supporting the victim’s head while grasping suitable clothing near the collar and shoulders. Emergency movement should use approved techniques and be appropriate to the hazard."
+  },
+  {
+    "stem": "In Skill Drill 17-16, how can the firefighter take control of the victim at any time?",
+    "context": "Skill Drill 17-16 conscious victim",
+    "prompt": "A conscious victim at an upper-story window appears frightened while awaiting ladder rescue. What should the arriving crew establish promptly?",
+    "correct": "Verbal contact to reassure the person that help is arriving",
+    "why": "Prompt communication reassures a frightened victim and supports a coordinated rescue. Give instructions appropriate to conditions and the approved plan; do not promise absolute safety."
+  },
+  {
+    "stem": "In Skill Drill 17-19, how do the firefighters hold on while descending?",
+    "context": "Skill Drill 17-19 large adult",
+    "prompt": "Why might a ground-ladder rescue of a very large or heavy conscious adult require more than the basic two-firefighter team?",
+    "correct": "The victim’s size may require additional firefighters to conduct the rescue safely",
+    "why": "The course notes that very tall or heavy adults may require three or four firefighters. Actual staffing depends on conditions, victim needs and department procedures."
+  },
+  {
+    "stem": "In Skill Drill 17-15, how is the victim grasped?",
+    "context": "Skill Drill 17-15 vehicle drag",
+    "prompt": "What condition justifies an emergency drag to remove a victim quickly from a vehicle rather than delaying for ordinary patient removal?",
+    "correct": "Immediate danger threatens the victim’s life and rapid removal is necessary",
+    "why": "Emergency vehicle removal is reserved for an immediate life-threatening situation requiring rapid movement. Minimize unnecessary neck and spinal movement as much as possible and follow trained emergency procedures."
+  }
+];
+for (const expected of correctedSearchRescueV114) {
+  const copies = result.filter(x=>x.stem===expected.stem && x.context===expected.context);
+  assert(copies.some(x=>x.chapter==="exam1") && copies.some(x=>x.chapter==="ch17"), expected.stem);
+  for (const x of copies) {
+    assert.equal(x.prompt,expected.prompt);
+    assert.equal(x.correct,expected.correct);
+    assert.equal(x.explanation,expected.why);
+  }
+}
+console.log("PASS: v114 targeted Search and Rescue wording, answers and explanations in chapter and exam copies.");

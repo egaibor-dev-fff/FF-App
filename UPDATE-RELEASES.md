@@ -121,3 +121,8 @@ Since version 111, every round is snapshotted when it starts and keeps its origi
 
 - Corrected 16 FF1 Search and Rescue items, including room-perimeter search wording, O-VEIS roles, variable visibility, transitional attack coordination, ventilation risk, and scenario-specific rescue questions. Applies to matching chapter/exam copies without changing raw identities or exam allocations.
 - No progress storage, Safari navigation or update-flow changes. Retains v112 recovery behavior for that release only; v113 waits for user-controlled activation.
+
+## Version 114.0 — FF1 Search and Rescue source-supported corrections
+
+- Reworked 20 ambiguous or unverified Search and Rescue questions into distinct, source-supported learning objectives in the chapter and exam copies. Removed unverified drill-specific positions, exact counts, and standard attributions.
+- Raw question identity, all exam allocations, saved-progress schema and optional update behavior unchanged.
