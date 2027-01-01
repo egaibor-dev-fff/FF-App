@@ -151,3 +151,8 @@ Since version 111, every round is snapshotted when it starts and keeps its origi
 
 - Revised seven PPE and SCBA questions, clarifying turnout protection, pressure-demand respirators, safe donning, apparatus safety, training benchmarks and smoke toxicity.
 - Raw question identity, all exam allocations, saved-progress schema and optional update behavior preserved.
+
+## Version 120.0 — FF1 PPE and SCBA clarification
+
+- Revised five questions covering wildland gloves, SCBA physical training, smoke composition, glove dexterity, and roadway high-visibility apparel exceptions.
+- Raw question identity, all exam allocations, saved-progress schema and optional update behavior preserved.

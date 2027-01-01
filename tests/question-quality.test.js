@@ -1211,3 +1211,51 @@ for (const expected of correctedPPEV119) {
   }
 }
 console.log("PASS: v119 PPE targeted wording, answer, explanation in chapter and exam copies.");
+
+const correctedPPEV120 = [
+  {
+    "stem": "What kind of gloves are used for wildland firefighting?",
+    "context": "Specialized protective clothing",
+    "prompt": "Which gloves are appropriate examples of hand protection for wildland firefighting when approved for the assignment?",
+    "correct": "Wildland firefighting gloves made of leather or a leather/flame-resistant material combination",
+    "why": "Wildland firefighting hand protection must be suitable for the task and meet applicable requirements. NWCG lists leather or leather/flame-resistant combination gloves; the material alone does not establish that a particular glove is approved."
+  },
+  {
+    "stem": "Which activities should firefighters be trained and accustomed to in full PPE?",
+    "context": "Limitations of SCBA",
+    "prompt": "Which group of activities is most representative of supervised physical SCBA confidence and air-management training in full PPE?",
+    "correct": "Walking, climbing, lifting or carrying equipment, and crawling through restricted spaces",
+    "why": "Firefighters practice representative fireground movements in full equipment to develop safe movement, familiarity and realistic air-management habits. Use an approved, supervised training evolution and monitor respiratory protection and air supply."
+  },
+  {
+    "stem": "On what does smoke production depend?",
+    "context": "Respiratory hazards and smoke",
+    "prompt": "Which factors directly influence the composition and generation of smoke when a material burns?",
+    "correct": "The fuel's chemical composition, combustion conditions and oxygen availability",
+    "why": "Smoke characteristics depend on the fuel and how it undergoes thermal decomposition and combustion. Temperature and oxygen availability affect combustion products; compartment geometry and ventilation can also influence fire development and the resulting smoke."
+  },
+  {
+    "stem": "Why do gloves matter so much?",
+    "context": "The structural ensemble",
+    "prompt": "Why do structural firefighting gloves need to balance protective performance with fit and dexterity?",
+    "correct": "Firefighters must handle tools and equipment while reducing hand exposure to heat and mechanical hazards",
+    "why": "Properly fitted certified gloves help protect the hands while allowing necessary gripping and tool handling. Glove materials and construction affect dexterity; the correct equipment must still be worn as required for the hazard."
+  },
+  {
+    "stem": "What should be worn by responders working on a roadway?",
+    "context": "Specialized protective clothing",
+    "prompt": "For responders working in a roadway temporary traffic-control zone without direct exposure to flame, fire, heat or hazardous materials, what additional visibility protection is normally required?",
+    "correct": "Appropriate high-visibility safety apparel, such as an approved public safety vest",
+    "why": "High-visibility apparel helps motorists see responders in roadway traffic-control zones. MUTCD allows appropriate retroreflective turnout gear instead for responders directly exposed to flame, fire, heat or hazardous materials. Follow the incident's hazard assessment and applicable traffic-control requirements."
+  }
+];
+for (const expected of correctedPPEV120) {
+  const copies = result.filter(x=>x.stem===expected.stem && x.context===expected.context);
+  assert(copies.some(x=>x.chapter==="exam1") && copies.some(x=>x.chapter==="ch3"), expected.stem);
+  for (const x of copies) {
+    assert.equal(x.prompt,expected.prompt);
+    assert.equal(x.correct,expected.correct);
+    assert.equal(x.explanation,expected.why);
+  }
+}
+console.log("PASS: v120 PPE targeted wording, answer, explanation in chapter and exam copies.");
