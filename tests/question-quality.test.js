@@ -948,3 +948,93 @@ for (const expected of correctedPPEV116) {
   }
 }
 console.log("PASS: v116 PPE targeted wording, answer, explanation in chapter and exam copies.");
+
+const correctedPPEV117 = [
+  {
+    "stem": "Which hose connects the face piece on some SCBA models?",
+    "context": "SCBA components",
+    "prompt": "On an SCBA with a pressure reducer and a face-mounted regulator, what is the function of the regulator supply hose?",
+    "correct": "Carry breathing air from the pressure reducer to the regulator",
+    "why": "The supply hose carries air from the pressure reducer to the regulator. The SCBA regulates pressure and delivers breathable air through the facepiece. Hose and regulator arrangements vary by model."
+  },
+  {
+    "stem": "In Skill Drill 3-1, where is the coat collar secured?",
+    "context": "Skill Drill 3-1 and 3-2",
+    "prompt": "During the structural turnout-clothing donning drill, what should be done with the coat's front collar closure?",
+    "correct": "Raise the collar and fasten the designated closure",
+    "why": "Secure the collar closure as designed so the coat and hood cooperate in protecting the neck. Follow the approved donning sequence for your department and equipment."
+  },
+  {
+    "stem": "Which technique can help with a tight opening?",
+    "context": "Limitations of SCBA",
+    "prompt": "In an instructor-supervised restricted-passage SCBA drill, which approach maintains respiratory protection?",
+    "correct": "Use the approved pack-repositioning technique while keeping the facepiece sealed and breathing air connected",
+    "why": "Restricted-passage techniques must be practiced under supervision with approved equipment. Maintain respiratory protection, air monitoring and crew orientation; follow department training and emergency procedures."
+  },
+  {
+    "stem": "What is the first item donned?",
+    "context": "Donning and doffing PPE",
+    "prompt": "In a donning drill that starts by staging the protective hood around the neck, why is it left down temporarily?",
+    "correct": "To keep the face clear for seating and checking the SCBA facepiece",
+    "why": "The hood is staged down while the facepiece is fitted and checked. It is then positioned to cover exposed head and neck areas without interfering with the seal or vision, according to the approved sequence."
+  },
+  {
+    "stem": "In Skill Drill 3-7, which straps are tightened first?",
+    "context": "Skill Drill 3-7 face piece",
+    "prompt": "In the specified five-point SCBA facepiece donning drill, which pair of straps is tightened before the temple and top straps?",
+    "correct": "The lower pair",
+    "why": "In this drill, the lower pair is adjusted first, followed by the temple pair and any top strap. Facepiece designs differ, so use the actual manufacturer's prescribed donning and seal-check method."
+  },
+  {
+    "stem": "What is overhaul?",
+    "context": "Agencies and key terms",
+    "prompt": "After the main body of a structure fire has been brought under control, what is the purpose of overhaul?",
+    "correct": "Find and extinguish remaining hidden or smoldering fire",
+    "why": "Overhaul targets remaining fire to prevent rekindling. Work under incident command, maintain structural stability and preserve possible origin-and-cause evidence while exposing and extinguishing hidden fire."
+  },
+  {
+    "stem": "What is a PASS device?",
+    "context": "The structural ensemble",
+    "prompt": "What triggers the full distress alarm on a properly operating firefighter PASS device?",
+    "correct": "Prolonged lack of motion or manual emergency activation",
+    "why": "A personal alert safety system detects prolonged inactivity and can also be activated manually to signal distress. It cannot diagnose an injury or know by itself whether the firefighter is trapped. Follow your equipment and department procedures."
+  },
+  {
+    "stem": "Which NFPA standard covers protective clothing for wildland firefighting?",
+    "context": "The structural ensemble",
+    "prompt": "Which former standalone NFPA standard covered wildland and urban interface firefighting protective clothing before consolidation into NFPA 1950?",
+    "correct": "NFPA 1977",
+    "why": "NFPA 1977 was the standalone wildland and urban interface PPE standard; its last standalone edition was 2022. Its requirements were consolidated with other standards in NFPA 1950 (2025). Check the edition specified by your course and adopted locally."
+  },
+  {
+    "stem": "In Skill Drill 3-12, what must you tell the firefighter at the end?",
+    "context": "Skill Drill 3-12 changing for another",
+    "prompt": "After an SCBA cylinder is replaced in a safe area using the approved procedure, which information is important to verify and communicate before the firefighter returns to duty?",
+    "correct": "The installed cylinder's pressure and that the replacement and required checks are complete",
+    "why": "Verify adequate cylinder pressure and proper equipment operation after the replacement, following the specific SCBA manufacturer's procedure and department requirements. Communicate readiness and pressure to the firefighter rather than assuming the new cylinder is full."
+  },
+  {
+    "stem": "What does the regulator do?",
+    "context": "SCBA components",
+    "prompt": "In an open-circuit SCBA, what do the pressure reducer and breathing regulator together accomplish?",
+    "correct": "Reduce cylinder pressure in stages and deliver breathing air according to the user's breathing demand",
+    "why": "In a typical open-circuit pressure-demand SCBA, the reducer lowers cylinder pressure and the breathing regulator controls delivery to the facepiece. Different SCBA designs arrange these components differently; their function is distinct from the cylinder or warning system."
+  },
+  {
+    "stem": "From what is the protective hood made?",
+    "context": "The structural ensemble",
+    "prompt": "Which property is essential for the material of a structural firefighting protective hood?",
+    "correct": "Flame resistance appropriate for its intended protective use",
+    "why": "A structural firefighting hood uses flame-resistant material to help protect exposed head and neck interfaces. Some certified hoods use multiple layers or particulate barriers; those construction details do not replace the need for appropriate thermal protection."
+  }
+];
+for (const expected of correctedPPEV117) {
+  const copies = result.filter(x=>x.stem===expected.stem && x.context===expected.context);
+  assert(copies.some(x=>x.chapter==="exam1") && copies.some(x=>x.chapter==="ch3"), expected.stem);
+  for (const x of copies) {
+    assert.equal(x.prompt,expected.prompt);
+    assert.equal(x.correct,expected.correct);
+    assert.equal(x.explanation,expected.why);
+  }
+}
+console.log("PASS: v117 PPE targeted wording, answer, explanation in chapter and exam copies.");

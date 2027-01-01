@@ -136,3 +136,8 @@ Since version 111, every round is snapshotted when it starts and keeps its origi
 
 - Revised forty PPE and SCBA questions, clarifying equipment limitations, donning scope, contaminants, standards edition and respiratory safety.
 - Raw question identity, all exam allocations, saved-progress schema and optional update behavior preserved.
+
+## Version 117.0 — FF1 PPE and SCBA clarification
+
+- Revised eleven questions covering SCBA components, PASS activation, donning, protective hood construction, overhaul and legacy versus consolidated NFPA standards.
+- Raw question identity, all exam allocations, saved-progress schema and optional update behavior preserved.
