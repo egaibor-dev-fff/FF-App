@@ -254,3 +254,9 @@ Since version 111, every round is snapshotted when it starts and keeps its origi
 - Revised 115 distinct question identities that depended on textbook, course, chapter, numbered drill, or lesson references. Includes mortise lock identification and rewrites of source-specific numeric examples into transferable concepts.
 - Preserved existing raw question identities and exam allocation rules. This wording pass is separate from the ongoing factual audit.
 - Revised one additional Chapter 13 / Exam 1 question to distinguish the purpose of staging excess hose from a specific coupling location.
+
+## Version 137.0 — Sprinkler and standpipe FDC question clarity
+
+- Clarified one Chapter 13 / FF Exam 1 question: supplying an existing fire-protection water supply through a fire department connection during active suppression is supplemental supply, not shutting off the building water main or raising municipal-main pressure.
+- Explains the distinction for manual standpipes and New Jersey FDC exceptions; sources: N.J.A.C. 5:23-3.14 sections 912.1 and 912.1A, FEMA National Fire Academy Fire Protection Systems for Emergency Operations Unit 6.
+- Raw question identity, answer key, exam allocations and saved rounds unchanged.

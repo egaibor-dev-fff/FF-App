@@ -6326,3 +6326,14 @@ const hoseV136Copies = result.filter(q=>q.stem===reviewedHoseV136.stem && q.cont
 assert.deepEqual(Array.from(hoseV136Copies,q=>q.chapter).sort(),["ch13","exam1"]);
 for(const q of hoseV136Copies) {assert.equal(q.prompt,reviewedHoseV136.prompt);assert.equal(q.correct,reviewedHoseV136.correct);assert.equal(q.explanation,reviewedHoseV136.why);assert.equal(q.choices.map(c=>c.text).sort().join("\n"),reviewedHoseV136.choices.slice().sort().join("\n"));}
 console.log("PASS: v136 hose arrangement objective in Chapter 13 and FF Exam 1.");
+
+// v137: sprinkler/standpipe FDC purpose is conditional on an existing supply.
+const fdcV137 = result.filter(q => q.stem === "What can the fire department do for a standpipe or sprinkler system?" && q.context === "Standpipes" && q.rawCorrect === "Supplement the normal water supply");
+assert.deepEqual(Array.from(fdcV137,q=>q.chapter).sort(),["ch13","exam1"]);
+for (const q of fdcV137) {
+  assert.equal(q.prompt, "During active fire suppression, what is the purpose of pumping water through the fire department connection (FDC) of a sprinkler or standpipe system that already has a water supply?");
+  assert.equal(q.correct, "Supplement the normal water supply");
+  assert.equal(q.explanation, "An FDC allows a fire apparatus to supply additional water to the fire protection system. It does not increase pressure in the municipal water main or shut off the building water supply. Some manual standpipes rely on the fire department for their required water supply, and New Jersey exempts certain smaller sprinkler systems from FDC requirements. Follow incident command, the building preplan and department procedures. Sources: N.J.A.C. 5:23-3.14, Sections 912.1 and 912.1A; FEMA National Fire Academy, Fire Protection Systems for Emergency Operations, Unit 6.");
+  assert.equal(q.choices.filter(c=>c.isCorrect).length,1);
+}
+console.log("PASS: v137 FDC purpose and chapter/exam parity.");
