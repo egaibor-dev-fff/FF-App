@@ -248,3 +248,9 @@ Since version 111, every round is snapshotted when it starts and keeps its origi
 - Fifteen original revisions address safe return to service, testing triggers, roof-hook condition, beam and finish defects, approved cleaning and lubrication, wire-rope tension, documentation and functional checks. Fourteen additional questions were individually source-checked.
 - Cross-checked against NFPA 1930/1932 development references, the February 2026 New Jersey MEL Safety Institute equipment testing bulletin, manufacturer guidance, and fire academy performance criteria.
 - Chapter 12 ladder review is complete. Stable raw question identities, exact 100-question allocations, optional upgrade flow and saved progress preserved.
+
+## Version 136.0 — Standalone practice-exam question wording
+
+- Revised 115 distinct question identities that depended on textbook, course, chapter, numbered drill, or lesson references. Includes mortise lock identification and rewrites of source-specific numeric examples into transferable concepts.
+- Preserved existing raw question identities and exam allocation rules. This wording pass is separate from the ongoing factual audit.
+- Revised one additional Chapter 13 / Exam 1 question to distinguish the purpose of staging excess hose from a specific coupling location.

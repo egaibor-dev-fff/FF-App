@@ -37,9 +37,9 @@ for(const x of cast){
 const expectedSourceCorrections = [
   ["In what size of structure is mass lumber designed to replace concrete and steel?", /Large engineered wood members can support multistory/, /Chapter 6/],
   ["What is the agent in an ordinary dry-chemical extinguisher called?", /^Sodium bicarbonate$/, /Purple K is primarily potassium bicarbonate/],
-  ["By how much does water expand when converted to steam?", /About 1,600 times/, /actual expansion ratio varies/],
-  ["At what temperature does steel lose half of its strength?", /^650°F$/, /1,100°F/],
-  ["What is the realistic life of an air cylinder?", /Around half/, /not capped at 50%/],
+  ["By how much does water expand when converted to steam?", /^About 1,600 times$/, /At atmospheric pressure the approximate water\-to\-steam expansion is about 1,600–1,700 times; temperature and pressure affect the ratio\. Vaporization absorbs heat\./],
+  ["At what temperature does steel lose half of its strength?", /^Steel properties, load, heating and fire protection affect performance$/, /Structural capacity depends on multiple factors, including steel grade, loading, temperature history and protection\. A single temperature is not a universal collapse threshold\./],
+  ["What is the realistic life of an air cylinder?", /^Air consumption increases with exertion, stress and individual breathing rate$/, /USFA notes that cylinder ratings use a specified test breathing rate; actual consumption depends on workload, stress and other factors\. Monitor air and follow department air\-management procedures\./],
   ["To how many stories is Type II construction limited?", /Applicable building code/, /Table 504.4/],
 ];
 for(const [stem,answer,why] of expectedSourceCorrections){
@@ -182,9 +182,9 @@ const correctedSearchRescueV113 = [
   {
     "stem": "How many types of emergency drag are there?",
     "context": "Emergency drags",
-    "prompt": "In Chapter 17, how many emergency-drag techniques are listed?",
-    "correct": "Six",
-    "why": "Chapter 17 groups emergency drags into six categories: clothing, blanket, standing, webbing sling, firefighter, and emergency removal from a vehicle. This is the course classification, not a claim that only six rescue techniques exist."
+    "prompt": "When might an emergency drag be appropriate instead of a carry?",
+    "correct": "When immediate removal is necessary and lifting is impractical",
+    "why": "Emergency movement depends on the immediate danger, victim condition and trained rescuer capability."
   },
   {
     "stem": "For whom is the cradle-in-arms carry used?",
@@ -203,7 +203,7 @@ const correctedSearchRescueV113 = [
   {
     "stem": "When does the search and rescue team enter during a transitional attack?",
     "context": "Coordination with fire suppression",
-    "prompt": "In the course’s transitional-attack example, after exterior water application cools the interior, when may an assigned search team make its coordinated entry if command determines conditions permit?",
+    "prompt": "During a transitional attack, when may an assigned search team enter following exterior cooling if incident command determines conditions are suitable?",
     "correct": "During the transition to interior operations",
     "why": "The example transitions from exterior cooling to interior operations. Search entry is coordinated by incident command with suppression, ventilation, available resources and tenability; there is no automatic entry rule."
   },
@@ -217,7 +217,7 @@ const correctedSearchRescueV113 = [
   {
     "stem": "What is the standard search method?",
     "context": "Primary search methods",
-    "prompt": "Which description matches the standard primary-search method used in the course?",
+    "prompt": "Which description identifies a systematic wall-oriented primary search by a firefighter team?",
     "correct": "Two or more firefighters search together systematically, maintaining contact with the interior face of a room’s perimeter wall and following a left- or right-hand pattern",
     "why": "In a standard room search, follow the room’s boundary wall from inside the building using a consistent left- or right-hand pattern. The term perimeter wall means the wall enclosing the room, not necessarily the building’s exterior wall."
   },
@@ -231,42 +231,42 @@ const correctedSearchRescueV113 = [
   {
     "stem": "How many people make up an O-VEIS search team?",
     "context": "Primary search methods",
-    "prompt": "Which personnel roles make up the O-VEIS search team described in Chapter 17?",
+    "prompt": "Which personnel roles make up a two-person O-VEIS search team?",
     "correct": "An officer or designated team leader and one searcher",
     "why": "The course describes an oriented-vent-enter-isolate-search team with a leader and one searcher. This asks about roles, not rank or headcount alone. Follow department procedures and command."
   },
   {
     "stem": "How many firefighters are needed for a ladder rescue?",
     "context": "Ladder rescues",
-    "prompt": "In the course’s basic assisted ground-ladder descent, what is the minimum number of firefighters specified to help a victim onto and down the ladder?",
+    "prompt": "In a coordinated ground-ladder window rescue requiring one firefighter inside and one receiving on the ladder, how many firefighters are required in those two roles?",
     "correct": "Two firefighters",
     "why": "The basic procedure requires at least two firefighters: one helps the person onto the ladder from inside and another assists the descent. A large or unconscious victim, ladder placement, or local procedure may require additional personnel."
   },
   {
     "stem": "In which direction are higher-level floors searched?",
     "context": "Search priorities",
-    "prompt": "In the course’s typical search-priority sequence, after the fire floor and the floor immediately above have been searched, how are the remaining higher floors normally searched when conditions permit, excluding high-rise exceptions?",
+    "prompt": "After the fire floor and floor immediately above it have been searched in a typical low-rise structure, how are the remaining higher floors normally prioritized when conditions permit?",
     "correct": "From the top floor down",
     "why": "The typical sequence assigns remaining upper floors from the top down. High-rise stack effect, actual victim reports, hazards and command priorities may require a different sequence."
   },
   {
     "stem": "What makes floors below the fire floor a priority?",
     "context": "Search priorities",
-    "prompt": "Under the course’s typical search sequence, absent an immediate report of occupants below the fire floor, which hazard can raise the priority of assessing those lower levels?",
+    "prompt": "Which hazard may increase the priority of assessing levels below the fire floor, even if occupants have not been reported there?",
     "correct": "A risk of structural collapse affecting those levels",
     "why": "Floors below the fire floor are generally a lower search priority in the course sequence, but collapse risk or actual life hazards can change assessments and assignments. Never enter an untenable area merely because of that hazard."
   },
   {
     "stem": "How many types of simple victim carry are there?",
     "context": "Simple victim carries",
-    "prompt": "How many simple victim-carry categories does Chapter 17 list, excluding walking assists and emergency drags?",
-    "correct": "Four",
-    "why": "The four listed carries are extremity, seat, chair and cradle-in-arms. Walking assists and emergency drags are treated separately in this course taxonomy."
+    "prompt": "Which consideration is most important when choosing a simple victim-carry technique?",
+    "correct": "Victim condition, rescuer capability and route",
+    "why": "Select a trained technique appropriate to the victim, personnel, route and hazards."
   },
   {
     "stem": "For which victims is the two-person seat carry used?",
     "context": "Simple victim carries",
-    "prompt": "Which victim situation is associated with the course’s two-person seat carry, assuming the carry is suitable for the victim’s condition?",
+    "prompt": "Which victim is a suitable candidate for a two-person seat carry if assessment indicates the technique is appropriate?",
     "correct": "A conscious person with a mobility impairment who cannot walk and needs a two-rescuer carry",
     "why": "The seat carry is a two-rescuer option for a suitable conscious victim with limited mobility who cannot walk. Select the safest approved movement technique for the individual and situation."
   },
@@ -342,7 +342,7 @@ const correctedSearchRescueV114 = [
   {
     "stem": "In Skill Drill 17-14, what is tied together?",
     "context": "Skill Drill 17-14 firefighter drag",
-    "prompt": "Which situation is the firefighter drag specifically intended to address in Chapter 17?",
+    "prompt": "Which victim situation is a firefighter drag designed to address?",
     "correct": "An endangered victim heavier than the rescuer can lift or carry",
     "why": "The firefighter drag is an emergency movement technique useful when a victim is too heavy for the rescuer to lift or carry. Use only trained and appropriate techniques for the circumstances."
   },
@@ -356,14 +356,14 @@ const correctedSearchRescueV114 = [
   {
     "stem": "In Skill Drill 17-7, where do the firefighters place their free arms?",
     "context": "Skill Drill 17-7 seat carry",
-    "prompt": "A conscious victim cannot walk and must be carried along a narrow corridor and down stairs. Which course-listed carry specifically uses a sturdy chair for this route?",
+    "prompt": "A conscious victim cannot walk and must be moved along a narrow corridor and down stairs. Which carry uses a sturdy chair, if appropriate for the victim’s condition?",
     "correct": "Two-person chair carry",
     "why": "A chair carry uses a sufficiently strong chair and two rescuers and is specifically described as useful for doorways, narrow corridors and stairs. The actual method must be appropriate for the victim and hazards."
   },
   {
     "stem": "In Skill Drill 17-12, where does the rescuer kneel?",
     "context": "Skill Drill 17-12 standing drag",
-    "prompt": "Which victim condition is associated with the standing drag in Chapter 17?",
+    "prompt": "Which victim condition may warrant a standing drag when immediate emergency movement is necessary?",
     "correct": "Unconsciousness or disorientation when emergency movement is needed",
     "why": "The chapter describes the standing drag as an option for moving a victim who is unconscious or disoriented. Choose the appropriate trained technique based on danger, condition and resources."
   },
@@ -377,9 +377,9 @@ const correctedSearchRescueV114 = [
   {
     "stem": "In Skill Drill 17-5, how must the firefighters move?",
     "context": "Skill Drill 17-5 two-person assist",
-    "prompt": "A responsive victim cannot stand or bear weight without assistance, but an assisted exit is appropriate. Which course-described feature distinguishes a two-person walking assist?",
-    "correct": "Two rescuers support the victim’s weight",
-    "why": "The two-person walking assist is intended for a responsive victim who needs substantial support. Both rescuers support the victim’s weight and use trained coordination and appropriate movement."
+    "prompt": "A responsive victim can bear some weight but cannot walk safely without assistance. Which description matches a two-person walking assist?",
+    "correct": "Two rescuers support the victim while assisting movement",
+    "why": "A walking assist requires an appropriate responsive victim who can participate; choose another approved method if the victim cannot bear weight."
   },
   {
     "stem": "In Skill Drill 17-1, which locations are communicated to other team members?",
@@ -391,7 +391,7 @@ const correctedSearchRescueV114 = [
   {
     "stem": "In Skill Drill 17-17, how are the second firefighter's legs positioned?",
     "context": "Skill Drill 17-17 unconscious victim",
-    "prompt": "In the course’s ground-ladder rescue of an unconscious victim through a window, how does the victim reach the receiving firefighter on the ladder?",
+    "prompt": "During an approved ground-ladder window rescue of an unconscious victim, how is the victim transferred to the receiving firefighter?",
     "correct": "One or more firefighters inside transfer the victim to the firefighter on the ladder",
     "why": "The course describes a coordinated transfer from firefighter(s) inside the building to a firefighter on the ladder. This is a demanding rescue that requires trained personnel and secure equipment."
   },
@@ -419,7 +419,7 @@ const correctedSearchRescueV114 = [
   {
     "stem": "In Skill Drill 17-10, how does the rescuer rise?",
     "context": "Skill Drill 17-10 clothes drag",
-    "prompt": "During a course-described clothes drag, what part of the victim’s body needs support while the rescuer pulls on suitable clothing near the shoulders?",
+    "prompt": "During an emergency clothes drag, which part of the victim should be supported to reduce injury?",
     "correct": "The head",
     "why": "The course emphasizes supporting the victim’s head while grasping suitable clothing near the collar and shoulders. Emergency movement should use approved techniques and be appropriate to the hazard."
   },
@@ -467,7 +467,7 @@ const correctedSearchRescueV115 = [
   {
     "stem": "In Skill Drill 17-16, what does the first firefighter do?",
     "context": "Skill Drill 17-16 conscious victim",
-    "prompt": "In the chapter’s two-firefighter ground-ladder window rescue of a conscious victim, what does the firefighter inside the room do?",
+    "prompt": "During a coordinated ground-ladder window rescue of a conscious victim, what is the role of the firefighter inside the room?",
     "correct": "Helps the victim get onto the secured ladder",
     "why": "The course distinguishes the firefighter inside who assists the person onto the ladder from the firefighter who assists the descent. Secure placement and coordination are required."
   },
@@ -481,7 +481,7 @@ const correctedSearchRescueV115 = [
   {
     "stem": "In Skill Drill 17-13, where is the webbing placed on the victim?",
     "context": "Skill Drill 17-13 webbing sling drag",
-    "prompt": "In the course’s webbing sling drag, where is the sling positioned to provide a secure grip on the victim’s upper body?",
+    "prompt": "Where is a properly applied webbing sling positioned to provide a secure grip on the victim’s upper body during an emergency drag?",
     "correct": "Around the chest and under the armpits",
     "why": "The course describes positioning a suitable webbing sling around the chest and beneath the armpits, while protecting the head and neck. This is an emergency movement technique requiring training."
   },
@@ -544,7 +544,7 @@ const correctedSearchRescueV115 = [
   {
     "stem": "In Skill Drill 17-11, how is the victim first laid?",
     "context": "Skill Drill 17-11 blanket drag",
-    "prompt": "Which readily available material can serve the same function as a blanket in a course-described emergency blanket drag?",
+    "prompt": "Which readily available material can serve as a substitute for a blanket in an emergency blanket drag if it is suitable and strong enough?",
     "correct": "A suitable large sheet or rug",
     "why": "The course lists a sheet, blanket, curtain or rug as possible material for a blanket drag. Use only material suitable for the victim and circumstances."
   },
@@ -565,7 +565,7 @@ const correctedSearchRescueV115 = [
   {
     "stem": "In Skill Drill 17-18, what must the firefighter's arms do during the descent?",
     "context": "Skill Drill 17-18 child or small adult",
-    "prompt": "According to Chapter 17, how may a small adult or child of suitable size be supported during a trained ground-ladder window rescue?",
+    "prompt": "During an approved ground-ladder window rescue, how may a child or small adult of suitable size be supported by a trained firefighter?",
     "correct": "Cradled across the firefighter’s arms",
     "why": "The chapter describes cradling small adults and children across the firefighter’s arms. Ladder rescues require approved training, adequate staffing and a secured ladder."
   },
@@ -607,7 +607,7 @@ const correctedSearchRescueV115 = [
   {
     "stem": "How does NFPA 1951 define search?",
     "context": "The mission of search and rescue",
-    "prompt": "In the chapter’s distinction between search and rescue, which action is specifically a search task?",
+    "prompt": "Which action is primarily a search task rather than a rescue or suppression task?",
     "correct": "Locating a victim in an assigned area",
     "why": "Searching locates victims; rescue removes them from hazardous environments. Medical care follows removal to a safer location as appropriate."
   },
@@ -628,9 +628,9 @@ const correctedSearchRescueV115 = [
   {
     "stem": "In Skill Drill 17-16, at what angle is the ladder placed?",
     "context": "Skill Drill 17-16 conscious victim",
-    "prompt": "According to the Chapter 12 ground-ladder course material, which rescue angle is distinguished from the usual 75-degree climbing angle?",
-    "correct": "60 degrees",
-    "why": "Chapter 12 identifies a 60-degree rescue angle as distinct from the approximately 75-degree climbing angle. Follow approved ladder rescue procedures and assess actual placement and securement."
+    "prompt": "What is the normal approximate angle to the ground for positioning a fire service ground ladder for climbing, when appropriate for the ladder and task?",
+    "correct": "75 degrees",
+    "why": "Normal climbing placement is approximately 75 degrees. Specialized rescues can require a different approved configuration; follow manufacturer and department requirements."
   },
   {
     "stem": "What does a thermal imager measure?",
@@ -976,7 +976,7 @@ const correctedPPEV117 = [
   {
     "stem": "Which technique can help with a tight opening?",
     "context": "Limitations of SCBA",
-    "prompt": "In an instructor-supervised restricted-passage SCBA drill, which approach maintains respiratory protection?",
+    "prompt": "While practicing an approved restricted-passage SCBA technique under supervision, which action maintains respiratory protection?",
     "correct": "Use the approved pack-repositioning technique while keeping the facepiece sealed and breathing air connected",
     "why": "Restricted-passage techniques must be practiced under supervision with approved equipment. Maintain respiratory protection, air monitoring and crew orientation; follow department training and emergency procedures."
   },
@@ -1632,7 +1632,7 @@ const correctedPPEV124 = [
   {
     "stem": "In Skill Drill 3-7, which straps are tightened last?",
     "context": "Skill Drill 3-7 face piece",
-    "prompt": "In the fifth-edition facepiece donning drill, when the model has bottom, temple and additional top straps, which straps are tightened last?",
+    "prompt": "If the facepiece manufacturer specifies tightening bottom straps first and temple straps next, which remaining straps are tightened last?",
     "correct": "The additional top straps",
     "choices": [
       "The additional top straps",
@@ -1645,7 +1645,7 @@ const correctedPPEV124 = [
   {
     "stem": "In Skill Drill 3-2, how is the helmet removed?",
     "context": "Skill Drill 3-1 and 3-2",
-    "prompt": "During the fifth-edition structural PPE doffing drill, after reaching a safe area, how is the helmet removed?",
+    "prompt": "After reaching a safe doffing area, how should a structural firefighting helmet be removed?",
     "correct": "Release the chin strap, then lift off the helmet",
     "choices": [
       "Release the chin strap, then lift off the helmet",
@@ -4109,7 +4109,7 @@ const correctedLadderV135 = [
   {
     "stem": "When must ladders be cleaned?",
     "context": "Cleaning ladders",
-    "prompt": "According to the ground ladder care guidance taught in the FF1 course, when should ladders be cleaned?",
+    "prompt": "When should fire service ground ladders be cleaned to maintain readiness and aid inspection?",
     "correct": "Routinely, after each use and before inspection",
     "choices": [
       "Routinely, after each use and before inspection",
@@ -4245,3 +4245,2084 @@ for (const expected of correctedLadderV135) {
   }
 }
 console.log("PASS: v135 ground ladder maintenance: 15 distinct corrections and chapter/exam parity.");
+
+// v136: all textbook-dependent stems independently phrased, with exact display parity.
+const standaloneV136 = [
+  {
+    "stem": "What is the difference between an SOP and an SOG?",
+    "context": "SOPs and SOGs",
+    "rawCorrect": "An SOG can be varied due to operational need, while an SOP is followed routinely",
+    "prompt": "What generally distinguishes a standard operating guideline (SOG) from a standard operating procedure (SOP)?",
+    "correct": "An SOG can be varied due to operational need, while an SOP is followed routinely",
+    "choices": [
+      "An SOG can be varied due to operational need, while an SOP is followed routinely",
+      "An SOP can be varied due to operational need, while an SOG is followed routinely",
+      "An SOP is written and an SOG is understood by custom",
+      "An SOG applies on the fire ground and an SOP applies in the station"
+    ],
+    "why": "The course distinguishes a guideline as allowing variation based on operational need. Actual authority to deviate depends on departmental rules, applicable law and incident command. Source: Jones & Bartlett Learning, Fundamentals of Firefighter Skills and Hazardous Materials Response, 5e, Chapter 1, SOPs and SOGs; Chapter 1 organizational directives, p. 14.",
+    "copies": [
+      "ch1",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "In which chapter of NFPA 1010 is Firefighter I defined?",
+    "context": "Qualifications",
+    "rawCorrect": "Chapter 5",
+    "prompt": "Which NFPA standard consolidates professional qualifications for firefighters, including Firefighter I and II?",
+    "correct": "NFPA 1010",
+    "choices": [
+      "NFPA 1010",
+      "NFPA 10",
+      "NFPA 72",
+      "NFPA 13"
+    ],
+    "why": "NFPA 1010 (2024) consolidates several firefighter professional-qualification standards, including NFPA 1001. The other standards cover extinguishers, fire alarms and sprinkler systems.",
+    "copies": [
+      "ch1"
+    ]
+  },
+  {
+    "stem": "In which chapter of NFPA 1010 is Firefighter II defined?",
+    "context": "Qualifications",
+    "rawCorrect": "Chapter 6",
+    "prompt": "Which qualification level builds on Firefighter I competencies with additional job performance requirements?",
+    "correct": "Firefighter II",
+    "choices": [
+      "Firefighter II",
+      "Firefighter I",
+      "Fire Inspector I",
+      "Fire Apparatus Driver/Operator only"
+    ],
+    "why": "Firefighter II builds on Firefighter I competencies. Refer to the applicable adopted professional-qualification standard and certification requirements.",
+    "copies": [
+      "ch1"
+    ]
+  },
+  {
+    "stem": "Where are the source, treatment facility, and storage located in a gravity-feed system?",
+    "context": "Gravity-feed systems",
+    "rawCorrect": "On high ground",
+    "prompt": "In a purely gravity-fed water distribution system, where must the water storage be located relative to the users to provide pressure?",
+    "correct": "On high ground",
+    "choices": [
+      "On high ground",
+      "At the same elevation with no pump",
+      "Below all users with no pump",
+      "Elevation has no effect"
+    ],
+    "why": "Elevated storage creates static pressure from the difference in elevation. Treatment and source locations can vary.",
+    "copies": [
+      "ch10",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "How should outlet threads be left after inspection?",
+    "context": "Inspecting hydrants",
+    "rawCorrect": "Lightly greased",
+    "prompt": "When a hydrant’s manufacturer and water utility authorize lubrication, how should its inspected outlet threads be maintained?",
+    "correct": "Lightly greased",
+    "choices": [
+      "Lightly greased",
+      "Painted",
+      "Dry and bare",
+      "Wrapped so that debris cannot reach them"
+    ],
+    "why": "The course describes lightly lubricated outlet threads. Use only utility-approved products and procedures appropriate to the hydrant and water system. Source: Jones & Bartlett Learning, Fundamentals of Firefighter Skills and Hazardous Materials Response, 5e, Chapter 10, Inspecting hydrants; Chapter 10 lecture outline, Inspecting Fire Hydrants.",
+    "copies": [
+      "ch10",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "What three things does a hydrant flow test require?",
+    "context": "Testing hydrants",
+    "rawCorrect": "Two adjacent hydrants on the same main and elevation, a flow meter, and a cap gauge",
+    "prompt": "Which arrangement is suitable for a two-hydrant flow test on a level portion of the same water main?",
+    "correct": "Two adjacent hydrants on the same main and elevation, a flow meter, and a cap gauge",
+    "choices": [
+      "Two adjacent hydrants on the same main and elevation, a flow meter, and a cap gauge",
+      "One hydrant, a Pitot gauge, and a stopwatch",
+      "Three hydrants on the same main and a flow meter",
+      "Two hydrants at different elevations and a pressure gauge at the pump"
+    ],
+    "why": "Testing requires two adjacent hydrants on the same water main and elevation, a flow meter, and a cap gauge.",
+    "copies": [
+      "ch10",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "How many total feet of ground ladders must truck companies carry?",
+    "context": "Ground ladder requirements",
+    "rawCorrect": "115 feet",
+    "prompt": "What determines whether the ground-ladder complement carried on an aerial apparatus is adequate for its intended service?",
+    "correct": "Applicable apparatus requirements, ladder types and total length needed",
+    "choices": [
+      "Applicable apparatus requirements, ladder types and total length needed",
+      "The aerial ladder length alone",
+      "The number of seats in the cab",
+      "The color of the ground ladders"
+    ],
+    "why": "Ground-ladder complements depend on apparatus classification, applicable standards and operational needs. Do not treat a single length as universal.",
+    "copies": [
+      "ch12",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "When must ladders be cleaned?",
+    "context": "Cleaning ladders",
+    "rawCorrect": "Regularly, after each use, and before each inspection",
+    "prompt": "When should fire service ground ladders be cleaned to maintain readiness and aid inspection?",
+    "correct": "Routinely, after each use and before inspection",
+    "choices": [
+      "Routinely, after each use and before inspection",
+      "Only before the annual service test",
+      "Only after use at a structure fire",
+      "Only when the ladder will be removed from the apparatus permanently"
+    ],
+    "why": "Routine cleaning, including after use and before inspection, helps expose defects and maintain readiness. Follow the manufacturer’s approved cleaning instructions.",
+    "copies": [
+      "ch12",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "By how much is vertical reach shortened at the rescue angle?",
+    "context": "Vertical reach and angles",
+    "rawCorrect": "One foot for every 10 feet of vertical rise",
+    "prompt": "For a ladder positioned at a 60-degree angle to the ground, what happens to its vertical reach compared with its extended length?",
+    "correct": "Vertical reach is less than the ladder length",
+    "choices": [
+      "Vertical reach is less than the ladder length",
+      "Vertical reach equals the ladder length",
+      "Vertical reach exceeds the ladder length",
+      "The angle has no effect on vertical reach"
+    ],
+    "why": "A ladder forms the hypotenuse of a right triangle. At 60 degrees, vertical reach is the length times sin(60°), approximately 87% of the ladder length before placement allowances. Use appropriate ladder selection and department procedures. The course’s one-foot-per-ten-foot guidance is approximate. Source: Jones & Bartlett Learning, Fundamentals of Firefighter Skills and Hazardous Materials Response, 5e, Chapter 12, Vertical reach and angles.",
+    "copies": [
+      "ch12",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "Which angle is safer for bringing a victim down?",
+    "context": "Vertical reach and angles",
+    "rawCorrect": "The 60-degree angle, because of its shallower slope",
+    "prompt": "Compared with a normal climbing angle of about 75 degrees, how does an approved shallower-angle ladder rescue configuration affect ladder slope?",
+    "correct": "It reduces the slope",
+    "choices": [
+      "It reduces the slope",
+      "It increases the slope",
+      "It makes the ladder vertical",
+      "It does not change the slope"
+    ],
+    "why": "A smaller angle to the ground gives a shallower slope. Rescue placement must follow the approved method, manufacturer limitations and department procedures.",
+    "copies": [
+      "ch12",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "With which ladders is the two-firefighter flat raise commonly used?",
+    "context": "Two-firefighter flat raise",
+    "rawCorrect": "Midsized extension ladders up to 35 feet long",
+    "prompt": "Which factor determines whether a two-firefighter raise is appropriate for an extension ladder?",
+    "correct": "Ladder length and weight, crew capability and approved procedures",
+    "choices": [
+      "Ladder length and weight, crew capability and approved procedures",
+      "The color of the ladder",
+      "Whether the ladder was previously used indoors",
+      "The presence of a single rung label"
+    ],
+    "why": "A two-firefighter raise may be appropriate for a midsized extension ladder; staffing and method depend on the ladder and conditions.",
+    "copies": [
+      "ch12",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "Which chapter is referenced for tying a clove hitch?",
+    "context": "Skill Drill 12-7: tying the halyard",
+    "rawCorrect": "Chapter 8, Ropes and Knots",
+    "prompt": "Which hitch may be used as part of an approved method of securing an extension ladder halyard?",
+    "correct": "Clove hitch",
+    "choices": [
+      "Clove hitch",
+      "Sheet bend",
+      "Water knot",
+      "Figure-eight bend"
+    ],
+    "why": "A clove hitch may be included in an approved halyard-securing method. Follow the ladder manufacturer and department procedure.",
+    "copies": [
+      "ch12"
+    ]
+  },
+  {
+    "stem": "When assembling the textbook two-part Minuteman load, where does the nozzle sit before the shoulder-carried portion is stacked?",
+    "context": "Minuteman hose load",
+    "rawCorrect": "On the previously loaded hose, beneath the portion to be shoulder-carried",
+    "prompt": "When assembling a two-part Minuteman hose load, where is the nozzle placed before the shoulder-carried portion is stacked?",
+    "correct": "On the previously loaded hose, beneath the portion to be shoulder-carried",
+    "choices": [
+      "On the previously loaded hose, beneath the portion to be shoulder-carried",
+      "At the front of the hose bed, away from the deployment end",
+      "Under the first section at the very bottom of the bed",
+      "In the side tray of the apparatus"
+    ],
+    "why": "The nozzle rests on the first two previously loaded lengths; the remaining hose is then stacked above it. In the completed shoulder-carried bundle, the nozzle is at the bottom of that bundle near the accessible deployment end, not on top of the completed stack. The nozzle and grab loops should remain accessible. Follow your department or academy loading configuration.",
+    "copies": [
+      "ch13",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "In the textbook flat-stacked triple-layer hose load, how is the folded bundle placed in the apparatus hose bed?",
+    "context": "Triple-layer hose load",
+    "rawCorrect": "Flat-stacked with the nozzle on top",
+    "prompt": "How is the folded bundle placed in a flat-stacked triple-layer apparatus hose load?",
+    "correct": "Flat-stacked with the nozzle on top",
+    "choices": [
+      "Flat-stacked with the nozzle on top",
+      "On its edge in a U-shape",
+      "Side to side on edge",
+      "In loops protruding from the entire load"
+    ],
+    "why": "This question refers to the textbook flat-stacked triple-layer configuration in the apparatus bed, not the position of a nozzle during other hose-folding evolutions. The nozzle remains accessible at the deployment end. Apparatus configurations and department procedures can vary.",
+    "copies": [
+      "ch13",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "In the textbook rear-deploying flat-stacked triple-layer hose load, where is the nozzle positioned once the load is in the apparatus bed?",
+    "context": "Triple-layer hose load",
+    "rawCorrect": "On top near the rear deployment end, within reach",
+    "prompt": "Where is the nozzle positioned in a completed rear-deploying, flat-stacked triple-layer hose load?",
+    "correct": "On top near the rear deployment end, within reach",
+    "choices": [
+      "On top near the rear deployment end, within reach",
+      "At the far front of the bed",
+      "Trapped beneath the bottom layer",
+      "Alongside the discharge outlet coupling"
+    ],
+    "why": "In this specific flat-stacked rear-deploying load, the nozzle is on top and reachable at the rear of the apparatus. This is not a universal rule for all hose loads; follow your department or academy configuration.",
+    "copies": [
+      "ch13"
+    ]
+  },
+  {
+    "stem": "How often should additional firefighters pick up the hose on a ladder?",
+    "context": "Advancing up a ladder",
+    "rawCorrect": "About every 25 ft",
+    "prompt": "When an authorized hose advancement uses several firefighters to support the hose, what determines their support positions?",
+    "correct": "Hose weight, route, safe ladder loading and approved crew procedure",
+    "choices": [
+      "Hose weight, route, safe ladder loading and approved crew procedure",
+      "A fixed spacing regardless of conditions",
+      "Only the locations of hose couplings",
+      "No support is necessary once the nozzle is on the ladder"
+    ],
+    "why": "Support placement depends on route, hose load, crew requirements and ladder limitations; a fixed distance is not universal.",
+    "copies": [
+      "ch13",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "Which four types of attack can the incident commander choose from for an offensive operation?",
+    "context": "Types of fire attack",
+    "rawCorrect": "Direct, indirect, combination, and transitional",
+    "prompt": "Which group consists of four fire-attack methods rather than equipment types or operational locations?",
+    "correct": "Direct, indirect, combination and transitional",
+    "choices": [
+      "Direct, indirect, combination and transitional",
+      "Interior, exterior, elevated and portable",
+      "Deck gun, portable monitor, aerial and handline",
+      "Size-up, locate, cool and salvage"
+    ],
+    "why": "These are the four methods grouped in the course; strategy, location and equipment categories are separate concepts.",
+    "copies": [
+      "ch14",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "Where is the hose placed on the body in correct posture?",
+    "context": "Handline body posture",
+    "rawCorrect": "Under an armpit and pinned against a hip",
+    "prompt": "In a low-kneeling nozzle-control posture, which body contact points can help support the handline?",
+    "correct": "Under an armpit and against a hip",
+    "choices": [
+      "Under an armpit and against a hip",
+      "Across both shoulders behind the neck",
+      "Around the waist tied in place",
+      "Under a boot without hand control"
+    ],
+    "why": "The described posture supports the hose against the body and transfers reaction forces through stable contact points. Follow the applicable training evolution and staffing requirements.",
+    "copies": [
+      "ch14",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "Which part of the body is one of the three grounding points?",
+    "context": "Handline body posture",
+    "rawCorrect": "The kneeling outside leg",
+    "prompt": "In a low-kneeling nozzle-control posture, which contact point helps transmit nozzle reaction to the ground?",
+    "correct": "The kneeling outside leg",
+    "choices": [
+      "The kneeling outside leg",
+      "The chin strap of the helmet",
+      "The forward shoulder pressed against a wall",
+      "The heel of an unsupported trailing boot"
+    ],
+    "why": "The illustrated posture directs force through the kneeling outside leg, the inner-leg elbow contact and hose. It is one taught technique, not a universal stance.",
+    "copies": [
+      "ch14",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "How far away should the nozzle be positioned?",
+    "context": "Managing the nozzle",
+    "rawCorrect": "An arm's length away",
+    "prompt": "What is the purpose of positioning the nozzle within the operator’s controlled reach in a low-kneeling handline posture?",
+    "correct": "Maintain control of the bale and stream direction",
+    "choices": [
+      "Maintain control of the bale and stream direction",
+      "Eliminate all nozzle reaction",
+      "Allow the operator to release the hose completely",
+      "Keep the nozzle behind the backup firefighter"
+    ],
+    "why": "The nozzle must remain under positive control; position depends on equipment and approved technique.",
+    "copies": [
+      "ch14",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "How many firefighters does it take to advance a large handline?",
+    "context": "Large handlines",
+    "rawCorrect": "At least two",
+    "prompt": "What should determine crew staffing when advancing a 2½-inch attack handline indoors?",
+    "correct": "Nozzle reaction, hose movement, flow, crew capability and department procedure",
+    "choices": [
+      "Nozzle reaction, hose movement, flow, crew capability and department procedure",
+      "One firefighter regardless of conditions",
+      "Exactly four firefighters in every situation",
+      "One firefighter at every hose coupling"
+    ],
+    "why": "A large handline requires sufficient trained personnel; the number may vary with the operation.",
+    "copies": [
+      "ch14",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "When can one firefighter operate a large handline?",
+    "context": "Large handlines",
+    "rawCorrect": "When it is firmly anchored",
+    "prompt": "What makes a properly trained single operator's stationary exterior large-handline setup different from advancing the line indoors?",
+    "correct": "The hose is properly anchored or secured in the prescribed stationary setup",
+    "choices": [
+      "The hose is properly anchored or secured in the prescribed stationary setup",
+      "The nozzle is set to wide fog regardless of reaction force",
+      "The fire has already been knocked down, regardless of nozzle reaction",
+      "The line is left unsupported"
+    ],
+    "why": "The example is a stationary exterior technique. Advancing and maneuvering a large line require suitable staffing and adherence to department procedure and equipment limits.",
+    "copies": [
+      "ch14",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "How many firefighters are needed to advance and maneuver a 2 1/2-in. handline inside a building?",
+    "context": "Large handlines",
+    "rawCorrect": "Two",
+    "prompt": "Which of these hose diameters is commonly classified as a large attack handline rather than a large-diameter supply line?",
+    "correct": "2½ inches",
+    "choices": [
+      "2½ inches",
+      "5 inches",
+      "6 inches",
+      "½ inch"
+    ],
+    "why": "The course discusses a two-firefighter method for a 2½-inch line. Actual safe staffing depends on flow, nozzle reaction, hose movement, crew capability and department procedures; more firefighters may be necessary. Source: Jones & Bartlett Learning, Fundamentals of Firefighter Skills and Hazardous Materials Response, 5e, Chapter 14, Large handlines; Chapter 14 lecture outline, Operating Large Handlines.",
+    "copies": [
+      "ch14",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "What is made with the hose in the one-firefighter method?",
+    "context": "One-firefighter method",
+    "rawCorrect": "A large loop",
+    "prompt": "In an approved stationary exterior large-handline setup using an anchored crossover, which arrangement forms the crossover?",
+    "correct": "A large loop",
+    "choices": [
+      "A large loop",
+      "A tight coil behind the nozzle with no secure crossover",
+      "A series of doorway attack folds",
+      "A hose wrapped around an apparatus wheel"
+    ],
+    "why": "The described stationary pressure loop controls reaction at a secured crossover. It is not a technique for solo interior hose advancement.",
+    "copies": [
+      "ch14",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "What is the minimum rate at which master streams deliver water?",
+    "context": "Master stream appliances",
+    "rawCorrect": "350 gpm",
+    "prompt": "Which characteristic distinguishes a master stream appliance from an ordinary attack handline?",
+    "correct": "It is designed to deliver a comparatively high-volume stream with an appropriately rated appliance",
+    "choices": [
+      "It is designed to deliver a comparatively high-volume stream with an appropriately rated appliance",
+      "It must always operate at exactly 150 gpm",
+      "It is only used for fog streams",
+      "It is designed to be carried and moved like a small handline while flowing"
+    ],
+    "why": "Master streams use rated appliances to deliver high-volume flows. Actual flow depends on appliance and nozzle ratings and water supply.",
+    "copies": [
+      "ch14",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "Where is the gas shut-off valve located?",
+    "context": "Shutting off gas service",
+    "rawCorrect": "Outside of the structure",
+    "prompt": "On a typical residential exterior gas-meter installation, where is the service shutoff valve located?",
+    "correct": "On the exterior meter service piping outside the structure",
+    "choices": [
+      "On the exterior meter service piping outside the structure",
+      "Inside the main electrical panel",
+      "At the domestic water valve",
+      "At the fire department connection"
+    ],
+    "why": "The example shows an exterior meter service valve, but actual locations vary. Identify the correct authorized control and coordinate with utility personnel.",
+    "copies": [
+      "ch14",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "How many firefighters are needed to advance a hose up stairs?",
+    "context": "Fires above ground level",
+    "rawCorrect": "Two or more",
+    "prompt": "For an upper-floor fire, which staffing approach is appropriate when moving an attack line up stairs?",
+    "correct": "Two or more firefighters",
+    "choices": [
+      "Two or more firefighters",
+      "One firefighter regardless of hose size or conditions",
+      "Exactly four for every stairwell",
+      "Exactly six for every stairwell"
+    ],
+    "why": "The course describes two or more; actual staffing depends on hose size, route, workload and conditions. Crew safety, protected access and backup are important.",
+    "copies": [
+      "ch14",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "How do most gas stations label blended liquid fuel?",
+    "context": "Blended liquid fuel vehicles",
+    "rawCorrect": "E85",
+    "prompt": "Which designation identifies a gasoline blend containing a high proportion of ethanol?",
+    "correct": "E85",
+    "choices": [
+      "E85",
+      "CNG",
+      "LNG",
+      "LPG"
+    ],
+    "why": "E85 identifies a high-ethanol gasoline blend; CNG and LNG identify forms of natural gas and LPG commonly denotes propane.",
+    "copies": [
+      "ch14",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "What size of hose line should be used on a vehicle fire?",
+    "context": "Attacking vehicle fires",
+    "rawCorrect": "At least 1 1/2 in.",
+    "prompt": "Which factor should guide selection of an attack line for a conventional passenger-vehicle fire?",
+    "correct": "Required flow, fire conditions and department procedure",
+    "choices": [
+      "Required flow, fire conditions and department procedure",
+      "Always choose a line no larger than one inch",
+      "Always use a large-diameter supply hose as the attack line",
+      "Always use a master stream"
+    ],
+    "why": "Select a sufficient attack flow and hose/nozzle configuration for fire conditions and approved procedures.",
+    "copies": [
+      "ch14"
+    ]
+  },
+  {
+    "stem": "What is used to break out windows if none are already open?",
+    "context": "Fire in the passenger area",
+    "rawCorrect": "A striking tool",
+    "prompt": "If window access is required and authorized during a conventional passenger-vehicle fire, which tool category may be appropriate for glass removal?",
+    "correct": "A striking tool",
+    "choices": [
+      "A striking tool",
+      "The pick of a Halligan tool only",
+      "A pry bar inserted along the hood",
+      "A set of wire cutters from the apparatus"
+    ],
+    "why": "If not, use a striking tool to break out one or more windows.",
+    "copies": [
+      "ch14"
+    ]
+  },
+  {
+    "stem": "What is knocked out to gain access to the trunk?",
+    "context": "Fire in the cargo area",
+    "rawCorrect": "The taillight assembly on the side",
+    "prompt": "When assessing a closed vehicle trunk during a fire, what should firefighters consider before attempting access?",
+    "correct": "Vehicle construction, fire conditions and an approved safe access method",
+    "choices": [
+      "Vehicle construction, fire conditions and an approved safe access method",
+      "Assume every vehicle has identical trunk construction",
+      "Ignore potential energized components",
+      "Assume every trunk is already open"
+    ],
+    "why": "Vehicle designs and hazards differ. Use incident command, assessment and the applicable manufacturer guidance.",
+    "copies": [
+      "ch14",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "How far should a proximity key be moved from the vehicle?",
+    "context": "Disabling a vehicle",
+    "rawCorrect": "At least 16 feet",
+    "prompt": "Why should proximity keys be secured at the distance specified by a vehicle’s emergency response guidance?",
+    "correct": "Reduce the risk of accidental vehicle restart",
+    "choices": [
+      "Reduce the risk of accidental vehicle restart",
+      "Increase the vehicle’s electrical charge",
+      "Allow unrestricted operation of powered components",
+      "Guarantee the vehicle battery is disconnected"
+    ],
+    "why": "The required isolation distance varies by vehicle; comply with model-specific emergency guidance.",
+    "copies": [
+      "ch14"
+    ]
+  },
+  {
+    "stem": "Where is the hose line advanced to?",
+    "context": "Skill Drill 14-1: preparing for an interior attack",
+    "rawCorrect": "The entry point of the structure",
+    "prompt": "Where should an assigned attack line be staged before an authorized interior advance?",
+    "correct": "To the designated entry point, ready for the assigned advance",
+    "choices": [
+      "To the designated entry point, ready for the assigned advance",
+      "To the seat of the fire before the entry has been authorized",
+      "To the roof even when the incident is on the ground floor",
+      "To the far side of the fire compartment before assessing conditions"
+    ],
+    "why": "The setup phase places the line at the designated entry. Once the entry and advance are authorized, the line is advanced according to the incident plan and conditions.",
+    "copies": [
+      "ch14",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "What is done to the windows, seats, doors, and trunk before shutting the motor off?",
+    "context": "Skill Drill 14-15: immobilize and disable a vehicle",
+    "rawCorrect": "Lower all automatic windows, move seats, unlock the doors, and open the trunk",
+    "prompt": "If safe and consistent with the vehicle manufacturer’s emergency response guidance, which powered features may be positioned for access before electrical isolation of a conventional vehicle?",
+    "correct": "Lower all automatic windows, move seats, unlock the doors, and open the trunk",
+    "choices": [
+      "Lower all automatic windows, move seats, unlock the doors, and open the trunk",
+      "Close all windows and lock the doors for safety",
+      "Break the windows and force the trunk lock open",
+      "Leave them exactly as they were found"
+    ],
+    "why": "The drill describes positioning powered windows, seats, doors and trunk for access if it is safe and possible. Do not delay isolation or expose personnel to hazards to perform these steps; vehicle design and emergency response guides vary. Source: Jones & Bartlett Learning, Fundamentals of Firefighter Skills and Hazardous Materials Response, 5e, Chapter 14, Skill Drill 14-15: immobilize and disable a vehicle.",
+    "copies": [
+      "ch14",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "What are the two most common mortise locksets firefighters encounter?",
+    "context": "Locksets",
+    "rawCorrect": "Standard mortise locksets and Adams Rite mortise locksets",
+    "prompt": "Which feature identifies a mortise lock, including conventional and narrow-stile designs?",
+    "correct": "The lock body fits into a recessed pocket in the door edge",
+    "choices": [
+      "The lock body fits into a recessed pocket in the door edge",
+      "A detachable shackle secures an external hasp",
+      "The mechanism is attached entirely to the door surface",
+      "The lock is a cylindrical assembly fitted only through a round cross-bore"
+    ],
+    "why": "A mortise lock has its body recessed into the door. Conventional mortise locks and narrow-stile Adams Rite mortise designs are examples; they differ from bored, surface-mounted and freestanding locks.",
+    "copies": [
+      "ch15",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "From what are high-security padlock shackles made?",
+    "context": "Locksets",
+    "rawCorrect": "Case-hardened steel",
+    "prompt": "Which shackle material is used in some high-security padlocks to improve resistance to cutting?",
+    "correct": "Case-hardened steel",
+    "choices": [
+      "Case-hardened steel",
+      "Soft unhardened aluminum",
+      "Unreinforced plastic",
+      "Untreated soft brass"
+    ],
+    "why": "The course describes case-hardened steel; actual high-security padlocks can use different alloys and protective designs.",
+    "copies": [
+      "ch15",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "Which tools are the multiple-function tools?",
+    "context": "Forcible entry tools",
+    "rawCorrect": "THE PIG and the Fire Maul",
+    "prompt": "Which pair consists of purpose-designed combination striking and forcible-entry hand tools?",
+    "correct": "THE PIG and the Fire Maul",
+    "choices": [
+      "THE PIG and the Fire Maul",
+      "A pair of ordinary needle-nose pliers and a wrench",
+      "A K tool and a bent-end key tool",
+      "A hose clamp and a nozzle spanner"
+    ],
+    "why": "The course groups these combination hand tools separately from primarily rotating and lock-pulling tools. Other tools can also serve multiple functions.",
+    "copies": [
+      "ch15",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "Where is the door struck in the sledgehammer method?",
+    "context": "Conventional forcible entry",
+    "rawCorrect": "On or just above the tubular deadbolt",
+    "prompt": "Which of these door configurations may be encountered during authorized inward-swinging wood-frame door forcible entry?",
+    "correct": "A door fitted with a tubular deadbolt",
+    "choices": [
+      "A door fitted with a tubular deadbolt",
+      "A door that slides vertically on tracks",
+      "A glass revolving door with no conventional lock",
+      "A rolling-steel overhead door"
+    ],
+    "why": "The described striking method is for a specific wood-frame configuration; assess other door and lock types separately.",
+    "copies": [
+      "ch15",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "At what angle does the Halligan firefighter approach an inward-swinging door with the fork?",
+    "context": "Conventional forcible entry",
+    "rawCorrect": "45 degrees",
+    "prompt": "What determines the initial positioning of a Halligan during authorized forcible entry?",
+    "correct": "Door swing, frame, tool design and the approved technique",
+    "choices": [
+      "Door swing, frame, tool design and the approved technique",
+      "One exact angle for every door",
+      "The color of the door",
+      "The size of the fire apparatus"
+    ],
+    "why": "Tool placement depends on door and frame construction and the approved technique; an exact angle is not universal.",
+    "copies": [
+      "ch15",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "What is the easiest method of forcing a bored lockset?",
+    "context": "Through-the-lock entry",
+    "rawCorrect": "Use the large jaws on the S&D or Rex tool",
+    "prompt": "During authorized forcible entry, which specialized tool category is designed for certain conventional key-in-knob bored locksets?",
+    "correct": "A compatible lock-pulling tool",
+    "choices": [
+      "A compatible lock-pulling tool",
+      "A window-breaking center punch",
+      "A hydraulic ram for overhead doors",
+      "A circular saw for cutting reinforced concrete"
+    ],
+    "why": "S&D and Rex tools are listed examples for suitable bored locksets. The least destructive effective method depends on urgency and the actual hardware.",
+    "copies": [
+      "ch15",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "What is exposed when a bored lockset knob is removed?",
+    "context": "Through-the-lock entry",
+    "rawCorrect": "The operating spindle that connects the latch mechanism",
+    "prompt": "Which part of a conventional bored lockset connects the handle to the latch?",
+    "correct": "The spindle linking the handle and latch mechanism",
+    "choices": [
+      "The spindle linking the handle and latch mechanism",
+      "The door hinge pin connecting its leaves",
+      "The wall anchor securing a window bar",
+      "The bottom rail of the overhead door"
+    ],
+    "why": "In this common bored-lock design the spindle transfers motion to the latch. Other configurations may differ.",
+    "copies": [
+      "ch15",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "How many firefighters does cutting a padlock with a rotary saw require?",
+    "context": "Rotary saw entry",
+    "rawCorrect": "Two",
+    "prompt": "When an approved rotary-saw operation requires a saw operator and a separate safety/support firefighter, how is the crew arranged?",
+    "correct": "Two firefighters work together",
+    "choices": [
+      "Two firefighters work together",
+      "One firefighter works independently with no assistance",
+      "Four firefighters operate the same saw simultaneously",
+      "A separate crew is required to raise the door before any assessment"
+    ],
+    "why": "The course specifies a two-person team for this evolution. Use equipment-specific guidance and departmental procedures.",
+    "copies": [
+      "ch15",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "What wall should be avoided when breaching?",
+    "context": "Breaching walls",
+    "rawCorrect": "A poured concrete wall",
+    "prompt": "Which wall construction is particularly difficult to breach and should be avoided if a safer access route is available?",
+    "correct": "Reinforced poured concrete",
+    "choices": [
+      "Reinforced poured concrete",
+      "A thin nonstructural gypsum partition",
+      "An open doorway with no barrier",
+      "A lightweight removable window screen"
+    ],
+    "why": "Poured concrete can be very difficult to breach. Assess structural loads, utilities, stability and incident command approval before any wall operation.",
+    "copies": [
+      "ch15",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "In Skill Drill 15-2, which tools may be grasped with both hands?",
+    "context": "Skill Drill 15-2 stutter-step",
+    "rawCorrect": "An axe, a sledgehammer, or a Halligan",
+    "prompt": "Which group consists of impact tools that may be used in approved wood-frame door forcible-entry operations?",
+    "correct": "An axe, sledgehammer or Halligan",
+    "choices": [
+      "An axe, sledgehammer or Halligan",
+      "A key tool, scraper bar or shove knife",
+      "A window crank, nozzle and hose clamp",
+      "A door closer, sash lock and strike plate"
+    ],
+    "why": "The technique uses an appropriate striking tool or Halligan as a battering ram when swing space is limited.",
+    "copies": [
+      "ch15",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "In Skill Drill 15-6, how is the gap created?",
+    "context": "Skill Drill 15-6 adze inward",
+    "rawCorrect": "By rolling the tool vertically, up or down",
+    "prompt": "Why is working clearance between a door and its frame useful during an authorized forcible-entry operation?",
+    "correct": "It provides space for appropriate tool placement",
+    "choices": [
+      "It provides space for appropriate tool placement",
+      "It guarantees the door is unlocked",
+      "It eliminates all hazards behind the door",
+      "It makes door swing irrelevant"
+    ],
+    "why": "Appropriate clearance can permit tool placement. Assess the door, hazards and authorized technique.",
+    "copies": [
+      "ch15",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "In Skill Drill 15-7, where are the tips of the tool placed?",
+    "context": "Skill Drill 15-7 hydraulic",
+    "rawCorrect": "Into the seam between the door and the door stop, just above or below the lockset",
+    "prompt": "Which door configuration is a common design application for compatible hydraulic door-spreading tools?",
+    "correct": "An inward-swinging door in a metal frame",
+    "choices": [
+      "An inward-swinging door in a metal frame",
+      "A revolving glass door with a central pivot",
+      "A rolling overhead door that must be cut across its slats",
+      "A fixed masonry glass-block wall"
+    ],
+    "why": "The course identifies inward-swinging metal-framed doors as a typical application. Tool suitability and placement vary by model and construction.",
+    "copies": [
+      "ch15",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "In Skill Drill 15-8, where is the large head of the tool placed?",
+    "context": "Skill Drill 15-8 bored lockset",
+    "rawCorrect": "Behind the knob or lever",
+    "prompt": "Which pair consists of specialized lock-pulling tools used by trained firefighters on compatible bored locksets?",
+    "correct": "S&D tool or Rex tool",
+    "choices": [
+      "S&D tool or Rex tool",
+      "J tool or duckbill padlock breaker",
+      "A roof hook or hydraulic cutter",
+      "An overhead-door cutting saw or piercing nozzle"
+    ],
+    "why": "The course identifies appropriate lock-pulling implements, with selection dependent on the particular hardware.",
+    "copies": [
+      "ch15",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "In Skill Drill 15-8, how is the knob loosened?",
+    "context": "Skill Drill 15-8 bored lockset",
+    "rawCorrect": "Rock the tool slowly from side to side",
+    "prompt": "Before selecting a specialized tool for authorized through-the-lock entry on a bored lockset, what must firefighters identify?",
+    "correct": "The handle and cylinder configuration and which tool fits it",
+    "choices": [
+      "The handle and cylinder configuration and which tool fits it",
+      "The window sash lock on the other side of the building",
+      "The door color with no hardware inspection",
+      "The assumption that every door has the same lockset"
+    ],
+    "why": "Tool selection depends on the lock design. Exact removal movements must be practiced on the training prop.",
+    "copies": [
+      "ch15",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "In Skill Drill 15-8, what retracts the latch?",
+    "context": "Skill Drill 15-8 bored lockset",
+    "rawCorrect": "A flat-head screwdriver or needle-nose pliers turning the latch mechanism",
+    "prompt": "Which component of a bored lockset transmits movement from the handle or knob to the latch?",
+    "correct": "The operating spindle",
+    "choices": [
+      "The operating spindle",
+      "The door closer arm",
+      "The hinge pin",
+      "The window sash"
+    ],
+    "why": "The operating spindle transfers movement of the handle or knob to the latch mechanism. The exact method of access varies with the hardware.",
+    "copies": [
+      "ch15",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "In Skill Drill 15-14, where is the front of the J tool inserted?",
+    "context": "Skill Drill 15-14 J tool",
+    "rawCorrect": "Into the gap just above the panic hardware",
+    "prompt": "Which hardware is a J tool designed for during authorized forcible-entry operations?",
+    "correct": "Compatible panic hardware on an outward-swinging door set",
+    "choices": [
+      "Compatible panic hardware on an outward-swinging door set",
+      "A window crank on a casement sash",
+      "A threaded screw holding a hinge leaf",
+      "The hidden shackle of a padlock"
+    ],
+    "why": "A J tool is intended for certain exit-hardware configurations. Use only as trained for an authorized emergency assignment.",
+    "copies": [
+      "ch15",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "In Skill Drill 15-20, what is the fourth and final cut?",
+    "context": "Skill Drill 15-20 hinged cut",
+    "rawCorrect": "A horizontal cut at shoulder height from the opposite side back to the first cut",
+    "prompt": "When sizing up an overhead metal door before authorized access, what feature is important to identify?",
+    "correct": "Door construction and whether the panels are solid or interlocking",
+    "choices": [
+      "Door construction and whether the panels are solid or interlocking",
+      "The paint color alone",
+      "The address number on the building",
+      "The number of nearby parked vehicles"
+    ],
+    "why": "Door construction affects selection of an approved access method. Assess hazards, layout and department procedures.",
+    "copies": [
+      "ch15",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "In Skill Drill 15-21, what is used to grab the cut slats?",
+    "context": "Skill Drill 15-21 slice and pull",
+    "rawCorrect": "Locking pliers",
+    "prompt": "Which overhead door construction is the slice-and-pull technique designed for when appropriate and authorized?",
+    "correct": "A rolling steel door composed of interlocking slats",
+    "choices": [
+      "A rolling steel door composed of interlocking slats",
+      "A single solid masonry wall",
+      "A hinged pedestrian glass door",
+      "A sectional wood door with no steel slats"
+    ],
+    "why": "The technique is designed for the slatted construction of rolling steel doors. Exact tool handling requires supervised practice.",
+    "copies": [
+      "ch15",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "In Skill Drill 15-23, which tools are inserted between the sashes?",
+    "context": "Skill Drill 15-23 vinyl windows",
+    "rawCorrect": "The small head of an S&D tool, the adze of a Halligan, or an A tool",
+    "prompt": "Which of these multipurpose forcible-entry hand tools also provides prying capability?",
+    "correct": "Halligan",
+    "choices": [
+      "Halligan",
+      "Hose pinch clamp",
+      "Hydrant flow cap",
+      "Sprinkler wrench"
+    ],
+    "why": "The Halligan is a multipurpose forcible-entry hand tool with prying and other functions. Tool selection depends on construction and the authorized operation.",
+    "copies": [
+      "ch15",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "In Skill Drill 16-13, what is checked about the throttle trigger?",
+    "context": "Skill Drill 16-13 readiness check",
+    "rawCorrect": "That it operates smoothly",
+    "prompt": "What condition indicates proper operation of a powered ventilation unit’s throttle trigger?",
+    "correct": "It moves smoothly without sticking or binding",
+    "choices": [
+      "It moves smoothly without sticking or binding",
+      "It binds partway through its travel",
+      "It is locked permanently in the open position",
+      "It is disconnected from the throttle mechanism"
+    ],
+    "why": "The trigger should operate smoothly and return as specified by the manufacturer. The original choices described more than one potentially desirable property. Follow the equipment manual. Source: Jones & Bartlett Learning, Fundamentals of Firefighter Skills and Hazardous Materials Response, 5e, Chapter 16, Skill Drill 16-13 readiness check; Chapter 16, Skill Drill 16-13.",
+    "copies": [
+      "ch16",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "How does NFPA 1951 define search?",
+    "context": "The mission of search and rescue",
+    "rawCorrect": "Land-based efforts to find victims or recover bodies",
+    "prompt": "Which action is primarily a search task rather than a rescue or suppression task?",
+    "correct": "Locating a victim in an assigned area",
+    "choices": [
+      "Locating a victim in an assigned area",
+      "Physically moving a located victim to safety",
+      "Providing medical care in a safe area",
+      "Transporting a rescued patient to hospital"
+    ],
+    "why": "Searching locates victims; rescue removes them from hazardous environments. Medical care follows removal to a safer location as appropriate.",
+    "copies": [
+      "ch17",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "When does the search and rescue team enter during a transitional attack?",
+    "context": "Coordination with fire suppression",
+    "rawCorrect": "When the attack transitions to the interior for final suppression",
+    "prompt": "During a transitional attack, when may an assigned search team enter following exterior cooling if incident command determines conditions are suitable?",
+    "correct": "During the transition to interior operations",
+    "choices": [
+      "During the transition to interior operations",
+      "Before the exterior cooling phase begins in this example",
+      "Only after every fire has been completely extinguished",
+      "Automatically when the exterior stream first opens"
+    ],
+    "why": "The example transitions from exterior cooling to interior operations. Search entry is coordinated by incident command with suppression, ventilation, available resources and tenability; there is no automatic entry rule.",
+    "copies": [
+      "ch17",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "In which direction are higher-level floors searched?",
+    "context": "Search priorities",
+    "rawCorrect": "From the top floor down",
+    "prompt": "After the fire floor and floor immediately above it have been searched in a typical low-rise structure, how are the remaining higher floors normally prioritized when conditions permit?",
+    "correct": "From the top floor down",
+    "choices": [
+      "From the top floor down",
+      "From the fire floor upward only",
+      "In random floor order",
+      "From the middle of the building outward"
+    ],
+    "why": "The typical sequence assigns remaining upper floors from the top down. High-rise stack effect, actual victim reports, hazards and command priorities may require a different sequence.",
+    "copies": [
+      "ch17",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "What makes floors below the fire floor a priority?",
+    "context": "Search priorities",
+    "rawCorrect": "A risk of collapse",
+    "prompt": "Which hazard may increase the priority of assessing levels below the fire floor, even if occupants have not been reported there?",
+    "correct": "A risk of structural collapse affecting those levels",
+    "choices": [
+      "A risk of structural collapse affecting those levels",
+      "The mere existence of utility equipment there",
+      "A preference to start at the lowest floor regardless of conditions",
+      "The absence of an assigned company on the upper floors"
+    ],
+    "why": "Floors below the fire floor are generally a lower search priority in the course sequence, but collapse risk or actual life hazards can change assessments and assignments. Never enter an untenable area merely because of that hazard.",
+    "copies": [
+      "ch17",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "What is the standard search method?",
+    "context": "Primary search methods",
+    "rawCorrect": "A search by a team of at least two firefighters using a left- or right-handed pattern along the outside wall of rooms",
+    "prompt": "Which description identifies a systematic wall-oriented primary search by a firefighter team?",
+    "correct": "Two or more firefighters search together systematically, maintaining contact with the interior face of a room’s perimeter wall and following a left- or right-hand pattern",
+    "choices": [
+      "Two or more firefighters search together systematically, maintaining contact with the interior face of a room’s perimeter wall and following a left- or right-hand pattern",
+      "An officer remains outside the room while directing one to three searchers inside (oriented search)",
+      "A team enters through a window and isolates the room (O-VEIS)",
+      "An anchor manages a rope connecting the search team (team search)"
+    ],
+    "why": "In a standard room search, follow the room’s boundary wall from inside the building using a consistent left- or right-hand pattern. The term perimeter wall means the wall enclosing the room, not necessarily the building’s exterior wall.",
+    "copies": [
+      "ch17",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "How many people make up an O-VEIS search team?",
+    "context": "Primary search methods",
+    "rawCorrect": "An officer or team leader and one searcher",
+    "prompt": "Which personnel roles make up a two-person O-VEIS search team?",
+    "correct": "An officer or designated team leader and one searcher",
+    "choices": [
+      "An officer or designated team leader and one searcher",
+      "An anchor person and at least two rope searchers",
+      "One officer acting alone",
+      "One searcher operating without a leader"
+    ],
+    "why": "The course describes an oriented-vent-enter-isolate-search team with a leader and one searcher. This asks about roles, not rank or headcount alone. Follow department procedures and command.",
+    "copies": [
+      "ch17",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "How many types of simple victim carry are there?",
+    "context": "Simple victim carries",
+    "rawCorrect": "Four",
+    "prompt": "Which consideration is most important when choosing a simple victim-carry technique?",
+    "correct": "Victim condition, rescuer capability and route",
+    "choices": [
+      "Victim condition, rescuer capability and route",
+      "The number of techniques listed in a manual",
+      "Always use the same carry for every victim",
+      "The color of the rescue equipment"
+    ],
+    "why": "Select a trained technique appropriate to the victim, personnel, route and hazards.",
+    "copies": [
+      "ch17",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "For which victims is the two-person seat carry used?",
+    "context": "Simple victim carries",
+    "rawCorrect": "Victims who are disabled or paralyzed",
+    "prompt": "Which victim is a suitable candidate for a two-person seat carry if assessment indicates the technique is appropriate?",
+    "correct": "A conscious person with a mobility impairment who cannot walk and needs a two-rescuer carry",
+    "choices": [
+      "A conscious person with a mobility impairment who cannot walk and needs a two-rescuer carry",
+      "A person who can walk independently and needs no physical assistance",
+      "An unresponsive person needing an emergency drag from immediate danger",
+      "A person who can safely leave on their own with verbal directions"
+    ],
+    "why": "The seat carry is a two-rescuer option for a suitable conscious victim with limited mobility who cannot walk. Select the safest approved movement technique for the individual and situation.",
+    "copies": [
+      "ch17",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "How many types of emergency drag are there?",
+    "context": "Emergency drags",
+    "rawCorrect": "Six",
+    "prompt": "When might an emergency drag be appropriate instead of a carry?",
+    "correct": "When immediate removal is necessary and lifting is impractical",
+    "choices": [
+      "When immediate removal is necessary and lifting is impractical",
+      "Whenever the victim can walk unassisted",
+      "Only when there is no hazard at all",
+      "Whenever a stretcher is available and time is not critical"
+    ],
+    "why": "Emergency movement depends on the immediate danger, victim condition and trained rescuer capability.",
+    "copies": [
+      "ch17",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "How many firefighters are needed for a ladder rescue?",
+    "context": "Ladder rescues",
+    "rawCorrect": "At least two",
+    "prompt": "In a coordinated ground-ladder window rescue requiring one firefighter inside and one receiving on the ladder, how many firefighters are required in those two roles?",
+    "correct": "Two firefighters",
+    "choices": [
+      "Two firefighters",
+      "One firefighter",
+      "Three firefighters in every case",
+      "Four firefighters in every case"
+    ],
+    "why": "The basic procedure requires at least two firefighters: one helps the person onto the ladder from inside and another assists the descent. A large or unconscious victim, ladder placement, or local procedure may require additional personnel.",
+    "copies": [
+      "ch17",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "In Skill Drill 17-1, what may be used to gain access to the site?",
+    "context": "Skill Drill 17-1 standard search",
+    "rawCorrect": "Hand tools or ground ladders",
+    "prompt": "Which combination identifies common basic equipment used to gain access during a primary search?",
+    "correct": "Hand tools or ground ladders",
+    "choices": [
+      "Hand tools or ground ladders",
+      "An aerial ladder or a platform",
+      "A rotary saw with a masonry blade",
+      "A hydraulic spreader with door tips"
+    ],
+    "why": "Hand tools and ground ladders are the examples in the drill; other tools or aerial devices can be appropriate depending on the building and assignment. Source: Jones & Bartlett Learning, Fundamentals of Firefighter Skills and Hazardous Materials Response, 5e, Chapter 17, Skill Drill 17-1 standard search.",
+    "copies": [
+      "ch17",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "In Skill Drill 17-2, how many side crawls do searchers perform as necessary?",
+    "context": "Skill Drill 17-2 oriented search",
+    "rawCorrect": "Two to three",
+    "prompt": "During an oriented room search, what determines the number of side crawls needed?",
+    "correct": "Room size, layout and search coverage",
+    "choices": [
+      "Room size, layout and search coverage",
+      "Exactly two regardless of room size",
+      "Exactly three regardless of obstacles",
+      "The number printed on the firefighter’s helmet"
+    ],
+    "why": "The crew must search the assigned area systematically and maintain orientation and accountability.",
+    "copies": [
+      "ch17",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "In Skill Drill 17-5, how must the firefighters move?",
+    "context": "Skill Drill 17-5 two-person assist",
+    "rawCorrect": "They must coordinate their movements and move slowly",
+    "prompt": "A responsive victim can bear some weight but cannot walk safely without assistance. Which description matches a two-person walking assist?",
+    "correct": "Two rescuers support the victim while assisting movement",
+    "choices": [
+      "Two rescuers support the victim while assisting movement",
+      "The victim bears all weight without support",
+      "Only one rescuer is present",
+      "The technique is intended for an unresponsive victim"
+    ],
+    "why": "A walking assist requires an appropriate responsive victim who can participate; choose another approved method if the victim cannot bear weight.",
+    "copies": [
+      "ch17",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "In Skill Drill 17-7, where do the firefighters place their free arms?",
+    "context": "Skill Drill 17-7 seat carry",
+    "rawCorrect": "Under the victim's knees",
+    "prompt": "A conscious victim cannot walk and must be moved along a narrow corridor and down stairs. Which carry uses a sturdy chair, if appropriate for the victim’s condition?",
+    "correct": "Two-person chair carry",
+    "choices": [
+      "Two-person chair carry",
+      "Two-person seat carry",
+      "Two-person extremity carry",
+      "Cradle-in-arms carry"
+    ],
+    "why": "A chair carry uses a sufficiently strong chair and two rescuers and is specifically described as useful for doorways, narrow corridors and stairs. The actual method must be appropriate for the victim and hazards.",
+    "copies": [
+      "ch17",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "In Skill Drill 17-10, how does the rescuer rise?",
+    "context": "Skill Drill 17-10 clothes drag",
+    "rawCorrect": "Lift with your legs until you are fully upright",
+    "prompt": "During an emergency clothes drag, which part of the victim should be supported to reduce injury?",
+    "correct": "The head",
+    "choices": [
+      "The head",
+      "Only the feet",
+      "Only the wrists",
+      "Only the fingers"
+    ],
+    "why": "The course emphasizes supporting the victim’s head while grasping suitable clothing near the collar and shoulders. Emergency movement should use approved techniques and be appropriate to the hazard.",
+    "copies": [
+      "ch17",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "In Skill Drill 17-11, how is the victim first laid?",
+    "context": "Skill Drill 17-11 blanket drag",
+    "rawCorrect": "Supine, or face up, on the ground",
+    "prompt": "Which readily available material can serve as a substitute for a blanket in an emergency blanket drag if it is suitable and strong enough?",
+    "correct": "A suitable large sheet or rug",
+    "choices": [
+      "A suitable large sheet or rug",
+      "A small strip of adhesive tape",
+      "A rigid door hinge",
+      "A narrow electrical cord"
+    ],
+    "why": "The course lists a sheet, blanket, curtain or rug as possible material for a blanket drag. Use only material suitable for the victim and circumstances.",
+    "copies": [
+      "ch17",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "In Skill Drill 17-12, where does the rescuer kneel?",
+    "context": "Skill Drill 17-12 standing drag",
+    "rawCorrect": "At the head of the supine victim",
+    "prompt": "Which victim condition may warrant a standing drag when immediate emergency movement is necessary?",
+    "correct": "Unconsciousness or disorientation when emergency movement is needed",
+    "choices": [
+      "Unconsciousness or disorientation when emergency movement is needed",
+      "Ability to evacuate independently without assistance",
+      "A conscious victim able to walk with verbal guidance alone",
+      "A small child adequately supported in a nonemergency carry"
+    ],
+    "why": "The chapter describes the standing drag as an option for moving a victim who is unconscious or disoriented. Choose the appropriate trained technique based on danger, condition and resources.",
+    "copies": [
+      "ch17",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "In Skill Drill 17-13, where is the webbing placed on the victim?",
+    "context": "Skill Drill 17-13 webbing sling drag",
+    "rawCorrect": "Behind the victim's back, just below the armpits",
+    "prompt": "Where is a properly applied webbing sling positioned to provide a secure grip on the victim’s upper body during an emergency drag?",
+    "correct": "Around the chest and under the armpits",
+    "choices": [
+      "Around the chest and under the armpits",
+      "Around the waist above the hips",
+      "Around the neck",
+      "Around the knees and thighs"
+    ],
+    "why": "The course describes positioning a suitable webbing sling around the chest and beneath the armpits, while protecting the head and neck. This is an emergency movement technique requiring training.",
+    "copies": [
+      "ch17",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "In Skill Drill 17-14, what is tied together?",
+    "context": "Skill Drill 17-14 firefighter drag",
+    "rawCorrect": "The victim's wrists",
+    "prompt": "Which victim situation is a firefighter drag designed to address?",
+    "correct": "An endangered victim heavier than the rescuer can lift or carry",
+    "choices": [
+      "An endangered victim heavier than the rescuer can lift or carry",
+      "A responsive victim who can walk independently",
+      "A small child safely supported by one rescuer in a carry",
+      "A victim leaving safely through verbal directions alone"
+    ],
+    "why": "The firefighter drag is an emergency movement technique useful when a victim is too heavy for the rescuer to lift or carry. Use only trained and appropriate techniques for the circumstances.",
+    "copies": [
+      "ch17",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "In Skill Drill 17-16, at what angle is the ladder placed?",
+    "context": "Skill Drill 17-16 conscious victim",
+    "rawCorrect": "The 60-degree rescue angle",
+    "prompt": "What is the normal approximate angle to the ground for positioning a fire service ground ladder for climbing, when appropriate for the ladder and task?",
+    "correct": "75 degrees",
+    "choices": [
+      "75 degrees",
+      "60 degrees",
+      "45 degrees",
+      "90 degrees"
+    ],
+    "why": "Normal climbing placement is approximately 75 degrees. Specialized rescues can require a different approved configuration; follow manufacturer and department requirements.",
+    "copies": [
+      "ch17",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "In Skill Drill 17-16, what does the first firefighter do?",
+    "context": "Skill Drill 17-16 conscious victim",
+    "rawCorrect": "Climbs the ladder, makes contact with the victim, and climbs inside the window to assist",
+    "prompt": "During a coordinated ground-ladder window rescue of a conscious victim, what is the role of the firefighter inside the room?",
+    "correct": "Helps the victim get onto the secured ladder",
+    "choices": [
+      "Helps the victim get onto the secured ladder",
+      "Descends before assisting the victim onto the ladder",
+      "Remains inside to conduct a secondary search while the victim climbs out alone",
+      "Moves the ladder away from the window during transfer"
+    ],
+    "why": "The course distinguishes the firefighter inside who assists the person onto the ladder from the firefighter who assists the descent. Secure placement and coordination are required.",
+    "copies": [
+      "ch17",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "In Skill Drill 17-17, how are the second firefighter's legs positioned?",
+    "context": "Skill Drill 17-17 unconscious victim",
+    "rawCorrect": "One leg straight and the other horizontal to the ground with the knee at 90 degrees",
+    "prompt": "During an approved ground-ladder window rescue of an unconscious victim, how is the victim transferred to the receiving firefighter?",
+    "correct": "One or more firefighters inside transfer the victim to the firefighter on the ladder",
+    "choices": [
+      "One or more firefighters inside transfer the victim to the firefighter on the ladder",
+      "The victim is expected to climb out unaided",
+      "The receiving firefighter leaves the ladder so the victim can descend alone",
+      "The victim is dropped to waiting personnel below"
+    ],
+    "why": "The course describes a coordinated transfer from firefighter(s) inside the building to a firefighter on the ladder. This is a demanding rescue that requires trained personnel and secure equipment.",
+    "copies": [
+      "ch17",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "In Skill Drill 17-18, what must the firefighter's arms do during the descent?",
+    "context": "Skill Drill 17-18 child or small adult",
+    "rawCorrect": "Stay level",
+    "prompt": "During an approved ground-ladder window rescue, how may a child or small adult of suitable size be supported by a trained firefighter?",
+    "correct": "Cradled across the firefighter’s arms",
+    "choices": [
+      "Cradled across the firefighter’s arms",
+      "Suspended by the wrists alone",
+      "Allowed to descend alone regardless of consciousness",
+      "Supported by an unsecured rope around the neck"
+    ],
+    "why": "The chapter describes cradling small adults and children across the firefighter’s arms. Ladder rescues require approved training, adequate staffing and a secured ladder.",
+    "copies": [
+      "ch17",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "Who does a firefighter take care of second?",
+    "context": "Personal responsibility",
+    "rawCorrect": "Their crew",
+    "prompt": "After monitoring their own condition during operations, whom should a firefighter also routinely monitor for signs of fatigue or distress?",
+    "correct": "Their crew",
+    "choices": [
+      "Their crew",
+      "Only themselves",
+      "Only members of the public",
+      "No one until the incident ends"
+    ],
+    "why": "Crew members support one another by reporting fatigue, distress and rehabilitation needs.",
+    "copies": [
+      "ch20",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "What is a parallel attack?",
+    "context": "Indirect attack tactics",
+    "rawCorrect": "A method in which the control line is located parallel to the fire edge, at a distance of about 5 to 50 ft",
+    "prompt": "Which control-line placement describes a parallel attack on a wildland fire?",
+    "correct": "A line roughly parallel to and a suitable distance from the active edge",
+    "choices": [
+      "A line roughly parallel to and a suitable distance from the active edge",
+      "A line always directly on the active edge",
+      "A line built only perpendicular to the fire edge",
+      "A line selected solely by compass direction"
+    ],
+    "why": "The NWCG definition places the line roughly parallel to the edge at a distance that permits effective work; separation depends on conditions.",
+    "copies": [
+      "ch21"
+    ]
+  },
+  {
+    "stem": "At what distance from the fire edge is the parallel attack control line built?",
+    "context": "Indirect attack tactics",
+    "rawCorrect": "5 to 50 ft",
+    "prompt": "What determines the offset of the fireline during a parallel wildland attack?",
+    "correct": "Fire behavior, terrain, fuels and safe effective work distance",
+    "choices": [
+      "Fire behavior, terrain, fuels and safe effective work distance",
+      "A fixed 5-foot separation in every situation",
+      "A fixed 50-foot separation in every situation",
+      "The width of the nearest fire apparatus"
+    ],
+    "why": "NWCG describes an offset that permits effective work; there is no universal fixed distance.",
+    "copies": [
+      "ch21"
+    ]
+  },
+  {
+    "stem": "What does the S in S-FACTS stand for?",
+    "context": "Structure triage",
+    "rawCorrect": "Safety or survival",
+    "prompt": "In the S-FACTS wildland-urban interface structure-triage mnemonic, what does S represent?",
+    "correct": "Safety or survival",
+    "choices": [
+      "Safety or survival",
+      "Structure",
+      "Slope",
+      "Staffing"
+    ],
+    "why": "The S in S-FACTS stands for safety or survival.",
+    "copies": [
+      "ch21",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "What does the C in S-FACTS stand for?",
+    "context": "Structure triage",
+    "rawCorrect": "Construction or clearance",
+    "prompt": "In the S-FACTS wildland-urban interface structure-triage mnemonic, what does C represent?",
+    "correct": "Construction or clearance",
+    "choices": [
+      "Construction or clearance",
+      "Communications",
+      "Contingency",
+      "Command"
+    ],
+    "why": "The C in S-FACTS stands for construction or clearance.",
+    "copies": [
+      "ch21",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "What are the last three steps after exiting the hazard area?",
+    "context": "Skill drill 23-2 coordinating an interior attack",
+    "rawCorrect": "Account for all members of the team and report to the IC",
+    "prompt": "After a crew exits a hazard area, which accountability actions should it complete?",
+    "correct": "Account for all members of the team and report to the IC",
+    "choices": [
+      "Account for all members of the team and report to the IC",
+      "Shut down the water supply and drain the hose",
+      "File the incident report and decontaminate the equipment",
+      "Place the apparatus back in service and return to the station"
+    ],
+    "why": "After exiting, account for each team member and report to incident command. Exiting itself is a separate step. Follow the incident accountability system. Source: Jones & Bartlett Learning, Fundamentals of Firefighter Skills and Hazardous Materials Response, 5e, Chapter 23, Skill drill 23-2 coordinating an interior attack.",
+    "copies": [
+      "ch23",
+      "exam1",
+      "exam2"
+    ]
+  },
+  {
+    "stem": "What PPE item is specified in nearly every skill drill?",
+    "context": "Skill drill detail",
+    "rawCorrect": "Eye protection",
+    "prompt": "Which PPE protects a firefighter’s eyes from flying debris during vehicle extrication?",
+    "correct": "Eye protection",
+    "choices": [
+      "Eye protection",
+      "Hearing protection",
+      "A high-visibility vest",
+      "Respiratory protection"
+    ],
+    "why": "Wearing PPE, including eye protection, is specified in the skill drills.",
+    "copies": [
+      "ch26",
+      "exam2"
+    ]
+  },
+  {
+    "stem": "Which example of a WMD does the chapter give?",
+    "context": "Defining hazardous materials and WMD",
+    "rawCorrect": "An explosive or incendiary bomb, rocket, or grenade delivering a toxic or dangerous chemical, biological agent, or toxin",
+    "prompt": "Which general category describes a chemical, biological, radiological or nuclear weapon threat?",
+    "correct": "A weapon of mass destruction threat",
+    "choices": [
+      "A weapon of mass destruction threat",
+      "A routine municipal water-supply problem",
+      "A standard fire alarm maintenance issue",
+      "An ordinary nonhazardous utility outage"
+    ],
+    "why": "CBRN weapon threats require appropriate recognition, isolation, notification and specialized response under incident command.",
+    "copies": [
+      "ch29"
+    ]
+  },
+  {
+    "stem": "What is the realistic life of an air cylinder?",
+    "context": "Limitations of SCBA",
+    "rawCorrect": "No more than 50 percent of the rated time",
+    "prompt": "Why can a rated SCBA cylinder provide substantially less working time than its labeled duration?",
+    "correct": "Air consumption increases with exertion, stress and individual breathing rate",
+    "choices": [
+      "Air consumption increases with exertion, stress and individual breathing rate",
+      "The full labeled duration is guaranteed",
+      "The label guarantees at least 90 percent under all conditions",
+      "Cylinder duration doubles during strenuous activity"
+    ],
+    "why": "USFA notes that cylinder ratings use a specified test breathing rate; actual consumption depends on workload, stress and other factors. Monitor air and follow department air-management procedures.",
+    "copies": [
+      "ch3",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "Which technique can help with a tight opening?",
+    "context": "Limitations of SCBA",
+    "rawCorrect": "Loosening one shoulder strap and changing the SCBA location",
+    "prompt": "While practicing an approved restricted-passage SCBA technique under supervision, which action maintains respiratory protection?",
+    "correct": "Use the approved pack-repositioning technique while keeping the facepiece sealed and breathing air connected",
+    "choices": [
+      "Use the approved pack-repositioning technique while keeping the facepiece sealed and breathing air connected",
+      "Depend on the helmet to seal the face against smoke",
+      "Treat an obstacle as a reason to stop monitoring the air supply",
+      "Use an unapproved modification to the SCBA harness"
+    ],
+    "why": "Restricted-passage techniques must be practiced under supervision with approved equipment. Maintain respiratory protection, air monitoring and crew orientation; follow department training and emergency procedures.",
+    "copies": [
+      "ch3",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "In Skill Drill 3-14, what happens to the face piece and regulator after cleaning?",
+    "context": "Skill Drill 3-14 cleaning",
+    "rawCorrect": "They are completely rinsed with clean water, set aside, and allowed to dry",
+    "prompt": "After cleaning SCBA components, what should be done if the manufacturer specifies rinsing and air drying?",
+    "correct": "They are completely rinsed with clean water, set aside, and allowed to dry",
+    "choices": [
+      "They are completely rinsed with clean water, set aside, and allowed to dry",
+      "They are wiped dry at once and reassembled immediately",
+      "They are soaked a second time in fresh solution",
+      "They are rinsed and then submerged together"
+    ],
+    "why": "The course specifies thorough rinsing and drying, without submerging the regulator in that drill. Follow the exact equipment manufacturer’s approved cleaning process; OSHA permits equally effective manufacturer procedures. Source: Jones & Bartlett Learning, Fundamentals of Firefighter Skills and Hazardous Materials Response, 5e, Chapter 3, Skill Drill 3-14 cleaning; OSHA 29 CFR 1910.134 Appendix B-2.",
+    "copies": [
+      "ch3",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "In the dilution skill drill, how is the water added?",
+    "context": "Dilution",
+    "rawCorrect": "In small amounts from a distance",
+    "prompt": "Before considering dilution of a hazardous-materials spill, what must authorized personnel establish?",
+    "correct": "Product compatibility with water, runoff control and authorization",
+    "choices": [
+      "Product compatibility with water, runoff control and authorization",
+      "That water can safely be applied to every substance",
+      "That the spill can be flushed into any drain",
+      "That no specialist assessment is needed"
+    ],
+    "why": "Dilution is product- and incident-specific. Consult chemical data, trained specialists and incident command; do not apply water to an unknown substance.",
+    "copies": [
+      "ch36"
+    ]
+  },
+  {
+    "stem": "In the vapor dispersion skill drill, what must be done about ignition sources?",
+    "context": "Vapor dispersion",
+    "rawCorrect": "They must be removed or controlled before water is applied",
+    "prompt": "Why must potential ignition sources be identified and controlled when assessing a flammable vapor release?",
+    "correct": "They can ignite the released vapors",
+    "choices": [
+      "They can ignite the released vapors",
+      "They make vapor concentration irrelevant",
+      "They guarantee the vapor is nonflammable",
+      "They eliminate the need for hazard assessment"
+    ],
+    "why": "Flammable vapor releases can ignite. Follow incident command, monitoring, isolation and specialist guidance; water application is not universally appropriate.",
+    "copies": [
+      "ch36"
+    ]
+  },
+  {
+    "stem": "In the absorption and adsorption skill drill, what comes first?",
+    "context": "Skill drills",
+    "rawCorrect": "Decide whether absorption or adsorption suits the product, and assess the spill from a clear distance",
+    "prompt": "What should authorized responders establish before choosing sorbent material for a hazardous-materials spill?",
+    "correct": "Compatibility with the spilled product and the assessed hazards",
+    "choices": [
+      "Compatibility with the spilled product and the assessed hazards",
+      "The color of the sorbent only",
+      "That all products use the same material",
+      "That airborne hazards can be ignored"
+    ],
+    "why": "Assess the spill from a safe position, use appropriate monitoring and consult product information and specialist guidance.",
+    "copies": [
+      "ch36"
+    ]
+  },
+  {
+    "stem": "What kind of speaker does a mobile radio have?",
+    "context": "Mobile radios",
+    "rawCorrect": "A fixed speaker",
+    "prompt": "In a traditional permanently mounted apparatus radio with a hardwired audio system, what speaker arrangement is typical?",
+    "correct": "A fixed speaker",
+    "choices": [
+      "A fixed speaker",
+      "A detachable speaker",
+      "A speaker in the microphone",
+      "A speaker on the exterior of the vehicle"
+    ],
+    "why": "A fixed speaker is typical of the traditional apparatus-mounted mobile radio. Modern configurations and accessories can differ. Source: Jones & Bartlett Learning, Fundamentals of Firefighter Skills and Hazardous Materials Response, 5e, Chapter 4, Mobile radios.",
+    "copies": [
+      "ch4",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "What kind of microphone does a mobile radio have?",
+    "context": "Mobile radios",
+    "rawCorrect": "A hand-held, corded microphone",
+    "prompt": "In a traditional apparatus-mounted mobile radio, which microphone configuration is typical?",
+    "correct": "A hand-held, corded microphone",
+    "choices": [
+      "A hand-held, corded microphone",
+      "A fixed microphone in the dashboard",
+      "A wireless lapel microphone",
+      "A headset microphone"
+    ],
+    "why": "The course describes a hand-held corded microphone. Other mobile radio models and hands-free configurations may differ. Source: Jones & Bartlett Learning, Fundamentals of Firefighter Skills and Hazardous Materials Response, 5e, Chapter 4, Mobile radios.",
+    "copies": [
+      "ch4",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "At what temperature can steel begin to lose strength?",
+    "context": "Steel",
+    "rawCorrect": "As low as 400 degrees Fahrenheit",
+    "prompt": "What happens to the structural capacity of steel as it is exposed to sufficiently elevated temperatures during a fire?",
+    "correct": "Strength and stiffness can decrease",
+    "choices": [
+      "Strength and stiffness can decrease",
+      "It becomes stronger at all temperatures",
+      "It remains completely unaffected until melting",
+      "It always fails after exactly two hours"
+    ],
+    "why": "Steel loses mechanical properties as temperature rises; performance depends on member loading, heating and protection. Temperature alone cannot establish collapse safety.",
+    "copies": [
+      "ch6",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "At what temperature does steel lose half of its strength?",
+    "context": "Steel",
+    "rawCorrect": "650 degrees Fahrenheit",
+    "prompt": "Why should firefighters avoid relying on a single temperature to predict structural steel failure?",
+    "correct": "Steel properties, load, heating and fire protection affect performance",
+    "choices": [
+      "Steel properties, load, heating and fire protection affect performance",
+      "All steel loses half its strength at one universal temperature",
+      "All steel members fail only upon melting",
+      "Steel never loses strength during a fire"
+    ],
+    "why": "Structural capacity depends on multiple factors, including steel grade, loading, temperature history and protection. A single temperature is not a universal collapse threshold.",
+    "copies": [
+      "ch6",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "Which glazing materials are used in fire windows?",
+    "context": "Fire doors and windows",
+    "rawCorrect": "Wired glass and glass blocks",
+    "prompt": "Which pair includes glazing products that may be used in listed fire-protective window assemblies?",
+    "correct": "Wired glass and glass blocks",
+    "choices": [
+      "Wired glass and glass blocks",
+      "Ordinary window glass set into a wooden sash and frame",
+      "Laminated glass, which may crack when it is exposed to fire",
+      "Thermoplastic sheet, which softens and drips at 500 degrees"
+    ],
+    "why": "Wired glass and some glass blocks are examples discussed in Chapter 6. The actual glazing, frame and assembly must have the required listing and rating; ordinary or laminated glass is not automatically fire rated.",
+    "copies": [
+      "ch6",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "Where are the majority of fires?",
+    "context": "Single-family dwelling types",
+    "rawCorrect": "In residential structures and single-family dwellings",
+    "prompt": "Which occupancy would be identified as a single-family dwelling during residential preincident planning?",
+    "correct": "A detached house occupied by one household",
+    "choices": [
+      "A detached house occupied by one household",
+      "A high-rise office tower",
+      "An industrial warehouse",
+      "A multistory hotel"
+    ],
+    "why": "Occupancy and layout affect preincident planning; a single-family dwelling houses one household.",
+    "copies": [
+      "ch6",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "Where is the front door of a Cape Cod home?",
+    "context": "Cape Cod homes",
+    "rawCorrect": "Centered at the front, flanked by windows",
+    "prompt": "Where is the front entrance typically located in a traditional symmetrical Cape Cod house?",
+    "correct": "Centered at the front, flanked by windows",
+    "choices": [
+      "Centered at the front, flanked by windows",
+      "At grade between two floors",
+      "Off to one side of the front",
+      "Behind an attached garage"
+    ],
+    "why": "A centered front door flanked by windows is characteristic of this traditional layout; alterations and individual designs can differ. Source: Jones & Bartlett Learning, Fundamentals of Firefighter Skills and Hazardous Materials Response, 5e, Chapter 6, Cape Cod homes; Chapter 6 lecture outline, Cape Cod Homes.",
+    "copies": [
+      "ch6",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "Where is the staircase in a Colonial home?",
+    "context": "Colonial homes",
+    "rawCorrect": "In the center of the hallway, aligned near the front door",
+    "prompt": "Where is the staircase typically located in a traditional center-hall Colonial home?",
+    "correct": "In the center of the hallway, aligned near the front door",
+    "choices": [
+      "In the center of the hallway, aligned near the front door",
+      "Off to one side of the facade",
+      "In a variety of locations",
+      "At the entry landing"
+    ],
+    "why": "A central staircase near the front entrance is a characteristic of a center-hall Colonial design, but individual floor plans vary. Source: Jones & Bartlett Learning, Fundamentals of Firefighter Skills and Hazardous Materials Response, 5e, Chapter 6, Colonial homes; Chapter 6 lecture outline, Colonial Homes.",
+    "copies": [
+      "ch6",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "How many days without use call for the fuel to be drained?",
+    "context": "Cleaning power tools",
+    "rawCorrect": "More than 15",
+    "prompt": "Before storing a gasoline-powered fire service tool for an extended period, which guidance should determine fuel treatment or draining?",
+    "correct": "The manufacturer’s storage instructions and department maintenance policy",
+    "choices": [
+      "The manufacturer’s storage instructions and department maintenance policy",
+      "Always drain it after exactly seven days",
+      "Always drain it after exactly 15 days",
+      "Always leave untreated fuel indefinitely"
+    ],
+    "why": "Fuel and engine designs vary; manufacturer-approved storage and maintenance requirements determine the appropriate procedure.",
+    "copies": [
+      "ch7",
+      "exam1",
+      "exam2"
+    ]
+  },
+  {
+    "stem": "What makes the throw bag float?",
+    "context": "Throwline",
+    "rawCorrect": "A layer of sponge foam",
+    "prompt": "Which material can provide buoyancy in a floating water-rescue throw bag that uses a flotation lining?",
+    "correct": "A layer of sponge foam",
+    "choices": [
+      "A layer of sponge foam",
+      "The air trapped inside the bag",
+      "A sealed air chamber in the base",
+      "The buoyancy of the rope itself"
+    ],
+    "why": "The example uses a foam layer. Actual throw-bag and rope designs can use different flotation arrangements. Source: Jones & Bartlett Learning, Fundamentals of Firefighter Skills and Hazardous Materials Response, 5e, Chapter 8, Throwline; Chapter 8 lecture outline, Throwline for Water Rescue.",
+    "copies": [
+      "ch8",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "What is the running end also called?",
+    "context": "Parts of the rope",
+    "rawCorrect": "The standing end",
+    "prompt": "In common knot terminology, what is the end of a rope opposite the working end called?",
+    "correct": "Standing end",
+    "choices": [
+      "Standing end",
+      "Working end",
+      "Standing part",
+      "Bight"
+    ],
+    "why": "The standing end is opposite the working end; the standing part is the rope between the ends. Terminology may vary by discipline.",
+    "copies": [
+      "ch8",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "When is a tag line attached?",
+    "context": "Hoisting",
+    "rawCorrect": "When hoisting large equipment",
+    "prompt": "Why is a tag line attached to a large object being hoisted?",
+    "correct": "To allow ground personnel to guide the object and reduce unwanted spinning",
+    "choices": [
+      "To allow ground personnel to guide the object and reduce unwanted spinning",
+      "To carry the entire object weight instead of the hoisting rope",
+      "To replace the rated lifting attachment",
+      "To allow someone to stand directly beneath the suspended object"
+    ],
+    "why": "A tag line guides and controls a suspended object from a safe position. The course recommends one for large items; other loads may also need a tag line according to the lift plan. Source: Jones & Bartlett Learning, Fundamentals of Firefighter Skills and Hazardous Materials Response, 5e, Chapter 8, Hoisting; Chapter 8 lecture outline, Hoisting Large Objects.",
+    "copies": [
+      "ch8",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "When a utility rope passes through a closed equipment handle for hoisting, which two loop-knot options can secure the rope?",
+    "context": "Hoisting",
+    "rawCorrect": "A figure eight follow-through, or a bowline with a safety knot",
+    "prompt": "If an approved utility rope must be threaded through a closed handle before tying a loop, which two knot methods can be used when appropriate for the load and department procedure?",
+    "correct": "A figure-eight follow-through or a bowline with the prescribed safety knot",
+    "choices": [
+      "A figure-eight follow-through or a bowline with the prescribed safety knot",
+      "A figure-eight on a bight slipped over the entire object or a sheet bend",
+      "An overhand bend joining ropes or a water knot",
+      "A clove hitch on an inaccessible post or an unknotted rope"
+    ],
+    "why": "Threading a rope through a closed handle and tying the loop is different from slipping a preformed loop over an object. Use approved utility-hoisting knots and inspect them. Source: Jones & Bartlett Learning, Fundamentals of Firefighter Skills and Hazardous Materials Response, 5e, Chapter 8, Hoisting; Chapter 8, Hoisting.",
+    "copies": [
+      "ch8",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "Which warehouse commodities fall in the ordinary hazard class?",
+    "context": "Ordinary hazard areas",
+    "rawCorrect": "Class I and Class II commodities",
+    "prompt": "Which storage example may qualify as ordinary (moderate) extinguisher hazard when fuel quantity, arrangement and anticipated fire conditions meet that classification?",
+    "correct": "Storage of Class I and Class II commodities",
+    "choices": [
+      "Storage of Class I and Class II commodities",
+      "High-piled combustible plastics in every configuration",
+      "Bulk flammable-liquid process storage",
+      "Combustible-metal powder manufacturing"
+    ],
+    "why": "The outline provides Class I and II commodity storage as an ordinary-hazard example. Classification depends on actual combustible quantity, arrangement and anticipated intensity, not the commodity label alone. Source: Jones & Bartlett Learning, Fundamentals of Firefighter Skills and Hazardous Materials Response, 5e, Chapter 9, Ordinary hazard areas; Chapter 9 lecture outline, Ordinary Hazard.",
+    "copies": [
+      "ch9",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "By how much does water expand when converted to steam?",
+    "context": "Water-type fire extinguishers",
+    "rawCorrect": "1600 times",
+    "prompt": "At approximately atmospheric pressure, about how much does liquid water expand in volume when converted to steam?",
+    "correct": "About 1,600 times",
+    "choices": [
+      "About 1,600 times",
+      "About 160 times",
+      "About 16 times",
+      "About 16,000 times"
+    ],
+    "why": "At atmospheric pressure the approximate water-to-steam expansion is about 1,600–1,700 times; temperature and pressure affect the ratio. Vaporization absorbs heat.",
+    "copies": [
+      "ch9",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "Through what is Class B foam discharged?",
+    "context": "Class B foam extinguishers",
+    "rawCorrect": "An air-aspirating nozzle",
+    "prompt": "Which nozzle type draws air into a traditional air-aspirated Class B foam extinguisher discharge?",
+    "correct": "An air-aspirating nozzle",
+    "choices": [
+      "An air-aspirating nozzle",
+      "A misting nozzle",
+      "A siphon tube",
+      "A fixed horn on the valve"
+    ],
+    "why": "The example uses an air-aspirating nozzle to produce foam. Other listed extinguishers and foam delivery equipment can differ. Source: Jones & Bartlett Learning, Fundamentals of Firefighter Skills and Hazardous Materials Response, 5e, Chapter 9, Class B foam extinguishers; Chapter 9 lecture outline, Class B Foam Fire Extinguishers.",
+    "copies": [
+      "ch9",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "Which extinguisher can firefighters recharge themselves?",
+    "context": "Recharging",
+    "rawCorrect": "A typical 2.5-gal stored-pressure water-type",
+    "prompt": "Which extinguisher is an example of a rechargeable stored-pressure water unit that qualified and authorized personnel may service according to its manufacturer’s instructions?",
+    "correct": "A typical 2.5-gal stored-pressure water-type",
+    "choices": [
+      "A typical 2.5-gal stored-pressure water-type",
+      "A typical 2.5-gal dry-chemical unit",
+      "A typical 5-gal backpack unit",
+      "A typical CO2 unit"
+    ],
+    "why": "The example is a 2.5-gallon stored-pressure water extinguisher. Recharging requires qualification, correct equipment and manufacturer instructions; do not assume any extinguisher can be refilled by any firefighter. Source: Jones & Bartlett Learning, Fundamentals of Firefighter Skills and Hazardous Materials Response, 5e, Chapter 9, Recharging; Chapter 9 lecture outline, Recharging.",
+    "copies": [
+      "ch9",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "What is the first step of Skill Drill B-5, wound packing?",
+    "context": "Bleeding control",
+    "rawCorrect": "With one gloved finger, maintain direct pressure inside the wound and gauge its depth",
+    "prompt": "When a trained responder treats life-threatening external bleeding, which action is fundamental while arranging emergency care?",
+    "correct": "Apply firm direct pressure when appropriate, using suitable protection",
+    "choices": [
+      "Apply firm direct pressure when appropriate, using suitable protection",
+      "Wait until bleeding stops on its own",
+      "Remove dressings repeatedly to inspect the wound",
+      "Delay emergency care until equipment is cleaned"
+    ],
+    "why": "Direct pressure is a basic bleeding-control measure. Use appropriate training and emergency protocols, including a tourniquet or wound packing when indicated.",
+    "copies": [
+      "ems"
+    ]
+  },
+  {
+    "stem": "How is the wound packed in Skill Drill B-5?",
+    "context": "Bleeding control",
+    "rawCorrect": "With the fingers of your other hand, with clean, dry material until the wound is filled",
+    "prompt": "After appropriate wound packing by a trained responder, which action helps maintain bleeding control?",
+    "correct": "Maintain firm direct pressure on the packing according to training",
+    "choices": [
+      "Maintain firm direct pressure on the packing according to training",
+      "Remove the packing immediately to inspect the wound",
+      "Leave the wound uncovered without pressure",
+      "Stop monitoring the patient"
+    ],
+    "why": "Maintain pressure and follow emergency medical protocols; arrange emergency care immediately.",
+    "copies": [
+      "ems"
+    ]
+  },
+  {
+    "stem": "How is the pump tested?",
+    "context": "Skill Drill 18-15: multi-gas meter",
+    "rawCorrect": "By occluding the inlet and ensuring the appropriate alarm sounds",
+    "prompt": "For a multi-gas meter whose manufacturer specifies an inlet blockage test, how is the sampling-pump blockage alarm checked?",
+    "correct": "By occluding the inlet and ensuring the appropriate alarm sounds",
+    "choices": [
+      "By occluding the inlet and ensuring the appropriate alarm sounds",
+      "By running the unit for a full five minutes",
+      "By exposing it to a known test gas sample",
+      "By checking the flow rate against the manual"
+    ],
+    "why": "The drill checks the pump blockage alarm by briefly occluding the inlet as prescribed by the manufacturer. This is distinct from a bump test using known gas, calibration, and other pre-use checks. Source: Jones & Bartlett Learning, Fundamentals of Firefighter Skills and Hazardous Materials Response, 5e, Chapter 18, Skill Drill 18-15: multi-gas meter.",
+    "copies": [
+      "ch18",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "At what level should the air-cylinder gauge register when checking an SCBA before donning?",
+    "context": "Donning the SCBA",
+    "rawCorrect": "At least 90 percent",
+    "prompt": "At what percentage of the manufacturer’s recommended pressure does OSHA require an SCBA cylinder to be recharged?",
+    "correct": "90%",
+    "choices": [
+      "90%",
+      "50%",
+      "75%",
+      "25%"
+    ],
+    "why": "This course check specifies at least 90% of rated pressure. OSHA 29 CFR 1910.134(h)(3)(iii) requires cylinders to be maintained fully charged and recharged when pressure reaches 90% of the manufacturer’s recommended level. Follow department and manufacturer requirements; 90% is not a universal authorization to enter an IDLH environment.",
+    "copies": [
+      "ch3"
+    ]
+  },
+  {
+    "stem": "In Skill Drill 3-2, how is the helmet removed?",
+    "context": "Skill Drill 3-1 and 3-2",
+    "rawCorrect": "Release the helmet chin strap, then remove the helmet",
+    "prompt": "After reaching a safe doffing area, how should a structural firefighting helmet be removed?",
+    "correct": "Release the chin strap, then lift off the helmet",
+    "choices": [
+      "Release the chin strap, then lift off the helmet",
+      "Lift off the helmet while its chin strap remains fastened",
+      "Remove the internal suspension before lifting the helmet",
+      "Ask another member to pull the helmet off while it is fastened"
+    ],
+    "why": "Skill Drill 3-2 specifies releasing the chin strap before removing the helmet. Doff in a safe environment following contamination-control and department procedures.",
+    "copies": [
+      "ch3",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "In Skill Drill 3-4, what pressure must be available in the cylinder?",
+    "context": "Skill Drill 3-4 compartment mount",
+    "rawCorrect": "At least 90 percent of the rated pressure",
+    "prompt": "During an SCBA inspection, at what percentage of the manufacturer’s recommended cylinder pressure does OSHA require recharging?",
+    "correct": "90% of its rated pressure",
+    "choices": [
+      "90% of its rated pressure",
+      "75% of its rated pressure",
+      "50% of its rated pressure",
+      "25% of its rated pressure"
+    ],
+    "why": "The course drill specifies at least 90% of the rated cylinder pressure. OSHA requires cylinders to be maintained fully charged and recharged at 90% of the manufacturer’s recommended pressure. Follow your department and equipment requirements for entry.",
+    "copies": [
+      "ch3",
+      "exam1"
+    ]
+  },
+  {
+    "stem": "In Skill Drill 3-7, which straps are tightened last?",
+    "context": "Skill Drill 3-7 face piece",
+    "rawCorrect": "The additional top straps, if the model has them",
+    "prompt": "If the facepiece manufacturer specifies tightening bottom straps first and temple straps next, which remaining straps are tightened last?",
+    "correct": "The additional top straps",
+    "choices": [
+      "The additional top straps",
+      "The lowest pair",
+      "The temple straps",
+      "The helmet chin strap"
+    ],
+    "why": "In Skill Drill 3-7, the lowest pair is tightened first, then temple straps when present, then additional top straps when present. Follow the actual facepiece manufacturer's fitting and seal-check procedure.",
+    "copies": [
+      "ch3",
+      "exam1"
+    ]
+  }
+];
+for (const expected of standaloneV136) {
+  const copies=result.filter(x=>x.stem===expected.stem && x.context===expected.context && x.rawCorrect===expected.rawCorrect);
+  assert.deepEqual([...new Set(copies.map(x=>x.chapter))].sort(),[...new Set(expected.copies)].sort(),expected.stem);
+  for (const x of copies) {
+    assert.equal(x.prompt,expected.prompt);
+    assert.equal(x.correct,expected.correct);
+    assert.equal(x.explanation,expected.why);
+    assert.equal(x.choices.map(c=>c.text).slice().sort().join("\n"),expected.choices.slice().sort().join("\n"));
+  }
+}
+for(const x of result) {
+  if (/\b(?:course of action|wear course|instructor)\b/i.test(x.prompt)) continue;
+  assert(!/\b(?:course|chapter|textbook|skill drill|lecture|lesson|study guide|as taught|as shown|as illustrated|figure \d)\b/i.test(x.prompt),x.prompt);
+}
+console.log("PASS: v136 standalone wording and chapter/exam parity.");
+
+const reviewedHoseV136 = {"stem": "How is excess hose arranged after an uncharged line is advanced up the stairs?", "context": "Advancing up a stairway", "rawCorrect": "So it is available to firefighters entering the fire floor", "prompt": "What is the primary purpose of arranging excess attack hose near the fire floor before charging the line?", "correct": "To provide firefighters with sufficient hose to advance onto the fire floor", "choices": ["To provide firefighters with sufficient hose to advance onto the fire floor", "To store the excess hose at the bottom of the stairs", "To keep the excess hose outside the building", "To keep every coupling on a stairway landing"], "why": "Extra hose is positioned to be readily available for the advance onto the fire floor while minimizing kinks and obstructions. A stairwell configuration depends on conditions, building layout and department procedures; every coupling need not be placed on a landing. Source: Rogers Fire Department, Standardized Skill: Advancing Hoselines Up and Down Stairs, section 9."};
+const hoseV136Copies = result.filter(q=>q.stem===reviewedHoseV136.stem && q.context===reviewedHoseV136.context && q.rawCorrect===reviewedHoseV136.rawCorrect);
+assert.deepEqual(Array.from(hoseV136Copies,q=>q.chapter).sort(),["ch13","exam1"]);
+for(const q of hoseV136Copies) {assert.equal(q.prompt,reviewedHoseV136.prompt);assert.equal(q.correct,reviewedHoseV136.correct);assert.equal(q.explanation,reviewedHoseV136.why);assert.equal(q.choices.map(c=>c.text).sort().join("\n"),reviewedHoseV136.choices.slice().sort().join("\n"));}
+console.log("PASS: v136 hose arrangement objective in Chapter 13 and FF Exam 1.");
